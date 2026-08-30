@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from "react";
 import { ArrowUpRight, Sun, Moon } from "lucide-react";
 import { useTheme } from "./ThemeContext";
+import { AppositoryMark } from "@/components/brand/AppositoryLogo";
 
 export const WarehouseHeader: React.FC = () => {
   const { themeMode, toggleThemeMode } = useTheme();
@@ -15,16 +16,15 @@ export const WarehouseHeader: React.FC = () => {
   return (
     <header className="h-16 border-b border-gray-200 dark:border-[#30363D] bg-white dark:bg-[#0D1117] px-4 sm:px-6 flex items-center justify-between z-30 sticky top-0 font-sans select-none flex-shrink-0 transition-colors duration-200">
       {/* Brand logo & title */}
-      <div className="flex items-center gap-3">
-        <div className="w-8 h-8 bg-blue-500 text-white rounded-md flex items-center justify-center font-bold text-base shadow-sm">
-          A
-        </div>
-        <div className="flex items-baseline gap-2">
-          <span className="font-bold text-gray-900 dark:text-[#F0F6FC] tracking-tight text-xl">
-            Appository
-          </span>
-        </div>
-      </div>
+      <a href="/" className="flex items-center gap-3 group" aria-label="Appository home">
+        <AppositoryMark
+          size={32}
+          className="shadow-sm rounded-[7px] group-hover:shadow-md group-hover:scale-[1.02] transition-all duration-200"
+        />
+        <span className="font-bold text-gray-900 dark:text-[#F0F6FC] tracking-tight text-xl leading-none">
+          Appository
+        </span>
+      </a>
 
       {/* Right actions: Dark/Light Mode Toggle + Direct Link */}
       <div className="flex items-center gap-3">
