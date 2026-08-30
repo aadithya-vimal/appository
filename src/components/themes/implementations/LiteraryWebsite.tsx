@@ -1,0 +1,37 @@
+"use client";
+
+import React from "react";
+import { useViewport } from "../glassmorphism/ViewportContext";
+
+export const LiteraryWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
+  const { isMobileView } = useViewport();
+  return (
+    <div className="relative min-h-screen w-full bg-[#FAFAF7] text-[#1E1C18] font-serif selection:bg-[#1E1C18] selection:text-white overflow-x-hidden text-left p-4 sm:p-16">
+      {isStandalone && (
+        <a href="/" className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#1E1C18] text-white text-xs font-sans uppercase tracking-widest hover:bg-neutral-700 transition-all">
+          ← APPOSITORY // LITERARY
+        </a>
+      )}
+      <div className="max-w-2xl mx-auto space-y-10">
+        <header className="text-center space-y-4">
+          <h1 className="text-4xl sm:text-6xl font-normal italic tracking-tight text-[#1E1C18]">
+            The Sentence<br />as Architecture
+          </h1>
+          <span className="text-[10px] font-sans uppercase tracking-[0.6em] text-neutral-400">LITERARY INTERFACE · FICTION, ESSAY, POETRY</span>
+        </header>
+        <div className="space-y-6 text-sm leading-9 text-[#3D3A32]">
+          <p>In a good sentence, every word is necessary. Remove one and the meaning shifts; add one and the air leaks out. Typography must honor this discipline: generous leading for thinking room, classical serif for reading authority, and margins wide enough for the reader's own thoughts.</p>
+          <p>The literary interface is the inverse of the UI: where the interface disappears, the text appears. Paragraphs breathe. Pages turn without announcement. The reader is left alone with the work.</p>
+        </div>
+        <div className={`grid gap-6 border-t border-[#DDD5C0] pt-8 ${isMobileView ? 'grid-cols-1' : 'grid-cols-3'}`}>
+          {["Fiction", "Nonfiction", "Poetry"].map(genre => (
+            <div key={genre} className="text-center space-y-1">
+              <h3 className="text-xl font-light italic">{genre}</h3>
+              <p className="text-[10px] font-sans uppercase tracking-widest text-neutral-400">Category</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+};
