@@ -494,6 +494,345 @@ import { BronzeSculptureFoundryWebsite } from "./implementations/BronzeSculpture
 import { GoldBullionVaultWebsite } from "./implementations/GoldBullionVaultWebsite";
 import { RoseGoldHorologyWebsite } from "./implementations/RoseGoldHorologyWebsite";
 
+// Batch 41 Authored Individual Implementations (10 iron/industrial-metal/polished-metal/machined/reflective/iridescent/neon/laser/glow/luminous themes)
+import { WroughtIronBlacksmithWebsite } from "./implementations/WroughtIronBlacksmithWebsite";
+import { IndustrialExpandedMetalWebsite } from "./implementations/IndustrialExpandedMetalWebsite";
+import { PolishedMetalSculptureWebsite } from "./implementations/PolishedMetalSculptureWebsite";
+import { CncMachinedBilletWebsite } from "./implementations/CncMachinedBilletWebsite";
+import { HighReflectiveSafetyWebsite } from "./implementations/HighReflectiveSafetyWebsite";
+import { IridescentPearlWebsite } from "./implementations/IridescentPearlWebsite";
+import { SynthwaveNeonGridWebsite } from "./implementations/SynthwaveNeonGridWebsite";
+import { LaserOpticsLabWebsite } from "./implementations/LaserOpticsLabWebsite";
+import { PhosphorGlowWebsite } from "./implementations/PhosphorGlowWebsite";
+import { LuminousRadianceWebsite } from "./implementations/LuminousRadianceWebsite";
+
+// Batch 42 Authored Individual Implementations (10 bioluminescent/electric/uv/blacklight/led/light-trails/particle/energy-field/aurora/gradient themes)
+import { DeepSeaBioluminescenceWebsite } from "./implementations/DeepSeaBioluminescenceWebsite";
+import { TeslaCoilDischargeWebsite } from "./implementations/TeslaCoilDischargeWebsite";
+import { UvFluorescenceLabWebsite } from "./implementations/UvFluorescenceLabWebsite";
+import { BlacklightPosterRaveWebsite } from "./implementations/BlacklightPosterRaveWebsite";
+import { MatrixLedDisplayWebsite } from "./implementations/MatrixLedDisplayWebsite";
+import { LongExposureTrafficWebsite } from "./implementations/LongExposureTrafficWebsite";
+import { QuantumParticleColliderWebsite } from "./implementations/QuantumParticleColliderWebsite";
+import { MagneticToroidFieldWebsite } from "./implementations/MagneticToroidFieldWebsite";
+import { AuroraBorealisTromsoWebsite } from "./implementations/AuroraBorealisTromsoWebsite";
+import { ElectricGradientFlowWebsite } from "./implementations/ElectricGradientFlowWebsite";
+
+// Batch 43 Authored Individual Implementations (10 cyber-glow/radial-glow/ambient/abstract/generative/procedural/geometric/liquid/fluid/blob themes)
+import { CyberGlowInterfaceWebsite } from "./implementations/CyberGlowInterfaceWebsite";
+import { RadialGlowOrbWebsite } from "./implementations/RadialGlowOrbWebsite";
+import { AmbientBacklightWebsite } from "./implementations/AmbientBacklightWebsite";
+import { KandinskyAbstractCompositionsWebsite } from "./implementations/KandinskyAbstractCompositionsWebsite";
+import { GenerativeCanvasFlowWebsite } from "./implementations/GenerativeCanvasFlowWebsite";
+import { ProceduralTerrainGenerationWebsite } from "./implementations/ProceduralTerrainGenerationWebsite";
+import { HardEdgeGeometricAbstractionWebsite } from "./implementations/HardEdgeGeometricAbstractionWebsite";
+import { LiquidHydrodynamicsWebsite } from "./implementations/LiquidHydrodynamicsWebsite";
+import { FluidSimulationNavierStokesWebsite } from "./implementations/FluidSimulationNavierStokesWebsite";
+import { OrganicMetaballBlobWebsite } from "./implementations/OrganicMetaballBlobWebsite";
+
+// Batch 44 Authored Individual Implementations (10 wave/ribbon/mesh/noise/grain/distortion/chromatic/fractal/topographic/wireframe themes)
+import { SineWaveAcousticsWebsite } from "./implementations/SineWaveAcousticsWebsite";
+import { SilkRibbonGymnasticsWebsite } from "./implementations/SilkRibbonGymnasticsWebsite";
+import { Subdivision3dMeshWebsite } from "./implementations/Subdivision3dMeshWebsite";
+import { PerlinNoiseTextureWebsite } from "./implementations/PerlinNoiseTextureWebsite";
+import { FilmGrainPhotographyWebsite } from "./implementations/FilmGrainPhotographyWebsite";
+import { CathodeRayTubeDistortionWebsite } from "./implementations/CathodeRayTubeDistortionWebsite";
+import { PrismaticAberrationLensWebsite } from "./implementations/PrismaticAberrationLensWebsite";
+import { MandelbrotFractalZoomWebsite } from "./implementations/MandelbrotFractalZoomWebsite";
+import { TopographicSurveyContourWebsite } from "./implementations/TopographicSurveyContourWebsite";
+import { CadWireframeVectorWebsite } from "./implementations/CadWireframeVectorWebsite";
+
+// Batch 45 Authored Individual Implementations (10 gradient-mesh/morphing/glitch/datamosh/corrupted/broken-ui/error-state/failure/decay/interference themes)
+import { IllustratorGradientMeshWebsite } from "./implementations/IllustratorGradientMeshWebsite";
+import { MetamorphicGeometryWebsite } from "./implementations/MetamorphicGeometryWebsite";
+import { VhsTapeGlitchWebsite } from "./implementations/VhsTapeGlitchWebsite";
+import { AvcDatamoshIFrameWebsite } from "./implementations/AvcDatamoshIFrameWebsite";
+import { HexDumpCorruptedFileWebsite } from "./implementations/HexDumpCorruptedFileWebsite";
+import { BrokenUiShatteredWebsite } from "./implementations/BrokenUiShatteredWebsite";
+import { KernelPanicErrorStateWebsite } from "./implementations/KernelPanicErrorStateWebsite";
+import { MeltdownSystemFailureWebsite } from "./implementations/MeltdownSystemFailureWebsite";
+import { BitRotDigitalDecayWebsite } from "./implementations/BitRotDigitalDecayWebsite";
+import { RfSignalInterferenceWebsite } from "./implementations/RfSignalInterferenceWebsite";
+
+// Batch 46 Authored Individual Implementations (10 static/scanlines/chromatic-shift/pixel-sorting/compression-artifact/low-fidelity/degraded-digital/broken-typography/playful-2/friendly themes)
+import { WhiteNoiseStaticTelevisionWebsite } from "./implementations/WhiteNoiseStaticTelevisionWebsite";
+import { ArcadeCrtScanlinesWebsite } from "./implementations/ArcadeCrtScanlinesWebsite";
+import { Anaglyph3dChromaticShiftWebsite } from "./implementations/Anaglyph3dChromaticShiftWebsite";
+import { AsdfPixelSortWebsite } from "./implementations/AsdfPixelSortWebsite";
+import { JpegCompressionArtifactWebsite } from "./implementations/JpegCompressionArtifactWebsite";
+import { LoFiCassetteTapeWebsite } from "./implementations/LoFiCassetteTapeWebsite";
+import { DegradedDigitalMpegWebsite } from "./implementations/DegradedDigitalMpegWebsite";
+import { BrokenDeconstructedTypographyWebsite } from "./implementations/BrokenDeconstructedTypographyWebsite";
+import { PlayfulToyBlocksWebsite } from "./implementations/PlayfulToyBlocksWebsite";
+import { FriendlyWelcomingCommunityWebsite } from "./implementations/FriendlyWelcomingCommunityWebsite";
+
+// Batch 47 Authored Individual Implementations (10 cute/soft/colorful/bubble/toy/candy/pastel/sticker/illustrative/mascot themes)
+import { KawaiiStationeryPetWebsite } from "./implementations/KawaiiStationeryPetWebsite";
+import { SoftCloudUiWebsite } from "./implementations/SoftCloudUiWebsite";
+import { ChromaticConfettiStudioWebsite } from "./implementations/ChromaticConfettiStudioWebsite";
+import { BubblySoapBubbleWebsite } from "./implementations/BubblySoapBubbleWebsite";
+import { VintageTinToyRoboticsWebsite } from "./implementations/VintageTinToyRoboticsWebsite";
+import { ArtisanalCandyConfectioneryWebsite } from "./implementations/ArtisanalCandyConfectioneryWebsite";
+import { NordicPastelLivingWebsite } from "./implementations/NordicPastelLivingWebsite";
+import { DieCutVinylStickerPackWebsite } from "./implementations/DieCutVinylStickerPackWebsite";
+import { HandCraftedEditorialIllustrationWebsite } from "./implementations/HandCraftedEditorialIllustrationWebsite";
+import { BrandMascotCharacterStudioWebsite } from "./implementations/BrandMascotCharacterStudioWebsite";
+
+// Batch 48 Authored Individual Implementations (10 character-driven/cartoon/children-s-editorial/youthful/fun-tech/consumer-app/social-app/lifestyle/corporate/enterprise themes)
+import { CharacterDrivenGamingWebsite } from "./implementations/CharacterDrivenGamingWebsite";
+import { VintageToonRubberhoseAnimationWebsite } from "./implementations/VintageToonRubberhoseAnimationWebsite";
+import { WonderSproutChildrensMagazineWebsite } from "./implementations/WonderSproutChildrensMagazineWebsite";
+import { GenZStreetwearPopCultureWebsite } from "./implementations/GenZStreetwearPopCultureWebsite";
+import { PlayfulGadgetInventionLabWebsite } from "./implementations/PlayfulGadgetInventionLabWebsite";
+import { HabitPetGamifiedAppWebsite } from "./implementations/HabitPetGamifiedAppWebsite";
+import { VibeCircleSpatialSocialWebsite } from "./implementations/VibeCircleSpatialSocialWebsite";
+import { BotanicalApothecaryRitualsWebsite } from "./implementations/BotanicalApothecaryRitualsWebsite";
+import { GlobalHorizonEnterpriseConsultingWebsite } from "./implementations/GlobalHorizonEnterpriseConsultingWebsite";
+import { CloudScaleEnterpriseInfrastructureWebsite } from "./implementations/CloudScaleEnterpriseInfrastructureWebsite";
+
+// Batch 49 Authored Individual Implementations (10 institutional/consulting/financial/banking/legal/government/professional-services/executive-2/b2b-saas/enterprise-saas themes)
+import { SovereignWealthEndowmentWebsite } from "./implementations/SovereignWealthEndowmentWebsite";
+import { BespokeManagementAdvisoryWebsite } from "./implementations/BespokeManagementAdvisoryWebsite";
+import { QuantitativeAssetTerminalWebsite } from "./implementations/QuantitativeAssetTerminalWebsite";
+import { PrivateWealthVaultBankingWebsite } from "./implementations/PrivateWealthVaultBankingWebsite";
+import { AppellateJurisLawChambersWebsite } from "./implementations/AppellateJurisLawChambersWebsite";
+import { CivicPublicServicePortalWebsite } from "./implementations/CivicPublicServicePortalWebsite";
+import { CharteredActuarialAuditWebsite } from "./implementations/CharteredActuarialAuditWebsite";
+import { ChiefExecutiveSuiteDeskWebsite } from "./implementations/ChiefExecutiveSuiteDeskWebsite";
+import { HyperScaleDevOpsPlatformWebsite } from "./implementations/HyperScaleDevOpsPlatformWebsite";
+import { EnterpriseScaleWorkflowEngineWebsite } from "./implementations/EnterpriseScaleWorkflowEngineWebsite";
+
+// Batch 50 Authored Individual Implementations (10 data-enterprise/operations/business-intelligence/analytics/productivity/workflow/project-management/developer-saas/trading/bloomberg-style themes)
+import { DataLakehouseEnterprisePlatformWebsite } from "./implementations/DataLakehouseEnterprisePlatformWebsite";
+import { SupplyChainOperationsControlWebsite } from "./implementations/SupplyChainOperationsControlWebsite";
+import { ExecutiveBiAnalyticsHubWebsite } from "./implementations/ExecutiveBiAnalyticsHubWebsite";
+import { RealTimeTelemetryAnalyticsWebsite } from "./implementations/RealTimeTelemetryAnalyticsWebsite";
+import { FlowStateProductivityWorkspaceWebsite } from "./implementations/FlowStateProductivityWorkspaceWebsite";
+import { KanbanBpmWorkflowOrchestratorWebsite } from "./implementations/KanbanBpmWorkflowOrchestratorWebsite";
+import { AgileSprintRoadmapMatrixWebsite } from "./implementations/AgileSprintRoadmapMatrixWebsite";
+import { ApiGatewayDeveloperPortalWebsite } from "./implementations/ApiGatewayDeveloperPortalWebsite";
+import { HighFrequencyTradingOrderBookWebsite } from "./implementations/HighFrequencyTradingOrderBookWebsite";
+import { AmberAmberOrangeMarketTerminalWebsite } from "./implementations/AmberAmberOrangeMarketTerminalWebsite";
+
+// Batch 51 Authored Individual Implementations (10 quantitative/market-data/web3/fintech/banking-2/portfolio/investment/risk-management/economic/data-visualization themes)
+import { StochasticQuantModelTerminalWebsite } from "./implementations/StochasticQuantModelTerminalWebsite";
+import { RealTimeMarketDataConsensusFeedWebsite } from "./implementations/RealTimeMarketDataConsensusFeedWebsite";
+import { DeFiProtocolYieldVaultWebsite } from "./implementations/DeFiProtocolYieldVaultWebsite";
+import { NeoBankingCardWalletFintechWebsite } from "./implementations/NeoBankingCardWalletFintechWebsite";
+import { CommercialCorporateTreasuryBankingWebsite } from "./implementations/CommercialCorporateTreasuryBankingWebsite";
+import { MultiAssetFamilyOfficePortfolioWebsite } from "./implementations/MultiAssetFamilyOfficePortfolioWebsite";
+import { VentureCapitalDealFlowPipelineWebsite } from "./implementations/VentureCapitalDealFlowPipelineWebsite";
+import { EnterpriseValueAtRiskVaRMonitorWebsite } from "./implementations/EnterpriseValueAtRiskVaRMonitorWebsite";
+import { MacroEconomicGlobalIndicatorForecastWebsite } from "./implementations/MacroEconomicGlobalIndicatorForecastWebsite";
+import { InteractiveD3HierarchicalDataVisualizerWebsite } from "./implementations/InteractiveD3HierarchicalDataVisualizerWebsite";
+
+// Batch 52 Authored Individual Implementations (10 data-dense/scientific-dashboard/observability/monitoring/clinical/medical/healthcare/pharmaceutical/laboratory/scientific themes)
+import { DataDenseTelemetryGridWebsite } from "./implementations/DataDenseTelemetryGridWebsite";
+import { AstrophysicsRadioTelescopeDashboardWebsite } from "./implementations/AstrophysicsRadioTelescopeDashboardWebsite";
+import { OpenTelemetryDistributedTracerWebsite } from "./implementations/OpenTelemetryDistributedTracerWebsite";
+import { InfrastructureHealthSentinelWebsite } from "./implementations/InfrastructureHealthSentinelWebsite";
+import { OncologyClinicalTrialProtocolWebsite } from "./implementations/OncologyClinicalTrialProtocolWebsite";
+import { HospitalEmergencyTriageSystemWebsite } from "./implementations/HospitalEmergencyTriageSystemWebsite";
+import { PreventativeHealthLongevityPortalWebsite } from "./implementations/PreventativeHealthLongevityPortalWebsite";
+import { BiopharmaceuticalFormulationLabWebsite } from "./implementations/BiopharmaceuticalFormulationLabWebsite";
+import { SpectroscopyMassSpectrometryLabWebsite } from "./implementations/SpectroscopyMassSpectrometryLabWebsite";
+import { HighEnergyParticleScientificLabWebsite } from "./implementations/HighEnergyParticleScientificLabWebsite";
+
+// Batch 53 Authored Individual Implementations (10 research/biotech/genomics/microscopy/medical-instrument/hospital/diagnostics/scientific-visualization/bioinformatics/neural-brain themes)
+import { ResearchInstituteObservatoryWebsite } from "./implementations/ResearchInstituteObservatoryWebsite";
+import { CRISPRGeneticsBiotechWebsite } from "./implementations/CRISPRGeneticsBiotechWebsite";
+import { GenomicSequencingPipelineWebsite } from "./implementations/GenomicSequencingPipelineWebsite";
+import { CryoElectronMicroscopyAtlasWebsite } from "./implementations/CryoElectronMicroscopyAtlasWebsite";
+import { SurgicalRoboticsTelemetryWebsite } from "./implementations/SurgicalRoboticsTelemetryWebsite";
+import { MultiCampusHospitalNetworkWebsite } from "./implementations/MultiCampusHospitalNetworkWebsite";
+import { MolecularPathologyDiagnosticsWebsite } from "./implementations/MolecularPathologyDiagnosticsWebsite";
+import { VolumetricScientificVisualizerWebsite } from "./implementations/VolumetricScientificVisualizerWebsite";
+import { BioinformaticsPhylogenyPipelineWebsite } from "./implementations/BioinformaticsPhylogenyPipelineWebsite";
+import { NeuralBrainConnectomeWebsite } from "./implementations/NeuralBrainConnectomeWebsite";
+
+// Batch 54 Authored Individual Implementations (10 molecular/academic-2/university/research-2/library/knowledge-base/documentation/textbook/learning-platform/online-course themes)
+import { MolecularDynamicsSimulationWebsite } from "./implementations/MolecularDynamicsSimulationWebsite";
+import { ScholarlyFacultySymposiumWebsite } from "./implementations/ScholarlyFacultySymposiumWebsite";
+import { CollegiateUniversityCampusWebsite } from "./implementations/CollegiateUniversityCampusWebsite";
+import { InterdisciplinaryResearchLabWebsite } from "./implementations/InterdisciplinaryResearchLabWebsite";
+import { BibliothecaManuscriptArchiveWebsite } from "./implementations/BibliothecaManuscriptArchiveWebsite";
+import { EnterpriseKnowledgeBaseHubWebsite } from "./implementations/EnterpriseKnowledgeBaseHubWebsite";
+import { DeveloperApiDocPortalWebsite } from "./implementations/DeveloperApiDocPortalWebsite";
+import { InteractiveDigitalTextbookWebsite } from "./implementations/InteractiveDigitalTextbookWebsite";
+import { AdaptiveLearningPlatformWebsite } from "./implementations/AdaptiveLearningPlatformWebsite";
+import { MasterClassOnlineCourseWebsite } from "./implementations/MasterClassOnlineCourseWebsite";
+
+// Batch 55 Authored Individual Implementations (10 study/flashcard/scholarly/scientific-publishing/educational-editorial/lecture/reference/travel-editorial/travel-journal/cartographic themes)
+import { PomodoroFocusedStudySpaceWebsite } from "./implementations/PomodoroFocusedStudySpaceWebsite";
+import { SpacedRepetitionFlashcardDeckWebsite } from "./implementations/SpacedRepetitionFlashcardDeckWebsite";
+import { PeerReviewedScholarlyJournalWebsite } from "./implementations/PeerReviewedScholarlyJournalWebsite";
+import { OpenAccessPreprintPublishingWebsite } from "./implementations/OpenAccessPreprintPublishingWebsite";
+import { EducationalEssayReviewMagazineWebsite } from "./implementations/EducationalEssayReviewMagazineWebsite";
+import { UniversityAuditoriumLectureHallWebsite } from "./implementations/UniversityAuditoriumLectureHallWebsite";
+import { UniversalEncyclopediaReferenceWebsite } from "./implementations/UniversalEncyclopediaReferenceWebsite";
+import { WanderlustTravelEditorialMagazineWebsite } from "./implementations/WanderlustTravelEditorialMagazineWebsite";
+import { ExpeditionLogTravelJournalWebsite } from "./implementations/ExpeditionLogTravelJournalWebsite";
+import { TopographicCartographicSurveyWebsite } from "./implementations/TopographicCartographicSurveyWebsite";
+
+// Batch 56 Authored Individual Implementations (10 atlas/expedition/adventure/road-trip/outdoor/national-park/urban-explorer/hospitality/hotel/resort themes)
+import { GlobalThematicAtlasWebsite } from "./implementations/GlobalThematicAtlasWebsite";
+import { AntarcticPolarExpeditionWebsite } from "./implementations/AntarcticPolarExpeditionWebsite";
+import { AlpineMountaineeringSummitWebsite } from "./implementations/AlpineMountaineeringSummitWebsite";
+import { PacificCoastHighwayRoadTripWebsite } from "./implementations/PacificCoastHighwayRoadTripWebsite";
+import { BackcountryWildernessOutfitterWebsite } from "./implementations/BackcountryWildernessOutfitterWebsite";
+import { YosemiteNationalParkSanctuaryWebsite } from "./implementations/YosemiteNationalParkSanctuaryWebsite";
+import { BrutalistSubterraneanUrbanExplorerWebsite } from "./implementations/BrutalistSubterraneanUrbanExplorerWebsite";
+import { GrandConciergeBespokeHospitalityWebsite } from "./implementations/GrandConciergeBespokeHospitalityWebsite";
+import { BoutiqueArtDecoHotelWebsite } from "./implementations/BoutiqueArtDecoHotelWebsite";
+import { OverwaterBungalowTropicalResortWebsite } from "./implementations/OverwaterBungalowTropicalResortWebsite";
+
+// Batch 57 Authored Individual Implementations (10 airline/aviation/maritime/navigation/geospatial/restaurant/cafe/bakery/food-magazine/recipe themes)
+import { GlobalAirwaysFlightBookingWebsite } from "./implementations/GlobalAirwaysFlightBookingWebsite";
+import { AvionicsFlightDeckAviationWebsite } from "./implementations/AvionicsFlightDeckAviationWebsite";
+import { TransatlanticMaritimeVesselWebsite } from "./implementations/TransatlanticMaritimeVesselWebsite";
+import { InertialWaypointNavigationWebsite } from "./implementations/InertialWaypointNavigationWebsite";
+import { GeospatialSatelliteEarthEngineWebsite } from "./implementations/GeospatialSatelliteEarthEngineWebsite";
+import { MichelinTastingMenuRestaurantWebsite } from "./implementations/MichelinTastingMenuRestaurantWebsite";
+import { ArtisanalSpecialtyCoffeeRoastersWebsite } from "./implementations/ArtisanalSpecialtyCoffeeRoastersWebsite";
+import { ArtisanSourdoughPatisserieWebsite } from "./implementations/ArtisanSourdoughPatisserieWebsite";
+import { GastronomiqueCulinaryMagazineWebsite } from "./implementations/GastronomiqueCulinaryMagazineWebsite";
+import { CulinaryRecipeStudioWebsite } from "./implementations/CulinaryRecipeStudioWebsite";
+import { CulinaryAcademyTechniquesWebsite } from "./implementations/CulinaryAcademyTechniquesWebsite";
+import { GourmetEpicureanPantryWebsite } from "./implementations/GourmetEpicureanPantryWebsite";
+import { BiodynamicOrganicMarketWebsite } from "./implementations/BiodynamicOrganicMarketWebsite";
+import { PastoralFarmToTableBistroWebsite } from "./implementations/PastoralFarmToTableBistroWebsite";
+import { HeritageBoutiqueAubergeWebsite } from "./implementations/HeritageBoutiqueAubergeWebsite";
+import { SpeakeasyMixologyCocktailLoungeWebsite } from "./implementations/SpeakeasyMixologyCocktailLoungeWebsite";
+import { GrandCruTerroirWineEditorialWebsite } from "./implementations/GrandCruTerroirWineEditorialWebsite";
+import { PrivateEstateChaletSanctuaryWebsite } from "./implementations/PrivateEstateChaletSanctuaryWebsite";
+import { NightMarketStreetFoodCollectiveWebsite } from "./implementations/NightMarketStreetFoodCollectiveWebsite";
+import { IndieWebPersonalDigitalGardenWebsite } from "./implementations/IndieWebPersonalDigitalGardenWebsite";
+import { WebExperimentalistBrutalistPlaygroundWebsite } from "./implementations/WebExperimentalistBrutalistPlaygroundWebsite";
+import { GenerativeDigitalArtGalleryWebsite } from "./implementations/GenerativeDigitalArtGalleryWebsite";
+import { InternetCoreNostalgiaCyberspaceWebsite } from "./implementations/InternetCoreNostalgiaCyberspaceWebsite";
+import { NeoWebHyperdimensionalPortalWebsite } from "./implementations/NeoWebHyperdimensionalPortalWebsite";
+import { CreativeCodingAlgorithmicCanvasWebsite } from "./implementations/CreativeCodingAlgorithmicCanvasWebsite";
+import { AvantGardeDesignStudioWebsite } from "./implementations/AvantGardeDesignStudioWebsite";
+import { BespokeCreativeAgencyRosterWebsite } from "./implementations/BespokeCreativeAgencyRosterWebsite";
+import { MultiDisciplinaryPortfolioShowcaseWebsite } from "./implementations/MultiDisciplinaryPortfolioShowcaseWebsite";
+import { ExecutivePersonalBrandAdvisoryWebsite } from "./implementations/ExecutivePersonalBrandAdvisoryWebsite";
+import { CreatorEconomyMonetizationEngineWebsite } from "./implementations/CreatorEconomyMonetizationEngineWebsite";
+import { ExperimentalElectronicMusicArtistWebsite } from "./implementations/ExperimentalElectronicMusicArtistWebsite";
+import { CinemathequeIndependentFilmArchiveWebsite } from "./implementations/CinemathequeIndependentFilmArchiveWebsite";
+import { MediumFormatEditorialPhotographyWebsite } from "./implementations/MediumFormatEditorialPhotographyWebsite";
+import { VirtualAntiquitiesDigitalMuseumWebsite } from "./implementations/VirtualAntiquitiesDigitalMuseumWebsite";
+import { SovereignMediaOnlineArchiveWebsite } from "./implementations/SovereignMediaOnlineArchiveWebsite";
+import { TacticalAviationHeadsUpDisplayWebsite } from "./implementations/TacticalAviationHeadsUpDisplayWebsite";
+import { IndustrialSubstationScadaControlPanelWebsite } from "./implementations/IndustrialSubstationScadaControlPanelWebsite";
+import { RealTimeTelemetryMissionDashboardWebsite } from "./implementations/RealTimeTelemetryMissionDashboardWebsite";
+import { GlobalEmergencyOperationsCommandCenterWebsite } from "./implementations/GlobalEmergencyOperationsCommandCenterWebsite";
+import { AerospaceAvionicsInstrumentPanelWebsite } from "./implementations/AerospaceAvionicsInstrumentPanelWebsite";
+import { SyntheticInfrastructureMonitoringSystemWebsite } from "./implementations/SyntheticInfrastructureMonitoringSystemWebsite";
+import { EventHorizonTicketingBoxOfficeWebsite } from "./implementations/EventHorizonTicketingBoxOfficeWebsite";
+import { ArtisanRetailPointOfSaleTerminalWebsite } from "./implementations/ArtisanRetailPointOfSaleTerminalWebsite";
+import { OmniWarehouseLogisticsInventoryWebsite } from "./implementations/OmniWarehouseLogisticsInventoryWebsite";
+import { InteractiveChronologicalTimelineExplorerWebsite } from "./implementations/InteractiveChronologicalTimelineExplorerWebsite";
+import { ExecutiveSchedulingCalendarMatrixWebsite } from "./implementations/ExecutiveSchedulingCalendarMatrixWebsite";
+import { CloudStorageDriveFileManagerWebsite } from "./implementations/CloudStorageDriveFileManagerWebsite";
+import { SpatialDataTopologyExplorerWebsite } from "./implementations/SpatialDataTopologyExplorerWebsite";
+import { EncryptedP2PMessagingNetworkWebsite } from "./implementations/EncryptedP2PMessagingNetworkWebsite";
+import { RealTimeStreamChatInterfaceWebsite } from "./implementations/RealTimeStreamChatInterfaceWebsite";
+import { AlgorithmicCurationSocialFeedWebsite } from "./implementations/AlgorithmicCurationSocialFeedWebsite";
+import { TechnicalArchitectureDiscourseForumWebsite } from "./implementations/TechnicalArchitectureDiscourseForumWebsite";
+import { CollaborativeEncyclopedicKnowledgeWikiWebsite } from "./implementations/CollaborativeEncyclopedicKnowledgeWikiWebsite";
+import { SemanticOntologyKnowledgeGraphWebsite } from "./implementations/SemanticOntologyKnowledgeGraphWebsite";
+import { VisualShaderDataflowNodeGraphWebsite } from "./implementations/VisualShaderDataflowNodeGraphWebsite";
+import { InfiniteCollaborativeDesignCanvasWebsite } from "./implementations/InfiniteCollaborativeDesignCanvasWebsite";
+import { RealtimeTeamSpatialWhiteboardWebsite } from "./implementations/RealtimeTeamSpatialWhiteboardWebsite";
+import { SystemsEngineeringDiagrammaticEngineWebsite } from "./implementations/SystemsEngineeringDiagrammaticEngineWebsite";
+import { StatechartBusinessLogicFlowchartWebsite } from "./implementations/StatechartBusinessLogicFlowchartWebsite";
+import { HighPerformanceVirtualDataGridWebsite } from "./implementations/HighPerformanceVirtualDataGridWebsite";
+import { UniversalOmniSearchCommandPaletteWebsite } from "./implementations/UniversalOmniSearchCommandPaletteWebsite";
+import { ManifestoAntiSaaSCollectionManifestoWebsite } from "./implementations/ManifestoAntiSaaSCollectionManifestoWebsite";
+import { SubversiveAntiDesignCounterCultureWebsite } from "./implementations/SubversiveAntiDesignCounterCultureWebsite";
+import { HostileDeceptiveAntiUXDarkPatternsLabWebsite } from "./implementations/HostileDeceptiveAntiUXDarkPatternsLabWebsite";
+import { ChaoticBrutalismPostStructuralistWebsite } from "./implementations/ChaoticBrutalismPostStructuralistWebsite";
+import { IntentionalUglyGrossAestheticsWebsite } from "./implementations/IntentionalUglyGrossAestheticsWebsite";
+import { RawSemanticHtmlOnlyNakedWebsite } from "./implementations/RawSemanticHtmlOnlyNakedWebsite";
+import { FracturedBrokenGridDeconstructionWebsite } from "./implementations/FracturedBrokenGridDeconstructionWebsite";
+import { AsymmetricalDynamicEquilibriumEditorialWebsite } from "./implementations/AsymmetricalDynamicEquilibriumEditorialWebsite";
+import { DisorientingVertigoOpticalIllusionWebsite } from "./implementations/DisorientingVertigoOpticalIllusionWebsite";
+import { LayeredStrataOverlappingInterfaceWebsite } from "./implementations/LayeredStrataOverlappingInterfaceWebsite";
+import { BloombergTerminalDenseInformationGridWebsite } from "./implementations/BloombergTerminalDenseInformationGridWebsite";
+import { DavidCarsonExtremeTypographyZineWebsite } from "./implementations/DavidCarsonExtremeTypographyZineWebsite";
+import { MonumentalGiganticOverscaledDisplayWebsite } from "./implementations/MonumentalGiganticOverscaledDisplayWebsite";
+import { MicroscopicNanometerPrecisionInterfaceWebsite } from "./implementations/MicroscopicNanometerPrecisionInterfaceWebsite";
+import { MonumentalBrutalistMegastructureWebsite } from "./implementations/MonumentalBrutalistMegastructureWebsite";
+import { DeconstructedPostModernAnatomyWebsite } from "./implementations/DeconstructedPostModernAnatomyWebsite";
+import { SpatialChaosHyperdimensionalGlitchWebsite } from "./implementations/SpatialChaosHyperdimensionalGlitchWebsite";
+import { GenerativeAutonomousInteractiveArtCanvasWebsite } from "./implementations/GenerativeAutonomousInteractiveArtCanvasWebsite";
+import { AvantGardeExperimentalEditorialMagazineWebsite } from "./implementations/AvantGardeExperimentalEditorialMagazineWebsite";
+import { CinematicWidescreenFilmExperienceWebsite } from "./implementations/CinematicWidescreenFilmExperienceWebsite";
+import { ImmersiveThreeDimensionalSpatialWebWebsite } from "./implementations/ImmersiveThreeDimensionalSpatialWebWebsite";
+import { InternetNetArtHypermediaCollageWebsite } from "./implementations/InternetNetArtHypermediaCollageWebsite";
+import { SolLeWittConceptualRuleBasedSystemWebsite } from "./implementations/SolLeWittConceptualRuleBasedSystemWebsite";
+import { MagritteSurrealDreamlogicInterfaceWebsite } from "./implementations/MagritteSurrealDreamlogicInterfaceWebsite";
+import { HypnagogicEtherealDreamscapesWebsite } from "./implementations/HypnagogicEtherealDreamscapesWebsite";
+import { RorschachPsychologicalProjectionMatrixWebsite } from "./implementations/RorschachPsychologicalProjectionMatrixWebsite";
+import { UncannyValleyHumanoidTuringTestWebsite } from "./implementations/UncannyValleyHumanoidTuringTestWebsite";
+import { DadaistAbsurdistNonsenseEngineWebsite } from "./implementations/DadaistAbsurdistNonsenseEngineWebsite";
+import { XenobiologyExtraterrestrialGlyphDecoderWebsite } from "./implementations/XenobiologyExtraterrestrialGlyphDecoderWebsite";
+import { PostDigitalGlitchAnalogFusionWebsite } from "./implementations/PostDigitalGlitchAnalogFusionWebsite";
+import { AntiCommercialUnbrandedCommonsWebsite } from "./implementations/AntiCommercialUnbrandedCommonsWebsite";
+import { DesignTraditionsLivingCultureManifestoWebsite } from "./implementations/DesignTraditionsLivingCultureManifestoWebsite";
+import { WabiSabiJapaneseMinimalismRefugeWebsite } from "./implementations/WabiSabiJapaneseMinimalismRefugeWebsite";
+import { TokyoTypographyJapaneseEditorialMagazineWebsite } from "./implementations/TokyoTypographyJapaneseEditorialMagazineWebsite";
+import { ShinkansenEngineeringJapaneseIndustrialWebsite } from "./implementations/ShinkansenEngineeringJapaneseIndustrialWebsite";
+import { KaresansuiRockGardenJapaneseZenWebsite } from "./implementations/KaresansuiRockGardenJapaneseZenWebsite";
+import { AkihabaraShinjukuTokyoNeonCyberWebsite } from "./implementations/AkihabaraShinjukuTokyoNeonCyberWebsite";
+import { NordicOrganicHyggeBiophilicSanctuaryWebsite } from "./implementations/NordicOrganicHyggeBiophilicSanctuaryWebsite";
+import { AegeanCoastMediterraneanSunlightWebsite } from "./implementations/AegeanCoastMediterraneanSunlightWebsite";
+import { ContinentalEuropeanAvantGardeEditorialWebsite } from "./implementations/ContinentalEuropeanAvantGardeEditorialWebsite";
+import { PalmSpringsAmericanMidCenturyModernistWebsite } from "./implementations/PalmSpringsAmericanMidCenturyModernistWebsite";
+import { EamesEraMidCenturyModernAestheticWebsite } from "./implementations/EamesEraMidCenturyModernAestheticWebsite";
+import { BaselGridSwissModernHelveticaTypographyWebsite } from "./implementations/BaselGridSwissModernHelveticaTypographyWebsite";
+import { FleetStreetFleetLondonBritishEditorialWebsite } from "./implementations/FleetStreetFleetLondonBritishEditorialWebsite";
+import { RiveGaucheParisianFrenchEditorialRevueWebsite } from "./implementations/RiveGaucheParisianFrenchEditorialRevueWebsite";
+import { HaussmannianAtelierParisianBoutiqueWebsite } from "./implementations/HaussmannianAtelierParisianBoutiqueWebsite";
+import { MilanoCastiglioniItalianModernDesignWebsite } from "./implementations/MilanoCastiglioniItalianModernDesignWebsite";
+import { BraunRamsGermanFunctionalismWebsite } from "./implementations/BraunRamsGermanFunctionalismWebsite";
+import { DeStijlTotalDesignDutchModernismWebsite } from "./implementations/DeStijlTotalDesignDutchModernismWebsite";
+import { ConstructivistMonumentEasternEuropeanBrutalismWebsite } from "./implementations/ConstructivistMonumentEasternEuropeanBrutalismWebsite";
+import { CaseStudyHouseCaliforniaModernLivingWebsite } from "./implementations/CaseStudyHouseCaliforniaModernLivingWebsite";
+import { ManhattanBroadsheetNewYorkEditorialWebsite } from "./implementations/ManhattanBroadsheetNewYorkEditorialWebsite";
+import { RoaringTwentiesArtDecoSpeakeasyWebsite } from "./implementations/RoaringTwentiesArtDecoSpeakeasyWebsite";
+import { StreamlineModerneAerodynamic1930sWebsite } from "./implementations/StreamlineModerneAerodynamic1930sWebsite";
+import { WarEffortBigBandNewsprint1940sWebsite } from "./implementations/WarEffortBigBandNewsprint1940sWebsite";
+import { DinerAtomicBoomChrome1950sWebsite } from "./implementations/DinerAtomicBoomChrome1950sWebsite";
+import { PsychedelicCarnabyStreet1960sModWebsite } from "./implementations/PsychedelicCarnabyStreet1960sModWebsite";
+import { DiscoGrooveEarthTone1970sVinylWebsite } from "./implementations/DiscoGrooveEarthTone1970sVinylWebsite";
+import { SynthwaveMemphisNeon1980sArcadeWebsite } from "./implementations/SynthwaveMemphisNeon1980sArcadeWebsite";
+import { GrungeGeocitiesCDRom1990sWebWebsite } from "./implementations/GrungeGeocitiesCDRom1990sWebWebsite";
+import { FrutigerAeroAquaGloss2000sOSWebsite } from "./implementations/FrutigerAeroAquaGloss2000sOSWebsite";
+import { FlatDesignResponsiveCards2010sSaaSWebsite } from "./implementations/FlatDesignResponsiveCards2010sSaaSWebsite";
+import { BentoGridSpatialAI2020sInterfaceWebsite } from "./implementations/BentoGridSpatialAI2020sInterfaceWebsite";
+import { CyberY2KMetallicFuturismWebsite } from "./implementations/CyberY2KMetallicFuturismWebsite";
+import { SpatialPervasivePostMobileComputingWebsite } from "./implementations/SpatialPervasivePostMobileComputingWebsite";
+import { AutonomousCognitiveAINativeOperatingCanvasWebsite } from "./implementations/AutonomousCognitiveAINativeOperatingCanvasWebsite";
+import { OnDemandSynthesizedGenerativeUIWebsite } from "./implementations/OnDemandSynthesizedGenerativeUIWebsite";
+import { ZeroInterferenceAmbientCalmComputingWebsite } from "./implementations/ZeroInterferenceAmbientCalmComputingWebsite";
+import { VisionProVolumetricSpatialComputingMeshWebsite } from "./implementations/VisionProVolumetricSpatialComputingMeshWebsite";
+import { HolographicPhysicalOcclusionMixedRealityWebsite } from "./implementations/HolographicPhysicalOcclusionMixedRealityWebsite";
+import { AcousticWaveformVoiceFirstInterfaceWebsite } from "./implementations/AcousticWaveformVoiceFirstInterfaceWebsite";
+import { NaturalLanguageDiscourseConversationFirstWebsite } from "./implementations/NaturalLanguageDiscourseConversationFirstWebsite";
+import { MultiAgentOrchestrationConsoleEngineWebsite } from "./implementations/MultiAgentOrchestrationConsoleEngineWebsite";
+import { SymbioticCoPilotHumanAIHybridCockpitWebsite } from "./implementations/SymbioticCoPilotHumanAIHybridCockpitWebsite";
+import { IndustrialSCADAMachineTelemetryInterfaceWebsite } from "./implementations/IndustrialSCADAMachineTelemetryInterfaceWebsite";
+import { SelfHealingAutonomousClusterSupercomputerWebsite } from "./implementations/SelfHealingAutonomousClusterSupercomputerWebsite";
+import { KinematicActuatorRoboticSwarmControlWebsite } from "./implementations/KinematicActuatorRoboticSwarmControlWebsite";
+import { HapticNeuralDirectPostScreenInterfaceWebsite } from "./implementations/HapticNeuralDirectPostScreenInterfaceWebsite";
+import { ZeroFrictionContextualInvisibleUIWebsite } from "./implementations/ZeroFrictionContextualInvisibleUIWebsite";
+import { BiometricSituationalContextualUIWebsite } from "./implementations/BiometricSituationalContextualUIWebsite";
+import { MorphingPolymorphicAdaptiveUIWebsite } from "./implementations/MorphingPolymorphicAdaptiveUIWebsite";
+import { RealTimeStatechartReactiveDynamicUIWebsite } from "./implementations/RealTimeStatechartReactiveDynamicUIWebsite";
+import { SelfEvolvingBiomorphicLivingInterfaceWebsite } from "./implementations/SelfEvolvingBiomorphicLivingInterfaceWebsite";
+import { AlgorithmicTokenGenerativeDesignSystemWebsite } from "./implementations/AlgorithmicTokenGenerativeDesignSystemWebsite";
+
 import { ThemeSpecInspector } from "../warehouse/ThemeSpecInspector";
 import { ViewportMode } from "./glassmorphism/ViewportContext";
 
@@ -1782,6 +2121,938 @@ export const ThemeRenderer: React.FC<ThemeRendererProps> = ({
 
     case "rose-gold":
       return <RoseGoldHorologyWebsite isStandalone={isStandalone} />;
+
+    // Batch 41 Individual Implementations (10 iron/industrial-metal/polished-metal/machined/reflective/iridescent/neon/laser/glow/luminous themes)
+    case "iron":
+      return <WroughtIronBlacksmithWebsite isStandalone={isStandalone} />;
+
+    case "industrial-metal":
+      return <IndustrialExpandedMetalWebsite isStandalone={isStandalone} />;
+
+    case "polished-metal":
+      return <PolishedMetalSculptureWebsite isStandalone={isStandalone} />;
+
+    case "machined":
+      return <CncMachinedBilletWebsite isStandalone={isStandalone} />;
+
+    case "reflective":
+      return <HighReflectiveSafetyWebsite isStandalone={isStandalone} />;
+
+    case "iridescent":
+      return <IridescentPearlWebsite isStandalone={isStandalone} />;
+
+    case "neon-grid":
+      return <SynthwaveNeonGridWebsite isStandalone={isStandalone} />;
+
+    case "laser":
+      return <LaserOpticsLabWebsite isStandalone={isStandalone} />;
+
+    case "glow":
+      return <PhosphorGlowWebsite isStandalone={isStandalone} />;
+
+    case "luminous":
+      return <LuminousRadianceWebsite isStandalone={isStandalone} />;
+
+    // Batch 42 Individual Implementations (10 bioluminescent/electric/uv/blacklight/led/light-trails/particle/energy-field/aurora/gradient themes)
+    case "bioluminescent":
+      return <DeepSeaBioluminescenceWebsite isStandalone={isStandalone} />;
+
+    case "electric":
+      return <TeslaCoilDischargeWebsite isStandalone={isStandalone} />;
+
+    case "uv":
+      return <UvFluorescenceLabWebsite isStandalone={isStandalone} />;
+
+    case "blacklight":
+      return <BlacklightPosterRaveWebsite isStandalone={isStandalone} />;
+
+    case "led":
+      return <MatrixLedDisplayWebsite isStandalone={isStandalone} />;
+
+    case "light-trails":
+      return <LongExposureTrafficWebsite isStandalone={isStandalone} />;
+
+    case "particle":
+      return <QuantumParticleColliderWebsite isStandalone={isStandalone} />;
+
+    case "energy-field":
+      return <MagneticToroidFieldWebsite isStandalone={isStandalone} />;
+
+    case "aurora":
+      return <AuroraBorealisTromsoWebsite isStandalone={isStandalone} />;
+
+    case "electric-gradient":
+      return <ElectricGradientFlowWebsite isStandalone={isStandalone} />;
+
+    // Batch 43 Individual Implementations (10 cyber-glow/radial-glow/ambient/abstract/generative/procedural/geometric/liquid/fluid/blob themes)
+    case "cyber-glow":
+      return <CyberGlowInterfaceWebsite isStandalone={isStandalone} />;
+
+    case "radial-glow":
+      return <RadialGlowOrbWebsite isStandalone={isStandalone} />;
+
+    case "ambient-light":
+      return <AmbientBacklightWebsite isStandalone={isStandalone} />;
+
+    case "abstract":
+      return <KandinskyAbstractCompositionsWebsite isStandalone={isStandalone} />;
+
+    case "generative-art":
+      return <GenerativeCanvasFlowWebsite isStandalone={isStandalone} />;
+
+    case "procedural":
+      return <ProceduralTerrainGenerationWebsite isStandalone={isStandalone} />;
+
+    case "geometric-abstract":
+      return <HardEdgeGeometricAbstractionWebsite isStandalone={isStandalone} />;
+
+    case "liquid":
+      return <LiquidHydrodynamicsWebsite isStandalone={isStandalone} />;
+
+    case "fluid":
+      return <FluidSimulationNavierStokesWebsite isStandalone={isStandalone} />;
+
+    case "blob":
+      return <OrganicMetaballBlobWebsite isStandalone={isStandalone} />;
+
+    // Batch 44 Individual Implementations (10 wave/ribbon/mesh/noise/grain/distortion/chromatic/fractal/topographic/wireframe themes)
+    case "wave":
+      return <SineWaveAcousticsWebsite isStandalone={isStandalone} />;
+
+    case "ribbon":
+      return <SilkRibbonGymnasticsWebsite isStandalone={isStandalone} />;
+
+    case "mesh":
+      return <Subdivision3dMeshWebsite isStandalone={isStandalone} />;
+
+    case "noise":
+      return <PerlinNoiseTextureWebsite isStandalone={isStandalone} />;
+
+    case "grain":
+      return <FilmGrainPhotographyWebsite isStandalone={isStandalone} />;
+
+    case "distortion":
+      return <CathodeRayTubeDistortionWebsite isStandalone={isStandalone} />;
+
+    case "chromatic-aberration":
+      return <PrismaticAberrationLensWebsite isStandalone={isStandalone} />;
+
+    case "fractal":
+      return <MandelbrotFractalZoomWebsite isStandalone={isStandalone} />;
+
+    case "topographic":
+      return <TopographicSurveyContourWebsite isStandalone={isStandalone} />;
+
+    case "wireframe":
+      return <CadWireframeVectorWebsite isStandalone={isStandalone} />;
+
+    // Batch 45 Individual Implementations (10 gradient-mesh/morphing/glitch/datamosh/corrupted/broken-ui/error-state/failure/decay/interference themes)
+    case "gradient-mesh":
+      return <IllustratorGradientMeshWebsite isStandalone={isStandalone} />;
+
+    case "morphing":
+      return <MetamorphicGeometryWebsite isStandalone={isStandalone} />;
+
+    case "glitch-2":
+      return <VhsTapeGlitchWebsite isStandalone={isStandalone} />;
+
+    case "datamosh":
+      return <AvcDatamoshIFrameWebsite isStandalone={isStandalone} />;
+
+    case "corrupted":
+      return <HexDumpCorruptedFileWebsite isStandalone={isStandalone} />;
+
+    case "broken-ui":
+      return <BrokenUiShatteredWebsite isStandalone={isStandalone} />;
+
+    case "error-state":
+      return <KernelPanicErrorStateWebsite isStandalone={isStandalone} />;
+
+    case "system-failure":
+      return <MeltdownSystemFailureWebsite isStandalone={isStandalone} />;
+
+    case "digital-decay":
+      return <BitRotDigitalDecayWebsite isStandalone={isStandalone} />;
+
+    case "signal-interference":
+      return <RfSignalInterferenceWebsite isStandalone={isStandalone} />;
+
+    // Batch 46 Individual Implementations (10 static/scanlines/chromatic-shift/pixel-sorting/compression-artifact/low-fidelity/degraded-digital/broken-typography/playful-2/friendly themes)
+    case "static":
+      return <WhiteNoiseStaticTelevisionWebsite isStandalone={isStandalone} />;
+
+    case "scanlines":
+      return <ArcadeCrtScanlinesWebsite isStandalone={isStandalone} />;
+
+    case "chromatic-shift":
+      return <Anaglyph3dChromaticShiftWebsite isStandalone={isStandalone} />;
+
+    case "pixel-sorting":
+      return <AsdfPixelSortWebsite isStandalone={isStandalone} />;
+
+    case "compression-artifact":
+      return <JpegCompressionArtifactWebsite isStandalone={isStandalone} />;
+
+    case "low-fidelity":
+      return <LoFiCassetteTapeWebsite isStandalone={isStandalone} />;
+
+    case "degraded-digital":
+      return <DegradedDigitalMpegWebsite isStandalone={isStandalone} />;
+
+    case "broken-typography":
+      return <BrokenDeconstructedTypographyWebsite isStandalone={isStandalone} />;
+
+    case "playful-2":
+      return <PlayfulToyBlocksWebsite isStandalone={isStandalone} />;
+
+    case "friendly":
+      return <FriendlyWelcomingCommunityWebsite isStandalone={isStandalone} />;
+
+    // Batch 47 Individual Implementations (10 cute/soft/colorful/bubble/toy/candy/pastel/sticker/illustrative/mascot themes)
+    case "cute":
+      return <KawaiiStationeryPetWebsite isStandalone={isStandalone} />;
+
+    case "soft":
+      return <SoftCloudUiWebsite isStandalone={isStandalone} />;
+
+    case "colorful":
+      return <ChromaticConfettiStudioWebsite isStandalone={isStandalone} />;
+
+    case "bubble":
+      return <BubblySoapBubbleWebsite isStandalone={isStandalone} />;
+
+    case "toy":
+      return <VintageTinToyRoboticsWebsite isStandalone={isStandalone} />;
+
+    case "candy":
+      return <ArtisanalCandyConfectioneryWebsite isStandalone={isStandalone} />;
+
+    case "pastel":
+      return <NordicPastelLivingWebsite isStandalone={isStandalone} />;
+
+    case "sticker":
+      return <DieCutVinylStickerPackWebsite isStandalone={isStandalone} />;
+
+    case "illustrative":
+      return <HandCraftedEditorialIllustrationWebsite isStandalone={isStandalone} />;
+
+    case "mascot":
+      return <BrandMascotCharacterStudioWebsite isStandalone={isStandalone} />;
+
+    // Batch 48 Individual Implementations (10 character-driven/cartoon/children-s-editorial/youthful/fun-tech/consumer-app/social-app/lifestyle/corporate/enterprise themes)
+    case "character-driven":
+      return <CharacterDrivenGamingWebsite isStandalone={isStandalone} />;
+
+    case "cartoon":
+      return <VintageToonRubberhoseAnimationWebsite isStandalone={isStandalone} />;
+
+    case "children-s-editorial":
+      return <WonderSproutChildrensMagazineWebsite isStandalone={isStandalone} />;
+
+    case "youthful":
+      return <GenZStreetwearPopCultureWebsite isStandalone={isStandalone} />;
+
+    case "fun-tech":
+      return <PlayfulGadgetInventionLabWebsite isStandalone={isStandalone} />;
+
+    case "consumer-app":
+      return <HabitPetGamifiedAppWebsite isStandalone={isStandalone} />;
+
+    case "social-app":
+      return <VibeCircleSpatialSocialWebsite isStandalone={isStandalone} />;
+
+    case "lifestyle":
+      return <BotanicalApothecaryRitualsWebsite isStandalone={isStandalone} />;
+
+    case "corporate":
+      return <GlobalHorizonEnterpriseConsultingWebsite isStandalone={isStandalone} />;
+
+    case "enterprise":
+      return <CloudScaleEnterpriseInfrastructureWebsite isStandalone={isStandalone} />;
+
+    // Batch 49 Individual Implementations (10 institutional/consulting/financial/banking/legal/government/professional-services/executive-2/b2b-saas/enterprise-saas themes)
+    case "institutional":
+      return <SovereignWealthEndowmentWebsite isStandalone={isStandalone} />;
+
+    case "consulting":
+      return <BespokeManagementAdvisoryWebsite isStandalone={isStandalone} />;
+
+    case "financial":
+      return <QuantitativeAssetTerminalWebsite isStandalone={isStandalone} />;
+
+    case "banking":
+      return <PrivateWealthVaultBankingWebsite isStandalone={isStandalone} />;
+
+    case "legal":
+      return <AppellateJurisLawChambersWebsite isStandalone={isStandalone} />;
+
+    case "government":
+      return <CivicPublicServicePortalWebsite isStandalone={isStandalone} />;
+
+    case "professional-services":
+      return <CharteredActuarialAuditWebsite isStandalone={isStandalone} />;
+
+    case "executive-2":
+      return <ChiefExecutiveSuiteDeskWebsite isStandalone={isStandalone} />;
+
+    case "b2b-saas":
+      return <HyperScaleDevOpsPlatformWebsite isStandalone={isStandalone} />;
+
+    case "enterprise-saas":
+      return <EnterpriseScaleWorkflowEngineWebsite isStandalone={isStandalone} />;
+
+    // Batch 50 Individual Implementations (10 data-enterprise/operations/business-intelligence/analytics/productivity/workflow/project-management/developer-saas/trading/bloomberg-style themes)
+    case "data-enterprise":
+      return <DataLakehouseEnterprisePlatformWebsite isStandalone={isStandalone} />;
+
+    case "operations":
+      return <SupplyChainOperationsControlWebsite isStandalone={isStandalone} />;
+
+    case "business-intelligence":
+      return <ExecutiveBiAnalyticsHubWebsite isStandalone={isStandalone} />;
+
+    case "analytics":
+      return <RealTimeTelemetryAnalyticsWebsite isStandalone={isStandalone} />;
+
+    case "productivity":
+      return <FlowStateProductivityWorkspaceWebsite isStandalone={isStandalone} />;
+
+    case "workflow":
+      return <KanbanBpmWorkflowOrchestratorWebsite isStandalone={isStandalone} />;
+
+    case "project-management":
+      return <AgileSprintRoadmapMatrixWebsite isStandalone={isStandalone} />;
+
+    case "developer-saas":
+      return <ApiGatewayDeveloperPortalWebsite isStandalone={isStandalone} />;
+
+    case "trading":
+      return <HighFrequencyTradingOrderBookWebsite isStandalone={isStandalone} />;
+
+    case "bloomberg-style":
+      return <AmberAmberOrangeMarketTerminalWebsite isStandalone={isStandalone} />;
+
+    // Batch 51 Individual Implementations (10 quantitative/market-data/web3/fintech/banking-2/portfolio/investment/risk-management/economic/data-visualization themes)
+    case "quantitative":
+      return <StochasticQuantModelTerminalWebsite isStandalone={isStandalone} />;
+
+    case "market-data":
+      return <RealTimeMarketDataConsensusFeedWebsite isStandalone={isStandalone} />;
+
+    case "web3":
+      return <DeFiProtocolYieldVaultWebsite isStandalone={isStandalone} />;
+
+    case "fintech":
+      return <NeoBankingCardWalletFintechWebsite isStandalone={isStandalone} />;
+
+    case "banking-2":
+      return <CommercialCorporateTreasuryBankingWebsite isStandalone={isStandalone} />;
+
+    case "portfolio":
+      return <MultiAssetFamilyOfficePortfolioWebsite isStandalone={isStandalone} />;
+
+    case "investment":
+      return <VentureCapitalDealFlowPipelineWebsite isStandalone={isStandalone} />;
+
+    case "risk-management":
+      return <EnterpriseValueAtRiskVaRMonitorWebsite isStandalone={isStandalone} />;
+
+    case "economic":
+      return <MacroEconomicGlobalIndicatorForecastWebsite isStandalone={isStandalone} />;
+
+    case "data-visualization":
+      return <InteractiveD3HierarchicalDataVisualizerWebsite isStandalone={isStandalone} />;
+
+    // Batch 52 Individual Implementations (10 data-dense/scientific-dashboard/observability/monitoring/clinical/medical/healthcare/pharmaceutical/laboratory/scientific themes)
+    case "data-dense":
+      return <DataDenseTelemetryGridWebsite isStandalone={isStandalone} />;
+
+    case "scientific-dashboard":
+      return <AstrophysicsRadioTelescopeDashboardWebsite isStandalone={isStandalone} />;
+
+    case "observability":
+      return <OpenTelemetryDistributedTracerWebsite isStandalone={isStandalone} />;
+
+    case "monitoring":
+      return <InfrastructureHealthSentinelWebsite isStandalone={isStandalone} />;
+
+    case "clinical":
+      return <OncologyClinicalTrialProtocolWebsite isStandalone={isStandalone} />;
+
+    case "medical":
+      return <HospitalEmergencyTriageSystemWebsite isStandalone={isStandalone} />;
+
+    case "healthcare":
+      return <PreventativeHealthLongevityPortalWebsite isStandalone={isStandalone} />;
+
+    case "pharmaceutical":
+      return <BiopharmaceuticalFormulationLabWebsite isStandalone={isStandalone} />;
+
+    case "laboratory":
+      return <SpectroscopyMassSpectrometryLabWebsite isStandalone={isStandalone} />;
+
+    case "scientific":
+      return <HighEnergyParticleScientificLabWebsite isStandalone={isStandalone} />;
+
+    // Batch 53 Individual Implementations (10 research/biotech/genomics/microscopy/medical-instrument/hospital/diagnostics/scientific-visualization/bioinformatics/neural-brain themes)
+    case "research":
+      return <ResearchInstituteObservatoryWebsite isStandalone={isStandalone} />;
+
+    case "biotech":
+      return <CRISPRGeneticsBiotechWebsite isStandalone={isStandalone} />;
+
+    case "genomics":
+      return <GenomicSequencingPipelineWebsite isStandalone={isStandalone} />;
+
+    case "microscopy":
+      return <CryoElectronMicroscopyAtlasWebsite isStandalone={isStandalone} />;
+
+    case "medical-instrument":
+      return <SurgicalRoboticsTelemetryWebsite isStandalone={isStandalone} />;
+
+    case "hospital":
+      return <MultiCampusHospitalNetworkWebsite isStandalone={isStandalone} />;
+
+    case "diagnostics":
+      return <MolecularPathologyDiagnosticsWebsite isStandalone={isStandalone} />;
+
+    case "scientific-visualization":
+      return <VolumetricScientificVisualizerWebsite isStandalone={isStandalone} />;
+
+    case "bioinformatics":
+      return <BioinformaticsPhylogenyPipelineWebsite isStandalone={isStandalone} />;
+
+    case "neural-brain":
+      return <NeuralBrainConnectomeWebsite isStandalone={isStandalone} />;
+
+    // Batch 54 Individual Implementations (10 molecular/academic-2/university/research-2/library/knowledge-base/documentation/textbook/learning-platform/online-course themes)
+    case "molecular":
+      return <MolecularDynamicsSimulationWebsite isStandalone={isStandalone} />;
+
+    case "academic-2":
+      return <ScholarlyFacultySymposiumWebsite isStandalone={isStandalone} />;
+
+    case "university":
+      return <CollegiateUniversityCampusWebsite isStandalone={isStandalone} />;
+
+    case "research-2":
+      return <InterdisciplinaryResearchLabWebsite isStandalone={isStandalone} />;
+
+    case "library":
+      return <BibliothecaManuscriptArchiveWebsite isStandalone={isStandalone} />;
+
+    case "knowledge-base":
+      return <EnterpriseKnowledgeBaseHubWebsite isStandalone={isStandalone} />;
+
+    case "documentation":
+      return <DeveloperApiDocPortalWebsite isStandalone={isStandalone} />;
+
+    case "textbook":
+      return <InteractiveDigitalTextbookWebsite isStandalone={isStandalone} />;
+
+    case "learning-platform":
+      return <AdaptiveLearningPlatformWebsite isStandalone={isStandalone} />;
+
+    case "online-course":
+      return <MasterClassOnlineCourseWebsite isStandalone={isStandalone} />;
+
+    // Batch 55 Individual Implementations (10 study/flashcard/scholarly/scientific-publishing/educational-editorial/lecture/reference/travel-editorial/travel-journal/cartographic themes)
+    case "study":
+      return <PomodoroFocusedStudySpaceWebsite isStandalone={isStandalone} />;
+
+    case "flashcard":
+      return <SpacedRepetitionFlashcardDeckWebsite isStandalone={isStandalone} />;
+
+    case "scholarly":
+      return <PeerReviewedScholarlyJournalWebsite isStandalone={isStandalone} />;
+
+    case "scientific-publishing":
+      return <OpenAccessPreprintPublishingWebsite isStandalone={isStandalone} />;
+
+    case "educational-editorial":
+      return <EducationalEssayReviewMagazineWebsite isStandalone={isStandalone} />;
+
+    case "lecture":
+      return <UniversityAuditoriumLectureHallWebsite isStandalone={isStandalone} />;
+
+    case "reference":
+      return <UniversalEncyclopediaReferenceWebsite isStandalone={isStandalone} />;
+
+    case "travel-editorial":
+      return <WanderlustTravelEditorialMagazineWebsite isStandalone={isStandalone} />;
+
+    case "travel-journal":
+      return <ExpeditionLogTravelJournalWebsite isStandalone={isStandalone} />;
+
+    case "cartographic":
+      return <TopographicCartographicSurveyWebsite isStandalone={isStandalone} />;
+
+    // Batch 56 Individual Implementations (10 atlas/expedition/adventure/road-trip/outdoor/national-park/urban-explorer/hospitality/hotel/resort themes)
+    case "atlas":
+      return <GlobalThematicAtlasWebsite isStandalone={isStandalone} />;
+
+    case "expedition":
+      return <AntarcticPolarExpeditionWebsite isStandalone={isStandalone} />;
+
+    case "adventure":
+      return <AlpineMountaineeringSummitWebsite isStandalone={isStandalone} />;
+
+    case "road-trip":
+      return <PacificCoastHighwayRoadTripWebsite isStandalone={isStandalone} />;
+
+    case "outdoor":
+      return <BackcountryWildernessOutfitterWebsite isStandalone={isStandalone} />;
+
+    case "national-park":
+      return <YosemiteNationalParkSanctuaryWebsite isStandalone={isStandalone} />;
+
+    case "urban-explorer":
+      return <BrutalistSubterraneanUrbanExplorerWebsite isStandalone={isStandalone} />;
+
+    case "hospitality":
+      return <GrandConciergeBespokeHospitalityWebsite isStandalone={isStandalone} />;
+
+    case "hotel":
+      return <BoutiqueArtDecoHotelWebsite isStandalone={isStandalone} />;
+
+    case "resort":
+      return <OverwaterBungalowTropicalResortWebsite isStandalone={isStandalone} />;
+
+    // Batch 57 Individual Implementations (10 airline/aviation/maritime/navigation/geospatial/restaurant/cafe/bakery/food-magazine/recipe themes)
+    case "airline":
+      return <GlobalAirwaysFlightBookingWebsite isStandalone={isStandalone} />;
+
+    case "aviation":
+      return <AvionicsFlightDeckAviationWebsite isStandalone={isStandalone} />;
+
+    case "maritime":
+      return <TransatlanticMaritimeVesselWebsite isStandalone={isStandalone} />;
+
+    case "navigation":
+      return <InertialWaypointNavigationWebsite isStandalone={isStandalone} />;
+
+    case "geospatial":
+      return <GeospatialSatelliteEarthEngineWebsite isStandalone={isStandalone} />;
+
+    case "restaurant":
+      return <MichelinTastingMenuRestaurantWebsite isStandalone={isStandalone} />;
+
+    case "cafe":
+      return <ArtisanalSpecialtyCoffeeRoastersWebsite isStandalone={isStandalone} />;
+
+    case "bakery":
+      return <ArtisanSourdoughPatisserieWebsite isStandalone={isStandalone} />;
+
+    case "food-magazine":
+      return <GastronomiqueCulinaryMagazineWebsite isStandalone={isStandalone} />;
+
+    case "recipe":
+      return <CulinaryRecipeStudioWebsite isStandalone={isStandalone} />;
+
+    case "culinary":
+      return <CulinaryAcademyTechniquesWebsite isStandalone={isStandalone} />;
+
+    case "gourmet":
+      return <GourmetEpicureanPantryWebsite isStandalone={isStandalone} />;
+
+    case "organic-food":
+      return <BiodynamicOrganicMarketWebsite isStandalone={isStandalone} />;
+
+    case "farm-to-table":
+      return <PastoralFarmToTableBistroWebsite isStandalone={isStandalone} />;
+
+    case "hospitality-2":
+      return <HeritageBoutiqueAubergeWebsite isStandalone={isStandalone} />;
+
+    case "bar-lounge":
+      return <SpeakeasyMixologyCocktailLoungeWebsite isStandalone={isStandalone} />;
+
+    case "wine-editorial":
+      return <GrandCruTerroirWineEditorialWebsite isStandalone={isStandalone} />;
+
+    case "luxury-hospitality":
+      return <PrivateEstateChaletSanctuaryWebsite isStandalone={isStandalone} />;
+
+    case "street-food":
+      return <NightMarketStreetFoodCollectiveWebsite isStandalone={isStandalone} />;
+
+    case "indie-web":
+      return <IndieWebPersonalDigitalGardenWebsite isStandalone={isStandalone} />;
+
+    case "web-experimentalist":
+      return <WebExperimentalistBrutalistPlaygroundWebsite isStandalone={isStandalone} />;
+
+    case "digital-art-gallery":
+      return <GenerativeDigitalArtGalleryWebsite isStandalone={isStandalone} />;
+
+    case "internet-core":
+      return <InternetCoreNostalgiaCyberspaceWebsite isStandalone={isStandalone} />;
+
+    case "neo-web":
+      return <NeoWebHyperdimensionalPortalWebsite isStandalone={isStandalone} />;
+
+    case "creative-coding":
+      return <CreativeCodingAlgorithmicCanvasWebsite isStandalone={isStandalone} />;
+
+    case "design-studio":
+      return <AvantGardeDesignStudioWebsite isStandalone={isStandalone} />;
+
+    case "creative-agency":
+      return <BespokeCreativeAgencyRosterWebsite isStandalone={isStandalone} />;
+
+    case "portfolio-2":
+      return <MultiDisciplinaryPortfolioShowcaseWebsite isStandalone={isStandalone} />;
+
+    case "personal-brand":
+      return <ExecutivePersonalBrandAdvisoryWebsite isStandalone={isStandalone} />;
+
+    case "creator-economy":
+      return <CreatorEconomyMonetizationEngineWebsite isStandalone={isStandalone} />;
+
+    case "music-artist":
+      return <ExperimentalElectronicMusicArtistWebsite isStandalone={isStandalone} />;
+
+    case "film":
+      return <CinemathequeIndependentFilmArchiveWebsite isStandalone={isStandalone} />;
+
+    case "photography":
+      return <MediumFormatEditorialPhotographyWebsite isStandalone={isStandalone} />;
+
+    case "digital-museum":
+      return <VirtualAntiquitiesDigitalMuseumWebsite isStandalone={isStandalone} />;
+
+    case "online-archive":
+      return <SovereignMediaOnlineArchiveWebsite isStandalone={isStandalone} />;
+
+    case "hud":
+      return <TacticalAviationHeadsUpDisplayWebsite isStandalone={isStandalone} />;
+
+    case "control-panel":
+      return <IndustrialSubstationScadaControlPanelWebsite isStandalone={isStandalone} />;
+
+    case "dashboard":
+      return <RealTimeTelemetryMissionDashboardWebsite isStandalone={isStandalone} />;
+
+    case "command-center":
+      return <GlobalEmergencyOperationsCommandCenterWebsite isStandalone={isStandalone} />;
+
+    case "instrument-panel":
+      return <AerospaceAvionicsInstrumentPanelWebsite isStandalone={isStandalone} />;
+
+    case "monitoring-system":
+      return <SyntheticInfrastructureMonitoringSystemWebsite isStandalone={isStandalone} />;
+
+    case "ticketing":
+      return <EventHorizonTicketingBoxOfficeWebsite isStandalone={isStandalone} />;
+
+    case "pos":
+      return <ArtisanRetailPointOfSaleTerminalWebsite isStandalone={isStandalone} />;
+
+    case "inventory":
+      return <OmniWarehouseLogisticsInventoryWebsite isStandalone={isStandalone} />;
+
+    case "timeline-interface":
+      return <InteractiveChronologicalTimelineExplorerWebsite isStandalone={isStandalone} />;
+
+    case "calendar-interface":
+      return <ExecutiveSchedulingCalendarMatrixWebsite isStandalone={isStandalone} />;
+
+    case "file-manager":
+      return <CloudStorageDriveFileManagerWebsite isStandalone={isStandalone} />;
+
+    case "explorer":
+      return <SpatialDataTopologyExplorerWebsite isStandalone={isStandalone} />;
+
+    case "messaging":
+      return <EncryptedP2PMessagingNetworkWebsite isStandalone={isStandalone} />;
+
+    case "chat":
+      return <RealTimeStreamChatInterfaceWebsite isStandalone={isStandalone} />;
+
+    case "social-feed":
+      return <AlgorithmicCurationSocialFeedWebsite isStandalone={isStandalone} />;
+
+    case "forum":
+      return <TechnicalArchitectureDiscourseForumWebsite isStandalone={isStandalone} />;
+
+    case "wiki":
+      return <CollaborativeEncyclopedicKnowledgeWikiWebsite isStandalone={isStandalone} />;
+
+    case "knowledge-graph":
+      return <SemanticOntologyKnowledgeGraphWebsite isStandalone={isStandalone} />;
+
+    case "node-graph":
+      return <VisualShaderDataflowNodeGraphWebsite isStandalone={isStandalone} />;
+
+    case "canvas":
+      return <InfiniteCollaborativeDesignCanvasWebsite isStandalone={isStandalone} />;
+
+    case "whiteboard":
+      return <RealtimeTeamSpatialWhiteboardWebsite isStandalone={isStandalone} />;
+
+    case "diagrammatic":
+      return <SystemsEngineeringDiagrammaticEngineWebsite isStandalone={isStandalone} />;
+
+    case "flowchart":
+      return <StatechartBusinessLogicFlowchartWebsite isStandalone={isStandalone} />;
+
+    case "data-grid-2":
+      return <HighPerformanceVirtualDataGridWebsite isStandalone={isStandalone} />;
+
+    case "command-palette":
+      return <UniversalOmniSearchCommandPaletteWebsite isStandalone={isStandalone} />;
+
+    case "these-should-exist-specifically-so-the-library-doesn-t-become-another-collection-of-interchangeable-saas-designs":
+      return <ManifestoAntiSaaSCollectionManifestoWebsite isStandalone={isStandalone} />;
+
+    case "anti-design":
+      return <SubversiveAntiDesignCounterCultureWebsite isStandalone={isStandalone} />;
+
+    case "anti-ux":
+      return <HostileDeceptiveAntiUXDarkPatternsLabWebsite isStandalone={isStandalone} />;
+
+    case "chaotic-brutalism":
+      return <ChaoticBrutalismPostStructuralistWebsite isStandalone={isStandalone} />;
+
+    case "intentional-ugly":
+      return <IntentionalUglyGrossAestheticsWebsite isStandalone={isStandalone} />;
+
+    case "raw-html":
+      return <RawSemanticHtmlOnlyNakedWebsite isStandalone={isStandalone} />;
+
+    case "broken-grid":
+      return <FracturedBrokenGridDeconstructionWebsite isStandalone={isStandalone} />;
+
+    case "asymmetric":
+      return <AsymmetricalDynamicEquilibriumEditorialWebsite isStandalone={isStandalone} />;
+
+    case "disorienting":
+      return <DisorientingVertigoOpticalIllusionWebsite isStandalone={isStandalone} />;
+
+    case "overlapping":
+      return <LayeredStrataOverlappingInterfaceWebsite isStandalone={isStandalone} />;
+
+    case "dense-information":
+      return <BloombergTerminalDenseInformationGridWebsite isStandalone={isStandalone} />;
+
+    case "extreme-typography":
+      return <DavidCarsonExtremeTypographyZineWebsite isStandalone={isStandalone} />;
+
+    case "overscaled":
+      return <MonumentalGiganticOverscaledDisplayWebsite isStandalone={isStandalone} />;
+
+    case "microscopic":
+      return <MicroscopicNanometerPrecisionInterfaceWebsite isStandalone={isStandalone} />;
+
+    case "monumental":
+      return <MonumentalBrutalistMegastructureWebsite isStandalone={isStandalone} />;
+
+    case "deconstructed":
+      return <DeconstructedPostModernAnatomyWebsite isStandalone={isStandalone} />;
+
+    case "spatial-chaos":
+      return <SpatialChaosHyperdimensionalGlitchWebsite isStandalone={isStandalone} />;
+
+    case "interactive-art":
+      return <GenerativeAutonomousInteractiveArtCanvasWebsite isStandalone={isStandalone} />;
+
+    case "experimental-editorial":
+      return <AvantGardeExperimentalEditorialMagazineWebsite isStandalone={isStandalone} />;
+
+    case "cinematic":
+      return <CinematicWidescreenFilmExperienceWebsite isStandalone={isStandalone} />;
+
+    case "immersive-3d":
+      return <ImmersiveThreeDimensionalSpatialWebWebsite isStandalone={isStandalone} />;
+
+    case "web-art":
+      return <InternetNetArtHypermediaCollageWebsite isStandalone={isStandalone} />;
+
+    case "conceptual":
+      return <SolLeWittConceptualRuleBasedSystemWebsite isStandalone={isStandalone} />;
+
+    case "surreal-interface":
+      return <MagritteSurrealDreamlogicInterfaceWebsite isStandalone={isStandalone} />;
+
+    case "dreamlike":
+      return <HypnagogicEtherealDreamscapesWebsite isStandalone={isStandalone} />;
+
+    case "psychological":
+      return <RorschachPsychologicalProjectionMatrixWebsite isStandalone={isStandalone} />;
+
+    case "uncanny":
+      return <UncannyValleyHumanoidTuringTestWebsite isStandalone={isStandalone} />;
+
+    case "absurdist":
+      return <DadaistAbsurdistNonsenseEngineWebsite isStandalone={isStandalone} />;
+
+    case "alien":
+      return <XenobiologyExtraterrestrialGlyphDecoderWebsite isStandalone={isStandalone} />;
+
+    case "post-digital":
+      return <PostDigitalGlitchAnalogFusionWebsite isStandalone={isStandalone} />;
+
+    case "anti-commercial":
+      return <AntiCommercialUnbrandedCommonsWebsite isStandalone={isStandalone} />;
+
+    case "these-should-be-treated-as-design-traditions-not-superficial-cultural-skins":
+      return <DesignTraditionsLivingCultureManifestoWebsite isStandalone={isStandalone} />;
+
+    case "japanese-minimalism-2":
+      return <WabiSabiJapaneseMinimalismRefugeWebsite isStandalone={isStandalone} />;
+
+    case "japanese-editorial":
+      return <TokyoTypographyJapaneseEditorialMagazineWebsite isStandalone={isStandalone} />;
+
+    case "japanese-industrial":
+      return <ShinkansenEngineeringJapaneseIndustrialWebsite isStandalone={isStandalone} />;
+
+    case "japanese-zen":
+      return <KaresansuiRockGardenJapaneseZenWebsite isStandalone={isStandalone} />;
+
+    case "tokyo-neon":
+      return <AkihabaraShinjukuTokyoNeonCyberWebsite isStandalone={isStandalone} />;
+
+    case "nordic-organic":
+      return <NordicOrganicHyggeBiophilicSanctuaryWebsite isStandalone={isStandalone} />;
+
+    case "mediterranean":
+      return <AegeanCoastMediterraneanSunlightWebsite isStandalone={isStandalone} />;
+
+    case "european-editorial":
+      return <ContinentalEuropeanAvantGardeEditorialWebsite isStandalone={isStandalone} />;
+
+    case "american-mid-century":
+      return <PalmSpringsAmericanMidCenturyModernistWebsite isStandalone={isStandalone} />;
+
+    case "mid-century-modern":
+      return <EamesEraMidCenturyModernAestheticWebsite isStandalone={isStandalone} />;
+
+    case "swiss-modern":
+      return <BaselGridSwissModernHelveticaTypographyWebsite isStandalone={isStandalone} />;
+
+    case "british-editorial":
+      return <FleetStreetFleetLondonBritishEditorialWebsite isStandalone={isStandalone} />;
+
+    case "french-editorial":
+      return <RiveGaucheParisianFrenchEditorialRevueWebsite isStandalone={isStandalone} />;
+
+    case "parisian":
+      return <HaussmannianAtelierParisianBoutiqueWebsite isStandalone={isStandalone} />;
+
+    case "italian-modern":
+      return <MilanoCastiglioniItalianModernDesignWebsite isStandalone={isStandalone} />;
+
+    case "german-functionalism":
+      return <BraunRamsGermanFunctionalismWebsite isStandalone={isStandalone} />;
+
+    case "dutch-modernism":
+      return <DeStijlTotalDesignDutchModernismWebsite isStandalone={isStandalone} />;
+
+    case "brutalist-eastern-european":
+      return <ConstructivistMonumentEasternEuropeanBrutalismWebsite isStandalone={isStandalone} />;
+
+    case "california-modern":
+      return <CaseStudyHouseCaliforniaModernLivingWebsite isStandalone={isStandalone} />;
+
+    case "new-york-editorial":
+      return <ManhattanBroadsheetNewYorkEditorialWebsite isStandalone={isStandalone} />;
+
+    case "1920s":
+      return <RoaringTwentiesArtDecoSpeakeasyWebsite isStandalone={isStandalone} />;
+
+    case "1930s":
+      return <StreamlineModerneAerodynamic1930sWebsite isStandalone={isStandalone} />;
+
+    case "1940s":
+      return <WarEffortBigBandNewsprint1940sWebsite isStandalone={isStandalone} />;
+
+    case "1950s":
+      return <DinerAtomicBoomChrome1950sWebsite isStandalone={isStandalone} />;
+
+    case "1960s":
+      return <PsychedelicCarnabyStreet1960sModWebsite isStandalone={isStandalone} />;
+
+    case "1970s":
+      return <DiscoGrooveEarthTone1970sVinylWebsite isStandalone={isStandalone} />;
+
+    case "1980s":
+      return <SynthwaveMemphisNeon1980sArcadeWebsite isStandalone={isStandalone} />;
+
+    case "1990s":
+      return <GrungeGeocitiesCDRom1990sWebWebsite isStandalone={isStandalone} />;
+
+    case "2000s-2":
+      return <FrutigerAeroAquaGloss2000sOSWebsite isStandalone={isStandalone} />;
+
+    case "2010s":
+      return <FlatDesignResponsiveCards2010sSaaSWebsite isStandalone={isStandalone} />;
+
+    case "2020s":
+      return <BentoGridSpatialAI2020sInterfaceWebsite isStandalone={isStandalone} />;
+
+    case "post-y2k":
+      return <CyberY2KMetallicFuturismWebsite isStandalone={isStandalone} />;
+
+    case "post-mobile":
+      return <SpatialPervasivePostMobileComputingWebsite isStandalone={isStandalone} />;
+
+    case "ai-native-2":
+      return <AutonomousCognitiveAINativeOperatingCanvasWebsite isStandalone={isStandalone} />;
+
+    case "generative-ui":
+      return <OnDemandSynthesizedGenerativeUIWebsite isStandalone={isStandalone} />;
+
+    case "ambient-computing":
+      return <ZeroInterferenceAmbientCalmComputingWebsite isStandalone={isStandalone} />;
+
+    case "spatial-computing":
+      return <VisionProVolumetricSpatialComputingMeshWebsite isStandalone={isStandalone} />;
+
+    case "mixed-reality":
+      return <HolographicPhysicalOcclusionMixedRealityWebsite isStandalone={isStandalone} />;
+
+    case "voice-first":
+      return <AcousticWaveformVoiceFirstInterfaceWebsite isStandalone={isStandalone} />;
+
+    case "conversation-first":
+      return <NaturalLanguageDiscourseConversationFirstWebsite isStandalone={isStandalone} />;
+
+    case "agent-console":
+      return <MultiAgentOrchestrationConsoleEngineWebsite isStandalone={isStandalone} />;
+
+    case "human-ai-hybrid":
+      return <SymbioticCoPilotHumanAIHybridCockpitWebsite isStandalone={isStandalone} />;
+
+    case "machine-interface":
+      return <IndustrialSCADAMachineTelemetryInterfaceWebsite isStandalone={isStandalone} />;
+
+    case "autonomous-system":
+      return <SelfHealingAutonomousClusterSupercomputerWebsite isStandalone={isStandalone} />;
+
+    case "robotic":
+      return <KinematicActuatorRoboticSwarmControlWebsite isStandalone={isStandalone} />;
+
+    case "post-screen":
+      return <HapticNeuralDirectPostScreenInterfaceWebsite isStandalone={isStandalone} />;
+
+    case "invisible-ui":
+      return <ZeroFrictionContextualInvisibleUIWebsite isStandalone={isStandalone} />;
+
+    case "contextual-ui":
+      return <BiometricSituationalContextualUIWebsite isStandalone={isStandalone} />;
+
+    case "adaptive-ui":
+      return <MorphingPolymorphicAdaptiveUIWebsite isStandalone={isStandalone} />;
+
+    case "dynamic-ui":
+      return <RealTimeStatechartReactiveDynamicUIWebsite isStandalone={isStandalone} />;
+
+    case "living-interface":
+      return <SelfEvolvingBiomorphicLivingInterfaceWebsite isStandalone={isStandalone} />;
+
+    case "generative-design-system":
+      return <AlgorithmicTokenGenerativeDesignSystemWebsite isStandalone={isStandalone} />;
 
     // All remaining planned themes render the honest Specification Blueprint
     default:
