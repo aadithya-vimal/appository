@@ -6011,7 +6011,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-387",
@@ -6027,7 +6027,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-388",
@@ -6043,7 +6043,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-389",
@@ -6058,7 +6058,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-390",
@@ -6073,7 +6073,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-391",
@@ -6088,7 +6088,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-392",
@@ -6119,7 +6119,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-394",
@@ -6134,7 +6134,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-395",
@@ -6149,7 +6149,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-396",
@@ -6164,7 +6164,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Spatial & Refractive Platform",
     "archetypeFamily": "glassmorphism",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-397",
@@ -6179,7 +6179,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-398",
@@ -6194,7 +6194,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-399",
@@ -6208,7 +6208,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-400",
@@ -6223,7 +6223,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-401",
@@ -6238,7 +6238,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-402",
@@ -6254,7 +6254,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-403",
@@ -6269,7 +6269,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-404",
@@ -6284,7 +6284,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-405",
@@ -6299,7 +6299,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Spatial & Refractive Platform",
     "archetypeFamily": "glassmorphism",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-406",
@@ -6315,7 +6315,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-407",
@@ -6331,7 +6331,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-408",
@@ -6347,7 +6347,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-409",
@@ -6363,7 +6363,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-410",
@@ -6377,7 +6377,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-411",
@@ -6393,7 +6393,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-412",
@@ -6408,7 +6408,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-413",
@@ -6423,7 +6423,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-414",
@@ -6438,7 +6438,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-415",
@@ -6453,7 +6453,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-416",
@@ -6468,7 +6468,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-417",
@@ -6483,7 +6483,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-418",
@@ -6498,7 +6498,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-419",
@@ -6513,7 +6513,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-420",
@@ -6528,7 +6528,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-421",
@@ -6543,7 +6543,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-422",
@@ -6573,7 +6573,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-424",
@@ -6589,7 +6589,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-425",
@@ -6604,7 +6604,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-426",
@@ -6619,7 +6619,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-427",
@@ -6650,7 +6650,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-429",
@@ -6666,7 +6666,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-430",
@@ -6697,7 +6697,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-432",
@@ -6711,7 +6711,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-433",
@@ -6726,7 +6726,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-434",
@@ -6741,7 +6741,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-435",
@@ -6756,7 +6756,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-436",
@@ -6772,7 +6772,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-437",
@@ -6788,7 +6788,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-438",
@@ -6804,7 +6804,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-439",
@@ -6820,7 +6820,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-440",
@@ -6835,7 +6835,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-441",
@@ -6850,7 +6850,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-442",
@@ -6866,7 +6866,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-443",
@@ -6882,7 +6882,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-444",
@@ -6898,7 +6898,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-445",
@@ -6914,7 +6914,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-446",
@@ -6930,7 +6930,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-447",
@@ -6946,7 +6946,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-448",
@@ -6960,7 +6960,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-449",
@@ -6975,7 +6975,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-450",
@@ -6990,7 +6990,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-451",
@@ -7005,7 +7005,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-452",
@@ -7020,7 +7020,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-453",
@@ -7035,7 +7035,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-454",
@@ -7050,7 +7050,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-455",
@@ -7065,7 +7065,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-456",
@@ -7080,7 +7080,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-457",
@@ -7095,7 +7095,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-458",
@@ -7110,7 +7110,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-459",
@@ -7125,7 +7125,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-460",
@@ -7140,7 +7140,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-461",
@@ -7155,7 +7155,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-462",
@@ -7171,7 +7171,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Editorial Publication & Journal",
     "archetypeFamily": "editorial",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-463",
@@ -7186,7 +7186,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-464",
@@ -7202,7 +7202,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-465",
@@ -7218,7 +7218,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-466",
@@ -7234,7 +7234,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-467",
@@ -7249,7 +7249,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-468",
@@ -7263,7 +7263,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-469",
@@ -7278,7 +7278,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-470",
@@ -7293,7 +7293,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-471",
@@ -7308,7 +7308,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-472",
@@ -7323,7 +7323,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-473",
@@ -7338,7 +7338,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-474",
@@ -7353,7 +7353,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-475",
@@ -7368,7 +7368,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-476",
@@ -7384,7 +7384,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-477",
@@ -7399,7 +7399,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-478",
@@ -7415,7 +7415,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-479",
@@ -7431,7 +7431,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-480",
@@ -7447,7 +7447,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-481",
@@ -7462,7 +7462,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-482",
@@ -7478,7 +7478,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-483",
@@ -7493,7 +7493,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-484",
@@ -7508,7 +7508,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-485",
@@ -7523,7 +7523,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-486",
@@ -7539,7 +7539,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-487",
@@ -7555,7 +7555,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-488",
@@ -7586,7 +7586,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-490",
@@ -7601,7 +7601,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-491",
@@ -7616,7 +7616,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-492",
@@ -7632,7 +7632,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-493",
@@ -7662,7 +7662,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-495",
@@ -7677,7 +7677,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-496",
@@ -7692,7 +7692,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-497",
@@ -7722,7 +7722,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-499",
@@ -7737,7 +7737,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-500",
@@ -7753,7 +7753,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-501",
@@ -7768,7 +7768,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-502",
@@ -7784,7 +7784,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-503",
@@ -7800,7 +7800,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-504",
@@ -7816,7 +7816,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-505",
@@ -7831,7 +7831,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-506",
@@ -7846,7 +7846,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-507",
@@ -7861,7 +7861,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-508",
@@ -7875,7 +7875,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-509",
@@ -7890,7 +7890,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-510",
@@ -7905,7 +7905,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-511",
@@ -7920,7 +7920,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-512",
@@ -7935,7 +7935,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-513",
@@ -7950,7 +7950,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-514",
@@ -7965,7 +7965,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-515",
@@ -7980,7 +7980,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-516",
@@ -7995,7 +7995,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-517",
@@ -8010,7 +8010,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-518",
@@ -8025,7 +8025,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-519",
@@ -8040,7 +8040,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-520",
@@ -8072,7 +8072,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-522",
@@ -8087,7 +8087,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-523",
@@ -8103,7 +8103,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-524",
@@ -8118,7 +8118,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-525",
@@ -8133,7 +8133,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Editorial Publication & Journal",
     "archetypeFamily": "editorial",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-526",
@@ -8148,7 +8148,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-527",
@@ -8163,7 +8163,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-528",
@@ -8178,7 +8178,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-529",
@@ -8194,7 +8194,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-530",
@@ -8209,7 +8209,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-531",
@@ -8224,7 +8224,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-532",
@@ -8240,7 +8240,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-533",
@@ -8256,7 +8256,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-534",
@@ -8271,7 +8271,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-535",
@@ -8286,7 +8286,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-536",
@@ -8301,7 +8301,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-537",
@@ -8317,7 +8317,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Editorial Publication & Journal",
     "archetypeFamily": "editorial",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-538",
@@ -8333,7 +8333,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Editorial Publication & Journal",
     "archetypeFamily": "editorial",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-539",
@@ -8348,7 +8348,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-540",
@@ -8363,7 +8363,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-541",
@@ -8378,7 +8378,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Editorial Publication & Journal",
     "archetypeFamily": "editorial",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-542",
@@ -8393,7 +8393,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Editorial Publication & Journal",
     "archetypeFamily": "editorial",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-543",
@@ -8423,7 +8423,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-545",
@@ -8438,7 +8438,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-546",
@@ -8453,7 +8453,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-547",
@@ -8468,7 +8468,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-548",
@@ -8484,7 +8484,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-549",
@@ -8499,7 +8499,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-550",
@@ -8515,7 +8515,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-551",
@@ -8531,7 +8531,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-552",
@@ -8546,7 +8546,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-553",
@@ -8561,7 +8561,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-554",
@@ -8576,7 +8576,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-555",
@@ -8591,7 +8591,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-556",
@@ -8606,7 +8606,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-557",
@@ -8621,7 +8621,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-558",
@@ -8636,7 +8636,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-559",
@@ -8651,7 +8651,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-560",
@@ -8666,7 +8666,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-561",
@@ -8697,7 +8697,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-563",
@@ -8712,7 +8712,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-564",
@@ -8727,7 +8727,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Editorial Publication & Journal",
     "archetypeFamily": "editorial",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-565",
@@ -8742,7 +8742,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-566",
@@ -8757,7 +8757,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-567",
@@ -8772,7 +8772,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-568",
@@ -8787,7 +8787,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-569",
@@ -8802,7 +8802,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-570",
@@ -8817,7 +8817,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-571",
@@ -8833,7 +8833,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-572",
@@ -8864,7 +8864,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Editorial Publication & Journal",
     "archetypeFamily": "editorial",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-574",
@@ -8880,7 +8880,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Maison & Lookbook Showroom",
     "archetypeFamily": "luxury",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-575",
@@ -8895,7 +8895,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-576",
@@ -8911,7 +8911,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-577",
@@ -8927,7 +8927,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-578",
@@ -8944,7 +8944,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-579",
@@ -8960,7 +8960,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-580",
@@ -8975,7 +8975,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-581",
@@ -8991,7 +8991,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-582",
@@ -9007,7 +9007,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-583",
@@ -9023,7 +9023,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-584",
@@ -9038,7 +9038,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-585",
@@ -9054,7 +9054,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-586",
@@ -9070,7 +9070,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-587",
@@ -9086,7 +9086,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-588",
@@ -9101,7 +9101,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-589",
@@ -9116,7 +9116,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-590",
@@ -9132,7 +9132,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-591",
@@ -9148,7 +9148,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-592",
@@ -9163,7 +9163,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-593",
@@ -9179,7 +9179,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-594",
@@ -9194,7 +9194,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-595",
@@ -9210,7 +9210,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-596",
@@ -9226,7 +9226,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-597",
@@ -9242,7 +9242,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-598",
@@ -9257,7 +9257,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-599",
@@ -9272,7 +9272,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-600",
@@ -9287,7 +9287,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-601",
@@ -9319,7 +9319,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-603",
@@ -9335,7 +9335,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-604",
@@ -9381,7 +9381,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-607",
@@ -9396,7 +9396,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-608",
@@ -9411,7 +9411,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-609",
@@ -9426,7 +9426,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-610",
@@ -9442,7 +9442,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-611",
@@ -9457,7 +9457,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-612",
@@ -9472,7 +9472,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-613",
@@ -9488,7 +9488,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-614",
@@ -9504,7 +9504,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-615",
@@ -9519,7 +9519,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-616",
@@ -9534,7 +9534,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-617",
@@ -9549,7 +9549,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-618",
@@ -9564,7 +9564,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-619",
@@ -9580,7 +9580,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-620",
@@ -9596,7 +9596,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-621",
@@ -9613,7 +9613,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-622",
@@ -9628,7 +9628,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-623",
@@ -9643,7 +9643,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-624",
@@ -9659,7 +9659,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Digital Product Hub",
     "archetypeFamily": "neo-brutalism",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-625",
@@ -9675,7 +9675,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-626",
@@ -9691,7 +9691,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-627",
@@ -9707,7 +9707,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-628",
@@ -9722,7 +9722,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-629",
@@ -9737,7 +9737,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-630",
@@ -9752,7 +9752,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-631",
@@ -9768,7 +9768,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-632",
@@ -9783,7 +9783,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-633",
@@ -9798,7 +9798,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-634",
@@ -9813,7 +9813,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-635",
@@ -9828,7 +9828,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-636",
@@ -9843,7 +9843,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-637",
@@ -9859,7 +9859,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-638",
@@ -9875,7 +9875,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-639",
@@ -9891,7 +9891,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Editorial Publication & Journal",
     "archetypeFamily": "editorial",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-640",
@@ -9906,7 +9906,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-641",
@@ -9921,7 +9921,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-642",
@@ -9937,7 +9937,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-643",
@@ -9952,7 +9952,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-644",
@@ -9968,7 +9968,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-645",
@@ -9983,7 +9983,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-646",
@@ -9998,7 +9998,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-647",
@@ -10013,7 +10013,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-648",
@@ -10028,7 +10028,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-649",
@@ -10043,7 +10043,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-650",
@@ -10058,7 +10058,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-651",
@@ -10073,15 +10073,15 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-652",
-    "name": "These should be treated as design traditions, not superficial \u201ccultural skins.\u201d",
+    "name": "These should be treated as design traditions, not superficial “cultural skins.”",
     "slug": "these-should-be-treated-as-design-traditions-not-superficial-cultural-skins",
     "category": "32. JAPANESE / SCANDINAVIAN / REGIONAL-INSPIRED SYSTEMS",
     "categoryNumber": "32",
-    "summary": "These should be treated as design traditions, not superficial \u201ccultural skins.\u201d visual language and design system.",
+    "summary": "These should be treated as design traditions, not superficial “cultural skins.” visual language and design system.",
     "tags": [
       "these",
       "should",
@@ -10090,7 +10090,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-653",
@@ -10105,7 +10105,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Minimalist Platform",
     "archetypeFamily": "minimalism",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-654",
@@ -10120,7 +10120,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Editorial Publication & Journal",
     "archetypeFamily": "editorial",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-655",
@@ -10135,7 +10135,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-656",
@@ -10150,7 +10150,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-657",
@@ -10166,7 +10166,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-658",
@@ -10214,7 +10214,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-661",
@@ -10229,7 +10229,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-662",
@@ -10245,7 +10245,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Editorial Publication & Journal",
     "archetypeFamily": "editorial",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-663",
@@ -10261,7 +10261,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-664",
@@ -10277,7 +10277,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-665",
@@ -10293,7 +10293,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Design Studio & Cultural Archive",
     "archetypeFamily": "swiss",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-666",
@@ -10309,7 +10309,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Editorial Publication & Journal",
     "archetypeFamily": "editorial",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-667",
@@ -10325,7 +10325,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Editorial Publication & Journal",
     "archetypeFamily": "editorial",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-668",
@@ -10340,7 +10340,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-669",
@@ -10356,7 +10356,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-670",
@@ -10372,7 +10372,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-671",
@@ -10388,7 +10388,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-672",
@@ -10405,7 +10405,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Digital Product Hub",
     "archetypeFamily": "neo-brutalism",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-673",
@@ -10421,7 +10421,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-674",
@@ -10438,7 +10438,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Editorial Publication & Journal",
     "archetypeFamily": "editorial",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-675",
@@ -10453,7 +10453,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-676",
@@ -10468,7 +10468,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-677",
@@ -10483,7 +10483,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-678",
@@ -10498,7 +10498,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-679",
@@ -10513,7 +10513,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-680",
@@ -10528,7 +10528,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-681",
@@ -10543,7 +10543,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-682",
@@ -10558,7 +10558,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-683",
@@ -10573,7 +10573,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-684",
@@ -10588,7 +10588,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-685",
@@ -10603,7 +10603,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-686",
@@ -10713,7 +10713,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-693",
@@ -10760,7 +10760,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-696",
@@ -10790,7 +10790,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Agentic UI & Living Canvas",
     "archetypeFamily": "agentic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-698",
@@ -10820,7 +10820,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Agentic UI & Living Canvas",
     "archetypeFamily": "agentic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-700",
@@ -10836,7 +10836,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Agentic UI & Living Canvas",
     "archetypeFamily": "agentic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-701",
@@ -10852,7 +10852,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-702",
@@ -10868,7 +10868,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-703",
@@ -10883,7 +10883,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-704",
@@ -10898,7 +10898,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-705",
@@ -10914,7 +10914,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-706",
@@ -10930,7 +10930,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-707",
@@ -10946,7 +10946,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-708",
@@ -10962,7 +10962,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Agentic UI & Living Canvas",
     "archetypeFamily": "agentic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-709",
@@ -10977,7 +10977,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-710",
@@ -10992,7 +10992,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-711",
@@ -11007,7 +11007,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-712",
@@ -11022,7 +11022,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-713",
@@ -11037,7 +11037,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-714",
@@ -11052,7 +11052,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-715",
@@ -11068,7 +11068,7 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Agentic UI & Living Canvas",
     "archetypeFamily": "agentic",
-    "status": "planned"
+    "status": "implemented"
   },
   {
     "id": "theme-716",
@@ -11085,6 +11085,6 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
-    "status": "planned"
+    "status": "implemented"
   }
 ];
