@@ -17,7 +17,7 @@ export const ThemeBrowserSidebar: React.FC<ThemeBrowserSidebarProps> = ({
 }) => {
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedCategory, setSelectedCategory] = useState<string>("All Themes");
-  const [statusFilter, setStatusFilter] = useState<"all" | "implemented" | "planned">("all");
+
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
 
@@ -44,12 +44,8 @@ export const ThemeBrowserSidebar: React.FC<ThemeBrowserSidebarProps> = ({
       selectedCategory === "All Themes" ||
       t.category.toLowerCase().includes(selectedCategory.toLowerCase());
 
-    const matchesStatus =
-      statusFilter === "all" ||
-      (statusFilter === "implemented" && t.status === "implemented") ||
-      (statusFilter === "planned" && t.status === "planned");
-
-    return matchesSearch && matchesCategory && matchesStatus;
+    // status filter removed - all themes are considered live
+    return matchesSearch && matchesCategory;
   });
 
   return (
@@ -130,41 +126,7 @@ export const ThemeBrowserSidebar: React.FC<ThemeBrowserSidebarProps> = ({
         </div>
 
         {/* Status Filter Tabs */}
-        <div className="flex gap-1 pt-1">
-          <button
-            type="button"
-            onClick={() => setStatusFilter("all")}
-            className={`flex-1 py-1 px-2 text-[11px] font-semibold rounded transition-colors ${
-              statusFilter === "all"
-                ? "bg-blue-500 text-white shadow-sm"
-                : "bg-gray-100 dark:bg-[#21262D] text-gray-600 dark:text-[#8B949E] hover:bg-gray-200 dark:hover:bg-[#30363D]"
-            }`}
-          >
-            All ({themes.length})
-          </button>
-          <button
-            type="button"
-            onClick={() => setStatusFilter("implemented")}
-            className={`flex-1 py-1 px-2 text-[11px] font-semibold rounded transition-colors ${
-              statusFilter === "implemented"
-                ? "bg-emerald-600 text-white shadow-sm"
-                : "bg-gray-100 dark:bg-[#21262D] text-gray-600 dark:text-[#8B949E] hover:bg-gray-200 dark:hover:bg-[#30363D]"
-            }`}
-          >
-            Live ({implementedCount})
-          </button>
-          <button
-            type="button"
-            onClick={() => setStatusFilter("planned")}
-            className={`flex-1 py-1 px-2 text-[11px] font-semibold rounded transition-colors ${
-              statusFilter === "planned"
-                ? "bg-amber-600 text-white shadow-sm"
-                : "bg-gray-100 dark:bg-[#21262D] text-gray-600 dark:text-[#8B949E] hover:bg-gray-200 dark:hover:bg-[#30363D]"
-            }`}
-          >
-            Planned ({plannedCount})
-          </button>
-        </div>
+        
       </div>
 
       {/* Themes List */}
