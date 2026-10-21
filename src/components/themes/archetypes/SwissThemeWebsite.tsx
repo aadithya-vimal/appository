@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { ArrowUpRight, Grid, Bookmark, Check } from "lucide-react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 
 interface SwissThemeWebsiteProps {
   themeName?: string;

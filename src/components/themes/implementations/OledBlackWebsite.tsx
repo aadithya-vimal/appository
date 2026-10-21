@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { BatteryCharging, Zap, Eye, Sliders } from "lucide-react";
 
 export const OledBlackWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

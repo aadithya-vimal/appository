@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Cpu, Activity, Zap, Shield } from "lucide-react";
 
 interface HighTechMinimalWebsiteProps {

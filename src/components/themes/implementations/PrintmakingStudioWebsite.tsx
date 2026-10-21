@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Layers, Sparkles, Compass, Hammer } from "lucide-react";
 
 export const PrintmakingStudioWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

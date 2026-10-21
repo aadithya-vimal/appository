@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Tv, Play, Sparkles, Compass, Sliders } from "lucide-react";
 
 export const VhsTapeGlitchWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

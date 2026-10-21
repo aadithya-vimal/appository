@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Compass, Sliders, ArrowDownUp, Layers } from "lucide-react";
 
 export const AsdfPixelSortWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

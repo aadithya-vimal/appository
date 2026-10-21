@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Bookmark, Share2, Clock, Feather } from "lucide-react";
 
 interface NewspaperColumnWebsiteProps {

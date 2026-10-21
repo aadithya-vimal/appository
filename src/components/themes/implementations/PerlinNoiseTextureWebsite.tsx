@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Compass, Sliders, Layers, Code } from "lucide-react";
 
 export const PerlinNoiseTextureWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

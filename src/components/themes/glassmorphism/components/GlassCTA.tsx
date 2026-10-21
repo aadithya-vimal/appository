@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Sparkles, ArrowRight, ShieldCheck, Check } from "lucide-react";
-import { useViewport } from "../ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 
 interface GlassCTAProps {
   onGetStarted: () => void;

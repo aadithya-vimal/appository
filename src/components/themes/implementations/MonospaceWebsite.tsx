@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Type, Grid, Check } from "lucide-react";
 
 export const MonospaceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

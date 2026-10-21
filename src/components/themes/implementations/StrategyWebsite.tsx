@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Shield, Coins, BookOpen, Crown } from "lucide-react";
 
 export const StrategyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

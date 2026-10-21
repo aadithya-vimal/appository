@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Image, Sparkles, Compass, Sliders, AlertTriangle } from "lucide-react";
 
 export const JpegCompressionArtifactWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

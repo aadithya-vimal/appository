@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { ArrowUpRight, Square, Circle, Triangle, Layers, Compass } from "lucide-react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 
 interface BauhausWebsiteProps {
   isStandalone?: boolean;

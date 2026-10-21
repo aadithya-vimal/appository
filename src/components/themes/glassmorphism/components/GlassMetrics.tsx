@@ -1,6 +1,6 @@
 import React from "react";
 import { Activity, Zap, TrendingUp, Cpu, Server, CheckCircle2 } from "lucide-react";
-import { useViewport } from "../ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 
 export const GlassMetrics: React.FC = () => {
   const { isMobileView } = useViewport();

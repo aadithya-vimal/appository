@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { TrendingUp, Clock, Share2, Bookmark } from "lucide-react";
 
 interface NewspaperModernWebsiteProps {

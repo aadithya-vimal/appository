@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Power, Sliders, Volume2, Radio, Check } from "lucide-react";
 
 interface FunctionalistWebsiteProps {

@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Check, Sparkles, ArrowRight } from "lucide-react";
-import { useViewport } from "../ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 
 interface GlassPricingProps {
   onSelectPlan: () => void;

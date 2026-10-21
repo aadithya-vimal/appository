@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Wrench, Compass, Cpu, Layers } from "lucide-react";
 
 export const EngineeringWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

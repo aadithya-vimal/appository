@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Dna, Shield, Cpu, Activity } from "lucide-react";
 
 export const SyntheticWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

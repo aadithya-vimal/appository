@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Shield, EyeOff, CreditCard, Lock } from "lucide-react";
 
 export const BlackLabelWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

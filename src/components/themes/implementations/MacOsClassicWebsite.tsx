@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Folder, HardDrive, Trash2, Apple } from "lucide-react";
 
 export const MacOsClassicWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

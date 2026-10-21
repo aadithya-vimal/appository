@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Heart, Smile, Palette, ArrowRight } from "lucide-react";
 
 export const ClaymorphismWebsite: React.FC<{ isStandalone?: boolean }> = ({

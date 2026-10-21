@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Sliders, Eye, Activity, Copy, Check, Sparkles, Layers, ShieldCheck, RefreshCw } from "lucide-react";
-import { useViewport } from "../ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 
 export const GlassInteractiveConsole: React.FC = () => {
   const { isMobileView } = useViewport();

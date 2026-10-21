@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { HeartPulse, Activity, Thermometer, ShieldAlert, Check } from "lucide-react";
 
 interface ClinicalDashboardWebsiteProps {

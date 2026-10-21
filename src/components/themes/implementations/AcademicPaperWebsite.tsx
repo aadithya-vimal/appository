@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { FileText, Download, Bookmark, ExternalLink } from "lucide-react";
 
 interface AcademicPaperWebsiteProps {

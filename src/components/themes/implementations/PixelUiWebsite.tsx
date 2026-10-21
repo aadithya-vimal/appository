@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Heart, Shield, Sparkles, Sword } from "lucide-react";
 
 export const PixelUiWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

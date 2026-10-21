@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Flower2, Compass, Droplets } from "lucide-react";
 
 export const WatercolorBotanicalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

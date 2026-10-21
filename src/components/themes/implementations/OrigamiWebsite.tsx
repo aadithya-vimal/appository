@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Layers, ChevronRight, Sparkles, Scissors, Eye } from "lucide-react";
 
 export const OrigamiWebsite: React.FC<{ isStandalone?: boolean }> = ({

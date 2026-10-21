@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Swords, Shield, Trophy, Users, Award } from "lucide-react";
 
 export const MmoWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

@@ -1,6 +1,6 @@
 import React from "react";
 import { Sparkles, Heart, ExternalLink, ShieldCheck } from "lucide-react";
-import { useViewport } from "../ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 
 export const GlassFooter: React.FC = () => {
   const { isMobileView } = useViewport();

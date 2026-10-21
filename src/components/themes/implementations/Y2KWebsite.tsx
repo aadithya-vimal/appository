@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { Disc, Play, Pause, FastForward, Rewind, Volume2, Sparkles, Radio, Zap } from "lucide-react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 
 interface Y2KWebsiteProps {
   isStandalone?: boolean;

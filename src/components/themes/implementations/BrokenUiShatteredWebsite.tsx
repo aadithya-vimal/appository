@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { AlertCircle, Sparkles, Compass, X, Check } from "lucide-react";
 
 export const BrokenUiShatteredWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

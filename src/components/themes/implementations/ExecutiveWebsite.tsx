@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Briefcase, BarChart3, Lock, ShieldAlert, ArrowUpRight } from "lucide-react";
 
 export const ExecutiveWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Layers, MapPin, Navigation, Compass, ZoomIn, ZoomOut } from "lucide-react";
 
 interface MapInterfaceWebsiteProps {

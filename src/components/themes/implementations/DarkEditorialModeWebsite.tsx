@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Camera, Sparkles, Compass } from "lucide-react";
 
 export const DarkEditorialModeWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

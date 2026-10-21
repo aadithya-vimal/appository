@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Play, Sparkles, Compass, Video, Wifi } from "lucide-react";
 
 export const DegradedDigitalMpegWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

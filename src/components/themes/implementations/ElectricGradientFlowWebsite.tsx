@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Zap, Sparkles, Compass, Sliders, Layers } from "lucide-react";
 
 export const ElectricGradientFlowWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Box, Sparkles, Compass, Layers, Sliders } from "lucide-react";
 
 export const Subdivision3dMeshWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { HardDrive, Sparkles, Compass, Clock, ShieldAlert } from "lucide-react";
 
 export const BitRotDigitalDecayWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

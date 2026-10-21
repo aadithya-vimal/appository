@@ -2,7 +2,7 @@
 
 import React, { useState, useRef, useEffect } from "react";
 import { Terminal, Shield, Cpu, Activity, ArrowUpRight, Copy, Check, Play, CornerDownLeft, RefreshCw } from "lucide-react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 
 interface TerminalThemeWebsiteProps {
   themeName?: string;

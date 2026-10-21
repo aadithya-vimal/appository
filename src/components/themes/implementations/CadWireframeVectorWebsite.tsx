@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Box, Sparkles, Compass, Sliders, RefreshCw } from "lucide-react";
 
 export const CadWireframeVectorWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

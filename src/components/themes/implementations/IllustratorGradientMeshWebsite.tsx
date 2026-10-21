@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Grid, Sparkles, Compass, Layers, Sliders } from "lucide-react";
 
 export const IllustratorGradientMeshWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

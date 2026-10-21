@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { LayoutGrid, Compass, Layers, Monitor, Sliders, Sparkles, Folder, ArrowRight } from "lucide-react";
 
 export const FluentDesignWebsite: React.FC<{ isStandalone?: boolean }> = ({

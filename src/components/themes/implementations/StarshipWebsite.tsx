@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Shield, Sparkles, Navigation, Disc } from "lucide-react";
 
 export const StarshipWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

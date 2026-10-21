@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Rocket, Radio, Orbit, Activity, Shield, Flame } from "lucide-react";
 
 interface MissionControlWebsiteProps {

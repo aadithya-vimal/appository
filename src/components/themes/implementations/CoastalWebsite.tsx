@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Wind, Compass, Sun, Anchor } from "lucide-react";
 
 export const CoastalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

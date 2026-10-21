@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { Sparkles, Menu, X, ArrowUpRight, Compass, ShieldCheck } from "lucide-react";
-import { useViewport } from "../ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 
 interface GlassNavbarProps {
   isStandalone?: boolean;

@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Mail, Calendar, Music, Compass, MessageSquare, Phone } from "lucide-react";
 
 export const FrutigerMetroWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

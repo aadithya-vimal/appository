@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { CheckCircle2, Circle, MapPin, Sparkles, Award } from "lucide-react";
 
 export const QuestUiWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

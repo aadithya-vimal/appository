@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Coins, TrendingUp, ShieldCheck, ArrowDownUp, Fuel } from "lucide-react";
 
 interface CryptoWebsiteProps {

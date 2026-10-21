@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Bug, Skull, Globe, Shield, Search } from "lucide-react";
 
 export const ThreatIntelligenceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

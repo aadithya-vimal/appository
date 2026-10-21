@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Volume2, Radio, Sliders, Headphones } from "lucide-react";
 
 export const SpatialWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

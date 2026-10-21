@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { Droplet, Sun, Wind, Cloud, Sparkles, Compass, Check, ArrowRight } from "lucide-react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 
 interface FrutigerAeroWebsiteProps {
   isStandalone?: boolean;

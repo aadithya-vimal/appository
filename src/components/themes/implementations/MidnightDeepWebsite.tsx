@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Moon, Sparkles, Compass, Clock } from "lucide-react";
 
 export const MidnightDeepWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Bot, Cpu, Zap, Activity, ShieldCheck, Terminal, GitBranch } from "lucide-react";
 
 interface AgenticUIWebsiteProps {

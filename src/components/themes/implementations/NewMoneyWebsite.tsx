@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Zap, TrendingUp, DollarSign, Award, ChevronRight } from "lucide-react";
 
 export const NewMoneyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

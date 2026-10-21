@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { Sparkles, Flower2, Leaf, Feather, ArrowRight, Heart } from "lucide-react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 
 interface ArtNouveauWebsiteProps {
   isStandalone?: boolean;

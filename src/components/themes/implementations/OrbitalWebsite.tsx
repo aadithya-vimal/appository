@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Orbit, Compass, Globe, Radio } from "lucide-react";
 
 export const OrbitalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

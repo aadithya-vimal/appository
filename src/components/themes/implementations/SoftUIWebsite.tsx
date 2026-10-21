@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sliders, Sun, Shield, Sparkles, Droplets } from "lucide-react";
 
 interface SoftUIWebsiteProps {

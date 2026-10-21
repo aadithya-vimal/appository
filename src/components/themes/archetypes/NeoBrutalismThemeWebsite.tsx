@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { Zap, Star, ArrowUpRight, Sparkles, Check, Heart, Shield, Terminal } from "lucide-react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 
 interface NeoBrutalismThemeWebsiteProps {
   themeName?: string;

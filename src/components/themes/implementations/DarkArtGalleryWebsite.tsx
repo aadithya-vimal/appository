@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Eye, Skull, Compass, Sparkles } from "lucide-react";
 
 export const DarkArtGalleryWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

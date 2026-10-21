@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Play, Pause, FastForward, Rewind } from "lucide-react";
 
 export const VhsWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

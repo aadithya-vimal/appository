@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { ShieldAlert, AlertTriangle, Terminal, Activity, Lock, Radio } from "lucide-react";
 
 interface CybersecurityWebsiteProps {

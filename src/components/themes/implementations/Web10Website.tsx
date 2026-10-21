@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, HardHat, Music, MessageSquare, Flame } from "lucide-react";
 
 export const Web10Website: React.FC<{ isStandalone?: boolean }> = ({

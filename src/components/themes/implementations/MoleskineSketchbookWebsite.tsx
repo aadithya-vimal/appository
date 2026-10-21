@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Book, Edit3, Compass, Sparkles } from "lucide-react";
 
 export const MoleskineSketchbookWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

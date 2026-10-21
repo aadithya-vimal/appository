@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Flame, Sparkles, Heart } from "lucide-react";
 
 export const CreamPastryAtelierWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

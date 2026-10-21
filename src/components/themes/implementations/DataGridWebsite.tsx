@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Table, Filter, ArrowUpDown, Download, Search } from "lucide-react";
 
 export const DataGridWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

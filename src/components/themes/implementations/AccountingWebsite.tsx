@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Calculator, CheckCircle2, FileSpreadsheet, Plus, ArrowDownRight, Scale, ShieldCheck } from "lucide-react";
 
 export const AccountingWebsite: React.FC<{ isStandalone?: boolean }> = ({

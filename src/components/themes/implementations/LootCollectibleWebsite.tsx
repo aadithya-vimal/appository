@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Shield, Zap, Flame, Award } from "lucide-react";
 
 export const LootCollectibleWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

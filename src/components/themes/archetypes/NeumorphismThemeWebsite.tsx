@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { Volume2, Play, Pause, Disc, Power, Sparkles, Sliders } from "lucide-react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 
 interface NeumorphismThemeWebsiteProps {
   themeName?: string;

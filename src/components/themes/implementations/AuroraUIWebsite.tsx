@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Moon, Sun, Wind, Waves, Compass, ArrowRight } from "lucide-react";
 
 export const AuroraUIWebsite: React.FC<{ isStandalone?: boolean }> = ({

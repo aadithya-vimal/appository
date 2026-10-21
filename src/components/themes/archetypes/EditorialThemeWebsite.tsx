@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { BookOpen, ArrowRight, Share2, Eye } from "lucide-react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 
 interface EditorialThemeWebsiteProps {
   themeName?: string;

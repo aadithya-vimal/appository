@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Check, Layers, Square, Shield, Bell, ArrowRight } from "lucide-react";
 
 export const FlatDesignWebsite: React.FC<{ isStandalone?: boolean }> = ({

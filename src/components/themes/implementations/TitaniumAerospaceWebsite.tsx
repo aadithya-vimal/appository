@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Shield, Flame, Compass, Cpu, Zap } from "lucide-react";
 
 export const TitaniumAerospaceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

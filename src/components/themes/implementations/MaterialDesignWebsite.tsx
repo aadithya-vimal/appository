@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Plus, Menu, Search, MoreVertical, FileText, Folder, Star, Share2, Check } from "lucide-react";
 
 export const MaterialDesignWebsite: React.FC<{ isStandalone?: boolean }> = ({

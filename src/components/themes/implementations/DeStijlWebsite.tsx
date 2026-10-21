@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { ArrowUpRight, Grid, Compass, RefreshCw } from "lucide-react";
 
 export const DeStijlWebsite: React.FC<{ isStandalone?: boolean }> = ({

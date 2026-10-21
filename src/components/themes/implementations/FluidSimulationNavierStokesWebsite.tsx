@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Wind, Sparkles, Compass, Activity, Sliders } from "lucide-react";
 
 export const FluidSimulationNavierStokesWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

@@ -1,11 +1,11 @@
 import type { MetadataRoute } from "next";
+import { TAXONOMY_THEMES } from "@/data/themes/catalogue-taxonomy";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Appository — Visual Repository for AI Coding Agents",
+    name: "Appository — Theme Warehouse for AI Coding Agents",
     short_name: "Appository",
-    description:
-      "Free and open-source visual repository for developers building applications with AI coding agents. 400+ live theme websites.",
+    description: `Warehouse of ${TAXONOMY_THEMES.length} live, responsive theme websites for AI coding agents.`,
     start_url: "/",
     display: "standalone",
     background_color: "#0D1117",

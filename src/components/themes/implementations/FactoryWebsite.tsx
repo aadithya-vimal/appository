@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Activity, Play, Pause, RotateCw, AlertCircle } from "lucide-react";
 
 export const FactoryWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

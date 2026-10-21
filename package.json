@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "generate:theme-data": "node scripts/generate-theme-data.mjs",
+    "predev": "node scripts/generate-theme-data.mjs",
+    "prebuild": "node scripts/generate-theme-data.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.453.0",

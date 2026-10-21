@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sliders, Volume2, Power, Disc } from "lucide-react";
 
 interface NewSkeuomorphismWebsiteProps {

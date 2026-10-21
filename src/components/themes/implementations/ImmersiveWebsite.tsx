@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Eye, Headphones, Sparkles, Move3d } from "lucide-react";
 
 export const ImmersiveWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

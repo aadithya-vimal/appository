@@ -2,55 +2,37 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #FFFFFF;
-  --foreground: #111827;
-}
-
 body {
-  color: var(--foreground);
-  background: var(--background);
   font-feature-settings: "rlig" 1, "calt" 1;
 }
 
-/* Flat Selection */
 ::selection {
-  background-color: #3B82F6;
-  color: #FFFFFF;
+  background-color: #2563eb;
+  color: #ffffff;
 }
 
-/* Flat Minimal Scrollbar */
 ::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
+  width: 8px;
+  height: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #F3F4F6;
+  background: transparent;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #D1D5DB;
-  border-radius: 9999px;
+  background: #d1d5db;
+  border-radius: 4px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #30363d;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #3B82F6;
+  background: #9ca3af;
 }
 
-/* Retain glass helper utilities for embedded preview and /glassmorphism */
-.glass-surface {
-  background: rgba(255, 255, 255, 0.06);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37), inset 0 1px 0 0 rgba(255, 255, 255, 0.25);
-}
-
-.glass-surface-elevated {
-  background: rgba(255, 255, 255, 0.09);
-  backdrop-filter: blur(24px);
-  -webkit-backdrop-filter: blur(24px);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  box-shadow: 0 16px 48px 0 rgba(0, 0, 0, 0.5), inset 0 1px 0 0 rgba(255, 255, 255, 0.35);
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #484f58;
 }

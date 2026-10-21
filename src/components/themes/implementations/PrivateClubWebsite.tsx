@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Key, Shield, Clock, BookOpen } from "lucide-react";
 
 export const PrivateClubWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

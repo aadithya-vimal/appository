@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sun, Sparkles, Sliders, Camera } from "lucide-react";
 
 export const SoftLightDiffusionWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

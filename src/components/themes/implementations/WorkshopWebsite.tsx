@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Hammer, Wrench, Scissors, Ruler } from "lucide-react";
 
 export const WorkshopWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

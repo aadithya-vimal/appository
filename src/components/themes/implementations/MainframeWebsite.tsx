@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Terminal, Database, Server } from "lucide-react";
 
 export const MainframeWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

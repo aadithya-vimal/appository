@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { AlertTriangle, Flame, ShieldAlert, Radio, Volume2 } from "lucide-react";
 
 export const MeltdownSystemFailureWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

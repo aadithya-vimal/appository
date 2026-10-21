@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sun, Sparkles, Moon, Compass, Eye } from "lucide-react";
 
 export const LuminousRadianceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

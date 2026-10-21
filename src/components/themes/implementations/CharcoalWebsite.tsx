@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Edit3, Compass } from "lucide-react";
 
 export const CharcoalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

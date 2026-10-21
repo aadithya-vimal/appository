@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { Sparkles, Layers, Shield, Cpu, CornerDownLeft, Eye } from "lucide-react";
-import { useViewport } from "../ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 
 interface GlassHeroProps {
   onLaunchDemo: () => void;

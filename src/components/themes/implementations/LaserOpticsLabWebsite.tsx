@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Zap, Sparkles, Compass, ShieldAlert, Target } from "lucide-react";
 
 export const LaserOpticsLabWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

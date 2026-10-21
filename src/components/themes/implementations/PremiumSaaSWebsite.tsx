@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { CheckCircle, Users, TrendingUp, Shield, ArrowRight, Zap } from "lucide-react";
 
 interface PremiumSaaSWebsiteProps {

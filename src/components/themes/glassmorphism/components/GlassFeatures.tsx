@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Layers, Shield, Sparkles, Cpu, Eye, Workflow, Compass, Gauge, Zap } from "lucide-react";
-import { useViewport } from "../ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 
 export const GlassFeatures: React.FC = () => {
   const { isMobileView } = useViewport();

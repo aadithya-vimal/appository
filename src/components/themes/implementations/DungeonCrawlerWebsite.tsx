@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Flame, Shield, ArrowUp, ArrowLeft, ArrowRight, ArrowDown } from "lucide-react";
 
 export const DungeonCrawlerWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

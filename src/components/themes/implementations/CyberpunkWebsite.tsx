@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { Terminal, ShieldAlert, Cpu, Radio, Zap, AlertTriangle, Crosshair, Wifi } from "lucide-react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 
 interface CyberpunkWebsiteProps {
   isStandalone?: boolean;

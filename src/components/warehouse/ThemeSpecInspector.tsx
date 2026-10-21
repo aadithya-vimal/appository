@@ -2,19 +2,18 @@
 
 import React, { useState } from "react";
 import { CanonicalTheme } from "@/types/theme";
-import { FileCode, Layers, Sparkles, Copy, Check, Clock, Compass, BookOpen, AlertCircle } from "lucide-react";
-import { useViewport } from "../themes/glassmorphism/ViewportContext";
+import { Copy, Check } from "lucide-react";
 
 interface ThemeSpecInspectorProps {
   theme: CanonicalTheme;
   isStandalone?: boolean;
 }
 
+/** Fallback view for taxonomy entries that have no registered component. */
 export const ThemeSpecInspector: React.FC<ThemeSpecInspectorProps> = ({
   theme,
   isStandalone = false,
 }) => {
-  const { isMobileView } = useViewport();
   const [copied, setCopied] = useState(false);
 
   const handleCopyPrompt = () => {
@@ -26,127 +25,76 @@ export const ThemeSpecInspector: React.FC<ThemeSpecInspectorProps> = ({
   };
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0A0D14] text-[#E2E8F0] font-sans selection:bg-blue-500 selection:text-white overflow-x-hidden text-left p-4 sm:p-8">
-      {/* Floating Standalone Return Button */}
+    <div className="relative min-h-screen w-full bg-white dark:bg-[#0D1117] text-gray-900 dark:text-[#F0F6FC] p-6 sm:p-10 text-left">
       {isStandalone && (
         <a
           href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#161B26] border border-[#30363D] hover:border-blue-500 text-blue-400 text-xs font-semibold rounded-md shadow-lg transition-all"
+          className="fixed top-4 left-4 z-50 px-2.5 py-1 bg-white dark:bg-[#161B22] border border-gray-200 dark:border-[#30363D] text-xs text-gray-600 dark:text-[#C9D1D9] rounded-md hover:bg-gray-50 dark:hover:bg-[#21262D] transition-colors"
         >
-          ← Return to Appository
+          ← Appository
         </a>
       )}
 
-      {/* Main Container */}
-      <div className="max-w-4xl mx-auto space-y-6 pt-4">
-        {/* Status Notice Banner */}
-        <div className="p-4 rounded-xl bg-amber-950/30 border border-amber-500/30 text-amber-300 text-xs flex items-center justify-between gap-4">
-          <div className="flex items-center gap-2.5">
-            <Clock className="w-4 h-4 text-amber-400 flex-shrink-0" />
-            <span>
-              <strong>Specification Ready · Implementation Pending:</strong> This theme is catalogued in the Appository 716 master taxonomy. Its architectural DNA, visual tokens, and AI prompt recipe are ready for authoring.
-            </span>
-          </div>
-          <span className="px-2.5 py-1 rounded bg-amber-500/20 text-amber-300 text-[11px] font-bold uppercase tracking-wider whitespace-nowrap">
-            Spec Ready
-          </span>
-        </div>
-
-        {/* Theme Header Card */}
-        <div className="p-6 sm:p-8 rounded-2xl bg-[#121622] border border-[#262D3D] shadow-xl space-y-4">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="text-xs font-mono text-blue-400 uppercase tracking-widest">
-              {theme.category}
-            </span>
-            <span className="text-xs font-mono text-gray-400">
-              Archetype: {theme.archetype || "Application UI"}
-            </span>
-          </div>
-
-          <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
-            {theme.name}
-          </h1>
-
-          <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
+      <div className="max-w-2xl mx-auto space-y-6">
+        <div className="space-y-1.5">
+          <p className="text-[11px] font-mono text-gray-400 dark:text-gray-500 uppercase">
+            {theme.category}
+          </p>
+          <h1 className="text-2xl font-semibold tracking-tight">{theme.name}</h1>
+          <p className="text-sm text-gray-600 dark:text-[#8B949E] leading-relaxed">
             {theme.description}
           </p>
-
-          {/* Tags */}
-          <div className="flex flex-wrap gap-1.5 pt-2">
-            {theme.tags.map((tag) => (
-              <span
-                key={tag}
-                className="px-2.5 py-1 bg-[#1A202E] border border-[#2E374A] rounded-md text-[11px] text-gray-300 font-medium"
-              >
-                #{tag}
-              </span>
-            ))}
-          </div>
         </div>
 
-        {/* Design DNA Tokens & Modifiers Grid */}
-        <div className={`grid gap-4 ${isMobileView ? "grid-cols-1" : "grid-cols-2"}`}>
-          {/* Visual Modifiers */}
-          <div className="p-5 rounded-xl bg-[#121622] border border-[#262D3D] space-y-3">
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-blue-400 border-b border-[#262D3D] pb-2">
-              <Layers className="w-4 h-4" />
-              <span>Level-2 Taxonomy Modifiers</span>
-            </div>
+        <div className="flex flex-wrap gap-1.5">
+          {theme.tags.map((tag) => (
+            <span
+              key={tag}
+              className="px-2 py-0.5 bg-gray-100 dark:bg-[#21262D] rounded text-[11px] text-gray-600 dark:text-[#8B949E]"
+            >
+              #{tag}
+            </span>
+          ))}
+        </div>
 
-            <div className="grid grid-cols-2 gap-2 text-xs">
-              {theme.modifiers.map((mod) => (
-                <div key={mod.category} className="p-2 rounded bg-[#161B28] border border-[#222A3A]">
-                  <span className="text-[10px] text-gray-400 block">{mod.category}</span>
-                  <span className="font-semibold text-white truncate block">{mod.name}</span>
+        {theme.visualTokens.palette.length > 0 && (
+          <div>
+            <h3 className="text-[11px] font-medium uppercase tracking-wide text-gray-500 dark:text-[#8B949E] mb-2">
+              Palette
+            </h3>
+            <div className="flex gap-1.5">
+              {theme.visualTokens.palette.map((color) => (
+                <div key={color} className="flex flex-col items-center gap-1">
+                  <div
+                    className="w-8 h-8 rounded-md border border-gray-200 dark:border-[#30363D]"
+                    style={{ backgroundColor: color }}
+                  />
+                  <span className="text-[9px] font-mono text-gray-400 dark:text-gray-500">
+                    {color}
+                  </span>
                 </div>
               ))}
             </div>
           </div>
+        )}
 
-          {/* Color Tokens */}
-          <div className="p-5 rounded-xl bg-[#121622] border border-[#262D3D] space-y-3">
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-blue-400 border-b border-[#262D3D] pb-2">
-              <Sparkles className="w-4 h-4" />
-              <span>Calibrated Color System</span>
+        {theme.aiRecipe?.rawPrompt && (
+          <div className="border border-gray-200 dark:border-[#30363D] rounded-md overflow-hidden">
+            <div className="px-4 py-2 bg-gray-50 dark:bg-[#161B22] border-b border-gray-200 dark:border-[#30363D] flex items-center justify-between">
+              <h3 className="text-xs font-semibold">Build prompt</h3>
+              <button
+                onClick={handleCopyPrompt}
+                className="px-2.5 py-1 text-[11px] font-medium text-gray-600 dark:text-[#C9D1D9] border border-gray-200 dark:border-[#30363D] rounded hover:bg-white dark:hover:bg-[#0D1117] transition-colors flex items-center gap-1"
+              >
+                {copied ? <Check className="w-3 h-3" /> : <Copy className="w-3 h-3" />}
+                {copied ? "Copied" : "Copy"}
+              </button>
             </div>
-
-            <div className="space-y-2 text-xs">
-              <div className="flex items-center justify-between p-2 rounded bg-[#161B28]">
-                <span className="text-gray-400">Background</span>
-                <span className="font-mono text-white">{theme.aiRecipe?.colorSystem?.background || "#FFFFFF"}</span>
-              </div>
-              <div className="flex items-center justify-between p-2 rounded bg-[#161B28]">
-                <span className="text-gray-400">Foreground</span>
-                <span className="font-mono text-white">{theme.aiRecipe?.colorSystem?.foreground || "#111827"}</span>
-              </div>
-              <div className="flex items-center justify-between p-2 rounded bg-[#161B28]">
-                <span className="text-gray-400">Accent</span>
-                <span className="font-mono text-white">{theme.aiRecipe?.colorSystem?.accents || "#3B82F6"}</span>
-              </div>
-            </div>
+            <pre className="p-4 bg-gray-950 text-gray-100 text-xs font-mono whitespace-pre-wrap leading-relaxed max-h-72 overflow-y-auto">
+              {theme.aiRecipe.rawPrompt}
+            </pre>
           </div>
-        </div>
-
-        {/* AI Recipe Prompt Ready to Copy */}
-        <div className="p-6 rounded-xl bg-[#121622] border border-[#262D3D] space-y-4">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-blue-400">
-              <FileCode className="w-4 h-4" />
-              <span>Full AI Coding Recipe Prompt</span>
-            </div>
-            <button
-              onClick={handleCopyPrompt}
-              className="flex items-center gap-1.5 px-3 py-1.5 bg-blue-600 hover:bg-blue-500 text-white rounded-md text-xs font-semibold transition-colors"
-            >
-              {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
-              <span>{copied ? "Copied" : "Copy AI Recipe"}</span>
-            </button>
-          </div>
-
-          <pre className="p-4 rounded-lg bg-[#0A0D14] border border-[#222A3A] text-xs font-mono text-gray-300 overflow-x-auto whitespace-pre-wrap max-h-60 leading-relaxed">
-            {theme.aiRecipe?.rawPrompt}
-          </pre>
-        </div>
+        )}
       </div>
     </div>
   );

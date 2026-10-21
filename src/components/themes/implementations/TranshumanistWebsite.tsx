@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Zap, Heart, Eye, Cpu, Shield } from "lucide-react";
 
 export const TranshumanistWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

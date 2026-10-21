@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Feather, Heart, Mail, Sparkles } from "lucide-react";
 
 export const HandwrittenLetterWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

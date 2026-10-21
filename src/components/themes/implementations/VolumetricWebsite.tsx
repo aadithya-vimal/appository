@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Box, Layers, Maximize2, Sparkles } from "lucide-react";
 
 export const VolumetricWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

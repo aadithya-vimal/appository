@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Swords, Shield, Wand2, Sparkles, Heart, Zap, Award } from "lucide-react";
 
 export const RetroRPGWebsite: React.FC<{ isStandalone?: boolean }> = ({

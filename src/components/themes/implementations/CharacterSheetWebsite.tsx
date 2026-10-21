@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Shield, Sparkles, Sword, Award, Heart } from "lucide-react";
 
 export const CharacterSheetWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

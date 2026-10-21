@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Crown, Sparkles, Compass, Shield } from "lucide-react";
 
 export const ArtDecoWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

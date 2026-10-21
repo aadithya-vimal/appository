@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Eye, ShieldAlert, Radio, BatteryMedium, VolumeX } from "lucide-react";
 
 export const HorrorGameWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

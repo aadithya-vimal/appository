@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Eye, Film, Sparkles, Moon } from "lucide-react";
 
 export const ExpressionismMovementWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

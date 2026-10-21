@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Crosshair, Shield, Activity, Radio, Compass } from "lucide-react";
 
 export const GameHudWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

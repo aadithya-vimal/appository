@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sun, Sparkles, Sliders, Moon, Tv } from "lucide-react";
 
 export const AmbientBacklightWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

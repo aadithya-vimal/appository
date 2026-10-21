@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Terminal, ShieldAlert, Cpu, Radio, Zap } from "lucide-react";
 
 export const DarkTechTerminalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

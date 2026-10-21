@@ -60,9 +60,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "minimalism",
     "category": "01. FOUNDATIONAL / CORE UI THEMES",
     "categoryNumber": "01",
-    "summary": "reduction, whitespace, restraint, few visual distractions.",
+    "summary": "Near-white dark minimal theme, monospace typography.",
     "tags": [
-      "minimalism",
+      "dark",
+      "mono",
       "foundational"
     ],
     "archetype": "Minimalist Platform",
@@ -76,9 +77,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "maximalism",
     "category": "01. FOUNDATIONAL / CORE UI THEMES",
     "categoryNumber": "01",
-    "summary": "abundance, visual density, layered elements, expressive composition.",
+    "summary": "Vivid magenta dark minimal theme, sans-driven typography with interactive widgets.",
     "tags": [
-      "maximalism",
+      "dark",
+      "interactive",
       "foundational"
     ],
     "archetype": "Application Interface",
@@ -91,9 +93,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "glassmorphism",
     "category": "01. FOUNDATIONAL / CORE UI THEMES",
     "categoryNumber": "01",
-    "summary": "translucent surfaces, blur, layered depth.",
+    "summary": "Cyan cinematic dark theme, sans-driven typography with pricing, modal dialogs.",
     "tags": [
-      "glassmorphism",
+      "cinematic",
+      "dark",
+      "pricing",
+      "modal",
+      "gradient",
       "foundational"
     ],
     "archetype": "Spatial & Refractive Platform",
@@ -107,9 +113,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "neumorphism",
     "category": "01. FOUNDATIONAL / CORE UI THEMES",
     "categoryNumber": "01",
-    "summary": "soft extruded surfaces, subtle highlights and shadows.",
+    "summary": "Muted blue light product theme, sans-driven typography with forms, interactive widgets.",
     "tags": [
-      "neumorphism",
+      "light",
+      "forms",
+      "interactive",
       "foundational"
     ],
     "archetype": "Tactile App & Audio Studio",
@@ -123,10 +131,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "skeuomorphism",
     "category": "01. FOUNDATIONAL / CORE UI THEMES",
     "categoryNumber": "01",
-    "summary": "interfaces resembling physical objects.",
+    "summary": "Amber soft gradient product theme, monospace typography with interactive widgets.",
     "tags": [
-      "skeuomorphism",
-      "foundational"
+      "soft",
+      "mono",
+      "serif",
+      "dark",
+      "gradient",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -138,10 +150,9 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "flat-design",
     "category": "01. FOUNDATIONAL / CORE UI THEMES",
     "categoryNumber": "01",
-    "summary": "simple shapes, solid surfaces, minimal depth.",
+    "summary": "Blue light product theme, sans-driven typography.",
     "tags": [
-      "flat",
-      "design",
+      "light",
       "foundational"
     ],
     "archetype": "Application Interface",
@@ -154,10 +165,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "material-design",
     "category": "01. FOUNDATIONAL / CORE UI THEMES",
     "categoryNumber": "01",
-    "summary": "elevation, surfaces, systematic components.",
+    "summary": "Vivid magenta layered depth theme, sans-driven typography with interactive widgets.",
     "tags": [
-      "material",
-      "design",
+      "layered",
+      "light",
+      "interactive",
       "foundational"
     ],
     "archetype": "Application Interface",
@@ -170,10 +182,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "fluent-design",
     "category": "01. FOUNDATIONAL / CORE UI THEMES",
     "categoryNumber": "01",
-    "summary": "light, depth, translucency and responsive motion.",
+    "summary": "Vivid blue dark minimal theme, sans-driven typography with interactive widgets.",
     "tags": [
-      "fluent",
-      "design",
+      "dark",
+      "glass",
+      "interactive",
       "foundational"
     ],
     "archetype": "Application Interface",
@@ -186,9 +199,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "claymorphism",
     "category": "01. FOUNDATIONAL / CORE UI THEMES",
     "categoryNumber": "01",
-    "summary": "soft, inflated, clay-like components.",
+    "summary": "Vivid green light product theme, sans-driven typography with interactive widgets.",
     "tags": [
-      "claymorphism",
+      "light",
+      "interactive",
       "foundational"
     ],
     "archetype": "Tactile App & Audio Studio",
@@ -201,9 +215,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "aurora-ui",
     "category": "01. FOUNDATIONAL / CORE UI THEMES",
     "categoryNumber": "01",
-    "summary": "atmospheric gradients and luminous color fields.",
+    "summary": "Vivid violet luminous glass theme, sans-driven typography with interactive widgets.",
     "tags": [
-      "aurora",
+      "luminous",
+      "dark",
+      "glass",
+      "interactive",
       "foundational"
     ],
     "archetype": "Spatial & Refractive Platform",
@@ -216,9 +233,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "soft-ui",
     "category": "01. FOUNDATIONAL / CORE UI THEMES",
     "categoryNumber": "01",
-    "summary": "gentle surfaces, restrained contrast and rounded geometry.",
+    "summary": "Soft gray light product theme, sans-driven typography with forms, interactive widgets.",
     "tags": [
-      "soft",
+      "light",
+      "forms",
+      "interactive",
       "foundational"
     ],
     "archetype": "Tactile App & Audio Studio",
@@ -231,9 +250,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "hard-ui",
     "category": "01. FOUNDATIONAL / CORE UI THEMES",
     "categoryNumber": "01",
-    "summary": "sharp edges, strong contrast, rigid geometry.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "hard",
+      "terminal",
+      "mono",
+      "dark",
       "foundational"
     ],
     "archetype": "Application Interface",
@@ -246,10 +267,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "brutalism",
     "category": "01. FOUNDATIONAL / CORE UI THEMES",
     "categoryNumber": "01",
-    "summary": "raw structure, awkward scale, exposed hierarchy.",
+    "summary": "Vivid blue terminal console theme, monospace typography with tabular data, forms, interactive widgets.",
     "tags": [
-      "brutalism",
-      "foundational"
+      "terminal",
+      "mono",
+      "dark",
+      "data",
+      "forms",
+      "interactive"
     ],
     "archetype": "Digital Product Hub",
     "archetypeFamily": "neo-brutalism",
@@ -261,9 +286,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "neo-brutalism",
     "category": "01. FOUNDATIONAL / CORE UI THEMES",
     "categoryNumber": "01",
-    "summary": "brutalist structure with more polished usability.",
+    "summary": "Magenta layered depth theme, sans-driven typography with interactive widgets.",
     "tags": [
-      "neo-brutalism",
+      "layered",
+      "light",
+      "interactive",
       "foundational"
     ],
     "archetype": "Digital Product Hub",
@@ -277,10 +304,9 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "new-skeuomorphism",
     "category": "01. FOUNDATIONAL / CORE UI THEMES",
     "categoryNumber": "01",
-    "summary": "physical metaphors interpreted through modern UI.",
+    "summary": "Vivid blue light product theme, sans-driven typography.",
     "tags": [
-      "new",
-      "skeuomorphism",
+      "light",
       "foundational"
     ],
     "archetype": "Application Interface",
@@ -293,9 +319,9 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "organic-ui",
     "category": "01. FOUNDATIONAL / CORE UI THEMES",
     "categoryNumber": "01",
-    "summary": "natural shapes, fluid contours and non-rigid composition.",
+    "summary": "Charcoal light product theme, sans-driven typography.",
     "tags": [
-      "organic",
+      "light",
       "foundational"
     ],
     "archetype": "Application Interface",
@@ -308,9 +334,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "geometric-ui",
     "category": "01. FOUNDATIONAL / CORE UI THEMES",
     "categoryNumber": "01",
-    "summary": "deliberate mathematical forms and rigid alignment.",
+    "summary": "Vivid violet terminal console theme, monospace typography.",
     "tags": [
-      "geometric",
+      "terminal",
+      "mono",
+      "dark",
       "foundational"
     ],
     "archetype": "Application Interface",
@@ -323,9 +351,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "abstract-ui",
     "category": "01. FOUNDATIONAL / CORE UI THEMES",
     "categoryNumber": "01",
-    "summary": "visual language based on nonliteral forms.",
+    "summary": "Vivid violet dark minimal theme, monospace typography.",
     "tags": [
-      "abstract",
+      "dark",
+      "mono",
+      "glass",
       "foundational"
     ],
     "archetype": "Application Interface",
@@ -338,9 +368,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "experimental-ui",
     "category": "01. FOUNDATIONAL / CORE UI THEMES",
     "categoryNumber": "01",
-    "summary": "unconventional interaction and composition.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "experimental",
+      "terminal",
+      "mono",
+      "dark",
       "foundational"
     ],
     "archetype": "Application Interface",
@@ -353,9 +385,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "editorial-ui",
     "category": "01. FOUNDATIONAL / CORE UI THEMES",
     "categoryNumber": "01",
-    "summary": "publication-inspired typography and layout.",
+    "summary": "Near-black editorial print theme, monospace typography.",
     "tags": [
       "editorial",
+      "mono",
+      "serif",
+      "light",
       "foundational"
     ],
     "archetype": "Editorial Publication & Journal",
@@ -368,11 +403,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "modern-dark",
     "category": "02. MODERN DIGITAL AESTHETICS",
     "categoryNumber": "02",
-    "summary": "Modern Dark visual language and design system.",
+    "summary": "Vivid blue dark minimal theme, monospace typography.",
     "tags": [
-      "modern",
       "dark",
-      "modern-digital-aesthetics"
+      "mono",
+      "glass",
+      "modern"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -384,11 +420,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "modern-light",
     "category": "02. MODERN DIGITAL AESTHETICS",
     "categoryNumber": "02",
-    "summary": "Modern Light visual language and design system.",
+    "summary": "Amber light product theme, monospace typography.",
     "tags": [
-      "modern",
       "light",
-      "modern-digital-aesthetics"
+      "mono",
+      "modern"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -400,11 +436,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "modern-monochrome",
     "category": "02. MODERN DIGITAL AESTHETICS",
     "categoryNumber": "02",
-    "summary": "Modern Monochrome visual language and design system.",
+    "summary": "Near-white dark minimal theme, monospace typography.",
     "tags": [
-      "modern",
-      "monochrome",
-      "modern-digital-aesthetics"
+      "dark",
+      "mono",
+      "modern"
     ],
     "archetype": "Minimalist Platform",
     "archetypeFamily": "minimalism",
@@ -416,11 +452,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "modern-gradient",
     "category": "02. MODERN DIGITAL AESTHETICS",
     "categoryNumber": "02",
-    "summary": "Modern Gradient visual language and design system.",
+    "summary": "Vivid violet cinematic dark theme, sans-driven typography.",
     "tags": [
-      "modern",
+      "cinematic",
+      "dark",
+      "glass",
       "gradient",
-      "modern-digital-aesthetics"
+      "modern"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -432,11 +470,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "digital-luxury",
     "category": "02. MODERN DIGITAL AESTHETICS",
     "categoryNumber": "02",
-    "summary": "Digital Luxury visual language and design system.",
+    "summary": "Amber editorial print theme, serif-driven typography.",
     "tags": [
-      "digital",
-      "luxury",
-      "modern-digital-aesthetics"
+      "editorial",
+      "serif",
+      "dark",
+      "modern"
     ],
     "archetype": "Maison & Lookbook Showroom",
     "archetypeFamily": "luxury",
@@ -448,11 +487,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "contemporary-minimal",
     "category": "02. MODERN DIGITAL AESTHETICS",
     "categoryNumber": "02",
-    "summary": "Contemporary Minimal visual language and design system.",
+    "summary": "Near-black light product theme, monospace typography.",
     "tags": [
-      "contemporary",
-      "minimal",
-      "modern-digital-aesthetics"
+      "light",
+      "mono",
+      "modern"
     ],
     "archetype": "Minimalist Platform",
     "archetypeFamily": "minimalism",
@@ -464,11 +503,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "premium-saas",
     "category": "02. MODERN DIGITAL AESTHETICS",
     "categoryNumber": "02",
-    "summary": "Premium SaaS visual language and design system.",
+    "summary": "Blue dark minimal theme, sans-driven typography with pricing.",
     "tags": [
-      "premium",
-      "saas",
-      "modern-digital-aesthetics"
+      "dark",
+      "pricing",
+      "modern"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -480,11 +519,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "clean-tech",
     "category": "02. MODERN DIGITAL AESTHETICS",
     "categoryNumber": "02",
-    "summary": "Clean Tech visual language and design system.",
+    "summary": "Vivid cyan dark minimal theme, monospace typography.",
     "tags": [
-      "clean",
-      "tech",
-      "modern-digital-aesthetics"
+      "dark",
+      "mono",
+      "modern"
     ],
     "archetype": "Minimalist Platform",
     "archetypeFamily": "minimalism",
@@ -496,11 +535,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "high-tech-minimal",
     "category": "02. MODERN DIGITAL AESTHETICS",
     "categoryNumber": "02",
-    "summary": "High-Tech Minimal visual language and design system.",
+    "summary": "Blue terminal console theme, monospace typography.",
     "tags": [
-      "high-tech",
-      "minimal",
-      "modern-digital-aesthetics"
+      "terminal",
+      "mono",
+      "dark",
+      "modern"
     ],
     "archetype": "Minimalist Platform",
     "archetypeFamily": "minimalism",
@@ -512,11 +552,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "futuristic-minimal",
     "category": "02. MODERN DIGITAL AESTHETICS",
     "categoryNumber": "02",
-    "summary": "Futuristic Minimal visual language and design system.",
+    "summary": "Blue dark minimal theme, monospace typography.",
     "tags": [
-      "futuristic",
-      "minimal",
-      "modern-digital-aesthetics"
+      "dark",
+      "mono",
+      "glass",
+      "modern"
     ],
     "archetype": "Minimalist Platform",
     "archetypeFamily": "minimalism",
@@ -528,11 +569,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "digital-brutalism",
     "category": "02. MODERN DIGITAL AESTHETICS",
     "categoryNumber": "02",
-    "summary": "Digital Brutalism visual language and design system.",
+    "summary": "Vivid green monospace technical theme, monospace typography.",
     "tags": [
-      "digital",
-      "brutalism",
-      "modern-digital-aesthetics"
+      "monospace",
+      "mono",
+      "light",
+      "modern"
     ],
     "archetype": "Digital Product Hub",
     "archetypeFamily": "neo-brutalism",
@@ -544,11 +586,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "cyber-minimal",
     "category": "02. MODERN DIGITAL AESTHETICS",
     "categoryNumber": "02",
-    "summary": "Cyber Minimal visual language and design system.",
+    "summary": "Vivid green terminal console theme, monospace typography.",
     "tags": [
-      "cyber",
-      "minimal",
-      "modern-digital-aesthetics"
+      "terminal",
+      "mono",
+      "dark",
+      "modern"
     ],
     "archetype": "Minimalist Platform",
     "archetypeFamily": "minimalism",
@@ -560,11 +603,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "modern-industrial",
     "category": "02. MODERN DIGITAL AESTHETICS",
     "categoryNumber": "02",
-    "summary": "Modern Industrial visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "modern",
-      "industrial",
-      "modern-digital-aesthetics"
+      "terminal",
+      "mono",
+      "dark",
+      "modern"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -576,11 +620,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "modern-editorial",
     "category": "02. MODERN DIGITAL AESTHETICS",
     "categoryNumber": "02",
-    "summary": "Modern Editorial visual language and design system.",
+    "summary": "Near-black editorial print theme, serif-driven typography.",
     "tags": [
-      "modern",
       "editorial",
-      "modern-digital-aesthetics"
+      "serif",
+      "light",
+      "modern"
     ],
     "archetype": "Editorial Publication & Journal",
     "archetypeFamily": "editorial",
@@ -592,11 +637,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "modern-corporate",
     "category": "02. MODERN DIGITAL AESTHETICS",
     "categoryNumber": "02",
-    "summary": "Modern Corporate visual language and design system.",
+    "summary": "Muted blue light product theme, sans-driven typography with pricing.",
     "tags": [
-      "modern",
-      "corporate",
-      "modern-digital-aesthetics"
+      "light",
+      "pricing",
+      "modern"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -608,11 +653,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "modern-luxury",
     "category": "02. MODERN DIGITAL AESTHETICS",
     "categoryNumber": "02",
-    "summary": "Modern Luxury visual language and design system.",
+    "summary": "Amber light product theme, sans-driven typography.",
     "tags": [
-      "modern",
-      "luxury",
-      "modern-digital-aesthetics"
+      "light",
+      "modern"
     ],
     "archetype": "Maison & Lookbook Showroom",
     "archetypeFamily": "luxury",
@@ -624,11 +668,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "modern-organic",
     "category": "02. MODERN DIGITAL AESTHETICS",
     "categoryNumber": "02",
-    "summary": "Modern Organic visual language and design system.",
+    "summary": "Cyan light product theme, sans-driven typography.",
     "tags": [
-      "modern",
-      "organic",
-      "modern-digital-aesthetics"
+      "light",
+      "modern"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -640,11 +683,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "modern-geometric",
     "category": "02. MODERN DIGITAL AESTHETICS",
     "categoryNumber": "02",
-    "summary": "Modern Geometric visual language and design system.",
+    "summary": "Vivid magenta light product theme, monospace typography.",
     "tags": [
-      "modern",
-      "geometric",
-      "modern-digital-aesthetics"
+      "light",
+      "mono",
+      "modern"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -656,11 +699,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "modern-experimental",
     "category": "02. MODERN DIGITAL AESTHETICS",
     "categoryNumber": "02",
-    "summary": "Modern Experimental visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "modern",
-      "experimental",
-      "modern-digital-aesthetics"
+      "terminal",
+      "mono",
+      "dark",
+      "modern"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -672,12 +716,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "modern-art-direction",
     "category": "02. MODERN DIGITAL AESTHETICS",
     "categoryNumber": "02",
-    "summary": "Modern Art Direction visual language and design system.",
+    "summary": "Near-white dark minimal theme, monospace typography.",
     "tags": [
-      "modern",
-      "art",
-      "direction",
-      "modern-digital-aesthetics"
+      "dark",
+      "mono",
+      "modern"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -689,10 +732,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "swiss-international",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Swiss International visual language and design system.",
+    "summary": "Vivid amber light product theme, monospace typography.",
     "tags": [
-      "swiss",
-      "international",
+      "light",
+      "mono",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -706,10 +749,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "swiss-minimalism",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Swiss Minimalism visual language and design system.",
+    "summary": "Vivid magenta swiss flat theme, monospace typography.",
     "tags": [
       "swiss",
-      "minimalism",
+      "mono",
+      "light",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -722,11 +766,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "international-typographic-style",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "International Typographic Style visual language and design system.",
+    "summary": "Vivid magenta light product theme, monospace typography.",
     "tags": [
-      "international",
-      "typographic",
-      "style"
+      "light",
+      "mono",
+      "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
     "archetypeFamily": "swiss",
@@ -738,10 +782,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "editorial-magazine",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Editorial Magazine visual language and design system.",
+    "summary": "Charcoal editorial print theme, serif-driven typography.",
     "tags": [
       "editorial",
-      "magazine",
+      "serif",
+      "light",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -755,9 +800,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "newspaper",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Newspaper visual language and design system.",
+    "summary": "Near-black red editorial print theme, serif-driven typography with interactive widgets.",
     "tags": [
-      "newspaper",
+      "editorial",
+      "serif",
+      "light",
+      "interactive",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -770,10 +818,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "newspaper-modern",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Newspaper Modern visual language and design system.",
+    "summary": "Vivid amber editorial print theme, serif-driven typography with pricing.",
     "tags": [
-      "newspaper",
-      "modern",
+      "editorial",
+      "serif",
+      "light",
+      "pricing",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -786,10 +836,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "fashion-editorial",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Fashion Editorial visual language and design system.",
+    "summary": "Near-black editorial print theme, serif-driven typography.",
     "tags": [
-      "fashion",
       "editorial",
+      "serif",
+      "light",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -802,10 +853,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "luxury-editorial",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Luxury Editorial visual language and design system.",
+    "summary": "Muted amber editorial print theme, serif-driven typography.",
     "tags": [
-      "luxury",
       "editorial",
+      "serif",
+      "light",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -818,10 +870,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "art-direction",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Art Direction visual language and design system.",
+    "summary": "Near-white dark minimal theme, monospace typography.",
     "tags": [
-      "art",
-      "direction",
+      "dark",
+      "mono",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -834,9 +886,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "typography-first",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Typography-First visual language and design system.",
+    "summary": "Near-black editorial print theme, monospace typography.",
     "tags": [
-      "typography-first",
+      "editorial",
+      "mono",
+      "serif",
+      "light",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -849,10 +904,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "type-specimen",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Type Specimen visual language and design system.",
+    "summary": "Vivid amber light product theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "type",
-      "specimen",
+      "light",
+      "mono",
+      "forms",
+      "interactive",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -865,10 +922,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "brutalist-typography",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Brutalist Typography visual language and design system.",
+    "summary": "Vivid amber dark minimal theme, monospace typography.",
     "tags": [
-      "brutalist",
-      "typography",
+      "dark",
+      "mono",
       "typographic"
     ],
     "archetype": "Digital Product Hub",
@@ -881,10 +938,9 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "expressive-typography",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Expressive Typography visual language and design system.",
+    "summary": "Vivid magenta light product theme, sans-driven typography.",
     "tags": [
-      "expressive",
-      "typography",
+      "light",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -897,10 +953,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "oversized-typography",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Oversized Typography visual language and design system.",
+    "summary": "Near-black swiss flat theme, monospace typography.",
     "tags": [
-      "oversized",
-      "typography",
+      "swiss",
+      "mono",
+      "light",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -913,10 +970,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "kinetic-typography",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Kinetic Typography visual language and design system.",
+    "summary": "Near-white dark minimal theme, monospace typography.",
     "tags": [
-      "kinetic",
-      "typography",
+      "dark",
+      "mono",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -929,10 +986,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "serif-editorial",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Serif Editorial visual language and design system.",
+    "summary": "Near-black editorial print theme, serif-driven typography.",
     "tags": [
-      "serif",
       "editorial",
+      "serif",
+      "light",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -945,10 +1003,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "sans-editorial",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Sans Editorial visual language and design system.",
+    "summary": "Near-black swiss flat theme, monospace typography.",
     "tags": [
-      "sans",
-      "editorial",
+      "swiss",
+      "mono",
+      "light",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -961,9 +1020,9 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "neo-editorial",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Neo-Editorial visual language and design system.",
+    "summary": "Near-white dark minimal theme, sans-driven typography.",
     "tags": [
-      "neo-editorial",
+      "dark",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -976,10 +1035,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "contemporary-publishing",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Contemporary Publishing visual language and design system.",
+    "summary": "Near-black light product theme, monospace typography.",
     "tags": [
-      "contemporary",
-      "publishing",
+      "light",
+      "mono",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -992,9 +1051,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "bookish",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Bookish visual language and design system.",
+    "summary": "Amber editorial print theme, serif-driven typography.",
     "tags": [
-      "bookish",
+      "editorial",
+      "serif",
+      "light",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -1007,9 +1068,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "literary",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Literary visual language and design system.",
+    "summary": "Near-black editorial print theme, serif-driven typography.",
     "tags": [
-      "literary",
+      "editorial",
+      "serif",
+      "light",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -1022,9 +1085,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "academic",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Academic visual language and design system.",
+    "summary": "Muted blue editorial print theme, serif-driven typography.",
     "tags": [
-      "academic",
+      "editorial",
+      "serif",
+      "light",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -1037,10 +1102,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "institutional-editorial",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Institutional Editorial visual language and design system.",
+    "summary": "Vivid blue light product theme, monospace typography.",
     "tags": [
-      "institutional",
-      "editorial",
+      "light",
+      "mono",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -1053,9 +1118,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "catalog",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Catalog visual language and design system.",
+    "summary": "Near-black light product theme, monospace typography with pricing.",
     "tags": [
-      "catalog",
+      "light",
+      "mono",
+      "pricing",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -1068,9 +1135,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "archive",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Archive visual language and design system.",
+    "summary": "Near-black monospace technical theme, monospace typography.",
     "tags": [
-      "archive",
+      "monospace",
+      "mono",
+      "light",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -1083,10 +1152,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "independent-magazine",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Independent Magazine visual language and design system.",
+    "summary": "Vivid amber light product theme, monospace typography.",
     "tags": [
-      "independent",
-      "magazine",
+      "light",
+      "mono",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -1099,9 +1168,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "zine",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Zine visual language and design system.",
+    "summary": "Vivid magenta monospace technical theme, monospace typography.",
     "tags": [
-      "zine",
+      "monospace",
+      "mono",
+      "light",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -1114,10 +1185,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "art-journal",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Art Journal visual language and design system.",
+    "summary": "Amber editorial print theme, serif-driven typography.",
     "tags": [
-      "art",
-      "journal",
+      "editorial",
+      "serif",
+      "light",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -1130,10 +1202,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "newspaper-column",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Newspaper Column visual language and design system.",
+    "summary": "Near-black editorial print theme, serif-driven typography.",
     "tags": [
-      "newspaper",
-      "column",
+      "editorial",
+      "serif",
+      "light",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -1146,10 +1219,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "poster-typography",
     "category": "03. TYPOGRAPHIC / EDITORIAL THEMES",
     "categoryNumber": "03",
-    "summary": "Poster Typography visual language and design system.",
+    "summary": "Near-black light product theme, monospace typography.",
     "tags": [
-      "poster",
-      "typography",
+      "light",
+      "mono",
       "typographic"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -1162,8 +1235,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "luxury",
     "category": "04. LUXURY / PREMIUM THEMES",
     "categoryNumber": "04",
-    "summary": "Luxury visual language and design system.",
+    "summary": "Amber editorial print theme, serif-driven typography with modal dialogs.",
     "tags": [
+      "editorial",
+      "serif",
+      "light",
+      "modal",
+      "glass",
       "luxury"
     ],
     "archetype": "Maison & Lookbook Showroom",
@@ -1177,9 +1255,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "quiet-luxury",
     "category": "04. LUXURY / PREMIUM THEMES",
     "categoryNumber": "04",
-    "summary": "Quiet Luxury visual language and design system.",
+    "summary": "Muted amber editorial print theme, serif-driven typography.",
     "tags": [
-      "quiet",
+      "editorial",
+      "serif",
+      "light",
+      "glass",
       "luxury"
     ],
     "archetype": "Maison & Lookbook Showroom",
@@ -1192,10 +1273,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "old-money",
     "category": "04. LUXURY / PREMIUM THEMES",
     "categoryNumber": "04",
-    "summary": "Old Money visual language and design system.",
+    "summary": "Amber editorial print theme, serif-driven typography.",
     "tags": [
-      "old",
-      "money",
+      "editorial",
+      "serif",
+      "light",
       "luxury"
     ],
     "archetype": "Maison & Lookbook Showroom",
@@ -1208,10 +1290,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "new-money",
     "category": "04. LUXURY / PREMIUM THEMES",
     "categoryNumber": "04",
-    "summary": "New Money visual language and design system.",
+    "summary": "Vivid amber cinematic dark theme, monospace typography with pricing.",
     "tags": [
-      "new",
-      "money",
+      "cinematic",
+      "mono",
+      "dark",
+      "pricing",
       "luxury"
     ],
     "archetype": "Maison & Lookbook Showroom",
@@ -1224,10 +1308,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "high-fashion",
     "category": "04. LUXURY / PREMIUM THEMES",
     "categoryNumber": "04",
-    "summary": "High Fashion visual language and design system.",
+    "summary": "Vivid amber editorial print theme, serif-driven typography with interactive widgets.",
     "tags": [
-      "high",
-      "fashion",
+      "editorial",
+      "serif",
+      "dark",
+      "interactive",
       "luxury"
     ],
     "archetype": "Maison & Lookbook Showroom",
@@ -1240,10 +1326,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "haute-couture",
     "category": "04. LUXURY / PREMIUM THEMES",
     "categoryNumber": "04",
-    "summary": "Haute Couture visual language and design system.",
+    "summary": "Muted amber editorial print theme, serif-driven typography.",
     "tags": [
-      "haute",
-      "couture",
+      "editorial",
+      "serif",
+      "light",
       "luxury"
     ],
     "archetype": "Maison & Lookbook Showroom",
@@ -1256,9 +1343,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "jewelry-luxury",
     "category": "04. LUXURY / PREMIUM THEMES",
     "categoryNumber": "04",
-    "summary": "Jewelry Luxury visual language and design system.",
+    "summary": "Vivid amber editorial print theme, serif-driven typography.",
     "tags": [
-      "jewelry",
+      "editorial",
+      "serif",
+      "dark",
       "luxury"
     ],
     "archetype": "Maison & Lookbook Showroom",
@@ -1271,9 +1360,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "automotive-luxury",
     "category": "04. LUXURY / PREMIUM THEMES",
     "categoryNumber": "04",
-    "summary": "Automotive Luxury visual language and design system.",
+    "summary": "Vivid magenta dark minimal theme, monospace typography.",
     "tags": [
-      "automotive",
+      "dark",
+      "mono",
       "luxury"
     ],
     "archetype": "Maison & Lookbook Showroom",
@@ -1286,9 +1376,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "hospitality-luxury",
     "category": "04. LUXURY / PREMIUM THEMES",
     "categoryNumber": "04",
-    "summary": "Hospitality Luxury visual language and design system.",
+    "summary": "Muted amber editorial print theme, serif-driven typography.",
     "tags": [
-      "hospitality",
+      "editorial",
+      "serif",
+      "light",
       "luxury"
     ],
     "archetype": "Maison & Lookbook Showroom",
@@ -1301,10 +1393,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "private-club",
     "category": "04. LUXURY / PREMIUM THEMES",
     "categoryNumber": "04",
-    "summary": "Private Club visual language and design system.",
+    "summary": "Amber editorial print theme, serif-driven typography.",
     "tags": [
-      "private",
-      "club",
+      "editorial",
+      "serif",
+      "dark",
       "luxury"
     ],
     "archetype": "Maison & Lookbook Showroom",
@@ -1317,9 +1410,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "executive",
     "category": "04. LUXURY / PREMIUM THEMES",
     "categoryNumber": "04",
-    "summary": "Executive visual language and design system.",
+    "summary": "Vivid blue dark minimal theme, monospace typography with pricing.",
     "tags": [
-      "executive",
+      "dark",
+      "mono",
+      "pricing",
       "luxury"
     ],
     "archetype": "Maison & Lookbook Showroom",
@@ -1332,9 +1427,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "prestige",
     "category": "04. LUXURY / PREMIUM THEMES",
     "categoryNumber": "04",
-    "summary": "Prestige visual language and design system.",
+    "summary": "Violet editorial print theme, serif-driven typography.",
     "tags": [
-      "prestige",
+      "editorial",
+      "serif",
+      "dark",
       "luxury"
     ],
     "archetype": "Maison & Lookbook Showroom",
@@ -1347,9 +1444,9 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "minimal-luxury",
     "category": "04. LUXURY / PREMIUM THEMES",
     "categoryNumber": "04",
-    "summary": "Minimal Luxury visual language and design system.",
+    "summary": "Near-black light product theme, sans-driven typography.",
     "tags": [
-      "minimal",
+      "light",
       "luxury"
     ],
     "archetype": "Maison & Lookbook Showroom",
@@ -1362,8 +1459,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "dark-luxury",
     "category": "04. LUXURY / PREMIUM THEMES",
     "categoryNumber": "04",
-    "summary": "Dark Luxury visual language and design system.",
+    "summary": "Vivid amber editorial print theme, serif-driven typography.",
     "tags": [
+      "editorial",
+      "serif",
       "dark",
       "luxury"
     ],
@@ -1377,9 +1476,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "monochrome-luxury",
     "category": "04. LUXURY / PREMIUM THEMES",
     "categoryNumber": "04",
-    "summary": "Monochrome Luxury visual language and design system.",
+    "summary": "Near-white editorial print theme, serif-driven typography.",
     "tags": [
-      "monochrome",
+      "editorial",
+      "serif",
+      "dark",
       "luxury"
     ],
     "archetype": "Maison & Lookbook Showroom",
@@ -1392,9 +1493,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "gold-luxury",
     "category": "04. LUXURY / PREMIUM THEMES",
     "categoryNumber": "04",
-    "summary": "Gold Luxury visual language and design system.",
+    "summary": "Muted amber editorial print theme, serif-driven typography.",
     "tags": [
-      "gold",
+      "editorial",
+      "serif",
+      "dark",
       "luxury"
     ],
     "archetype": "Maison & Lookbook Showroom",
@@ -1407,10 +1510,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "black-label",
     "category": "04. LUXURY / PREMIUM THEMES",
     "categoryNumber": "04",
-    "summary": "Black Label visual language and design system.",
+    "summary": "Soft gray dark minimal theme, monospace typography with pricing.",
     "tags": [
-      "black",
-      "label",
+      "dark",
+      "mono",
+      "pricing",
       "luxury"
     ],
     "archetype": "Maison & Lookbook Showroom",
@@ -1423,9 +1527,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "boutique",
     "category": "04. LUXURY / PREMIUM THEMES",
     "categoryNumber": "04",
-    "summary": "Boutique visual language and design system.",
+    "summary": "Amber editorial print theme, serif-driven typography with pricing.",
     "tags": [
-      "boutique",
+      "editorial",
+      "serif",
+      "light",
+      "pricing",
       "luxury"
     ],
     "archetype": "Maison & Lookbook Showroom",
@@ -1438,9 +1545,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "cosmetics-luxury",
     "category": "04. LUXURY / PREMIUM THEMES",
     "categoryNumber": "04",
-    "summary": "Cosmetics Luxury visual language and design system.",
+    "summary": "Amber light product theme, serif-driven typography.",
     "tags": [
-      "cosmetics",
+      "light",
+      "serif",
       "luxury"
     ],
     "archetype": "Maison & Lookbook Showroom",
@@ -1453,9 +1561,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "architectural-luxury",
     "category": "04. LUXURY / PREMIUM THEMES",
     "categoryNumber": "04",
-    "summary": "Architectural Luxury visual language and design system.",
+    "summary": "Near-black monospace technical theme, monospace typography.",
     "tags": [
-      "architectural",
+      "monospace",
+      "mono",
+      "light",
       "luxury"
     ],
     "archetype": "Maison & Lookbook Showroom",
@@ -1468,8 +1578,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "industrial",
     "category": "05. INDUSTRIAL / RAW / UTILITARIAN",
     "categoryNumber": "05",
-    "summary": "Industrial visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography with interactive widgets.",
     "tags": [
+      "terminal",
+      "mono",
+      "dark",
+      "interactive",
       "industrial"
     ],
     "archetype": "Application Interface",
@@ -1482,10 +1596,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "industrial-brutalism",
     "category": "05. INDUSTRIAL / RAW / UTILITARIAN",
     "categoryNumber": "05",
-    "summary": "Industrial Brutalism visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "industrial",
-      "brutalism"
+      "terminal",
+      "mono",
+      "dark",
+      "industrial"
     ],
     "archetype": "Digital Product Hub",
     "archetypeFamily": "neo-brutalism",
@@ -1497,9 +1613,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "utilitarian",
     "category": "05. INDUSTRIAL / RAW / UTILITARIAN",
     "categoryNumber": "05",
-    "summary": "Utilitarian visual language and design system.",
+    "summary": "Near-black monospace technical theme, monospace typography.",
     "tags": [
-      "utilitarian",
+      "monospace",
+      "mono",
+      "light",
       "industrial"
     ],
     "archetype": "Application Interface",
@@ -1512,9 +1630,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "functionalist",
     "category": "05. INDUSTRIAL / RAW / UTILITARIAN",
     "categoryNumber": "05",
-    "summary": "Functionalist visual language and design system.",
+    "summary": "Vivid amber light product theme, monospace typography with interactive widgets.",
     "tags": [
-      "functionalist",
+      "light",
+      "mono",
+      "interactive",
       "industrial"
     ],
     "archetype": "Application Interface",
@@ -1527,9 +1647,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "engineering",
     "category": "05. INDUSTRIAL / RAW / UTILITARIAN",
     "categoryNumber": "05",
-    "summary": "Engineering visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "engineering",
+      "terminal",
+      "mono",
+      "dark",
       "industrial"
     ],
     "archetype": "Application Interface",
@@ -1542,9 +1664,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "technical",
     "category": "05. INDUSTRIAL / RAW / UTILITARIAN",
     "categoryNumber": "05",
-    "summary": "Technical visual language and design system.",
+    "summary": "Vivid green terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "technical",
+      "terminal",
+      "mono",
+      "dark",
+      "interactive",
       "industrial"
     ],
     "archetype": "Application Interface",
@@ -1557,9 +1682,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "workshop",
     "category": "05. INDUSTRIAL / RAW / UTILITARIAN",
     "categoryNumber": "05",
-    "summary": "Workshop visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "workshop",
+      "terminal",
+      "mono",
+      "dark",
       "industrial"
     ],
     "archetype": "Application Interface",
@@ -1572,9 +1699,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "factory",
     "category": "05. INDUSTRIAL / RAW / UTILITARIAN",
     "categoryNumber": "05",
-    "summary": "Factory visual language and design system.",
+    "summary": "Vivid green terminal console theme, monospace typography.",
     "tags": [
-      "factory",
+      "terminal",
+      "mono",
+      "dark",
       "industrial"
     ],
     "archetype": "Application Interface",
@@ -1587,9 +1716,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "machinery",
     "category": "05. INDUSTRIAL / RAW / UTILITARIAN",
     "categoryNumber": "05",
-    "summary": "Machinery visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography with forms.",
     "tags": [
-      "machinery",
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
       "industrial"
     ],
     "archetype": "Application Interface",
@@ -1602,9 +1734,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "construction",
     "category": "05. INDUSTRIAL / RAW / UTILITARIAN",
     "categoryNumber": "05",
-    "summary": "Construction visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "construction",
+      "terminal",
+      "mono",
+      "dark",
       "industrial"
     ],
     "archetype": "Application Interface",
@@ -1617,9 +1751,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "blueprint",
     "category": "05. INDUSTRIAL / RAW / UTILITARIAN",
     "categoryNumber": "05",
-    "summary": "Blueprint visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "blueprint",
+      "terminal",
+      "mono",
+      "dark",
       "industrial"
     ],
     "archetype": "Application Interface",
@@ -1632,9 +1768,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "infrastructure",
     "category": "05. INDUSTRIAL / RAW / UTILITARIAN",
     "categoryNumber": "05",
-    "summary": "Infrastructure visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "infrastructure",
+      "terminal",
+      "mono",
+      "dark",
       "industrial"
     ],
     "archetype": "Application Interface",
@@ -1647,10 +1785,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "utility-console",
     "category": "05. INDUSTRIAL / RAW / UTILITARIAN",
     "categoryNumber": "05",
-    "summary": "Utility Console visual language and design system.",
+    "summary": "Vivid green terminal console theme, monospace typography.",
     "tags": [
-      "utility",
-      "console",
+      "terminal",
+      "mono",
+      "dark",
       "industrial"
     ],
     "archetype": "Developer Tool & Console",
@@ -1663,10 +1802,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "operator-interface",
     "category": "05. INDUSTRIAL / RAW / UTILITARIAN",
     "categoryNumber": "05",
-    "summary": "Operator Interface visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "operator",
-      "interface",
+      "terminal",
+      "mono",
+      "dark",
+      "interactive",
       "industrial"
     ],
     "archetype": "Application Interface",
@@ -1679,10 +1820,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "control-room",
     "category": "05. INDUSTRIAL / RAW / UTILITARIAN",
     "categoryNumber": "05",
-    "summary": "Control Room visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "control",
-      "room",
+      "terminal",
+      "mono",
+      "dark",
       "industrial"
     ],
     "archetype": "Application Interface",
@@ -1695,10 +1837,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "military-utility",
     "category": "05. INDUSTRIAL / RAW / UTILITARIAN",
     "categoryNumber": "05",
-    "summary": "Military Utility visual language and design system.",
+    "summary": "Vivid green terminal console theme, monospace typography.",
     "tags": [
-      "military",
-      "utility",
+      "terminal",
+      "mono",
+      "dark",
       "industrial"
     ],
     "archetype": "Application Interface",
@@ -1711,10 +1854,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "field-equipment",
     "category": "05. INDUSTRIAL / RAW / UTILITARIAN",
     "categoryNumber": "05",
-    "summary": "Field Equipment visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "field",
-      "equipment",
+      "terminal",
+      "mono",
+      "dark",
       "industrial"
     ],
     "archetype": "Application Interface",
@@ -1727,10 +1871,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "aviation-instrument",
     "category": "05. INDUSTRIAL / RAW / UTILITARIAN",
     "categoryNumber": "05",
-    "summary": "Aviation Instrument visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "aviation",
-      "instrument",
+      "terminal",
+      "mono",
+      "dark",
       "industrial"
     ],
     "archetype": "Application Interface",
@@ -1743,9 +1888,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "mechanical",
     "category": "05. INDUSTRIAL / RAW / UTILITARIAN",
     "categoryNumber": "05",
-    "summary": "Mechanical visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "mechanical",
+      "terminal",
+      "mono",
+      "dark",
       "industrial"
     ],
     "archetype": "Application Interface",
@@ -1758,10 +1905,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "industrial-dashboard",
     "category": "05. INDUSTRIAL / RAW / UTILITARIAN",
     "categoryNumber": "05",
-    "summary": "Industrial Dashboard visual language and design system.",
+    "summary": "Vivid blue dark minimal theme, monospace typography.",
     "tags": [
-      "industrial",
-      "dashboard"
+      "dark",
+      "mono",
+      "industrial"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -1773,9 +1921,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "terminal",
     "category": "06. TERMINAL / COMPUTING / CYBER THEMES",
     "categoryNumber": "06",
-    "summary": "Terminal visual language and design system.",
+    "summary": "Green terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "terminal"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "glass",
+      "interactive"
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
@@ -1788,10 +1941,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "retro-terminal",
     "category": "06. TERMINAL / COMPUTING / CYBER THEMES",
     "categoryNumber": "06",
-    "summary": "Retro Terminal visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "retro",
-      "terminal"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "interactive"
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
@@ -1803,10 +1959,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "hacker-terminal",
     "category": "06. TERMINAL / COMPUTING / CYBER THEMES",
     "categoryNumber": "06",
-    "summary": "Hacker Terminal visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "hacker",
-      "terminal"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "interactive"
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
@@ -1818,10 +1977,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "unix",
     "category": "06. TERMINAL / COMPUTING / CYBER THEMES",
     "categoryNumber": "06",
-    "summary": "Unix visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "unix",
-      "terminal"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
@@ -1833,11 +1993,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "command-line",
     "category": "06. TERMINAL / COMPUTING / CYBER THEMES",
     "categoryNumber": "06",
-    "summary": "Command Line visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "command",
-      "line",
-      "terminal"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "interactive"
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
@@ -1849,10 +2011,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "developer-console",
     "category": "06. TERMINAL / COMPUTING / CYBER THEMES",
     "categoryNumber": "06",
-    "summary": "Developer Console visual language and design system.",
+    "summary": "Vivid violet dark minimal theme, monospace typography.",
     "tags": [
-      "developer",
-      "console",
+      "dark",
+      "mono",
       "terminal"
     ],
     "archetype": "Developer Tool & Console",
@@ -1865,10 +2027,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "cybersecurity",
     "category": "06. TERMINAL / COMPUTING / CYBER THEMES",
     "categoryNumber": "06",
-    "summary": "Cybersecurity visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "cybersecurity",
-      "terminal"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
@@ -1880,10 +2043,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "cyberpunk",
     "category": "06. TERMINAL / COMPUTING / CYBER THEMES",
     "categoryNumber": "06",
-    "summary": "Cyberpunk visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "cyberpunk",
-      "terminal"
+      "terminal",
+      "mono",
+      "dark",
+      "interactive"
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
@@ -1896,10 +2061,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "cyber-noir",
     "category": "06. TERMINAL / COMPUTING / CYBER THEMES",
     "categoryNumber": "06",
-    "summary": "Cyber-Noir visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "cyber-noir",
-      "terminal"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
@@ -1907,15 +2073,15 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-120",
-    "name": "Cyber Minimal",
+    "name": "Vector Stream",
     "slug": "cyber-minimal-2",
     "category": "06. TERMINAL / COMPUTING / CYBER THEMES",
     "categoryNumber": "06",
-    "summary": "Cyber Minimal visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "cyber",
-      "minimal",
-      "terminal"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
@@ -1927,10 +2093,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "matrix",
     "category": "06. TERMINAL / COMPUTING / CYBER THEMES",
     "categoryNumber": "06",
-    "summary": "Matrix visual language and design system.",
+    "summary": "Vivid green terminal console theme, monospace typography.",
     "tags": [
-      "matrix",
-      "terminal"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
@@ -1942,11 +2109,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "digital-grid",
     "category": "06. TERMINAL / COMPUTING / CYBER THEMES",
     "categoryNumber": "06",
-    "summary": "Digital Grid visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "digital",
-      "grid",
-      "terminal"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
@@ -1958,11 +2125,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "data-grid",
     "category": "06. TERMINAL / COMPUTING / CYBER THEMES",
     "categoryNumber": "06",
-    "summary": "Data Grid visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography with pricing, tabular data, forms.",
     "tags": [
+      "terminal",
+      "mono",
+      "dark",
+      "pricing",
       "data",
-      "grid",
-      "terminal"
+      "forms"
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
@@ -1974,11 +2144,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "network-operations",
     "category": "06. TERMINAL / COMPUTING / CYBER THEMES",
     "categoryNumber": "06",
-    "summary": "Network Operations visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "network",
-      "operations",
-      "terminal"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
@@ -1990,11 +2160,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "soc-interface",
     "category": "06. TERMINAL / COMPUTING / CYBER THEMES",
     "categoryNumber": "06",
-    "summary": "SOC Interface visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "soc",
-      "interface",
-      "terminal"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
@@ -2006,11 +2176,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "threat-intelligence",
     "category": "06. TERMINAL / COMPUTING / CYBER THEMES",
     "categoryNumber": "06",
-    "summary": "Threat Intelligence visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "threat",
-      "intelligence",
-      "terminal"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
@@ -2022,11 +2192,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "mission-control",
     "category": "06. TERMINAL / COMPUTING / CYBER THEMES",
     "categoryNumber": "06",
-    "summary": "Mission Control visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "mission",
-      "control",
-      "terminal"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
@@ -2038,10 +2208,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "mainframe",
     "category": "06. TERMINAL / COMPUTING / CYBER THEMES",
     "categoryNumber": "06",
-    "summary": "Mainframe visual language and design system.",
+    "summary": "Vivid green terminal console theme, monospace typography.",
     "tags": [
-      "mainframe",
-      "terminal"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
@@ -2053,10 +2224,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "crt",
     "category": "06. TERMINAL / COMPUTING / CYBER THEMES",
     "categoryNumber": "06",
-    "summary": "CRT visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "crt",
-      "terminal"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
@@ -2068,9 +2240,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "monospace",
     "category": "06. TERMINAL / COMPUTING / CYBER THEMES",
     "categoryNumber": "06",
-    "summary": "Monospace visual language and design system.",
+    "summary": "Near-black monospace technical theme, monospace typography.",
     "tags": [
       "monospace",
+      "mono",
+      "light",
       "terminal"
     ],
     "archetype": "Developer Tool & Console",
@@ -2083,11 +2257,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "code-editor",
     "category": "06. TERMINAL / COMPUTING / CYBER THEMES",
     "categoryNumber": "06",
-    "summary": "Code Editor visual language and design system.",
+    "summary": "Violet terminal console theme, monospace typography.",
     "tags": [
-      "code",
-      "editor",
-      "terminal"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
@@ -2099,11 +2273,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "developer-tooling",
     "category": "06. TERMINAL / COMPUTING / CYBER THEMES",
     "categoryNumber": "06",
-    "summary": "Developer Tooling visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "developer",
-      "tooling",
-      "terminal"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
@@ -2115,11 +2289,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "system-diagnostics",
     "category": "06. TERMINAL / COMPUTING / CYBER THEMES",
     "categoryNumber": "06",
-    "summary": "System Diagnostics visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "system",
-      "diagnostics",
-      "terminal"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
@@ -2131,12 +2305,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "dark-command-center",
     "category": "06. TERMINAL / COMPUTING / CYBER THEMES",
     "categoryNumber": "06",
-    "summary": "Dark Command Center visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "dark",
-      "command",
-      "center",
-      "terminal"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
@@ -2148,8 +2321,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "futuristic",
     "category": "07. FUTURISTIC / SCI-FI",
     "categoryNumber": "07",
-    "summary": "Futuristic visual language and design system.",
+    "summary": "Vivid blue cinematic dark theme, monospace typography.",
     "tags": [
+      "cinematic",
+      "mono",
+      "dark",
+      "glass",
       "futuristic"
     ],
     "archetype": "Application Interface",
@@ -2162,9 +2339,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "sci-fi",
     "category": "07. FUTURISTIC / SCI-FI",
     "categoryNumber": "07",
-    "summary": "Sci-Fi visual language and design system.",
+    "summary": "Magenta terminal console theme, monospace typography.",
     "tags": [
-      "sci-fi",
+      "terminal",
+      "mono",
+      "dark",
       "futuristic"
     ],
     "archetype": "Application Interface",
@@ -2177,10 +2356,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "hard-sci-fi",
     "category": "07. FUTURISTIC / SCI-FI",
     "categoryNumber": "07",
-    "summary": "Hard Sci-Fi visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "hard",
-      "sci-fi",
+      "terminal",
+      "mono",
+      "dark",
       "futuristic"
     ],
     "archetype": "Application Interface",
@@ -2193,9 +2373,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "spacecraft",
     "category": "07. FUTURISTIC / SCI-FI",
     "categoryNumber": "07",
-    "summary": "Spacecraft visual language and design system.",
+    "summary": "Near-white terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "spacecraft",
+      "terminal",
+      "mono",
+      "dark",
+      "interactive",
       "futuristic"
     ],
     "archetype": "Application Interface",
@@ -2208,10 +2391,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "space-station",
     "category": "07. FUTURISTIC / SCI-FI",
     "categoryNumber": "07",
-    "summary": "Space Station visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "space",
-      "station",
+      "terminal",
+      "mono",
+      "dark",
+      "glass",
       "futuristic"
     ],
     "archetype": "Application Interface",
@@ -2220,14 +2405,15 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-140",
-    "name": "Mission Control",
+    "name": "Artemis Flight Console",
     "slug": "mission-control-2",
     "category": "07. FUTURISTIC / SCI-FI",
     "categoryNumber": "07",
-    "summary": "Mission Control visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "mission",
-      "control",
+      "terminal",
+      "mono",
+      "dark",
       "futuristic"
     ],
     "archetype": "Application Interface",
@@ -2240,9 +2426,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "starship",
     "category": "07. FUTURISTIC / SCI-FI",
     "categoryNumber": "07",
-    "summary": "Starship visual language and design system.",
+    "summary": "Vivid violet terminal console theme, monospace typography.",
     "tags": [
-      "starship",
+      "terminal",
+      "mono",
+      "dark",
+      "glass",
       "futuristic"
     ],
     "archetype": "Application Interface",
@@ -2255,9 +2444,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "orbital",
     "category": "07. FUTURISTIC / SCI-FI",
     "categoryNumber": "07",
-    "summary": "Orbital visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "orbital",
+      "terminal",
+      "mono",
+      "dark",
       "futuristic"
     ],
     "archetype": "Application Interface",
@@ -2270,9 +2461,9 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "solarpunk",
     "category": "07. FUTURISTIC / SCI-FI",
     "categoryNumber": "07",
-    "summary": "Solarpunk visual language and design system.",
+    "summary": "Muted amber dark minimal theme, sans-driven typography.",
     "tags": [
-      "solarpunk",
+      "dark",
       "futuristic"
     ],
     "archetype": "Application Interface",
@@ -2285,9 +2476,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "post-human",
     "category": "07. FUTURISTIC / SCI-FI",
     "categoryNumber": "07",
-    "summary": "Post-Human visual language and design system.",
+    "summary": "Vivid violet dark minimal theme, monospace typography.",
     "tags": [
-      "post-human",
+      "dark",
+      "mono",
       "futuristic"
     ],
     "archetype": "Application Interface",
@@ -2300,9 +2492,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "transhumanist",
     "category": "07. FUTURISTIC / SCI-FI",
     "categoryNumber": "07",
-    "summary": "Transhumanist visual language and design system.",
+    "summary": "Muted blue terminal console theme, monospace typography.",
     "tags": [
-      "transhumanist",
+      "terminal",
+      "mono",
+      "dark",
       "futuristic"
     ],
     "archetype": "Application Interface",
@@ -2315,9 +2509,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "synthetic",
     "category": "07. FUTURISTIC / SCI-FI",
     "categoryNumber": "07",
-    "summary": "Synthetic visual language and design system.",
+    "summary": "Vivid cyan monospace technical theme, monospace typography.",
     "tags": [
-      "synthetic",
+      "monospace",
+      "mono",
+      "light",
       "futuristic"
     ],
     "archetype": "Application Interface",
@@ -2330,9 +2526,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "quantum",
     "category": "07. FUTURISTIC / SCI-FI",
     "categoryNumber": "07",
-    "summary": "Quantum visual language and design system.",
+    "summary": "Muted blue terminal console theme, monospace typography.",
     "tags": [
-      "quantum",
+      "terminal",
+      "mono",
+      "dark",
+      "glass",
       "futuristic"
     ],
     "archetype": "Application Interface",
@@ -2345,10 +2544,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "neural-interface",
     "category": "07. FUTURISTIC / SCI-FI",
     "categoryNumber": "07",
-    "summary": "Neural Interface visual language and design system.",
+    "summary": "Vivid violet terminal console theme, monospace typography.",
     "tags": [
-      "neural",
-      "interface",
+      "terminal",
+      "mono",
+      "dark",
       "futuristic"
     ],
     "archetype": "Application Interface",
@@ -2361,9 +2561,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "ai-interface",
     "category": "07. FUTURISTIC / SCI-FI",
     "categoryNumber": "07",
-    "summary": "AI Interface visual language and design system.",
+    "summary": "Blue dark minimal theme, monospace typography with modal dialogs.",
     "tags": [
-      "interface",
+      "dark",
+      "mono",
+      "modal",
+      "glass",
       "futuristic"
     ],
     "archetype": "Application Interface",
@@ -2376,9 +2579,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "holographic",
     "category": "07. FUTURISTIC / SCI-FI",
     "categoryNumber": "07",
-    "summary": "Holographic visual language and design system.",
+    "summary": "Near-black terminal console theme, monospace typography.",
     "tags": [
-      "holographic",
+      "terminal",
+      "mono",
+      "dark",
+      "glass",
       "futuristic"
     ],
     "archetype": "Application Interface",
@@ -2391,9 +2597,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "volumetric",
     "category": "07. FUTURISTIC / SCI-FI",
     "categoryNumber": "07",
-    "summary": "Volumetric visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "volumetric",
+      "terminal",
+      "mono",
+      "dark",
       "futuristic"
     ],
     "archetype": "Application Interface",
@@ -2406,9 +2614,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "immersive",
     "category": "07. FUTURISTIC / SCI-FI",
     "categoryNumber": "07",
-    "summary": "Immersive visual language and design system.",
+    "summary": "Vivid violet dark minimal theme, monospace typography.",
     "tags": [
-      "immersive",
+      "dark",
+      "mono",
+      "glass",
       "futuristic"
     ],
     "archetype": "Application Interface",
@@ -2421,10 +2631,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "sci-fi-hud",
     "category": "07. FUTURISTIC / SCI-FI",
     "categoryNumber": "07",
-    "summary": "Sci-Fi HUD visual language and design system.",
+    "summary": "Vivid green terminal console theme, monospace typography.",
     "tags": [
-      "sci-fi",
-      "hud",
+      "terminal",
+      "mono",
+      "dark",
       "futuristic"
     ],
     "archetype": "Application Interface",
@@ -2437,10 +2648,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "deep-space",
     "category": "07. FUTURISTIC / SCI-FI",
     "categoryNumber": "07",
-    "summary": "Deep Space visual language and design system.",
+    "summary": "Vivid violet dark minimal theme, monospace typography.",
     "tags": [
-      "deep",
-      "space",
+      "dark",
+      "mono",
       "futuristic"
     ],
     "archetype": "Application Interface",
@@ -2453,9 +2664,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "retro-futurism",
     "category": "07. FUTURISTIC / SCI-FI",
     "categoryNumber": "07",
-    "summary": "Retro-Futurism visual language and design system.",
+    "summary": "Vivid amber light product theme, monospace typography.",
     "tags": [
-      "retro-futurism",
+      "light",
+      "mono",
       "futuristic"
     ],
     "archetype": "Application Interface",
@@ -2468,10 +2680,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "future-industrial",
     "category": "07. FUTURISTIC / SCI-FI",
     "categoryNumber": "07",
-    "summary": "Future Industrial visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "future",
-      "industrial",
+      "terminal",
+      "mono",
+      "dark",
       "futuristic"
     ],
     "archetype": "Application Interface",
@@ -2484,10 +2697,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "future-luxury",
     "category": "07. FUTURISTIC / SCI-FI",
     "categoryNumber": "07",
-    "summary": "Future Luxury visual language and design system.",
+    "summary": "Vivid amber editorial print theme, serif-driven typography.",
     "tags": [
-      "future",
-      "luxury",
+      "editorial",
+      "serif",
+      "dark",
       "futuristic"
     ],
     "archetype": "Maison & Lookbook Showroom",
@@ -2500,10 +2714,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "future-minimalism",
     "category": "07. FUTURISTIC / SCI-FI",
     "categoryNumber": "07",
-    "summary": "Future Minimalism visual language and design system.",
+    "summary": "Near-white terminal console theme, monospace typography.",
     "tags": [
-      "future",
-      "minimalism",
+      "terminal",
+      "mono",
+      "dark",
       "futuristic"
     ],
     "archetype": "Minimalist Platform",
@@ -2516,8 +2731,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "retro",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "Retro visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
+      "terminal",
+      "mono",
+      "dark",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2530,9 +2748,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "vintage",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "Vintage visual language and design system.",
+    "summary": "Vivid amber editorial print theme, serif-driven typography.",
     "tags": [
-      "vintage",
+      "editorial",
+      "serif",
+      "light",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2541,13 +2761,15 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-161",
-    "name": "Retro-Futurism",
+    "name": "Neon Horizon",
     "slug": "retro-futurism-2",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "Retro-Futurism visual language and design system.",
+    "summary": "Vivid magenta cinematic dark theme, monospace typography.",
     "tags": [
-      "retro-futurism",
+      "cinematic",
+      "mono",
+      "dark",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2560,9 +2782,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "y2k",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "Y2K visual language and design system.",
+    "summary": "Vivid blue soft gradient product theme, monospace typography with interactive widgets.",
     "tags": [
-      "y2k",
+      "soft",
+      "mono",
+      "dark",
+      "gradient",
+      "interactive",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2576,10 +2802,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "frutiger-aero",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "Frutiger Aero visual language and design system.",
+    "summary": "Vivid blue soft gradient product theme, sans-driven typography.",
     "tags": [
-      "frutiger",
-      "aero",
+      "soft",
+      "dark",
+      "glass",
+      "gradient",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2593,10 +2821,9 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "frutiger-metro",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "Frutiger Metro visual language and design system.",
+    "summary": "Vivid blue dark minimal theme, sans-driven typography.",
     "tags": [
-      "frutiger",
-      "metro",
+      "dark",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2609,10 +2836,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "web-1-0",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "Web 1.0 visual language and design system.",
+    "summary": "Vivid magenta dark minimal theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "web",
-      "1-0",
+      "dark",
+      "mono",
+      "forms",
+      "interactive",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2625,10 +2854,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "web-2-0",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "Web 2.0 visual language and design system.",
+    "summary": "Vivid blue light product theme, sans-driven typography.",
     "tags": [
-      "web",
-      "2-0",
+      "light",
+      "gradient",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2641,10 +2870,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "old-internet",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "Old Internet visual language and design system.",
+    "summary": "Vivid cyan editorial print theme, serif-driven typography.",
     "tags": [
-      "old",
-      "internet",
+      "editorial",
+      "serif",
+      "dark",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2657,10 +2887,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "windows-classic",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "Windows Classic visual language and design system.",
+    "summary": "Vivid blue flat bordered grid theme, sans-driven typography.",
     "tags": [
-      "windows",
-      "classic",
+      "flat",
+      "dark",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2673,10 +2903,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "mac-os-classic",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "Mac OS Classic visual language and design system.",
+    "summary": "Near-white terminal console theme, monospace typography.",
     "tags": [
-      "mac",
-      "classic",
+      "terminal",
+      "mono",
+      "dark",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2689,10 +2920,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "90s-web",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "90s Web visual language and design system.",
+    "summary": "Deep red editorial print theme, serif-driven typography with tabular data.",
     "tags": [
-      "90s",
-      "web",
+      "editorial",
+      "serif",
+      "light",
+      "data",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2705,10 +2938,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "2000s-web",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "2000s Web visual language and design system.",
+    "summary": "Vivid magenta swiss flat theme, sans-driven typography with forms.",
     "tags": [
-      "2000s",
-      "web",
+      "swiss",
+      "light",
+      "forms",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2721,9 +2955,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "arcade",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "Arcade visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "arcade",
+      "terminal",
+      "mono",
+      "dark",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2736,9 +2972,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "crt-retro",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "CRT Retro visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "crt",
+      "terminal",
+      "mono",
+      "dark",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2751,9 +2989,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "pixel-ui",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "Pixel UI visual language and design system.",
+    "summary": "Amber terminal console theme, monospace typography.",
     "tags": [
-      "pixel",
+      "terminal",
+      "mono",
+      "dark",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2766,9 +3006,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "8-bit",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "8-Bit visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "8-bit",
+      "terminal",
+      "mono",
+      "dark",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2781,9 +3023,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "16-bit",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "16-Bit visual language and design system.",
+    "summary": "Vivid violet terminal console theme, monospace typography.",
     "tags": [
-      "16-bit",
+      "terminal",
+      "mono",
+      "dark",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2796,10 +3040,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "16-bit-rpg",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "16-Bit RPG visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "16-bit",
-      "rpg",
+      "terminal",
+      "mono",
+      "dark",
+      "interactive",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2812,9 +3058,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "dos",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "DOS visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "dos",
+      "terminal",
+      "mono",
+      "dark",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2827,9 +3075,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "vhs",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "VHS visual language and design system.",
+    "summary": "Vivid green terminal console theme, monospace typography.",
     "tags": [
-      "vhs",
+      "terminal",
+      "mono",
+      "dark",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2842,9 +3092,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "cassette",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "Cassette visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "cassette",
+      "terminal",
+      "mono",
+      "dark",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2857,10 +3109,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "analog-digital",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "Analog Digital visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "analog",
-      "digital",
+      "terminal",
+      "mono",
+      "dark",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2873,10 +3126,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "retro-console",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "Retro Console visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "retro",
-      "console"
+      "terminal",
+      "mono",
+      "dark",
+      "retro"
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
@@ -2888,10 +3143,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "retro-computing",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "Retro Computing visual language and design system.",
+    "summary": "Blue terminal console theme, monospace typography.",
     "tags": [
-      "retro",
-      "computing"
+      "terminal",
+      "mono",
+      "dark",
+      "retro"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -2903,9 +3160,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "70s",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "70s visual language and design system.",
+    "summary": "Vivid amber editorial print theme, monospace typography.",
     "tags": [
-      "70s",
+      "editorial",
+      "mono",
+      "serif",
+      "light",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2918,9 +3178,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "80s",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "80s visual language and design system.",
+    "summary": "Vivid magenta dark minimal theme, monospace typography.",
     "tags": [
-      "80s",
+      "dark",
+      "mono",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2933,9 +3194,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "90s",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "90s visual language and design system.",
+    "summary": "Vivid magenta dark minimal theme, monospace typography.",
     "tags": [
-      "90s",
+      "dark",
+      "mono",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2948,9 +3210,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "2000s",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "2000s visual language and design system.",
+    "summary": "Vivid magenta light product theme, monospace typography with pricing.",
     "tags": [
-      "2000s",
+      "light",
+      "mono",
+      "pricing",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2963,10 +3227,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "early-digital",
     "category": "08. RETRO / HISTORICAL",
     "categoryNumber": "08",
-    "summary": "Early Digital visual language and design system.",
+    "summary": "Vivid green terminal console theme, monospace typography.",
     "tags": [
-      "early",
-      "digital",
+      "terminal",
+      "mono",
+      "dark",
       "retro"
     ],
     "archetype": "Application Interface",
@@ -2979,10 +3244,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "pop-art",
     "category": "09. POP / CULTURAL / EXPRESSIVE",
     "categoryNumber": "09",
-    "summary": "Pop Art visual language and design system.",
+    "summary": "Vivid magenta light product theme, sans-driven typography.",
     "tags": [
-      "pop",
-      "art"
+      "light",
+      "pop"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -2994,9 +3259,9 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "neo-pop",
     "category": "09. POP / CULTURAL / EXPRESSIVE",
     "categoryNumber": "09",
-    "summary": "Neo Pop visual language and design system.",
+    "summary": "Vivid blue light product theme, sans-driven typography.",
     "tags": [
-      "neo",
+      "light",
       "pop"
     ],
     "archetype": "Application Interface",
@@ -3009,9 +3274,9 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "memphis",
     "category": "09. POP / CULTURAL / EXPRESSIVE",
     "categoryNumber": "09",
-    "summary": "Memphis visual language and design system.",
+    "summary": "Vivid cyan light product theme, sans-driven typography.",
     "tags": [
-      "memphis",
+      "light",
       "pop"
     ],
     "archetype": "Application Interface",
@@ -3024,9 +3289,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "postmodern",
     "category": "09. POP / CULTURAL / EXPRESSIVE",
     "categoryNumber": "09",
-    "summary": "Postmodern visual language and design system.",
+    "summary": "Magenta editorial print theme, serif-driven typography.",
     "tags": [
-      "postmodern",
+      "editorial",
+      "serif",
+      "light",
       "pop"
     ],
     "archetype": "Application Interface",
@@ -3039,9 +3306,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "deconstructivist",
     "category": "09. POP / CULTURAL / EXPRESSIVE",
     "categoryNumber": "09",
-    "summary": "Deconstructivist visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "deconstructivist",
+      "terminal",
+      "mono",
+      "dark",
       "pop"
     ],
     "archetype": "Application Interface",
@@ -3054,9 +3323,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "collage",
     "category": "09. POP / CULTURAL / EXPRESSIVE",
     "categoryNumber": "09",
-    "summary": "Collage visual language and design system.",
+    "summary": "Vivid magenta editorial print theme, monospace typography.",
     "tags": [
-      "collage",
+      "editorial",
+      "mono",
+      "serif",
+      "light",
       "pop"
     ],
     "archetype": "Application Interface",
@@ -3069,9 +3341,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "scrapbook",
     "category": "09. POP / CULTURAL / EXPRESSIVE",
     "categoryNumber": "09",
-    "summary": "Scrapbook visual language and design system.",
+    "summary": "Amber editorial print theme, serif-driven typography.",
     "tags": [
-      "scrapbook",
+      "editorial",
+      "serif",
+      "light",
       "pop"
     ],
     "archetype": "Application Interface",
@@ -3084,10 +3358,9 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "sticker-bomb",
     "category": "09. POP / CULTURAL / EXPRESSIVE",
     "categoryNumber": "09",
-    "summary": "Sticker Bomb visual language and design system.",
+    "summary": "Vivid cyan dark minimal theme, sans-driven typography.",
     "tags": [
-      "sticker",
-      "bomb",
+      "dark",
       "pop"
     ],
     "archetype": "Application Interface",
@@ -3100,9 +3373,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "graffiti",
     "category": "09. POP / CULTURAL / EXPRESSIVE",
     "categoryNumber": "09",
-    "summary": "Graffiti visual language and design system.",
+    "summary": "Vivid magenta dark minimal theme, monospace typography.",
     "tags": [
-      "graffiti",
+      "dark",
+      "mono",
       "pop"
     ],
     "archetype": "Application Interface",
@@ -3115,10 +3389,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "street-art",
     "category": "09. POP / CULTURAL / EXPRESSIVE",
     "categoryNumber": "09",
-    "summary": "Street Art visual language and design system.",
+    "summary": "Vivid magenta light product theme, monospace typography.",
     "tags": [
-      "street",
-      "art",
+      "light",
+      "mono",
       "pop"
     ],
     "archetype": "Application Interface",
@@ -3131,10 +3405,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "comic-book",
     "category": "09. POP / CULTURAL / EXPRESSIVE",
     "categoryNumber": "09",
-    "summary": "Comic Book visual language and design system.",
+    "summary": "Vivid magenta light product theme, sans-driven typography with pricing.",
     "tags": [
-      "comic",
-      "book",
+      "light",
+      "pricing",
       "pop"
     ],
     "archetype": "Application Interface",
@@ -3147,10 +3421,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "graphic-novel",
     "category": "09. POP / CULTURAL / EXPRESSIVE",
     "categoryNumber": "09",
-    "summary": "Graphic Novel visual language and design system.",
+    "summary": "Vivid magenta editorial print theme, serif-driven typography.",
     "tags": [
-      "graphic",
-      "novel",
+      "editorial",
+      "serif",
+      "dark",
       "pop"
     ],
     "archetype": "Application Interface",
@@ -3163,9 +3438,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "magazine-pop",
     "category": "09. POP / CULTURAL / EXPRESSIVE",
     "categoryNumber": "09",
-    "summary": "Magazine Pop visual language and design system.",
+    "summary": "Vivid magenta light product theme, monospace typography.",
     "tags": [
-      "magazine",
+      "light",
+      "mono",
       "pop"
     ],
     "archetype": "Editorial Publication & Journal",
@@ -3178,9 +3454,9 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "playful",
     "category": "09. POP / CULTURAL / EXPRESSIVE",
     "categoryNumber": "09",
-    "summary": "Playful visual language and design system.",
+    "summary": "Vivid magenta light product theme, sans-driven typography.",
     "tags": [
-      "playful",
+      "light",
       "pop"
     ],
     "archetype": "Application Interface",
@@ -3193,9 +3469,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "whimsical",
     "category": "09. POP / CULTURAL / EXPRESSIVE",
     "categoryNumber": "09",
-    "summary": "Whimsical visual language and design system.",
+    "summary": "Muted violet editorial print theme, serif-driven typography.",
     "tags": [
-      "whimsical",
+      "editorial",
+      "serif",
+      "light",
+      "glass",
       "pop"
     ],
     "archetype": "Application Interface",
@@ -3208,9 +3487,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "quirky",
     "category": "09. POP / CULTURAL / EXPRESSIVE",
     "categoryNumber": "09",
-    "summary": "Quirky visual language and design system.",
+    "summary": "Vivid amber editorial print theme, monospace typography.",
     "tags": [
-      "quirky",
+      "editorial",
+      "mono",
+      "serif",
+      "light",
       "pop"
     ],
     "archetype": "Application Interface",
@@ -3223,9 +3505,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "kitsch",
     "category": "09. POP / CULTURAL / EXPRESSIVE",
     "categoryNumber": "09",
-    "summary": "Kitsch visual language and design system.",
+    "summary": "Vivid magenta editorial print theme, serif-driven typography.",
     "tags": [
-      "kitsch",
+      "editorial",
+      "serif",
+      "dark",
       "pop"
     ],
     "archetype": "Application Interface",
@@ -3238,9 +3522,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "camp",
     "category": "09. POP / CULTURAL / EXPRESSIVE",
     "categoryNumber": "09",
-    "summary": "Camp visual language and design system.",
+    "summary": "Vivid magenta editorial print theme, serif-driven typography.",
     "tags": [
-      "camp",
+      "editorial",
+      "serif",
+      "dark",
       "pop"
     ],
     "archetype": "Application Interface",
@@ -3253,9 +3539,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "eclectic",
     "category": "09. POP / CULTURAL / EXPRESSIVE",
     "categoryNumber": "09",
-    "summary": "Eclectic visual language and design system.",
+    "summary": "Vivid amber editorial print theme, serif-driven typography.",
     "tags": [
-      "eclectic",
+      "editorial",
+      "serif",
+      "dark",
+      "glass",
       "pop"
     ],
     "archetype": "Application Interface",
@@ -3268,9 +3557,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "chaotic",
     "category": "09. POP / CULTURAL / EXPRESSIVE",
     "categoryNumber": "09",
-    "summary": "Chaotic visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "chaotic",
+      "terminal",
+      "mono",
+      "dark",
       "pop"
     ],
     "archetype": "Application Interface",
@@ -3283,10 +3574,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "eclectic-maximalism",
     "category": "09. POP / CULTURAL / EXPRESSIVE",
     "categoryNumber": "09",
-    "summary": "Eclectic Maximalism visual language and design system.",
+    "summary": "Vivid cyan editorial print theme, serif-driven typography.",
     "tags": [
-      "eclectic",
-      "maximalism",
+      "editorial",
+      "serif",
+      "dark",
       "pop"
     ],
     "archetype": "Application Interface",
@@ -3299,9 +3591,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "expressionist",
     "category": "09. POP / CULTURAL / EXPRESSIVE",
     "categoryNumber": "09",
-    "summary": "Expressionist visual language and design system.",
+    "summary": "Vivid amber editorial print theme, monospace typography.",
     "tags": [
-      "expressionist",
+      "editorial",
+      "mono",
+      "serif",
+      "dark",
       "pop"
     ],
     "archetype": "Application Interface",
@@ -3314,8 +3609,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "organic",
     "category": "10. ORGANIC / NATURAL / CALM",
     "categoryNumber": "10",
-    "summary": "Organic visual language and design system.",
+    "summary": "Cyan editorial print theme, serif-driven typography.",
     "tags": [
+      "editorial",
+      "serif",
+      "dark",
+      "glass",
       "organic"
     ],
     "archetype": "Application Interface",
@@ -3328,9 +3627,9 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "biophilic",
     "category": "10. ORGANIC / NATURAL / CALM",
     "categoryNumber": "10",
-    "summary": "Biophilic visual language and design system.",
+    "summary": "Cyan light product theme, sans-driven typography.",
     "tags": [
-      "biophilic",
+      "light",
       "organic"
     ],
     "archetype": "Application Interface",
@@ -3343,9 +3642,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "nature-inspired",
     "category": "10. ORGANIC / NATURAL / CALM",
     "categoryNumber": "10",
-    "summary": "Nature-Inspired visual language and design system.",
+    "summary": "Cyan monospace technical theme, monospace typography.",
     "tags": [
-      "nature-inspired",
+      "monospace",
+      "mono",
+      "light",
       "organic"
     ],
     "archetype": "Application Interface",
@@ -3358,9 +3659,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "earthy",
     "category": "10. ORGANIC / NATURAL / CALM",
     "categoryNumber": "10",
-    "summary": "Earthy visual language and design system.",
+    "summary": "Vivid amber editorial print theme, serif-driven typography.",
     "tags": [
-      "earthy",
+      "editorial",
+      "serif",
+      "light",
       "organic"
     ],
     "archetype": "Application Interface",
@@ -3373,10 +3676,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "earth-tones",
     "category": "10. ORGANIC / NATURAL / CALM",
     "categoryNumber": "10",
-    "summary": "Earth Tones visual language and design system.",
+    "summary": "Vivid amber light product theme, monospace typography.",
     "tags": [
-      "earth",
-      "tones",
+      "light",
+      "mono",
       "organic"
     ],
     "archetype": "Application Interface",
@@ -3389,9 +3692,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "botanical",
     "category": "10. ORGANIC / NATURAL / CALM",
     "categoryNumber": "10",
-    "summary": "Botanical visual language and design system.",
+    "summary": "Cyan editorial print theme, serif-driven typography.",
     "tags": [
-      "botanical",
+      "editorial",
+      "serif",
+      "light",
       "organic"
     ],
     "archetype": "Application Interface",
@@ -3404,9 +3709,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "floral",
     "category": "10. ORGANIC / NATURAL / CALM",
     "categoryNumber": "10",
-    "summary": "Floral visual language and design system.",
+    "summary": "Magenta editorial print theme, serif-driven typography.",
     "tags": [
-      "floral",
+      "editorial",
+      "serif",
+      "light",
+      "glass",
       "organic"
     ],
     "archetype": "Application Interface",
@@ -3419,9 +3727,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "forest",
     "category": "10. ORGANIC / NATURAL / CALM",
     "categoryNumber": "10",
-    "summary": "Forest visual language and design system.",
+    "summary": "Cyan editorial print theme, serif-driven typography.",
     "tags": [
-      "forest",
+      "editorial",
+      "serif",
+      "dark",
+      "glass",
       "organic"
     ],
     "archetype": "Application Interface",
@@ -3434,9 +3745,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "desert",
     "category": "10. ORGANIC / NATURAL / CALM",
     "categoryNumber": "10",
-    "summary": "Desert visual language and design system.",
+    "summary": "Vivid amber editorial print theme, serif-driven typography.",
     "tags": [
-      "desert",
+      "editorial",
+      "serif",
+      "light",
+      "glass",
       "organic"
     ],
     "archetype": "Application Interface",
@@ -3449,9 +3763,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "oceanic",
     "category": "10. ORGANIC / NATURAL / CALM",
     "categoryNumber": "10",
-    "summary": "Oceanic visual language and design system.",
+    "summary": "Near-black dark minimal theme, monospace typography.",
     "tags": [
-      "oceanic",
+      "dark",
+      "mono",
+      "glass",
       "organic"
     ],
     "archetype": "Application Interface",
@@ -3464,9 +3780,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "coastal",
     "category": "10. ORGANIC / NATURAL / CALM",
     "categoryNumber": "10",
-    "summary": "Coastal visual language and design system.",
+    "summary": "Blue editorial print theme, serif-driven typography.",
     "tags": [
-      "coastal",
+      "editorial",
+      "serif",
+      "light",
       "organic"
     ],
     "archetype": "Application Interface",
@@ -3479,9 +3797,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "tropical",
     "category": "10. ORGANIC / NATURAL / CALM",
     "categoryNumber": "10",
-    "summary": "Tropical visual language and design system.",
+    "summary": "Vivid cyan dark minimal theme, monospace typography.",
     "tags": [
-      "tropical",
+      "dark",
+      "mono",
+      "glass",
       "organic"
     ],
     "archetype": "Application Interface",
@@ -3494,9 +3814,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "mountain",
     "category": "10. ORGANIC / NATURAL / CALM",
     "categoryNumber": "10",
-    "summary": "Mountain visual language and design system.",
+    "summary": "Blue terminal console theme, monospace typography.",
     "tags": [
-      "mountain",
+      "terminal",
+      "mono",
+      "dark",
       "organic"
     ],
     "archetype": "Application Interface",
@@ -3509,9 +3831,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "zen",
     "category": "10. ORGANIC / NATURAL / CALM",
     "categoryNumber": "10",
-    "summary": "Zen visual language and design system.",
+    "summary": "Near-black editorial print theme, serif-driven typography.",
     "tags": [
-      "zen",
+      "editorial",
+      "serif",
+      "light",
       "organic"
     ],
     "archetype": "Application Interface",
@@ -3524,9 +3848,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "meditative",
     "category": "10. ORGANIC / NATURAL / CALM",
     "categoryNumber": "10",
-    "summary": "Meditative visual language and design system.",
+    "summary": "Amber editorial print theme, serif-driven typography.",
     "tags": [
-      "meditative",
+      "editorial",
+      "serif",
+      "dark",
       "organic"
     ],
     "archetype": "Application Interface",
@@ -3539,9 +3865,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "wellness",
     "category": "10. ORGANIC / NATURAL / CALM",
     "categoryNumber": "10",
-    "summary": "Wellness visual language and design system.",
+    "summary": "Cyan light product theme, monospace typography with modal dialogs.",
     "tags": [
-      "wellness",
+      "light",
+      "mono",
+      "modal",
       "organic"
     ],
     "archetype": "Application Interface",
@@ -3554,9 +3882,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "spa",
     "category": "10. ORGANIC / NATURAL / CALM",
     "categoryNumber": "10",
-    "summary": "Spa visual language and design system.",
+    "summary": "Cyan editorial print theme, serif-driven typography.",
     "tags": [
-      "spa",
+      "editorial",
+      "serif",
+      "dark",
+      "glass",
       "organic"
     ],
     "archetype": "Application Interface",
@@ -3569,10 +3900,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "natural-luxury",
     "category": "10. ORGANIC / NATURAL / CALM",
     "categoryNumber": "10",
-    "summary": "Natural Luxury visual language and design system.",
+    "summary": "Muted amber editorial print theme, serif-driven typography.",
     "tags": [
-      "natural",
-      "luxury",
+      "editorial",
+      "serif",
+      "light",
       "organic"
     ],
     "archetype": "Maison & Lookbook Showroom",
@@ -3585,10 +3917,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "organic-minimalism",
     "category": "10. ORGANIC / NATURAL / CALM",
     "categoryNumber": "10",
-    "summary": "Organic Minimalism visual language and design system.",
+    "summary": "Muted amber editorial print theme, serif-driven typography.",
     "tags": [
-      "organic",
-      "minimalism"
+      "editorial",
+      "serif",
+      "light",
+      "organic"
     ],
     "archetype": "Minimalist Platform",
     "archetypeFamily": "minimalism",
@@ -3600,9 +3934,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "soft-organic",
     "category": "10. ORGANIC / NATURAL / CALM",
     "categoryNumber": "10",
-    "summary": "Soft Organic visual language and design system.",
+    "summary": "Muted amber light product theme, monospace typography.",
     "tags": [
-      "soft",
+      "light",
+      "mono",
       "organic"
     ],
     "archetype": "Application Interface",
@@ -3615,9 +3950,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "handcrafted",
     "category": "10. ORGANIC / NATURAL / CALM",
     "categoryNumber": "10",
-    "summary": "Handcrafted visual language and design system.",
+    "summary": "Amber editorial print theme, monospace typography.",
     "tags": [
-      "handcrafted",
+      "editorial",
+      "mono",
+      "serif",
+      "dark",
       "organic"
     ],
     "archetype": "Application Interface",
@@ -3630,9 +3968,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "artisanal",
     "category": "10. ORGANIC / NATURAL / CALM",
     "categoryNumber": "10",
-    "summary": "Artisanal visual language and design system.",
+    "summary": "Muted amber editorial print theme, monospace typography.",
     "tags": [
-      "artisanal",
+      "editorial",
+      "mono",
+      "serif",
+      "light",
       "organic"
     ],
     "archetype": "Application Interface",
@@ -3645,8 +3986,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "architectural",
     "category": "11. ARCHITECTURAL / SPATIAL",
     "categoryNumber": "11",
-    "summary": "Architectural visual language and design system.",
+    "summary": "Near-white dark minimal theme, monospace typography.",
     "tags": [
+      "dark",
+      "mono",
       "architectural"
     ],
     "archetype": "Application Interface",
@@ -3659,10 +4002,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "modernist-architecture",
     "category": "11. ARCHITECTURAL / SPATIAL",
     "categoryNumber": "11",
-    "summary": "Modernist Architecture visual language and design system.",
+    "summary": "Vivid blue light product theme, monospace typography.",
     "tags": [
-      "modernist",
-      "architecture",
+      "light",
+      "mono",
       "architectural"
     ],
     "archetype": "Application Interface",
@@ -3675,9 +4018,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "bauhaus",
     "category": "11. ARCHITECTURAL / SPATIAL",
     "categoryNumber": "11",
-    "summary": "Bauhaus visual language and design system.",
+    "summary": "Vivid amber flat bordered grid theme, monospace typography.",
     "tags": [
-      "bauhaus",
+      "flat",
+      "mono",
+      "light",
       "architectural"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -3691,10 +4036,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "international-style",
     "category": "11. ARCHITECTURAL / SPATIAL",
     "categoryNumber": "11",
-    "summary": "International Style visual language and design system.",
+    "summary": "Vivid amber dark minimal theme, monospace typography.",
     "tags": [
-      "international",
-      "style",
+      "dark",
+      "mono",
       "architectural"
     ],
     "archetype": "Application Interface",
@@ -3707,10 +4052,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "brutalist-architecture",
     "category": "11. ARCHITECTURAL / SPATIAL",
     "categoryNumber": "11",
-    "summary": "Brutalist Architecture visual language and design system.",
+    "summary": "Soft gray terminal console theme, monospace typography.",
     "tags": [
-      "brutalist",
-      "architecture",
+      "terminal",
+      "mono",
+      "dark",
       "architectural"
     ],
     "archetype": "Digital Product Hub",
@@ -3723,10 +4069,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "postmodern-architecture",
     "category": "11. ARCHITECTURAL / SPATIAL",
     "categoryNumber": "11",
-    "summary": "Postmodern Architecture visual language and design system.",
+    "summary": "Amber editorial print theme, serif-driven typography.",
     "tags": [
-      "postmodern",
-      "architecture",
+      "editorial",
+      "serif",
+      "light",
       "architectural"
     ],
     "archetype": "Application Interface",
@@ -3739,10 +4086,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "minimal-architecture",
     "category": "11. ARCHITECTURAL / SPATIAL",
     "categoryNumber": "11",
-    "summary": "Minimal Architecture visual language and design system.",
+    "summary": "Near-black swiss flat theme, monospace typography.",
     "tags": [
-      "minimal",
-      "architecture",
+      "swiss",
+      "mono",
+      "light",
       "architectural"
     ],
     "archetype": "Minimalist Platform",
@@ -3755,10 +4103,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "japanese-minimalism",
     "category": "11. ARCHITECTURAL / SPATIAL",
     "categoryNumber": "11",
-    "summary": "Japanese Minimalism visual language and design system.",
+    "summary": "Muted amber editorial print theme, serif-driven typography.",
     "tags": [
-      "japanese",
-      "minimalism",
+      "editorial",
+      "serif",
+      "light",
       "architectural"
     ],
     "archetype": "Minimalist Platform",
@@ -3771,9 +4120,9 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "scandinavian",
     "category": "11. ARCHITECTURAL / SPATIAL",
     "categoryNumber": "11",
-    "summary": "Scandinavian visual language and design system.",
+    "summary": "Near-black light product theme, sans-driven typography.",
     "tags": [
-      "scandinavian",
+      "light",
       "architectural"
     ],
     "archetype": "Application Interface",
@@ -3786,10 +4135,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "industrial-architecture",
     "category": "11. ARCHITECTURAL / SPATIAL",
     "categoryNumber": "11",
-    "summary": "Industrial Architecture visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "industrial",
-      "architecture",
+      "terminal",
+      "mono",
+      "dark",
       "architectural"
     ],
     "archetype": "Application Interface",
@@ -3802,9 +4152,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "parametric",
     "category": "11. ARCHITECTURAL / SPATIAL",
     "categoryNumber": "11",
-    "summary": "Parametric visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "parametric",
+      "terminal",
+      "mono",
+      "dark",
+      "glass",
       "architectural"
     ],
     "archetype": "Application Interface",
@@ -3817,10 +4170,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "modular-architecture",
     "category": "11. ARCHITECTURAL / SPATIAL",
     "categoryNumber": "11",
-    "summary": "Modular Architecture visual language and design system.",
+    "summary": "Vivid amber monospace technical theme, monospace typography.",
     "tags": [
-      "modular",
-      "architecture",
+      "monospace",
+      "mono",
+      "light",
       "architectural"
     ],
     "archetype": "Application Interface",
@@ -3833,10 +4187,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "grid-architecture",
     "category": "11. ARCHITECTURAL / SPATIAL",
     "categoryNumber": "11",
-    "summary": "Grid Architecture visual language and design system.",
+    "summary": "Vivid blue monospace technical theme, monospace typography.",
     "tags": [
-      "grid",
-      "architecture",
+      "monospace",
+      "mono",
+      "light",
       "architectural"
     ],
     "archetype": "Application Interface",
@@ -3849,9 +4204,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "structural",
     "category": "11. ARCHITECTURAL / SPATIAL",
     "categoryNumber": "11",
-    "summary": "Structural visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "structural",
+      "terminal",
+      "mono",
+      "dark",
       "architectural"
     ],
     "archetype": "Application Interface",
@@ -3864,9 +4221,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "spatial",
     "category": "11. ARCHITECTURAL / SPATIAL",
     "categoryNumber": "11",
-    "summary": "Spatial visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "spatial",
+      "terminal",
+      "mono",
+      "dark",
+      "glass",
       "architectural"
     ],
     "archetype": "Application Interface",
@@ -3879,9 +4239,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "gallery",
     "category": "11. ARCHITECTURAL / SPATIAL",
     "categoryNumber": "11",
-    "summary": "Gallery visual language and design system.",
+    "summary": "Near-black swiss flat theme, monospace typography.",
     "tags": [
-      "gallery",
+      "swiss",
+      "mono",
+      "light",
       "architectural"
     ],
     "archetype": "Application Interface",
@@ -3894,9 +4256,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "museum",
     "category": "11. ARCHITECTURAL / SPATIAL",
     "categoryNumber": "11",
-    "summary": "Museum visual language and design system.",
+    "summary": "Amber editorial print theme, serif-driven typography.",
     "tags": [
-      "museum",
+      "editorial",
+      "serif",
+      "light",
       "architectural"
     ],
     "archetype": "Application Interface",
@@ -3909,9 +4273,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "exhibition",
     "category": "11. ARCHITECTURAL / SPATIAL",
     "categoryNumber": "11",
-    "summary": "Exhibition visual language and design system.",
+    "summary": "Vivid amber dark minimal theme, monospace typography.",
     "tags": [
-      "exhibition",
+      "dark",
+      "mono",
       "architectural"
     ],
     "archetype": "Application Interface",
@@ -3924,10 +4289,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "interior-design",
     "category": "11. ARCHITECTURAL / SPATIAL",
     "categoryNumber": "11",
-    "summary": "Interior Design visual language and design system.",
+    "summary": "Muted amber editorial print theme, serif-driven typography.",
     "tags": [
-      "interior",
-      "design",
+      "editorial",
+      "serif",
+      "light",
       "architectural"
     ],
     "archetype": "Application Interface",
@@ -3940,10 +4306,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "urban-planning",
     "category": "11. ARCHITECTURAL / SPATIAL",
     "categoryNumber": "11",
-    "summary": "Urban Planning visual language and design system.",
+    "summary": "Vivid blue monospace technical theme, monospace typography.",
     "tags": [
-      "urban",
-      "planning",
+      "monospace",
+      "mono",
+      "light",
       "architectural"
     ],
     "archetype": "Application Interface",
@@ -3956,10 +4323,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "blueprint-architecture",
     "category": "11. ARCHITECTURAL / SPATIAL",
     "categoryNumber": "11",
-    "summary": "Blueprint Architecture visual language and design system.",
+    "summary": "Near-white terminal console theme, monospace typography.",
     "tags": [
-      "blueprint",
-      "architecture",
+      "terminal",
+      "mono",
+      "dark",
       "architectural"
     ],
     "archetype": "Application Interface",
@@ -3968,14 +4336,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-254",
-    "name": "Bauhaus",
+    "name": "Modern Bauhaus",
     "slug": "bauhaus-2",
     "category": "12. DESIGN MOVEMENTS",
     "categoryNumber": "12",
-    "summary": "Bauhaus visual language and design system.",
+    "summary": "Vivid amber light product theme, sans-driven typography.",
     "tags": [
-      "bauhaus",
-      "design-movements"
+      "light",
+      "design"
     ],
     "archetype": "Design Studio & Cultural Archive",
     "archetypeFamily": "swiss",
@@ -3987,10 +4355,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "de-stijl",
     "category": "12. DESIGN MOVEMENTS",
     "categoryNumber": "12",
-    "summary": "De Stijl visual language and design system.",
+    "summary": "Vivid amber flat bordered grid theme, sans-driven typography with interactive widgets.",
     "tags": [
-      "stijl",
-      "design-movements"
+      "flat",
+      "light",
+      "interactive",
+      "design"
     ],
     "archetype": "Design Studio & Cultural Archive",
     "archetypeFamily": "swiss",
@@ -4002,10 +4372,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "constructivism",
     "category": "12. DESIGN MOVEMENTS",
     "categoryNumber": "12",
-    "summary": "Constructivism visual language and design system.",
+    "summary": "Vivid amber light product theme, sans-driven typography with interactive widgets.",
     "tags": [
-      "constructivism",
-      "design-movements"
+      "light",
+      "interactive",
+      "design"
     ],
     "archetype": "Design Studio & Cultural Archive",
     "archetypeFamily": "swiss",
@@ -4017,10 +4388,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "dada",
     "category": "12. DESIGN MOVEMENTS",
     "categoryNumber": "12",
-    "summary": "Dada visual language and design system.",
+    "summary": "Vivid amber editorial print theme, monospace typography.",
     "tags": [
-      "dada",
-      "design-movements"
+      "editorial",
+      "mono",
+      "serif",
+      "light",
+      "design"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -4032,10 +4406,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "futurism",
     "category": "12. DESIGN MOVEMENTS",
     "categoryNumber": "12",
-    "summary": "Futurism visual language and design system.",
+    "summary": "Vivid magenta dark minimal theme, monospace typography.",
     "tags": [
-      "futurism",
-      "design-movements"
+      "dark",
+      "mono",
+      "design"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -4047,10 +4422,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "surrealism",
     "category": "12. DESIGN MOVEMENTS",
     "categoryNumber": "12",
-    "summary": "Surrealism visual language and design system.",
+    "summary": "Blue editorial print theme, serif-driven typography.",
     "tags": [
-      "surrealism",
-      "design-movements"
+      "editorial",
+      "serif",
+      "dark",
+      "glass",
+      "design"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -4062,11 +4440,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "art-deco",
     "category": "12. DESIGN MOVEMENTS",
     "categoryNumber": "12",
-    "summary": "Art Deco visual language and design system.",
+    "summary": "Vivid amber editorial print theme, serif-driven typography.",
     "tags": [
-      "art",
-      "deco",
-      "design-movements"
+      "editorial",
+      "serif",
+      "dark",
+      "design"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -4078,11 +4457,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "art-nouveau",
     "category": "12. DESIGN MOVEMENTS",
     "categoryNumber": "12",
-    "summary": "Art Nouveau visual language and design system.",
+    "summary": "Vivid amber editorial print theme, serif-driven typography.",
     "tags": [
-      "art",
-      "nouveau",
-      "design-movements"
+      "editorial",
+      "serif",
+      "light",
+      "design"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -4091,16 +4471,16 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-262",
-    "name": "International Typographic Style",
+    "name": "Programme Grid",
     "slug": "international-typographic-style-2",
     "category": "12. DESIGN MOVEMENTS",
     "categoryNumber": "12",
-    "summary": "International Typographic Style visual language and design system.",
+    "summary": "Vivid magenta swiss flat theme, monospace typography.",
     "tags": [
-      "international",
-      "typographic",
-      "style",
-      "design-movements"
+      "swiss",
+      "mono",
+      "light",
+      "design"
     ],
     "archetype": "Design Studio & Cultural Archive",
     "archetypeFamily": "swiss",
@@ -4112,11 +4492,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "swiss-style",
     "category": "12. DESIGN MOVEMENTS",
     "categoryNumber": "12",
-    "summary": "Swiss Style visual language and design system.",
+    "summary": "Vivid magenta swiss flat theme, monospace typography.",
     "tags": [
       "swiss",
-      "style",
-      "design-movements"
+      "mono",
+      "light",
+      "design"
     ],
     "archetype": "Design Studio & Cultural Archive",
     "archetypeFamily": "swiss",
@@ -4124,14 +4505,15 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-264",
-    "name": "Memphis",
+    "name": "Carlton",
     "slug": "memphis-2",
     "category": "12. DESIGN MOVEMENTS",
     "categoryNumber": "12",
-    "summary": "Memphis visual language and design system.",
+    "summary": "Vivid amber light product theme, monospace typography.",
     "tags": [
-      "memphis",
-      "design-movements"
+      "light",
+      "mono",
+      "design"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -4143,10 +4525,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "postmodernism",
     "category": "12. DESIGN MOVEMENTS",
     "categoryNumber": "12",
-    "summary": "Postmodernism visual language and design system.",
+    "summary": "Vivid cyan editorial print theme, monospace typography.",
     "tags": [
-      "postmodernism",
-      "design-movements"
+      "editorial",
+      "mono",
+      "serif",
+      "dark",
+      "design"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -4158,10 +4543,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "modernism",
     "category": "12. DESIGN MOVEMENTS",
     "categoryNumber": "12",
-    "summary": "Modernism visual language and design system.",
+    "summary": "Muted amber editorial print theme, serif-driven typography.",
     "tags": [
-      "modernism",
-      "design-movements"
+      "editorial",
+      "serif",
+      "light",
+      "design"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -4169,14 +4556,16 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-267",
-    "name": "Minimalism",
+    "name": "Minimalist Art",
     "slug": "minimalism-2",
     "category": "12. DESIGN MOVEMENTS",
     "categoryNumber": "12",
-    "summary": "Minimalism visual language and design system.",
+    "summary": "Near-black monospace technical theme, monospace typography.",
     "tags": [
-      "minimalism",
-      "design-movements"
+      "monospace",
+      "mono",
+      "light",
+      "design"
     ],
     "archetype": "Minimalist Platform",
     "archetypeFamily": "minimalism",
@@ -4188,10 +4577,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "expressionism",
     "category": "12. DESIGN MOVEMENTS",
     "categoryNumber": "12",
-    "summary": "Expressionism visual language and design system.",
+    "summary": "Vivid amber editorial print theme, monospace typography.",
     "tags": [
-      "expressionism",
-      "design-movements"
+      "editorial",
+      "mono",
+      "serif",
+      "dark",
+      "design"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -4203,10 +4595,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "constructivist",
     "category": "12. DESIGN MOVEMENTS",
     "categoryNumber": "12",
-    "summary": "Constructivist visual language and design system.",
+    "summary": "Vivid magenta light product theme, monospace typography.",
     "tags": [
-      "constructivist",
-      "design-movements"
+      "light",
+      "mono",
+      "design"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -4218,10 +4611,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "avant-garde",
     "category": "12. DESIGN MOVEMENTS",
     "categoryNumber": "12",
-    "summary": "Avant-Garde visual language and design system.",
+    "summary": "Vivid magenta dark minimal theme, monospace typography.",
     "tags": [
-      "avant-garde",
-      "design-movements"
+      "dark",
+      "mono",
+      "design"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -4233,10 +4627,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "neo-modernism",
     "category": "12. DESIGN MOVEMENTS",
     "categoryNumber": "12",
-    "summary": "Neo-Modernism visual language and design system.",
+    "summary": "Light emerald dark minimal theme, monospace typography.",
     "tags": [
-      "neo-modernism",
-      "design-movements"
+      "dark",
+      "mono",
+      "design"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -4248,11 +4643,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "new-wave",
     "category": "12. DESIGN MOVEMENTS",
     "categoryNumber": "12",
-    "summary": "New Wave visual language and design system.",
+    "summary": "Vivid cyan swiss flat theme, monospace typography.",
     "tags": [
-      "new",
-      "wave",
-      "design-movements"
+      "swiss",
+      "mono",
+      "light",
+      "design"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -4264,11 +4660,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "punk-design",
     "category": "12. DESIGN MOVEMENTS",
     "categoryNumber": "12",
-    "summary": "Punk Design visual language and design system.",
+    "summary": "Vivid amber monospace technical theme, monospace typography with pricing.",
     "tags": [
-      "punk",
-      "design",
-      "design-movements"
+      "monospace",
+      "mono",
+      "light",
+      "pricing",
+      "design"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -4280,11 +4678,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "grunge-design",
     "category": "12. DESIGN MOVEMENTS",
     "categoryNumber": "12",
-    "summary": "Grunge Design visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "grunge",
-      "design",
-      "design-movements"
+      "terminal",
+      "mono",
+      "dark",
+      "design"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -4296,9 +4695,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "fashion",
     "category": "13. GLAMOR / FASHION / BEAUTY",
     "categoryNumber": "13",
-    "summary": "Fashion visual language and design system.",
+    "summary": "Amber editorial print theme, serif-driven typography.",
     "tags": [
-      "fashion",
+      "editorial",
+      "serif",
+      "light",
       "glamor"
     ],
     "archetype": "Application Interface",
@@ -4311,9 +4712,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "runway",
     "category": "13. GLAMOR / FASHION / BEAUTY",
     "categoryNumber": "13",
-    "summary": "Runway visual language and design system.",
+    "summary": "Vivid amber dark minimal theme, monospace typography.",
     "tags": [
-      "runway",
+      "dark",
+      "mono",
       "glamor"
     ],
     "archetype": "Application Interface",
@@ -4326,10 +4728,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "editorial-fashion",
     "category": "13. GLAMOR / FASHION / BEAUTY",
     "categoryNumber": "13",
-    "summary": "Editorial Fashion visual language and design system.",
+    "summary": "Near-white editorial print theme, serif-driven typography.",
     "tags": [
       "editorial",
-      "fashion",
+      "serif",
+      "dark",
       "glamor"
     ],
     "archetype": "Editorial Publication & Journal",
@@ -4342,9 +4745,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "beauty",
     "category": "13. GLAMOR / FASHION / BEAUTY",
     "categoryNumber": "13",
-    "summary": "Beauty visual language and design system.",
+    "summary": "Muted magenta editorial print theme, serif-driven typography.",
     "tags": [
-      "beauty",
+      "editorial",
+      "serif",
+      "light",
       "glamor"
     ],
     "archetype": "Application Interface",
@@ -4357,9 +4762,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "cosmetics",
     "category": "13. GLAMOR / FASHION / BEAUTY",
     "categoryNumber": "13",
-    "summary": "Cosmetics visual language and design system.",
+    "summary": "Vivid magenta dark minimal theme, monospace typography.",
     "tags": [
-      "cosmetics",
+      "dark",
+      "mono",
       "glamor"
     ],
     "archetype": "Application Interface",
@@ -4372,9 +4778,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "perfume",
     "category": "13. GLAMOR / FASHION / BEAUTY",
     "categoryNumber": "13",
-    "summary": "Perfume visual language and design system.",
+    "summary": "Amber editorial print theme, monospace typography.",
     "tags": [
-      "perfume",
+      "editorial",
+      "mono",
+      "serif",
+      "dark",
+      "glass",
       "glamor"
     ],
     "archetype": "Application Interface",
@@ -4387,10 +4797,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "luxury-beauty",
     "category": "13. GLAMOR / FASHION / BEAUTY",
     "categoryNumber": "13",
-    "summary": "Luxury Beauty visual language and design system.",
+    "summary": "Vivid amber editorial print theme, serif-driven typography.",
     "tags": [
-      "luxury",
-      "beauty",
+      "editorial",
+      "serif",
+      "dark",
+      "glass",
       "glamor"
     ],
     "archetype": "Maison & Lookbook Showroom",
@@ -4403,10 +4815,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "minimal-beauty",
     "category": "13. GLAMOR / FASHION / BEAUTY",
     "categoryNumber": "13",
-    "summary": "Minimal Beauty visual language and design system.",
+    "summary": "Near-black swiss flat theme, monospace typography.",
     "tags": [
-      "minimal",
-      "beauty",
+      "swiss",
+      "mono",
+      "light",
       "glamor"
     ],
     "archetype": "Minimalist Platform",
@@ -4419,10 +4832,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "clinical-beauty",
     "category": "13. GLAMOR / FASHION / BEAUTY",
     "categoryNumber": "13",
-    "summary": "Clinical Beauty visual language and design system.",
+    "summary": "Vivid blue monospace technical theme, monospace typography.",
     "tags": [
-      "clinical",
-      "beauty",
+      "monospace",
+      "mono",
+      "light",
       "glamor"
     ],
     "archetype": "Application Interface",
@@ -4431,14 +4845,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-284",
-    "name": "High Fashion",
+    "name": "Architectural Couture",
     "slug": "high-fashion-2",
     "category": "13. GLAMOR / FASHION / BEAUTY",
     "categoryNumber": "13",
-    "summary": "High Fashion visual language and design system.",
+    "summary": "Vivid green dark minimal theme, monospace typography.",
     "tags": [
-      "high",
-      "fashion",
+      "dark",
+      "mono",
       "glamor"
     ],
     "archetype": "Maison & Lookbook Showroom",
@@ -4451,9 +4865,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "streetwear",
     "category": "13. GLAMOR / FASHION / BEAUTY",
     "categoryNumber": "13",
-    "summary": "Streetwear visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "streetwear",
+      "terminal",
+      "mono",
+      "dark",
       "glamor"
     ],
     "archetype": "Application Interface",
@@ -4466,9 +4882,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "athleisure",
     "category": "13. GLAMOR / FASHION / BEAUTY",
     "categoryNumber": "13",
-    "summary": "Athleisure visual language and design system.",
+    "summary": "Vivid green terminal console theme, monospace typography.",
     "tags": [
-      "athleisure",
+      "terminal",
+      "mono",
+      "dark",
       "glamor"
     ],
     "archetype": "Application Interface",
@@ -4481,10 +4899,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "avant-garde-fashion",
     "category": "13. GLAMOR / FASHION / BEAUTY",
     "categoryNumber": "13",
-    "summary": "Avant-Garde Fashion visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "avant-garde",
-      "fashion",
+      "terminal",
+      "mono",
+      "dark",
       "glamor"
     ],
     "archetype": "Application Interface",
@@ -4497,10 +4916,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "monochrome-fashion",
     "category": "13. GLAMOR / FASHION / BEAUTY",
     "categoryNumber": "13",
-    "summary": "Monochrome Fashion visual language and design system.",
+    "summary": "Near-black swiss flat theme, monospace typography.",
     "tags": [
-      "monochrome",
-      "fashion",
+      "swiss",
+      "mono",
+      "light",
       "glamor"
     ],
     "archetype": "Minimalist Platform",
@@ -4513,10 +4933,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "soft-fashion",
     "category": "13. GLAMOR / FASHION / BEAUTY",
     "categoryNumber": "13",
-    "summary": "Soft Fashion visual language and design system.",
+    "summary": "Muted amber editorial print theme, serif-driven typography.",
     "tags": [
-      "soft",
-      "fashion",
+      "editorial",
+      "serif",
+      "light",
+      "glass",
       "glamor"
     ],
     "archetype": "Application Interface",
@@ -4529,10 +4951,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "dark-fashion",
     "category": "13. GLAMOR / FASHION / BEAUTY",
     "categoryNumber": "13",
-    "summary": "Dark Fashion visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
+      "terminal",
+      "mono",
       "dark",
-      "fashion",
       "glamor"
     ],
     "archetype": "Application Interface",
@@ -4545,8 +4968,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "gaming",
     "category": "14. GAMING",
     "categoryNumber": "14",
-    "summary": "Gaming visual language and design system.",
+    "summary": "Vivid violet terminal console theme, monospace typography with pricing.",
     "tags": [
+      "terminal",
+      "mono",
+      "dark",
+      "pricing",
       "gaming"
     ],
     "archetype": "Application Interface",
@@ -4559,9 +4986,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "esports",
     "category": "14. GAMING",
     "categoryNumber": "14",
-    "summary": "Esports visual language and design system.",
+    "summary": "Vivid violet terminal console theme, monospace typography.",
     "tags": [
-      "esports",
+      "terminal",
+      "mono",
+      "dark",
       "gaming"
     ],
     "archetype": "Application Interface",
@@ -4574,9 +5003,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "rpg",
     "category": "14. GAMING",
     "categoryNumber": "14",
-    "summary": "RPG visual language and design system.",
+    "summary": "Vivid magenta editorial print theme, monospace typography.",
     "tags": [
-      "rpg",
+      "editorial",
+      "mono",
+      "serif",
+      "light",
       "gaming"
     ],
     "archetype": "Application Interface",
@@ -4589,10 +5021,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "fantasy-rpg",
     "category": "14. GAMING",
     "categoryNumber": "14",
-    "summary": "Fantasy RPG visual language and design system.",
+    "summary": "Vivid amber editorial print theme, serif-driven typography.",
     "tags": [
-      "fantasy",
-      "rpg",
+      "editorial",
+      "serif",
+      "dark",
+      "glass",
       "gaming"
     ],
     "archetype": "Application Interface",
@@ -4605,10 +5039,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "sci-fi-rpg",
     "category": "14. GAMING",
     "categoryNumber": "14",
-    "summary": "Sci-Fi RPG visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "sci-fi",
-      "rpg",
+      "terminal",
+      "mono",
+      "dark",
+      "glass",
       "gaming"
     ],
     "archetype": "Application Interface",
@@ -4621,9 +5057,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "mmo",
     "category": "14. GAMING",
     "categoryNumber": "14",
-    "summary": "MMO visual language and design system.",
+    "summary": "Vivid violet dark minimal theme, monospace typography.",
     "tags": [
-      "mmo",
+      "dark",
+      "mono",
       "gaming"
     ],
     "archetype": "Application Interface",
@@ -4636,9 +5073,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "strategy",
     "category": "14. GAMING",
     "categoryNumber": "14",
-    "summary": "Strategy visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "strategy",
+      "terminal",
+      "mono",
+      "dark",
       "gaming"
     ],
     "archetype": "Application Interface",
@@ -4651,9 +5090,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "tactical",
     "category": "14. GAMING",
     "categoryNumber": "14",
-    "summary": "Tactical visual language and design system.",
+    "summary": "Vivid cyan terminal console theme, monospace typography.",
     "tags": [
-      "tactical",
+      "terminal",
+      "mono",
+      "dark",
       "gaming"
     ],
     "archetype": "Application Interface",
@@ -4662,13 +5103,15 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-299",
-    "name": "Arcade",
+    "name": "Candy Cab",
     "slug": "arcade-2",
     "category": "14. GAMING",
     "categoryNumber": "14",
-    "summary": "Arcade visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "arcade",
+      "terminal",
+      "mono",
+      "dark",
       "gaming"
     ],
     "archetype": "Application Interface",
@@ -4681,9 +5124,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "dungeon",
     "category": "14. GAMING",
     "categoryNumber": "14",
-    "summary": "Dungeon visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "dungeon",
+      "terminal",
+      "mono",
+      "dark",
       "gaming"
     ],
     "archetype": "Application Interface",
@@ -4696,9 +5141,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "inventory-ui",
     "category": "14. GAMING",
     "categoryNumber": "14",
-    "summary": "Inventory UI visual language and design system.",
+    "summary": "Vivid green terminal console theme, monospace typography.",
     "tags": [
-      "inventory",
+      "terminal",
+      "mono",
+      "dark",
       "gaming"
     ],
     "archetype": "Application Interface",
@@ -4711,9 +5158,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "quest-ui",
     "category": "14. GAMING",
     "categoryNumber": "14",
-    "summary": "Quest UI visual language and design system.",
+    "summary": "Amber editorial print theme, monospace typography.",
     "tags": [
-      "quest",
+      "editorial",
+      "mono",
+      "serif",
+      "dark",
       "gaming"
     ],
     "archetype": "Application Interface",
@@ -4726,10 +5176,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "character-sheet",
     "category": "14. GAMING",
     "categoryNumber": "14",
-    "summary": "Character Sheet visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "character",
-      "sheet",
+      "terminal",
+      "mono",
+      "dark",
       "gaming"
     ],
     "archetype": "Application Interface",
@@ -4742,10 +5193,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "game-hud",
     "category": "14. GAMING",
     "categoryNumber": "14",
-    "summary": "Game HUD visual language and design system.",
+    "summary": "Near-white terminal console theme, monospace typography.",
     "tags": [
-      "game",
-      "hud",
+      "terminal",
+      "mono",
+      "dark",
+      "glass",
       "gaming"
     ],
     "archetype": "Application Interface",
@@ -4758,9 +5211,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "achievement",
     "category": "14. GAMING",
     "categoryNumber": "14",
-    "summary": "Achievement visual language and design system.",
+    "summary": "Vivid amber dark minimal theme, monospace typography.",
     "tags": [
-      "achievement",
+      "dark",
+      "mono",
       "gaming"
     ],
     "archetype": "Application Interface",
@@ -4773,10 +5227,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "loot-collectible",
     "category": "14. GAMING",
     "categoryNumber": "14",
-    "summary": "Loot / Collectible visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "loot",
-      "collectible",
+      "terminal",
+      "mono",
+      "dark",
       "gaming"
     ],
     "archetype": "Application Interface",
@@ -4789,9 +5244,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "fantasy",
     "category": "14. GAMING",
     "categoryNumber": "14",
-    "summary": "Fantasy visual language and design system.",
+    "summary": "Vivid amber editorial print theme, serif-driven typography.",
     "tags": [
-      "fantasy",
+      "editorial",
+      "serif",
+      "light",
       "gaming"
     ],
     "archetype": "Application Interface",
@@ -4804,10 +5261,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "dark-fantasy",
     "category": "14. GAMING",
     "categoryNumber": "14",
-    "summary": "Dark Fantasy visual language and design system.",
+    "summary": "Vivid magenta editorial print theme, monospace typography.",
     "tags": [
+      "editorial",
+      "mono",
+      "serif",
       "dark",
-      "fantasy",
       "gaming"
     ],
     "archetype": "Application Interface",
@@ -4820,10 +5279,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "high-fantasy",
     "category": "14. GAMING",
     "categoryNumber": "14",
-    "summary": "High Fantasy visual language and design system.",
+    "summary": "Vivid violet editorial print theme, serif-driven typography.",
     "tags": [
-      "high",
-      "fantasy",
+      "editorial",
+      "serif",
+      "dark",
+      "glass",
       "gaming"
     ],
     "archetype": "Application Interface",
@@ -4836,9 +5297,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "post-apocalyptic",
     "category": "14. GAMING",
     "categoryNumber": "14",
-    "summary": "Post-Apocalyptic visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "post-apocalyptic",
+      "terminal",
+      "mono",
+      "dark",
       "gaming"
     ],
     "archetype": "Application Interface",
@@ -4851,10 +5314,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "horror-game",
     "category": "14. GAMING",
     "categoryNumber": "14",
-    "summary": "Horror Game visual language and design system.",
+    "summary": "Vivid magenta editorial print theme, monospace typography.",
     "tags": [
-      "horror",
-      "game",
+      "editorial",
+      "mono",
+      "serif",
+      "dark",
       "gaming"
     ],
     "archetype": "Application Interface",
@@ -4867,9 +5332,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "survival",
     "category": "14. GAMING",
     "categoryNumber": "14",
-    "summary": "Survival visual language and design system.",
+    "summary": "Vivid green terminal console theme, monospace typography.",
     "tags": [
-      "survival",
+      "terminal",
+      "mono",
+      "dark",
       "gaming"
     ],
     "archetype": "Application Interface",
@@ -4882,9 +5349,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "steampunk",
     "category": "14. GAMING",
     "categoryNumber": "14",
-    "summary": "Steampunk visual language and design system.",
+    "summary": "Vivid amber editorial print theme, monospace typography.",
     "tags": [
-      "steampunk",
+      "editorial",
+      "mono",
+      "serif",
+      "dark",
       "gaming"
     ],
     "archetype": "Application Interface",
@@ -4897,9 +5367,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "dieselpunk",
     "category": "14. GAMING",
     "categoryNumber": "14",
-    "summary": "Dieselpunk visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "dieselpunk",
+      "terminal",
+      "mono",
+      "dark",
       "gaming"
     ],
     "archetype": "Application Interface",
@@ -4912,11 +5384,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "pure-black",
     "category": "15. DARK THEMES",
     "categoryNumber": "15",
-    "summary": "Pure Black visual language and design system.",
+    "summary": "Near-white terminal console theme, monospace typography.",
     "tags": [
-      "pure",
-      "black",
-      "dark-themes"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -4928,11 +5400,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "oled-black",
     "category": "15. DARK THEMES",
     "categoryNumber": "15",
-    "summary": "OLED Black visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "oled",
-      "black",
-      "dark-themes"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -4944,10 +5416,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "midnight",
     "category": "15. DARK THEMES",
     "categoryNumber": "15",
-    "summary": "Midnight visual language and design system.",
+    "summary": "Vivid violet editorial print theme, serif-driven typography.",
     "tags": [
-      "midnight",
-      "dark-themes"
+      "editorial",
+      "serif",
+      "dark",
+      "glass"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -4959,10 +5433,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "charcoal",
     "category": "15. DARK THEMES",
     "categoryNumber": "15",
-    "summary": "Charcoal visual language and design system.",
+    "summary": "Near-white editorial print theme, serif-driven typography.",
     "tags": [
-      "charcoal",
-      "dark-themes"
+      "editorial",
+      "serif",
+      "dark"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -4974,10 +5449,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "graphite",
     "category": "15. DARK THEMES",
     "categoryNumber": "15",
-    "summary": "Graphite visual language and design system.",
+    "summary": "Soft gray terminal console theme, monospace typography.",
     "tags": [
-      "graphite",
-      "dark-themes"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -4989,10 +5465,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "obsidian",
     "category": "15. DARK THEMES",
     "categoryNumber": "15",
-    "summary": "Obsidian visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "obsidian",
-      "dark-themes"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5004,10 +5481,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "noir",
     "category": "15. DARK THEMES",
     "categoryNumber": "15",
-    "summary": "Noir visual language and design system.",
+    "summary": "Vivid magenta editorial print theme, monospace typography with pricing.",
     "tags": [
-      "noir",
-      "dark-themes"
+      "editorial",
+      "mono",
+      "serif",
+      "dark",
+      "pricing"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5019,11 +5499,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "dark-editorial",
     "category": "15. DARK THEMES",
     "categoryNumber": "15",
-    "summary": "Dark Editorial visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "dark",
-      "editorial",
-      "dark-themes"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Editorial Publication & Journal",
     "archetypeFamily": "editorial",
@@ -5031,15 +5511,16 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-323",
-    "name": "Dark Luxury",
+    "name": "Nero Marquina",
     "slug": "dark-luxury-2",
     "category": "15. DARK THEMES",
     "categoryNumber": "15",
-    "summary": "Dark Luxury visual language and design system.",
+    "summary": "Vivid amber editorial print theme, serif-driven typography.",
     "tags": [
+      "editorial",
+      "serif",
       "dark",
-      "luxury",
-      "dark-themes"
+      "glass"
     ],
     "archetype": "Maison & Lookbook Showroom",
     "archetypeFamily": "luxury",
@@ -5051,11 +5532,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "dark-minimal",
     "category": "15. DARK THEMES",
     "categoryNumber": "15",
-    "summary": "Dark Minimal visual language and design system.",
+    "summary": "Emerald dark minimal theme, monospace typography.",
     "tags": [
       "dark",
-      "minimal",
-      "dark-themes"
+      "mono"
     ],
     "archetype": "Minimalist Platform",
     "archetypeFamily": "minimalism",
@@ -5067,11 +5547,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "dark-glass",
     "category": "15. DARK THEMES",
     "categoryNumber": "15",
-    "summary": "Dark Glass visual language and design system.",
+    "summary": "Light cyan dark minimal theme, monospace typography.",
     "tags": [
       "dark",
-      "glass",
-      "dark-themes"
+      "mono",
+      "glass"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5083,11 +5563,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "dark-industrial",
     "category": "15. DARK THEMES",
     "categoryNumber": "15",
-    "summary": "Dark Industrial visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "dark",
-      "industrial",
-      "dark-themes"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5099,11 +5579,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "dark-cyber",
     "category": "15. DARK THEMES",
     "categoryNumber": "15",
-    "summary": "Dark Cyber visual language and design system.",
+    "summary": "Vivid violet terminal console theme, monospace typography.",
     "tags": [
-      "dark",
-      "cyber",
-      "dark-themes"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5115,11 +5595,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "dark-academia",
     "category": "15. DARK THEMES",
     "categoryNumber": "15",
-    "summary": "Dark Academia visual language and design system.",
+    "summary": "Amber editorial print theme, monospace typography.",
     "tags": [
-      "dark",
-      "academia",
-      "dark-themes"
+      "editorial",
+      "mono",
+      "serif",
+      "dark"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5127,15 +5608,16 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-329",
-    "name": "Dark Fantasy",
+    "name": "Dark Fantasy Grimoire",
     "slug": "dark-fantasy-2",
     "category": "15. DARK THEMES",
     "categoryNumber": "15",
-    "summary": "Dark Fantasy visual language and design system.",
+    "summary": "Vivid violet editorial print theme, monospace typography.",
     "tags": [
-      "dark",
-      "fantasy",
-      "dark-themes"
+      "editorial",
+      "mono",
+      "serif",
+      "dark"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5147,11 +5629,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "dark-art",
     "category": "15. DARK THEMES",
     "categoryNumber": "15",
-    "summary": "Dark Art visual language and design system.",
+    "summary": "Vivid amber editorial print theme, monospace typography.",
     "tags": [
-      "dark",
-      "art",
-      "dark-themes"
+      "editorial",
+      "mono",
+      "serif",
+      "dark"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5163,11 +5646,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "dark-tech",
     "category": "15. DARK THEMES",
     "categoryNumber": "15",
-    "summary": "Dark Tech visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "dark",
-      "tech",
-      "dark-themes"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5179,11 +5662,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "dark-corporate",
     "category": "15. DARK THEMES",
     "categoryNumber": "15",
-    "summary": "Dark Corporate visual language and design system.",
+    "summary": "Vivid amber editorial print theme, serif-driven typography with pricing.",
     "tags": [
+      "editorial",
+      "serif",
       "dark",
-      "corporate",
-      "dark-themes"
+      "pricing"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5195,10 +5679,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "nightclub",
     "category": "15. DARK THEMES",
     "categoryNumber": "15",
-    "summary": "Nightclub visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "nightclub",
-      "dark-themes"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5210,10 +5695,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "shadow",
     "category": "15. DARK THEMES",
     "categoryNumber": "15",
-    "summary": "Shadow visual language and design system.",
+    "summary": "Amber editorial print theme, serif-driven typography.",
     "tags": [
-      "shadow",
-      "dark-themes"
+      "editorial",
+      "serif",
+      "dark"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5225,11 +5711,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "black-white",
     "category": "15. DARK THEMES",
     "categoryNumber": "15",
-    "summary": "Black & White visual language and design system.",
+    "summary": "Soft gray terminal console theme, monospace typography.",
     "tags": [
-      "black",
-      "white",
-      "dark-themes"
+      "terminal",
+      "mono",
+      "dark"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5241,11 +5727,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "pure-white",
     "category": "16. LIGHT THEMES",
     "categoryNumber": "16",
-    "summary": "Pure White visual language and design system.",
+    "summary": "Near-black monospace technical theme, monospace typography.",
     "tags": [
-      "pure",
-      "white",
-      "light-themes"
+      "monospace",
+      "mono",
+      "light"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5257,10 +5743,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "off-white",
     "category": "16. LIGHT THEMES",
     "categoryNumber": "16",
-    "summary": "Off-White visual language and design system.",
+    "summary": "Vivid amber monospace technical theme, monospace typography.",
     "tags": [
-      "off-white",
-      "light-themes"
+      "monospace",
+      "mono",
+      "light"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5272,10 +5759,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "paper",
     "category": "16. LIGHT THEMES",
     "categoryNumber": "16",
-    "summary": "Paper visual language and design system.",
+    "summary": "Muted amber editorial print theme, serif-driven typography.",
     "tags": [
-      "paper",
-      "light-themes"
+      "editorial",
+      "serif",
+      "light"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5287,10 +5775,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "ivory",
     "category": "16. LIGHT THEMES",
     "categoryNumber": "16",
-    "summary": "Ivory visual language and design system.",
+    "summary": "Amber editorial print theme, serif-driven typography.",
     "tags": [
-      "ivory",
-      "light-themes"
+      "editorial",
+      "serif",
+      "light"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5302,10 +5791,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "cream",
     "category": "16. LIGHT THEMES",
     "categoryNumber": "16",
-    "summary": "Cream visual language and design system.",
+    "summary": "Vivid amber editorial print theme, serif-driven typography.",
     "tags": [
-      "cream",
-      "light-themes"
+      "editorial",
+      "serif",
+      "light"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5317,11 +5807,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "warm-white",
     "category": "16. LIGHT THEMES",
     "categoryNumber": "16",
-    "summary": "Warm White visual language and design system.",
+    "summary": "Muted amber editorial print theme, serif-driven typography.",
     "tags": [
-      "warm",
-      "white",
-      "light-themes"
+      "editorial",
+      "serif",
+      "light"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5333,11 +5823,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "cool-white",
     "category": "16. LIGHT THEMES",
     "categoryNumber": "16",
-    "summary": "Cool White visual language and design system.",
+    "summary": "Vivid blue light product theme, monospace typography.",
     "tags": [
-      "cool",
-      "white",
-      "light-themes"
+      "light",
+      "mono"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5349,11 +5838,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "soft-light",
     "category": "16. LIGHT THEMES",
     "categoryNumber": "16",
-    "summary": "Soft Light visual language and design system.",
+    "summary": "Vivid amber light product theme, monospace typography.",
     "tags": [
-      "soft",
       "light",
-      "light-themes"
+      "mono"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5365,11 +5853,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "light-minimal",
     "category": "16. LIGHT THEMES",
     "categoryNumber": "16",
-    "summary": "Light Minimal visual language and design system.",
+    "summary": "Vivid blue light product theme, monospace typography with modal dialogs.",
     "tags": [
       "light",
-      "minimal",
-      "light-themes"
+      "mono",
+      "modal"
     ],
     "archetype": "Minimalist Platform",
     "archetypeFamily": "minimalism",
@@ -5381,11 +5869,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "light-editorial",
     "category": "16. LIGHT THEMES",
     "categoryNumber": "16",
-    "summary": "Light Editorial visual language and design system.",
+    "summary": "Charcoal editorial print theme, serif-driven typography.",
     "tags": [
-      "light",
       "editorial",
-      "light-themes"
+      "serif",
+      "light"
     ],
     "archetype": "Editorial Publication & Journal",
     "archetypeFamily": "editorial",
@@ -5397,11 +5885,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "light-luxury",
     "category": "16. LIGHT THEMES",
     "categoryNumber": "16",
-    "summary": "Light Luxury visual language and design system.",
+    "summary": "Vivid blue editorial print theme, serif-driven typography.",
     "tags": [
-      "light",
-      "luxury",
-      "light-themes"
+      "editorial",
+      "serif",
+      "light"
     ],
     "archetype": "Maison & Lookbook Showroom",
     "archetypeFamily": "luxury",
@@ -5413,11 +5901,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "light-glass",
     "category": "16. LIGHT THEMES",
     "categoryNumber": "16",
-    "summary": "Light Glass visual language and design system.",
+    "summary": "Vivid blue light product theme, monospace typography.",
     "tags": [
       "light",
-      "glass",
-      "light-themes"
+      "mono",
+      "glass"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5429,10 +5917,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "paper-ui",
     "category": "16. LIGHT THEMES",
     "categoryNumber": "16",
-    "summary": "Paper UI visual language and design system.",
+    "summary": "Vivid amber monospace technical theme, monospace typography.",
     "tags": [
-      "paper",
-      "light-themes"
+      "monospace",
+      "mono",
+      "light"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5444,11 +5933,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "bright-tech",
     "category": "16. LIGHT THEMES",
     "categoryNumber": "16",
-    "summary": "Bright Tech visual language and design system.",
+    "summary": "Vivid green monospace technical theme, monospace typography.",
     "tags": [
-      "bright",
-      "tech",
-      "light-themes"
+      "monospace",
+      "mono",
+      "light"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5460,10 +5949,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "airy",
     "category": "16. LIGHT THEMES",
     "categoryNumber": "16",
-    "summary": "Airy visual language and design system.",
+    "summary": "Vivid blue light product theme, monospace typography.",
     "tags": [
-      "airy",
-      "light-themes"
+      "light",
+      "mono",
+      "glass"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5475,11 +5965,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "clean-white",
     "category": "16. LIGHT THEMES",
     "categoryNumber": "16",
-    "summary": "Clean White visual language and design system.",
+    "summary": "Vivid blue monospace technical theme, monospace typography.",
     "tags": [
-      "clean",
-      "white",
-      "light-themes"
+      "monospace",
+      "mono",
+      "light"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5491,10 +5981,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "high-key",
     "category": "16. LIGHT THEMES",
     "categoryNumber": "16",
-    "summary": "High-Key visual language and design system.",
+    "summary": "Near-black swiss flat theme, monospace typography.",
     "tags": [
-      "high-key",
-      "light-themes"
+      "swiss",
+      "mono",
+      "light"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5502,12 +5993,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-353",
-    "name": "Paper",
+    "name": "Paper Fold",
     "slug": "paper-2",
     "category": "17. PAPER / PHYSICAL / HANDMADE",
     "categoryNumber": "17",
-    "summary": "Paper visual language and design system.",
+    "summary": "Muted amber light product theme, monospace typography.",
     "tags": [
+      "light",
+      "mono",
       "paper"
     ],
     "archetype": "Application Interface",
@@ -5520,10 +6013,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "paper-cut",
     "category": "17. PAPER / PHYSICAL / HANDMADE",
     "categoryNumber": "17",
-    "summary": "Paper Cut visual language and design system.",
+    "summary": "Vivid cyan light product theme, monospace typography with interactive widgets.",
     "tags": [
-      "paper",
-      "cut"
+      "light",
+      "mono",
+      "serif",
+      "interactive",
+      "paper"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -5535,9 +6031,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "notebook",
     "category": "17. PAPER / PHYSICAL / HANDMADE",
     "categoryNumber": "17",
-    "summary": "Notebook visual language and design system.",
+    "summary": "Amber editorial print theme, serif-driven typography.",
     "tags": [
-      "notebook",
+      "editorial",
+      "serif",
+      "light",
       "paper"
     ],
     "archetype": "Application Interface",
@@ -5550,9 +6048,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "sketchbook",
     "category": "17. PAPER / PHYSICAL / HANDMADE",
     "categoryNumber": "17",
-    "summary": "Sketchbook visual language and design system.",
+    "summary": "Amber editorial print theme, serif-driven typography.",
     "tags": [
-      "sketchbook",
+      "editorial",
+      "serif",
+      "light",
       "paper"
     ],
     "archetype": "Application Interface",
@@ -5565,9 +6065,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "journal",
     "category": "17. PAPER / PHYSICAL / HANDMADE",
     "categoryNumber": "17",
-    "summary": "Journal visual language and design system.",
+    "summary": "Vivid amber editorial print theme, monospace typography.",
     "tags": [
-      "journal",
+      "editorial",
+      "mono",
+      "serif",
+      "dark",
       "paper"
     ],
     "archetype": "Editorial Publication & Journal",
@@ -5580,9 +6083,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "handwritten",
     "category": "17. PAPER / PHYSICAL / HANDMADE",
     "categoryNumber": "17",
-    "summary": "Handwritten visual language and design system.",
+    "summary": "Vivid magenta editorial print theme, serif-driven typography.",
     "tags": [
-      "handwritten",
+      "editorial",
+      "serif",
+      "light",
       "paper"
     ],
     "archetype": "Application Interface",
@@ -5595,9 +6100,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "hand-drawn",
     "category": "17. PAPER / PHYSICAL / HANDMADE",
     "categoryNumber": "17",
-    "summary": "Hand-Drawn visual language and design system.",
+    "summary": "Vivid magenta editorial print theme, monospace typography.",
     "tags": [
-      "hand-drawn",
+      "editorial",
+      "mono",
+      "serif",
+      "light",
       "paper"
     ],
     "archetype": "Application Interface",
@@ -5610,9 +6118,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "doodle",
     "category": "17. PAPER / PHYSICAL / HANDMADE",
     "categoryNumber": "17",
-    "summary": "Doodle visual language and design system.",
+    "summary": "Muted blue monospace technical theme, monospace typography.",
     "tags": [
-      "doodle",
+      "monospace",
+      "mono",
+      "light",
       "paper"
     ],
     "archetype": "Application Interface",
@@ -5625,9 +6135,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "ink",
     "category": "17. PAPER / PHYSICAL / HANDMADE",
     "categoryNumber": "17",
-    "summary": "Ink visual language and design system.",
+    "summary": "Vivid magenta editorial print theme, serif-driven typography.",
     "tags": [
-      "ink",
+      "editorial",
+      "serif",
+      "light",
       "paper"
     ],
     "archetype": "Application Interface",
@@ -5640,9 +6152,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "watercolor",
     "category": "17. PAPER / PHYSICAL / HANDMADE",
     "categoryNumber": "17",
-    "summary": "Watercolor visual language and design system.",
+    "summary": "Vivid magenta editorial print theme, serif-driven typography.",
     "tags": [
-      "watercolor",
+      "editorial",
+      "serif",
+      "light",
       "paper"
     ],
     "archetype": "Application Interface",
@@ -5655,9 +6169,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "printmaking",
     "category": "17. PAPER / PHYSICAL / HANDMADE",
     "categoryNumber": "17",
-    "summary": "Printmaking visual language and design system.",
+    "summary": "Vivid amber editorial print theme, monospace typography.",
     "tags": [
-      "printmaking",
+      "editorial",
+      "mono",
+      "serif",
+      "light",
       "paper"
     ],
     "archetype": "Application Interface",
@@ -5670,9 +6187,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "risograph",
     "category": "17. PAPER / PHYSICAL / HANDMADE",
     "categoryNumber": "17",
-    "summary": "Risograph visual language and design system.",
+    "summary": "Vivid blue light product theme, sans-driven typography with interactive widgets.",
     "tags": [
-      "risograph",
+      "light",
+      "interactive",
       "paper"
     ],
     "archetype": "Application Interface",
@@ -5685,10 +6203,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "screen-print",
     "category": "17. PAPER / PHYSICAL / HANDMADE",
     "categoryNumber": "17",
-    "summary": "Screen Print visual language and design system.",
+    "summary": "Vivid blue monospace technical theme, monospace typography.",
     "tags": [
-      "screen",
-      "print",
+      "monospace",
+      "mono",
+      "light",
       "paper"
     ],
     "archetype": "Application Interface",
@@ -5701,9 +6220,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "letterpress",
     "category": "17. PAPER / PHYSICAL / HANDMADE",
     "categoryNumber": "17",
-    "summary": "Letterpress visual language and design system.",
+    "summary": "Vivid magenta editorial print theme, monospace typography.",
     "tags": [
-      "letterpress",
+      "editorial",
+      "mono",
+      "serif",
+      "light",
       "paper"
     ],
     "archetype": "Application Interface",
@@ -5716,9 +6238,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "woodblock",
     "category": "17. PAPER / PHYSICAL / HANDMADE",
     "categoryNumber": "17",
-    "summary": "Woodblock visual language and design system.",
+    "summary": "Vivid amber editorial print theme, serif-driven typography.",
     "tags": [
-      "woodblock",
+      "editorial",
+      "serif",
+      "light",
       "paper"
     ],
     "archetype": "Application Interface",
@@ -5731,9 +6255,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "collage-paper",
     "category": "17. PAPER / PHYSICAL / HANDMADE",
     "categoryNumber": "17",
-    "summary": "Collage Paper visual language and design system.",
+    "summary": "Vivid amber editorial print theme, monospace typography.",
     "tags": [
-      "collage",
+      "editorial",
+      "mono",
+      "serif",
+      "light",
       "paper"
     ],
     "archetype": "Application Interface",
@@ -5746,9 +6273,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "craft",
     "category": "17. PAPER / PHYSICAL / HANDMADE",
     "categoryNumber": "17",
-    "summary": "Craft visual language and design system.",
+    "summary": "Vivid amber editorial print theme, monospace typography.",
     "tags": [
-      "craft",
+      "editorial",
+      "mono",
+      "serif",
+      "dark",
       "paper"
     ],
     "archetype": "Application Interface",
@@ -5761,9 +6291,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "stationery",
     "category": "17. PAPER / PHYSICAL / HANDMADE",
     "categoryNumber": "17",
-    "summary": "Stationery visual language and design system.",
+    "summary": "Vivid amber editorial print theme, serif-driven typography.",
     "tags": [
-      "stationery",
+      "editorial",
+      "serif",
+      "light",
       "paper"
     ],
     "archetype": "Application Interface",
@@ -5776,9 +6308,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "blueprint-paper",
     "category": "17. PAPER / PHYSICAL / HANDMADE",
     "categoryNumber": "17",
-    "summary": "Blueprint Paper visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "blueprint",
+      "terminal",
+      "mono",
+      "dark",
       "paper"
     ],
     "archetype": "Application Interface",
@@ -5791,9 +6325,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "parchment",
     "category": "17. PAPER / PHYSICAL / HANDMADE",
     "categoryNumber": "17",
-    "summary": "Parchment visual language and design system.",
+    "summary": "Vivid magenta editorial print theme, monospace typography.",
     "tags": [
-      "parchment",
+      "editorial",
+      "mono",
+      "serif",
+      "light",
       "paper"
     ],
     "archetype": "Application Interface",
@@ -5806,9 +6343,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "receipt",
     "category": "17. PAPER / PHYSICAL / HANDMADE",
     "categoryNumber": "17",
-    "summary": "Receipt visual language and design system.",
+    "summary": "Vivid magenta monospace technical theme, monospace typography with pricing.",
     "tags": [
-      "receipt",
+      "monospace",
+      "mono",
+      "light",
+      "pricing",
       "paper"
     ],
     "archetype": "Application Interface",
@@ -5821,9 +6361,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "ticket",
     "category": "17. PAPER / PHYSICAL / HANDMADE",
     "categoryNumber": "17",
-    "summary": "Ticket visual language and design system.",
+    "summary": "Vivid magenta monospace technical theme, monospace typography with pricing.",
     "tags": [
-      "ticket",
+      "monospace",
+      "mono",
+      "light",
+      "pricing",
       "paper"
     ],
     "archetype": "Application Interface",
@@ -5836,9 +6379,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "poster",
     "category": "17. PAPER / PHYSICAL / HANDMADE",
     "categoryNumber": "17",
-    "summary": "Poster visual language and design system.",
+    "summary": "Vivid magenta swiss flat theme, monospace typography.",
     "tags": [
-      "poster",
+      "swiss",
+      "mono",
+      "light",
       "paper"
     ],
     "archetype": "Application Interface",
@@ -5851,9 +6396,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "chrome",
     "category": "18. METALLIC / MATERIAL THEMES",
     "categoryNumber": "18",
-    "summary": "Chrome visual language and design system.",
+    "summary": "Muted blue terminal console theme, monospace typography.",
     "tags": [
-      "chrome",
+      "terminal",
+      "mono",
+      "dark",
       "metallic"
     ],
     "archetype": "Application Interface",
@@ -5866,10 +6413,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "liquid-chrome",
     "category": "18. METALLIC / MATERIAL THEMES",
     "categoryNumber": "18",
-    "summary": "Liquid Chrome visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "liquid",
-      "chrome",
+      "terminal",
+      "mono",
+      "dark",
       "metallic"
     ],
     "archetype": "Application Interface",
@@ -5882,9 +6430,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "silver",
     "category": "18. METALLIC / MATERIAL THEMES",
     "categoryNumber": "18",
-    "summary": "Silver visual language and design system.",
+    "summary": "Muted blue editorial print theme, serif-driven typography.",
     "tags": [
-      "silver",
+      "editorial",
+      "serif",
+      "dark",
       "metallic"
     ],
     "archetype": "Application Interface",
@@ -5897,9 +6447,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "titanium",
     "category": "18. METALLIC / MATERIAL THEMES",
     "categoryNumber": "18",
-    "summary": "Titanium visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "titanium",
+      "terminal",
+      "mono",
+      "dark",
       "metallic"
     ],
     "archetype": "Application Interface",
@@ -5912,9 +6464,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "steel",
     "category": "18. METALLIC / MATERIAL THEMES",
     "categoryNumber": "18",
-    "summary": "Steel visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "steel",
+      "terminal",
+      "mono",
+      "dark",
       "metallic"
     ],
     "archetype": "Application Interface",
@@ -5927,10 +6481,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "brushed-metal",
     "category": "18. METALLIC / MATERIAL THEMES",
     "categoryNumber": "18",
-    "summary": "Brushed Metal visual language and design system.",
+    "summary": "Vivid cyan terminal console theme, monospace typography.",
     "tags": [
-      "brushed",
-      "metal",
+      "terminal",
+      "mono",
+      "dark",
       "metallic"
     ],
     "archetype": "Application Interface",
@@ -5943,9 +6498,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "copper",
     "category": "18. METALLIC / MATERIAL THEMES",
     "categoryNumber": "18",
-    "summary": "Copper visual language and design system.",
+    "summary": "Vivid amber editorial print theme, monospace typography.",
     "tags": [
-      "copper",
+      "editorial",
+      "mono",
+      "serif",
+      "dark",
       "metallic"
     ],
     "archetype": "Application Interface",
@@ -5958,9 +6516,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "bronze",
     "category": "18. METALLIC / MATERIAL THEMES",
     "categoryNumber": "18",
-    "summary": "Bronze visual language and design system.",
+    "summary": "Vivid cyan editorial print theme, monospace typography.",
     "tags": [
-      "bronze",
+      "editorial",
+      "mono",
+      "serif",
+      "dark",
       "metallic"
     ],
     "archetype": "Application Interface",
@@ -5973,9 +6534,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "gold",
     "category": "18. METALLIC / MATERIAL THEMES",
     "categoryNumber": "18",
-    "summary": "Gold visual language and design system.",
+    "summary": "Vivid amber editorial print theme, monospace typography.",
     "tags": [
-      "gold",
+      "editorial",
+      "mono",
+      "serif",
+      "dark",
       "metallic"
     ],
     "archetype": "Application Interface",
@@ -5988,10 +6552,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "rose-gold",
     "category": "18. METALLIC / MATERIAL THEMES",
     "categoryNumber": "18",
-    "summary": "Rose Gold visual language and design system.",
+    "summary": "Magenta editorial print theme, monospace typography.",
     "tags": [
-      "rose",
-      "gold",
+      "editorial",
+      "mono",
+      "serif",
+      "dark",
       "metallic"
     ],
     "archetype": "Application Interface",
@@ -6004,9 +6570,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "iron",
     "category": "18. METALLIC / MATERIAL THEMES",
     "categoryNumber": "18",
-    "summary": "Iron visual language and design system.",
+    "summary": "Vivid amber editorial print theme, monospace typography.",
     "tags": [
-      "iron",
+      "editorial",
+      "mono",
+      "serif",
+      "dark",
       "metallic"
     ],
     "archetype": "Application Interface",
@@ -6019,10 +6588,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "industrial-metal",
     "category": "18. METALLIC / MATERIAL THEMES",
     "categoryNumber": "18",
-    "summary": "Industrial Metal visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "industrial",
-      "metal",
+      "terminal",
+      "mono",
+      "dark",
       "metallic"
     ],
     "archetype": "Application Interface",
@@ -6035,10 +6605,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "polished-metal",
     "category": "18. METALLIC / MATERIAL THEMES",
     "categoryNumber": "18",
-    "summary": "Polished Metal visual language and design system.",
+    "summary": "Vivid blue dark minimal theme, monospace typography.",
     "tags": [
-      "polished",
-      "metal",
+      "dark",
+      "mono",
+      "glass",
       "metallic"
     ],
     "archetype": "Application Interface",
@@ -6051,9 +6622,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "machined",
     "category": "18. METALLIC / MATERIAL THEMES",
     "categoryNumber": "18",
-    "summary": "Machined visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "machined",
+      "terminal",
+      "mono",
+      "dark",
       "metallic"
     ],
     "archetype": "Application Interface",
@@ -6066,9 +6639,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "reflective",
     "category": "18. METALLIC / MATERIAL THEMES",
     "categoryNumber": "18",
-    "summary": "Reflective visual language and design system.",
+    "summary": "Vivid green terminal console theme, monospace typography.",
     "tags": [
-      "reflective",
+      "terminal",
+      "mono",
+      "dark",
       "metallic"
     ],
     "archetype": "Application Interface",
@@ -6081,9 +6656,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "iridescent",
     "category": "18. METALLIC / MATERIAL THEMES",
     "categoryNumber": "18",
-    "summary": "Iridescent visual language and design system.",
+    "summary": "Vivid violet cinematic dark theme, monospace typography.",
     "tags": [
-      "iridescent",
+      "cinematic",
+      "mono",
+      "dark",
+      "glass",
       "metallic"
     ],
     "archetype": "Application Interface",
@@ -6096,9 +6674,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "neon",
     "category": "19. ENERGY / GLOW / LIGHT",
     "categoryNumber": "19",
-    "summary": "Neon visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "neon",
+      "terminal",
+      "mono",
+      "dark",
       "energy"
     ],
     "archetype": "Application Interface",
@@ -6111,10 +6691,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "neon-grid",
     "category": "19. ENERGY / GLOW / LIGHT",
     "categoryNumber": "19",
-    "summary": "Neon Grid visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "neon",
-      "grid",
+      "terminal",
+      "mono",
+      "dark",
       "energy"
     ],
     "archetype": "Application Interface",
@@ -6127,9 +6708,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "laser",
     "category": "19. ENERGY / GLOW / LIGHT",
     "categoryNumber": "19",
-    "summary": "Laser visual language and design system.",
+    "summary": "Near-white terminal console theme, monospace typography.",
     "tags": [
-      "laser",
+      "terminal",
+      "mono",
+      "dark",
       "energy"
     ],
     "archetype": "Application Interface",
@@ -6142,9 +6725,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "glow",
     "category": "19. ENERGY / GLOW / LIGHT",
     "categoryNumber": "19",
-    "summary": "Glow visual language and design system.",
+    "summary": "Vivid cyan terminal console theme, monospace typography.",
     "tags": [
-      "glow",
+      "terminal",
+      "mono",
+      "dark",
       "energy"
     ],
     "archetype": "Application Interface",
@@ -6157,9 +6742,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "luminous",
     "category": "19. ENERGY / GLOW / LIGHT",
     "categoryNumber": "19",
-    "summary": "Luminous visual language and design system.",
+    "summary": "Vivid magenta light product theme, monospace typography.",
     "tags": [
-      "luminous",
+      "light",
+      "mono",
+      "glass",
       "energy"
     ],
     "archetype": "Spatial & Refractive Platform",
@@ -6172,9 +6759,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "bioluminescent",
     "category": "19. ENERGY / GLOW / LIGHT",
     "categoryNumber": "19",
-    "summary": "Bioluminescent visual language and design system.",
+    "summary": "Near-black terminal console theme, monospace typography.",
     "tags": [
-      "bioluminescent",
+      "terminal",
+      "mono",
+      "dark",
       "energy"
     ],
     "archetype": "Application Interface",
@@ -6187,9 +6776,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "electric",
     "category": "19. ENERGY / GLOW / LIGHT",
     "categoryNumber": "19",
-    "summary": "Electric visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "electric",
+      "terminal",
+      "mono",
+      "dark",
       "energy"
     ],
     "archetype": "Application Interface",
@@ -6202,8 +6793,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "uv",
     "category": "19. ENERGY / GLOW / LIGHT",
     "categoryNumber": "19",
-    "summary": "UV visual language and design system.",
+    "summary": "Vivid violet terminal console theme, monospace typography.",
     "tags": [
+      "terminal",
+      "mono",
+      "dark",
       "energy"
     ],
     "archetype": "Application Interface",
@@ -6216,9 +6810,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "blacklight",
     "category": "19. ENERGY / GLOW / LIGHT",
     "categoryNumber": "19",
-    "summary": "Blacklight visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "blacklight",
+      "terminal",
+      "mono",
+      "dark",
       "energy"
     ],
     "archetype": "Application Interface",
@@ -6231,9 +6827,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "led",
     "category": "19. ENERGY / GLOW / LIGHT",
     "categoryNumber": "19",
-    "summary": "LED visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "led",
+      "terminal",
+      "mono",
+      "dark",
       "energy"
     ],
     "archetype": "Application Interface",
@@ -6246,10 +6844,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "light-trails",
     "category": "19. ENERGY / GLOW / LIGHT",
     "categoryNumber": "19",
-    "summary": "Light Trails visual language and design system.",
+    "summary": "Vivid magenta dark minimal theme, monospace typography.",
     "tags": [
-      "light",
-      "trails",
+      "dark",
+      "mono",
       "energy"
     ],
     "archetype": "Application Interface",
@@ -6262,9 +6860,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "particle",
     "category": "19. ENERGY / GLOW / LIGHT",
     "categoryNumber": "19",
-    "summary": "Particle visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "particle",
+      "terminal",
+      "mono",
+      "dark",
       "energy"
     ],
     "archetype": "Application Interface",
@@ -6277,10 +6877,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "energy-field",
     "category": "19. ENERGY / GLOW / LIGHT",
     "categoryNumber": "19",
-    "summary": "Energy Field visual language and design system.",
+    "summary": "Vivid violet terminal console theme, monospace typography.",
     "tags": [
-      "energy",
-      "field"
+      "terminal",
+      "mono",
+      "dark",
+      "energy"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -6292,9 +6894,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "aurora",
     "category": "19. ENERGY / GLOW / LIGHT",
     "categoryNumber": "19",
-    "summary": "Aurora visual language and design system.",
+    "summary": "Violet cinematic dark theme, monospace typography.",
     "tags": [
-      "aurora",
+      "cinematic",
+      "mono",
+      "dark",
+      "glass",
       "energy"
     ],
     "archetype": "Spatial & Refractive Platform",
@@ -6307,10 +6912,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "electric-gradient",
     "category": "19. ENERGY / GLOW / LIGHT",
     "categoryNumber": "19",
-    "summary": "Electric Gradient visual language and design system.",
+    "summary": "Vivid magenta cinematic dark theme, monospace typography.",
     "tags": [
-      "electric",
-      "gradient",
+      "cinematic",
+      "mono",
+      "dark",
+      "glass",
       "energy"
     ],
     "archetype": "Application Interface",
@@ -6323,10 +6930,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "cyber-glow",
     "category": "19. ENERGY / GLOW / LIGHT",
     "categoryNumber": "19",
-    "summary": "Cyber Glow visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "cyber",
-      "glow",
+      "terminal",
+      "mono",
+      "dark",
       "energy"
     ],
     "archetype": "Application Interface",
@@ -6339,10 +6947,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "radial-glow",
     "category": "19. ENERGY / GLOW / LIGHT",
     "categoryNumber": "19",
-    "summary": "Radial Glow visual language and design system.",
+    "summary": "Vivid violet cinematic dark theme, monospace typography.",
     "tags": [
-      "radial",
-      "glow",
+      "cinematic",
+      "mono",
+      "dark",
+      "glass",
       "energy"
     ],
     "archetype": "Application Interface",
@@ -6355,10 +6965,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "ambient-light",
     "category": "19. ENERGY / GLOW / LIGHT",
     "categoryNumber": "19",
-    "summary": "Ambient Light visual language and design system.",
+    "summary": "Vivid magenta dark minimal theme, monospace typography.",
     "tags": [
-      "ambient",
-      "light",
+      "dark",
+      "mono",
+      "glass",
       "energy"
     ],
     "archetype": "Application Interface",
@@ -6371,8 +6982,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "abstract",
     "category": "20. ABSTRACT / ARTISTIC",
     "categoryNumber": "20",
-    "summary": "Abstract visual language and design system.",
+    "summary": "Vivid magenta editorial print theme, monospace typography.",
     "tags": [
+      "editorial",
+      "mono",
+      "serif",
+      "light",
       "abstract"
     ],
     "archetype": "Application Interface",
@@ -6385,10 +7000,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "generative-art",
     "category": "20. ABSTRACT / ARTISTIC",
     "categoryNumber": "20",
-    "summary": "Generative Art visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "generative",
-      "art",
+      "terminal",
+      "mono",
+      "dark",
       "abstract"
     ],
     "archetype": "Application Interface",
@@ -6401,9 +7017,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "procedural",
     "category": "20. ABSTRACT / ARTISTIC",
     "categoryNumber": "20",
-    "summary": "Procedural visual language and design system.",
+    "summary": "Vivid cyan terminal console theme, monospace typography.",
     "tags": [
-      "procedural",
+      "terminal",
+      "mono",
+      "dark",
       "abstract"
     ],
     "archetype": "Application Interface",
@@ -6416,9 +7034,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "geometric-abstract",
     "category": "20. ABSTRACT / ARTISTIC",
     "categoryNumber": "20",
-    "summary": "Geometric Abstract visual language and design system.",
+    "summary": "Vivid cyan swiss flat theme, monospace typography.",
     "tags": [
-      "geometric",
+      "swiss",
+      "mono",
+      "light",
       "abstract"
     ],
     "archetype": "Application Interface",
@@ -6431,9 +7051,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "liquid",
     "category": "20. ABSTRACT / ARTISTIC",
     "categoryNumber": "20",
-    "summary": "Liquid visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "liquid",
+      "terminal",
+      "mono",
+      "dark",
       "abstract"
     ],
     "archetype": "Application Interface",
@@ -6446,9 +7068,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "fluid",
     "category": "20. ABSTRACT / ARTISTIC",
     "categoryNumber": "20",
-    "summary": "Fluid visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "fluid",
+      "terminal",
+      "mono",
+      "dark",
       "abstract"
     ],
     "archetype": "Application Interface",
@@ -6461,9 +7085,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "blob",
     "category": "20. ABSTRACT / ARTISTIC",
     "categoryNumber": "20",
-    "summary": "Blob visual language and design system.",
+    "summary": "Vivid magenta cinematic dark theme, monospace typography.",
     "tags": [
-      "blob",
+      "cinematic",
+      "mono",
+      "dark",
+      "glass",
       "abstract"
     ],
     "archetype": "Application Interface",
@@ -6476,9 +7103,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "wave",
     "category": "20. ABSTRACT / ARTISTIC",
     "categoryNumber": "20",
-    "summary": "Wave visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "wave",
+      "terminal",
+      "mono",
+      "dark",
       "abstract"
     ],
     "archetype": "Application Interface",
@@ -6491,9 +7120,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "ribbon",
     "category": "20. ABSTRACT / ARTISTIC",
     "categoryNumber": "20",
-    "summary": "Ribbon visual language and design system.",
+    "summary": "Vivid magenta cinematic dark theme, monospace typography.",
     "tags": [
-      "ribbon",
+      "cinematic",
+      "mono",
+      "dark",
+      "glass",
       "abstract"
     ],
     "archetype": "Application Interface",
@@ -6506,9 +7138,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "mesh",
     "category": "20. ABSTRACT / ARTISTIC",
     "categoryNumber": "20",
-    "summary": "Mesh visual language and design system.",
+    "summary": "Blue terminal console theme, monospace typography.",
     "tags": [
-      "mesh",
+      "terminal",
+      "mono",
+      "dark",
       "abstract"
     ],
     "archetype": "Application Interface",
@@ -6521,9 +7155,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "noise",
     "category": "20. ABSTRACT / ARTISTIC",
     "categoryNumber": "20",
-    "summary": "Noise visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "noise",
+      "terminal",
+      "mono",
+      "dark",
       "abstract"
     ],
     "archetype": "Application Interface",
@@ -6536,9 +7172,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "grain",
     "category": "20. ABSTRACT / ARTISTIC",
     "categoryNumber": "20",
-    "summary": "Grain visual language and design system.",
+    "summary": "Near-white terminal console theme, monospace typography.",
     "tags": [
-      "grain",
+      "terminal",
+      "mono",
+      "dark",
       "abstract"
     ],
     "archetype": "Application Interface",
@@ -6551,9 +7189,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "glitch",
     "category": "20. ABSTRACT / ARTISTIC",
     "categoryNumber": "20",
-    "summary": "Glitch visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "glitch",
+      "terminal",
+      "mono",
+      "dark",
       "abstract"
     ],
     "archetype": "Application Interface",
@@ -6566,9 +7206,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "distortion",
     "category": "20. ABSTRACT / ARTISTIC",
     "categoryNumber": "20",
-    "summary": "Distortion visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "distortion",
+      "terminal",
+      "mono",
+      "dark",
       "abstract"
     ],
     "archetype": "Application Interface",
@@ -6581,10 +7223,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "chromatic-aberration",
     "category": "20. ABSTRACT / ARTISTIC",
     "categoryNumber": "20",
-    "summary": "Chromatic Aberration visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "chromatic",
-      "aberration",
+      "terminal",
+      "mono",
+      "dark",
       "abstract"
     ],
     "archetype": "Application Interface",
@@ -6597,9 +7240,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "fractal",
     "category": "20. ABSTRACT / ARTISTIC",
     "categoryNumber": "20",
-    "summary": "Fractal visual language and design system.",
+    "summary": "Near-black terminal console theme, monospace typography.",
     "tags": [
-      "fractal",
+      "terminal",
+      "mono",
+      "dark",
       "abstract"
     ],
     "archetype": "Application Interface",
@@ -6612,9 +7257,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "topographic",
     "category": "20. ABSTRACT / ARTISTIC",
     "categoryNumber": "20",
-    "summary": "Topographic visual language and design system.",
+    "summary": "Vivid amber editorial print theme, monospace typography.",
     "tags": [
-      "topographic",
+      "editorial",
+      "mono",
+      "serif",
+      "light",
       "abstract"
     ],
     "archetype": "Application Interface",
@@ -6627,10 +7275,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "particle-field",
     "category": "20. ABSTRACT / ARTISTIC",
     "categoryNumber": "20",
-    "summary": "Particle Field visual language and design system.",
+    "summary": "Blue terminal console theme, monospace typography.",
     "tags": [
-      "particle",
-      "field",
+      "terminal",
+      "mono",
+      "dark",
+      "glass",
       "abstract"
     ],
     "archetype": "Application Interface",
@@ -6643,9 +7293,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "wireframe",
     "category": "20. ABSTRACT / ARTISTIC",
     "categoryNumber": "20",
-    "summary": "Wireframe visual language and design system.",
+    "summary": "Muted cyan terminal console theme, monospace typography.",
     "tags": [
-      "wireframe",
+      "terminal",
+      "mono",
+      "dark",
       "abstract"
     ],
     "archetype": "Application Interface",
@@ -6658,10 +7310,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "gradient-mesh",
     "category": "20. ABSTRACT / ARTISTIC",
     "categoryNumber": "20",
-    "summary": "Gradient Mesh visual language and design system.",
+    "summary": "Magenta cinematic dark theme, monospace typography.",
     "tags": [
-      "gradient",
-      "mesh",
+      "cinematic",
+      "mono",
+      "dark",
+      "glass",
       "abstract"
     ],
     "archetype": "Application Interface",
@@ -6674,10 +7328,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "liquid-metal",
     "category": "20. ABSTRACT / ARTISTIC",
     "categoryNumber": "20",
-    "summary": "Liquid Metal visual language and design system.",
+    "summary": "Near-white luminous glass theme, monospace typography.",
     "tags": [
-      "liquid",
-      "metal",
+      "luminous",
+      "mono",
+      "dark",
+      "glass",
       "abstract"
     ],
     "archetype": "Application Interface",
@@ -6690,9 +7346,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "morphing",
     "category": "20. ABSTRACT / ARTISTIC",
     "categoryNumber": "20",
-    "summary": "Morphing visual language and design system.",
+    "summary": "Vivid violet terminal console theme, monospace typography.",
     "tags": [
-      "morphing",
+      "terminal",
+      "mono",
+      "dark",
       "abstract"
     ],
     "archetype": "Application Interface",
@@ -6701,12 +7359,15 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-432",
-    "name": "Glitch",
+    "name": "VHS Tape Glitch",
     "slug": "glitch-2",
     "category": "21. GLITCH / DIGITAL DEGRADATION",
     "categoryNumber": "21",
-    "summary": "Glitch visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
+      "terminal",
+      "mono",
+      "dark",
       "glitch"
     ],
     "archetype": "Application Interface",
@@ -6719,9 +7380,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "datamosh",
     "category": "21. GLITCH / DIGITAL DEGRADATION",
     "categoryNumber": "21",
-    "summary": "Datamosh visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "datamosh",
+      "terminal",
+      "mono",
+      "dark",
       "glitch"
     ],
     "archetype": "Application Interface",
@@ -6734,9 +7397,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "corrupted",
     "category": "21. GLITCH / DIGITAL DEGRADATION",
     "categoryNumber": "21",
-    "summary": "Corrupted visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "corrupted",
+      "terminal",
+      "mono",
+      "dark",
       "glitch"
     ],
     "archetype": "Application Interface",
@@ -6749,9 +7414,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "broken-ui",
     "category": "21. GLITCH / DIGITAL DEGRADATION",
     "categoryNumber": "21",
-    "summary": "Broken UI visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography with modal dialogs.",
     "tags": [
-      "broken",
+      "terminal",
+      "mono",
+      "dark",
+      "modal",
       "glitch"
     ],
     "archetype": "Application Interface",
@@ -6764,10 +7432,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "error-state",
     "category": "21. GLITCH / DIGITAL DEGRADATION",
     "categoryNumber": "21",
-    "summary": "Error State visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "error",
-      "state",
+      "terminal",
+      "mono",
+      "dark",
       "glitch"
     ],
     "archetype": "Application Interface",
@@ -6780,10 +7449,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "system-failure",
     "category": "21. GLITCH / DIGITAL DEGRADATION",
     "categoryNumber": "21",
-    "summary": "System Failure visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "system",
-      "failure",
+      "terminal",
+      "mono",
+      "dark",
       "glitch"
     ],
     "archetype": "Application Interface",
@@ -6796,10 +7466,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "digital-decay",
     "category": "21. GLITCH / DIGITAL DEGRADATION",
     "categoryNumber": "21",
-    "summary": "Digital Decay visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography.",
     "tags": [
-      "digital",
-      "decay",
+      "terminal",
+      "mono",
+      "dark",
       "glitch"
     ],
     "archetype": "Application Interface",
@@ -6812,10 +7483,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "signal-interference",
     "category": "21. GLITCH / DIGITAL DEGRADATION",
     "categoryNumber": "21",
-    "summary": "Signal Interference visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "signal",
-      "interference",
+      "terminal",
+      "mono",
+      "dark",
       "glitch"
     ],
     "archetype": "Application Interface",
@@ -6828,9 +7500,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "static",
     "category": "21. GLITCH / DIGITAL DEGRADATION",
     "categoryNumber": "21",
-    "summary": "Static visual language and design system.",
+    "summary": "Near-white terminal console theme, monospace typography.",
     "tags": [
-      "static",
+      "terminal",
+      "mono",
+      "dark",
       "glitch"
     ],
     "archetype": "Application Interface",
@@ -6843,9 +7517,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "scanlines",
     "category": "21. GLITCH / DIGITAL DEGRADATION",
     "categoryNumber": "21",
-    "summary": "Scanlines visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "scanlines",
+      "terminal",
+      "mono",
+      "dark",
       "glitch"
     ],
     "archetype": "Application Interface",
@@ -6858,10 +7534,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "chromatic-shift",
     "category": "21. GLITCH / DIGITAL DEGRADATION",
     "categoryNumber": "21",
-    "summary": "Chromatic Shift visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "chromatic",
-      "shift",
+      "terminal",
+      "mono",
+      "dark",
       "glitch"
     ],
     "archetype": "Application Interface",
@@ -6874,10 +7551,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "pixel-sorting",
     "category": "21. GLITCH / DIGITAL DEGRADATION",
     "categoryNumber": "21",
-    "summary": "Pixel Sorting visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "pixel",
-      "sorting",
+      "terminal",
+      "mono",
+      "dark",
       "glitch"
     ],
     "archetype": "Application Interface",
@@ -6890,10 +7568,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "compression-artifact",
     "category": "21. GLITCH / DIGITAL DEGRADATION",
     "categoryNumber": "21",
-    "summary": "Compression Artifact visual language and design system.",
+    "summary": "Blue terminal console theme, monospace typography.",
     "tags": [
-      "compression",
-      "artifact",
+      "terminal",
+      "mono",
+      "dark",
       "glitch"
     ],
     "archetype": "Application Interface",
@@ -6906,10 +7585,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "low-fidelity",
     "category": "21. GLITCH / DIGITAL DEGRADATION",
     "categoryNumber": "21",
-    "summary": "Low Fidelity visual language and design system.",
+    "summary": "Muted amber monospace technical theme, monospace typography.",
     "tags": [
-      "low",
-      "fidelity",
+      "monospace",
+      "mono",
+      "light",
       "glitch"
     ],
     "archetype": "Application Interface",
@@ -6922,10 +7602,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "degraded-digital",
     "category": "21. GLITCH / DIGITAL DEGRADATION",
     "categoryNumber": "21",
-    "summary": "Degraded Digital visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "degraded",
-      "digital",
+      "terminal",
+      "mono",
+      "dark",
       "glitch"
     ],
     "archetype": "Application Interface",
@@ -6938,10 +7619,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "broken-typography",
     "category": "21. GLITCH / DIGITAL DEGRADATION",
     "categoryNumber": "21",
-    "summary": "Broken Typography visual language and design system.",
+    "summary": "Vivid magenta light product theme, monospace typography.",
     "tags": [
-      "broken",
-      "typography",
+      "light",
+      "mono",
       "glitch"
     ],
     "archetype": "Application Interface",
@@ -6950,12 +7631,16 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-448",
-    "name": "Playful",
+    "name": "Blockiverse",
     "slug": "playful-2",
     "category": "22. PLAYFUL / FRIENDLY / CONSUMER",
     "categoryNumber": "22",
-    "summary": "Playful visual language and design system.",
+    "summary": "Muted blue layered depth theme, sans-driven typography with interactive widgets.",
     "tags": [
+      "layered",
+      "light",
+      "glass",
+      "interactive",
       "playful"
     ],
     "archetype": "Application Interface",
@@ -6968,9 +7653,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "friendly",
     "category": "22. PLAYFUL / FRIENDLY / CONSUMER",
     "categoryNumber": "22",
-    "summary": "Friendly visual language and design system.",
+    "summary": "Pale amber light product theme, sans-driven typography with forms, interactive widgets.",
     "tags": [
-      "friendly",
+      "light",
+      "forms",
+      "glass",
+      "interactive",
       "playful"
     ],
     "archetype": "Application Interface",
@@ -6983,9 +7671,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "cute",
     "category": "22. PLAYFUL / FRIENDLY / CONSUMER",
     "categoryNumber": "22",
-    "summary": "Cute visual language and design system.",
+    "summary": "Pale pink light product theme, sans-driven typography with pricing, interactive widgets.",
     "tags": [
-      "cute",
+      "light",
+      "pricing",
+      "glass",
+      "interactive",
       "playful"
     ],
     "archetype": "Application Interface",
@@ -6998,10 +7689,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "soft",
     "category": "22. PLAYFUL / FRIENDLY / CONSUMER",
     "categoryNumber": "22",
-    "summary": "Soft visual language and design system.",
+    "summary": "Pale indigo monospace technical theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "soft",
-      "playful"
+      "monospace",
+      "mono",
+      "light",
+      "forms",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -7013,9 +7708,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "colorful",
     "category": "22. PLAYFUL / FRIENDLY / CONSUMER",
     "categoryNumber": "22",
-    "summary": "Colorful visual language and design system.",
+    "summary": "Vivid green cinematic dark theme, sans-driven typography with interactive widgets.",
     "tags": [
-      "colorful",
+      "cinematic",
+      "dark",
+      "glass",
+      "gradient",
+      "interactive",
       "playful"
     ],
     "archetype": "Application Interface",
@@ -7028,9 +7727,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "bubble",
     "category": "22. PLAYFUL / FRIENDLY / CONSUMER",
     "categoryNumber": "22",
-    "summary": "Bubble visual language and design system.",
+    "summary": "Pale cyan luminous glass theme, sans-driven typography with interactive widgets.",
     "tags": [
-      "bubble",
+      "luminous",
+      "light",
+      "glass",
+      "interactive",
       "playful"
     ],
     "archetype": "Application Interface",
@@ -7043,9 +7745,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "toy",
     "category": "22. PLAYFUL / FRIENDLY / CONSUMER",
     "categoryNumber": "22",
-    "summary": "Toy visual language and design system.",
+    "summary": "Deep stone terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "toy",
+      "terminal",
+      "mono",
+      "dark",
+      "glass",
+      "interactive",
       "playful"
     ],
     "archetype": "Application Interface",
@@ -7058,9 +7764,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "candy",
     "category": "22. PLAYFUL / FRIENDLY / CONSUMER",
     "categoryNumber": "22",
-    "summary": "Candy visual language and design system.",
+    "summary": "Pale pink light product theme, sans-driven typography with pricing.",
     "tags": [
-      "candy",
+      "light",
+      "pricing",
+      "glass",
       "playful"
     ],
     "archetype": "Application Interface",
@@ -7073,9 +7781,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "pastel",
     "category": "22. PLAYFUL / FRIENDLY / CONSUMER",
     "categoryNumber": "22",
-    "summary": "Pastel visual language and design system.",
+    "summary": "Pale stone light product theme, sans-driven typography with pricing.",
     "tags": [
-      "pastel",
+      "light",
+      "pricing",
+      "glass",
       "playful"
     ],
     "archetype": "Application Interface",
@@ -7088,9 +7798,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "sticker",
     "category": "22. PLAYFUL / FRIENDLY / CONSUMER",
     "categoryNumber": "22",
-    "summary": "Sticker visual language and design system.",
+    "summary": "Light yellow light product theme, sans-driven typography with pricing, interactive widgets.",
     "tags": [
-      "sticker",
+      "light",
+      "pricing",
+      "glass",
+      "interactive",
       "playful"
     ],
     "archetype": "Application Interface",
@@ -7103,9 +7816,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "illustrative",
     "category": "22. PLAYFUL / FRIENDLY / CONSUMER",
     "categoryNumber": "22",
-    "summary": "Illustrative visual language and design system.",
+    "summary": "Muted amber editorial print theme, serif-driven typography with interactive widgets.",
     "tags": [
-      "illustrative",
+      "editorial",
+      "serif",
+      "light",
+      "glass",
+      "interactive",
       "playful"
     ],
     "archetype": "Application Interface",
@@ -7118,9 +7835,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "mascot",
     "category": "22. PLAYFUL / FRIENDLY / CONSUMER",
     "categoryNumber": "22",
-    "summary": "Mascot visual language and design system.",
+    "summary": "Vivid amber light product theme, sans-driven typography with interactive widgets.",
     "tags": [
-      "mascot",
+      "light",
+      "glass",
+      "interactive",
       "playful"
     ],
     "archetype": "Application Interface",
@@ -7133,9 +7852,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "character-driven",
     "category": "22. PLAYFUL / FRIENDLY / CONSUMER",
     "categoryNumber": "22",
-    "summary": "Character-Driven visual language and design system.",
+    "summary": "Amber dark minimal theme, sans-driven typography with interactive widgets.",
     "tags": [
-      "character-driven",
+      "dark",
+      "glass",
+      "interactive",
       "playful"
     ],
     "archetype": "Application Interface",
@@ -7148,9 +7869,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "cartoon",
     "category": "22. PLAYFUL / FRIENDLY / CONSUMER",
     "categoryNumber": "22",
-    "summary": "Cartoon visual language and design system.",
+    "summary": "Vivid violet monospace technical theme, monospace typography with interactive widgets.",
     "tags": [
-      "cartoon",
+      "monospace",
+      "mono",
+      "light",
+      "interactive",
       "playful"
     ],
     "archetype": "Application Interface",
@@ -7163,10 +7887,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "children-s-editorial",
     "category": "22. PLAYFUL / FRIENDLY / CONSUMER",
     "categoryNumber": "22",
-    "summary": "Children's Editorial visual language and design system.",
+    "summary": "Vivid amber light product theme, sans-driven typography with interactive widgets.",
     "tags": [
-      "children-s",
-      "editorial",
+      "light",
+      "glass",
+      "interactive",
       "playful"
     ],
     "archetype": "Editorial Publication & Journal",
@@ -7179,10 +7904,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "youthful",
     "category": "22. PLAYFUL / FRIENDLY / CONSUMER",
     "categoryNumber": "22",
-    "summary": "Youthful visual language and design system.",
+    "summary": "Vivid green monospace technical theme, monospace typography with pricing, interactive widgets.",
     "tags": [
-      "youthful",
-      "playful"
+      "monospace",
+      "mono",
+      "light",
+      "pricing",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -7194,10 +7923,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "fun-tech",
     "category": "22. PLAYFUL / FRIENDLY / CONSUMER",
     "categoryNumber": "22",
-    "summary": "Fun Tech visual language and design system.",
+    "summary": "Vivid violet light product theme, sans-driven typography with interactive widgets.",
     "tags": [
-      "fun",
-      "tech",
+      "light",
+      "glass",
+      "interactive",
       "playful"
     ],
     "archetype": "Application Interface",
@@ -7210,10 +7940,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "consumer-app",
     "category": "22. PLAYFUL / FRIENDLY / CONSUMER",
     "categoryNumber": "22",
-    "summary": "Consumer App visual language and design system.",
+    "summary": "Rich teal light product theme, sans-driven typography with interactive widgets.",
     "tags": [
-      "consumer",
-      "app",
+      "light",
+      "glass",
+      "interactive",
       "playful"
     ],
     "archetype": "Application Interface",
@@ -7226,10 +7957,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "social-app",
     "category": "22. PLAYFUL / FRIENDLY / CONSUMER",
     "categoryNumber": "22",
-    "summary": "Social App visual language and design system.",
+    "summary": "Purple dark minimal theme, sans-driven typography with interactive widgets.",
     "tags": [
-      "social",
-      "app",
+      "dark",
+      "glass",
+      "interactive",
       "playful"
     ],
     "archetype": "Developer Tool & Console",
@@ -7242,10 +7974,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "lifestyle",
     "category": "22. PLAYFUL / FRIENDLY / CONSUMER",
     "categoryNumber": "22",
-    "summary": "Lifestyle visual language and design system.",
+    "summary": "Amber editorial print theme, serif-driven typography with pricing, interactive widgets.",
     "tags": [
-      "lifestyle",
-      "playful"
+      "editorial",
+      "serif",
+      "light",
+      "pricing",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -7257,8 +7993,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "corporate",
     "category": "23. CORPORATE / BUSINESS / PROFESSIONAL",
     "categoryNumber": "23",
-    "summary": "Corporate visual language and design system.",
+    "summary": "Rich blue dark minimal theme, sans-driven typography with pricing.",
     "tags": [
+      "dark",
+      "pricing",
+      "glass",
       "corporate"
     ],
     "archetype": "Application Interface",
@@ -7271,9 +8010,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "enterprise",
     "category": "23. CORPORATE / BUSINESS / PROFESSIONAL",
     "categoryNumber": "23",
-    "summary": "Enterprise visual language and design system.",
+    "summary": "Light cyan terminal console theme, monospace typography.",
     "tags": [
-      "enterprise",
+      "terminal",
+      "mono",
+      "dark",
+      "glass",
       "corporate"
     ],
     "archetype": "Application Interface",
@@ -7286,9 +8028,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "institutional",
     "category": "23. CORPORATE / BUSINESS / PROFESSIONAL",
     "categoryNumber": "23",
-    "summary": "Institutional visual language and design system.",
+    "summary": "Vivid blue flat bordered grid theme, monospace typography with pricing.",
     "tags": [
-      "institutional",
+      "flat",
+      "mono",
+      "dark",
+      "pricing",
+      "glass",
       "corporate"
     ],
     "archetype": "Application Interface",
@@ -7301,9 +8047,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "consulting",
     "category": "23. CORPORATE / BUSINESS / PROFESSIONAL",
     "categoryNumber": "23",
-    "summary": "Consulting visual language and design system.",
+    "summary": "Blue light product theme, sans-driven typography.",
     "tags": [
-      "consulting",
+      "light",
+      "glass",
       "corporate"
     ],
     "archetype": "Application Interface",
@@ -7316,9 +8063,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "financial",
     "category": "23. CORPORATE / BUSINESS / PROFESSIONAL",
     "categoryNumber": "23",
-    "summary": "Financial visual language and design system.",
+    "summary": "Light emerald terminal console theme, monospace typography with pricing, interactive widgets.",
     "tags": [
-      "financial",
+      "terminal",
+      "mono",
+      "dark",
+      "pricing",
+      "interactive",
       "corporate"
     ],
     "archetype": "Application Interface",
@@ -7327,13 +8078,17 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-473",
-    "name": "Banking",
+    "name": "Vault Private Banking",
     "slug": "banking",
     "category": "23. CORPORATE / BUSINESS / PROFESSIONAL",
     "categoryNumber": "23",
-    "summary": "Banking visual language and design system.",
+    "summary": "Light amber editorial print theme, monospace typography.",
     "tags": [
-      "banking",
+      "editorial",
+      "mono",
+      "serif",
+      "dark",
+      "glass",
       "corporate"
     ],
     "archetype": "Application Interface",
@@ -7346,9 +8101,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "legal",
     "category": "23. CORPORATE / BUSINESS / PROFESSIONAL",
     "categoryNumber": "23",
-    "summary": "Legal visual language and design system.",
+    "summary": "Vivid amber editorial print theme, serif-driven typography.",
     "tags": [
-      "legal",
+      "editorial",
+      "serif",
+      "dark",
+      "glass",
       "corporate"
     ],
     "archetype": "Application Interface",
@@ -7361,9 +8119,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "government",
     "category": "23. CORPORATE / BUSINESS / PROFESSIONAL",
     "categoryNumber": "23",
-    "summary": "Government visual language and design system.",
+    "summary": "Vivid blue light product theme, sans-driven typography with pricing, forms.",
     "tags": [
-      "government",
+      "light",
+      "pricing",
+      "forms",
+      "glass",
       "corporate"
     ],
     "archetype": "Application Interface",
@@ -7376,10 +8137,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "professional-services",
     "category": "23. CORPORATE / BUSINESS / PROFESSIONAL",
     "categoryNumber": "23",
-    "summary": "Professional Services visual language and design system.",
+    "summary": "Rich emerald light product theme, monospace typography.",
     "tags": [
-      "professional",
-      "services",
+      "light",
+      "mono",
+      "glass",
       "corporate"
     ],
     "archetype": "Application Interface",
@@ -7388,13 +8150,17 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-477",
-    "name": "Executive",
+    "name": "Executive Suite Console",
     "slug": "executive-2",
     "category": "23. CORPORATE / BUSINESS / PROFESSIONAL",
     "categoryNumber": "23",
-    "summary": "Executive visual language and design system.",
+    "summary": "Light amber flat bordered grid theme, monospace typography with pricing.",
     "tags": [
-      "executive",
+      "flat",
+      "mono",
+      "dark",
+      "pricing",
+      "glass",
       "corporate"
     ],
     "archetype": "Application Interface",
@@ -7407,10 +8173,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "b2b-saas",
     "category": "23. CORPORATE / BUSINESS / PROFESSIONAL",
     "categoryNumber": "23",
-    "summary": "B2B SaaS visual language and design system.",
+    "summary": "Light emerald terminal console theme, monospace typography.",
     "tags": [
-      "b2b",
-      "saas",
+      "terminal",
+      "mono",
+      "dark",
       "corporate"
     ],
     "archetype": "Application Interface",
@@ -7423,10 +8190,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "enterprise-saas",
     "category": "23. CORPORATE / BUSINESS / PROFESSIONAL",
     "categoryNumber": "23",
-    "summary": "Enterprise SaaS visual language and design system.",
+    "summary": "Light cyan dark minimal theme, monospace typography with pricing.",
     "tags": [
-      "enterprise",
-      "saas",
+      "dark",
+      "mono",
+      "pricing",
       "corporate"
     ],
     "archetype": "Application Interface",
@@ -7439,10 +8207,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "data-enterprise",
     "category": "23. CORPORATE / BUSINESS / PROFESSIONAL",
     "categoryNumber": "23",
-    "summary": "Data Enterprise visual language and design system.",
+    "summary": "Light blue terminal console theme, monospace typography.",
     "tags": [
-      "data",
-      "enterprise",
+      "terminal",
+      "mono",
+      "dark",
       "corporate"
     ],
     "archetype": "Application Interface",
@@ -7455,9 +8224,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "operations",
     "category": "23. CORPORATE / BUSINESS / PROFESSIONAL",
     "categoryNumber": "23",
-    "summary": "Operations visual language and design system.",
+    "summary": "Light amber flat bordered grid theme, monospace typography with modal dialogs.",
     "tags": [
-      "operations",
+      "flat",
+      "mono",
+      "dark",
+      "modal",
       "corporate"
     ],
     "archetype": "Application Interface",
@@ -7470,10 +8242,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "business-intelligence",
     "category": "23. CORPORATE / BUSINESS / PROFESSIONAL",
     "categoryNumber": "23",
-    "summary": "Business Intelligence visual language and design system.",
+    "summary": "Light indigo dark minimal theme, monospace typography with pricing.",
     "tags": [
-      "business",
-      "intelligence",
+      "dark",
+      "mono",
+      "pricing",
+      "glass",
       "corporate"
     ],
     "archetype": "Application Interface",
@@ -7486,9 +8260,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "analytics",
     "category": "23. CORPORATE / BUSINESS / PROFESSIONAL",
     "categoryNumber": "23",
-    "summary": "Analytics visual language and design system.",
+    "summary": "Light emerald terminal console theme, monospace typography.",
     "tags": [
-      "analytics",
+      "terminal",
+      "mono",
+      "dark",
       "corporate"
     ],
     "archetype": "Application Interface",
@@ -7501,9 +8277,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "productivity",
     "category": "23. CORPORATE / BUSINESS / PROFESSIONAL",
     "categoryNumber": "23",
-    "summary": "Productivity visual language and design system.",
+    "summary": "Vivid green dark minimal theme, monospace typography with interactive widgets.",
     "tags": [
-      "productivity",
+      "dark",
+      "mono",
+      "glass",
+      "interactive",
       "corporate"
     ],
     "archetype": "Application Interface",
@@ -7516,9 +8295,9 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "workflow",
     "category": "23. CORPORATE / BUSINESS / PROFESSIONAL",
     "categoryNumber": "23",
-    "summary": "Workflow visual language and design system.",
+    "summary": "Cyan dark minimal theme, sans-driven typography.",
     "tags": [
-      "workflow",
+      "dark",
       "corporate"
     ],
     "archetype": "Application Interface",
@@ -7531,10 +8310,9 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "project-management",
     "category": "23. CORPORATE / BUSINESS / PROFESSIONAL",
     "categoryNumber": "23",
-    "summary": "Project Management visual language and design system.",
+    "summary": "Light blue dark minimal theme, sans-driven typography.",
     "tags": [
-      "project",
-      "management",
+      "dark",
       "corporate"
     ],
     "archetype": "Application Interface",
@@ -7547,10 +8325,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "developer-saas",
     "category": "23. CORPORATE / BUSINESS / PROFESSIONAL",
     "categoryNumber": "23",
-    "summary": "Developer SaaS visual language and design system.",
+    "summary": "Light cyan terminal console theme, monospace typography.",
     "tags": [
-      "developer",
-      "saas",
+      "terminal",
+      "mono",
+      "dark",
       "corporate"
     ],
     "archetype": "Application Interface",
@@ -7563,10 +8342,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "financial-terminal",
     "category": "24. FINANCE / DATA / ANALYTICS",
     "categoryNumber": "24",
-    "summary": "Financial Terminal visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography with pricing.",
     "tags": [
-      "financial",
       "terminal",
+      "mono",
+      "dark",
+      "pricing",
       "finance"
     ],
     "archetype": "Developer Tool & Console",
@@ -7579,9 +8360,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "trading",
     "category": "24. FINANCE / DATA / ANALYTICS",
     "categoryNumber": "24",
-    "summary": "Trading visual language and design system.",
+    "summary": "Light emerald terminal console theme, monospace typography with pricing.",
     "tags": [
-      "trading",
+      "terminal",
+      "mono",
+      "dark",
+      "pricing",
       "finance"
     ],
     "archetype": "Application Interface",
@@ -7594,9 +8378,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "bloomberg-style",
     "category": "24. FINANCE / DATA / ANALYTICS",
     "categoryNumber": "24",
-    "summary": "Bloomberg-Style visual language and design system.",
+    "summary": "Vivid amber monospace technical theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "bloomberg-style",
+      "monospace",
+      "mono",
+      "light",
+      "forms",
+      "interactive",
       "finance"
     ],
     "archetype": "Application Interface",
@@ -7609,9 +8397,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "quantitative",
     "category": "24. FINANCE / DATA / ANALYTICS",
     "categoryNumber": "24",
-    "summary": "Quantitative visual language and design system.",
+    "summary": "Light emerald terminal console theme, monospace typography with pricing.",
     "tags": [
-      "quantitative",
+      "terminal",
+      "mono",
+      "dark",
+      "pricing",
       "finance"
     ],
     "archetype": "Application Interface",
@@ -7624,10 +8415,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "market-data",
     "category": "24. FINANCE / DATA / ANALYTICS",
     "categoryNumber": "24",
-    "summary": "Market Data visual language and design system.",
+    "summary": "Cyan terminal console theme, monospace typography.",
     "tags": [
-      "market",
-      "data",
+      "terminal",
+      "mono",
+      "dark",
       "finance"
     ],
     "archetype": "Application Interface",
@@ -7640,9 +8432,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "crypto",
     "category": "24. FINANCE / DATA / ANALYTICS",
     "categoryNumber": "24",
-    "summary": "Crypto visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography with forms.",
     "tags": [
-      "crypto",
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
       "finance"
     ],
     "archetype": "Application Interface",
@@ -7655,9 +8450,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "web3",
     "category": "24. FINANCE / DATA / ANALYTICS",
     "categoryNumber": "24",
-    "summary": "Web3 visual language and design system.",
+    "summary": "Purple terminal console theme, monospace typography with pricing.",
     "tags": [
-      "web3",
+      "terminal",
+      "mono",
+      "dark",
+      "pricing",
       "finance"
     ],
     "archetype": "Application Interface",
@@ -7670,9 +8468,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "fintech",
     "category": "24. FINANCE / DATA / ANALYTICS",
     "categoryNumber": "24",
-    "summary": "Fintech visual language and design system.",
+    "summary": "Rich indigo light product theme, monospace typography with pricing, interactive widgets.",
     "tags": [
-      "fintech",
+      "light",
+      "mono",
+      "pricing",
+      "glass",
+      "interactive",
       "finance"
     ],
     "archetype": "Application Interface",
@@ -7681,13 +8483,15 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-496",
-    "name": "Banking",
+    "name": "Global Treasury Banking",
     "slug": "banking-2",
     "category": "24. FINANCE / DATA / ANALYTICS",
     "categoryNumber": "24",
-    "summary": "Banking visual language and design system.",
+    "summary": "Light blue dark minimal theme, monospace typography with pricing.",
     "tags": [
-      "banking",
+      "dark",
+      "mono",
+      "pricing",
       "finance"
     ],
     "archetype": "Application Interface",
@@ -7700,10 +8504,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "accounting",
     "category": "24. FINANCE / DATA / ANALYTICS",
     "categoryNumber": "24",
-    "summary": "Accounting visual language and design system.",
+    "summary": "Vivid cyan monospace technical theme, monospace typography with pricing, tabular data, interactive widgets.",
     "tags": [
-      "accounting",
-      "finance"
+      "monospace",
+      "mono",
+      "light",
+      "pricing",
+      "data",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -7711,13 +8519,16 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-498",
-    "name": "Portfolio",
+    "name": "Family Office Portfolio",
     "slug": "portfolio",
     "category": "24. FINANCE / DATA / ANALYTICS",
     "categoryNumber": "24",
-    "summary": "Portfolio visual language and design system.",
+    "summary": "Vivid blue light product theme, monospace typography with pricing.",
     "tags": [
-      "portfolio",
+      "light",
+      "mono",
+      "pricing",
+      "glass",
       "finance"
     ],
     "archetype": "Application Interface",
@@ -7730,9 +8541,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "investment",
     "category": "24. FINANCE / DATA / ANALYTICS",
     "categoryNumber": "24",
-    "summary": "Investment visual language and design system.",
+    "summary": "Light emerald flat bordered grid theme, monospace typography with pricing.",
     "tags": [
-      "investment",
+      "flat",
+      "mono",
+      "dark",
+      "pricing",
       "finance"
     ],
     "archetype": "Application Interface",
@@ -7745,10 +8559,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "risk-management",
     "category": "24. FINANCE / DATA / ANALYTICS",
     "categoryNumber": "24",
-    "summary": "Risk Management visual language and design system.",
+    "summary": "Light rose terminal console theme, monospace typography with pricing.",
     "tags": [
-      "risk",
-      "management",
+      "terminal",
+      "mono",
+      "dark",
+      "pricing",
       "finance"
     ],
     "archetype": "Application Interface",
@@ -7761,9 +8577,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "economic",
     "category": "24. FINANCE / DATA / ANALYTICS",
     "categoryNumber": "24",
-    "summary": "Economic visual language and design system.",
+    "summary": "Light blue flat bordered grid theme, monospace typography with pricing.",
     "tags": [
-      "economic",
+      "flat",
+      "mono",
+      "dark",
+      "pricing",
       "finance"
     ],
     "archetype": "Application Interface",
@@ -7776,10 +8595,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "data-visualization",
     "category": "24. FINANCE / DATA / ANALYTICS",
     "categoryNumber": "24",
-    "summary": "Data Visualization visual language and design system.",
+    "summary": "Light indigo terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "data",
-      "visualization",
+      "terminal",
+      "mono",
+      "dark",
+      "interactive",
       "finance"
     ],
     "archetype": "Application Interface",
@@ -7792,10 +8613,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "data-dense",
     "category": "24. FINANCE / DATA / ANALYTICS",
     "categoryNumber": "24",
-    "summary": "Data Dense visual language and design system.",
+    "summary": "Light emerald terminal console theme, monospace typography.",
     "tags": [
-      "data",
-      "dense",
+      "terminal",
+      "mono",
+      "dark",
       "finance"
     ],
     "archetype": "Application Interface",
@@ -7808,10 +8630,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "scientific-dashboard",
     "category": "24. FINANCE / DATA / ANALYTICS",
     "categoryNumber": "24",
-    "summary": "Scientific Dashboard visual language and design system.",
+    "summary": "Cyan terminal console theme, monospace typography.",
     "tags": [
-      "scientific",
-      "dashboard",
+      "terminal",
+      "mono",
+      "dark",
       "finance"
     ],
     "archetype": "Application Interface",
@@ -7824,9 +8647,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "observability",
     "category": "24. FINANCE / DATA / ANALYTICS",
     "categoryNumber": "24",
-    "summary": "Observability visual language and design system.",
+    "summary": "Light indigo terminal console theme, monospace typography.",
     "tags": [
-      "observability",
+      "terminal",
+      "mono",
+      "dark",
       "finance"
     ],
     "archetype": "Application Interface",
@@ -7839,9 +8664,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "monitoring",
     "category": "24. FINANCE / DATA / ANALYTICS",
     "categoryNumber": "24",
-    "summary": "Monitoring visual language and design system.",
+    "summary": "Light emerald terminal console theme, monospace typography.",
     "tags": [
-      "monitoring",
+      "terminal",
+      "mono",
+      "dark",
       "finance"
     ],
     "archetype": "Application Interface",
@@ -7854,9 +8681,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "clinical",
     "category": "25. MEDICAL / SCIENTIFIC",
     "categoryNumber": "25",
-    "summary": "Clinical visual language and design system.",
+    "summary": "Deep teal light product theme, sans-driven typography.",
     "tags": [
-      "clinical",
+      "light",
+      "glass",
       "medical"
     ],
     "archetype": "Application Interface",
@@ -7869,8 +8697,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "medical",
     "category": "25. MEDICAL / SCIENTIFIC",
     "categoryNumber": "25",
-    "summary": "Medical visual language and design system.",
+    "summary": "Rose terminal console theme, monospace typography.",
     "tags": [
+      "terminal",
+      "mono",
+      "dark",
       "medical"
     ],
     "archetype": "Application Interface",
@@ -7883,9 +8714,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "healthcare",
     "category": "25. MEDICAL / SCIENTIFIC",
     "categoryNumber": "25",
-    "summary": "Healthcare visual language and design system.",
+    "summary": "Rich emerald light product theme, sans-driven typography.",
     "tags": [
-      "healthcare",
+      "light",
+      "glass",
       "medical"
     ],
     "archetype": "Application Interface",
@@ -7898,9 +8730,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "pharmaceutical",
     "category": "25. MEDICAL / SCIENTIFIC",
     "categoryNumber": "25",
-    "summary": "Pharmaceutical visual language and design system.",
+    "summary": "Teal terminal console theme, monospace typography.",
     "tags": [
-      "pharmaceutical",
+      "terminal",
+      "mono",
+      "dark",
       "medical"
     ],
     "archetype": "Application Interface",
@@ -7913,9 +8747,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "laboratory",
     "category": "25. MEDICAL / SCIENTIFIC",
     "categoryNumber": "25",
-    "summary": "Laboratory visual language and design system.",
+    "summary": "Cyan terminal console theme, monospace typography.",
     "tags": [
-      "laboratory",
+      "terminal",
+      "mono",
+      "dark",
       "medical"
     ],
     "archetype": "Application Interface",
@@ -7928,9 +8764,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "scientific",
     "category": "25. MEDICAL / SCIENTIFIC",
     "categoryNumber": "25",
-    "summary": "Scientific visual language and design system.",
+    "summary": "Purple terminal console theme, monospace typography.",
     "tags": [
-      "scientific",
+      "terminal",
+      "mono",
+      "dark",
       "medical"
     ],
     "archetype": "Application Interface",
@@ -7939,14 +8777,18 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-513",
-    "name": "Research",
+    "name": "Research Observatory",
     "slug": "research",
     "category": "25. MEDICAL / SCIENTIFIC",
     "categoryNumber": "25",
-    "summary": "Research visual language and design system.",
+    "summary": "Vivid blue dark minimal theme, monospace typography with pricing, forms, interactive widgets.",
     "tags": [
-      "research",
-      "medical"
+      "dark",
+      "mono",
+      "pricing",
+      "forms",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -7958,9 +8800,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "biotech",
     "category": "25. MEDICAL / SCIENTIFIC",
     "categoryNumber": "25",
-    "summary": "Biotech visual language and design system.",
+    "summary": "Vivid blue dark minimal theme, monospace typography with interactive widgets.",
     "tags": [
-      "biotech",
+      "dark",
+      "mono",
+      "glass",
+      "interactive",
       "medical"
     ],
     "archetype": "Application Interface",
@@ -7973,9 +8818,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "genomics",
     "category": "25. MEDICAL / SCIENTIFIC",
     "categoryNumber": "25",
-    "summary": "Genomics visual language and design system.",
+    "summary": "Vivid blue dark minimal theme, monospace typography.",
     "tags": [
-      "genomics",
+      "dark",
+      "mono",
+      "glass",
       "medical"
     ],
     "archetype": "Application Interface",
@@ -7988,9 +8835,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "microscopy",
     "category": "25. MEDICAL / SCIENTIFIC",
     "categoryNumber": "25",
-    "summary": "Microscopy visual language and design system.",
+    "summary": "Light teal terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "microscopy",
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "interactive",
       "medical"
     ],
     "archetype": "Application Interface",
@@ -8003,10 +8854,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "medical-instrument",
     "category": "25. MEDICAL / SCIENTIFIC",
     "categoryNumber": "25",
-    "summary": "Medical Instrument visual language and design system.",
+    "summary": "Near-black cyan terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "medical",
-      "instrument"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "interactive",
+      "medical"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -8018,9 +8873,9 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "hospital",
     "category": "25. MEDICAL / SCIENTIFIC",
     "categoryNumber": "25",
-    "summary": "Hospital visual language and design system.",
+    "summary": "Deep blue light product theme, sans-driven typography.",
     "tags": [
-      "hospital",
+      "light",
       "medical"
     ],
     "archetype": "Application Interface",
@@ -8033,9 +8888,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "diagnostics",
     "category": "25. MEDICAL / SCIENTIFIC",
     "categoryNumber": "25",
-    "summary": "Diagnostics visual language and design system.",
+    "summary": "Vivid blue dark minimal theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "diagnostics",
+      "dark",
+      "mono",
+      "forms",
+      "glass",
+      "interactive",
       "medical"
     ],
     "archetype": "Application Interface",
@@ -8048,10 +8907,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "clinical-dashboard",
     "category": "25. MEDICAL / SCIENTIFIC",
     "categoryNumber": "25",
-    "summary": "Clinical Dashboard visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "clinical",
-      "dashboard",
+      "terminal",
+      "mono",
+      "dark",
       "medical"
     ],
     "archetype": "Application Interface",
@@ -8064,10 +8924,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "scientific-visualization",
     "category": "25. MEDICAL / SCIENTIFIC",
     "categoryNumber": "25",
-    "summary": "Scientific Visualization visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "scientific",
-      "visualization",
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "interactive",
       "medical"
     ],
     "archetype": "Application Interface",
@@ -8080,9 +8943,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "bioinformatics",
     "category": "25. MEDICAL / SCIENTIFIC",
     "categoryNumber": "25",
-    "summary": "Bioinformatics visual language and design system.",
+    "summary": "Near-black emerald terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "bioinformatics",
+      "terminal",
+      "mono",
+      "dark",
+      "interactive",
       "medical"
     ],
     "archetype": "Application Interface",
@@ -8095,10 +8961,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "neural-brain",
     "category": "25. MEDICAL / SCIENTIFIC",
     "categoryNumber": "25",
-    "summary": "Neural / Brain visual language and design system.",
+    "summary": "Near-black purple dark minimal theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "neural",
-      "brain",
+      "dark",
+      "mono",
+      "forms",
+      "glass",
+      "interactive",
       "medical"
     ],
     "archetype": "Application Interface",
@@ -8111,10 +8980,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "molecular",
     "category": "25. MEDICAL / SCIENTIFIC",
     "categoryNumber": "25",
-    "summary": "Molecular visual language and design system.",
+    "summary": "Light emerald terminal console theme, monospace typography with pricing, forms, interactive widgets.",
     "tags": [
-      "molecular",
-      "medical"
+      "terminal",
+      "mono",
+      "dark",
+      "pricing",
+      "forms",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -8122,13 +8995,16 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-525",
-    "name": "Academic",
+    "name": "Faculty Symposium",
     "slug": "academic-2",
     "category": "26. EDUCATION / KNOWLEDGE",
     "categoryNumber": "26",
-    "summary": "Academic visual language and design system.",
+    "summary": "Amber editorial print theme, serif-driven typography.",
     "tags": [
-      "academic",
+      "editorial",
+      "serif",
+      "dark",
+      "glass",
       "education"
     ],
     "archetype": "Editorial Publication & Journal",
@@ -8141,9 +9017,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "university",
     "category": "26. EDUCATION / KNOWLEDGE",
     "categoryNumber": "26",
-    "summary": "University visual language and design system.",
+    "summary": "Vivid magenta light product theme, serif-driven typography with forms.",
     "tags": [
-      "university",
+      "light",
+      "serif",
+      "forms",
+      "glass",
       "education"
     ],
     "archetype": "Application Interface",
@@ -8152,13 +9031,16 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-527",
-    "name": "Research",
+    "name": "Interdisciplinary Lab",
     "slug": "research-2",
     "category": "26. EDUCATION / KNOWLEDGE",
     "categoryNumber": "26",
-    "summary": "Research visual language and design system.",
+    "summary": "Vivid blue dark minimal theme, monospace typography with pricing.",
     "tags": [
-      "research",
+      "dark",
+      "mono",
+      "pricing",
+      "glass",
       "education"
     ],
     "archetype": "Application Interface",
@@ -8171,10 +9053,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "library",
     "category": "26. EDUCATION / KNOWLEDGE",
     "categoryNumber": "26",
-    "summary": "Library visual language and design system.",
+    "summary": "Muted amber editorial print theme, serif-driven typography with forms, interactive widgets.",
     "tags": [
-      "library",
-      "education"
+      "editorial",
+      "serif",
+      "dark",
+      "forms",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -8186,10 +9072,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "knowledge-base",
     "category": "26. EDUCATION / KNOWLEDGE",
     "categoryNumber": "26",
-    "summary": "Knowledge Base visual language and design system.",
+    "summary": "Rich indigo light product theme, sans-driven typography with forms, interactive widgets.",
     "tags": [
-      "knowledge",
-      "base",
+      "light",
+      "forms",
+      "interactive",
       "education"
     ],
     "archetype": "Application Interface",
@@ -8202,9 +9089,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "documentation",
     "category": "26. EDUCATION / KNOWLEDGE",
     "categoryNumber": "26",
-    "summary": "Documentation visual language and design system.",
+    "summary": "Light blue flat bordered grid theme, monospace typography with interactive widgets.",
     "tags": [
-      "documentation",
+      "flat",
+      "mono",
+      "dark",
+      "interactive",
       "education"
     ],
     "archetype": "Application Interface",
@@ -8217,10 +9107,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "textbook",
     "category": "26. EDUCATION / KNOWLEDGE",
     "categoryNumber": "26",
-    "summary": "Textbook visual language and design system.",
+    "summary": "Vivid amber editorial print theme, monospace typography with interactive widgets.",
     "tags": [
-      "textbook",
-      "education"
+      "editorial",
+      "mono",
+      "serif",
+      "light",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -8232,10 +9126,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "learning-platform",
     "category": "26. EDUCATION / KNOWLEDGE",
     "categoryNumber": "26",
-    "summary": "Learning Platform visual language and design system.",
+    "summary": "Near-black purple cinematic dark theme, monospace typography.",
     "tags": [
-      "learning",
-      "platform",
+      "cinematic",
+      "mono",
+      "dark",
+      "glass",
       "education"
     ],
     "archetype": "Application Interface",
@@ -8248,10 +9144,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "online-course",
     "category": "26. EDUCATION / KNOWLEDGE",
     "categoryNumber": "26",
-    "summary": "Online Course visual language and design system.",
+    "summary": "Light amber dark minimal theme, monospace typography.",
     "tags": [
-      "online",
-      "course",
+      "dark",
+      "mono",
+      "glass",
       "education"
     ],
     "archetype": "Application Interface",
@@ -8264,9 +9161,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "study",
     "category": "26. EDUCATION / KNOWLEDGE",
     "categoryNumber": "26",
-    "summary": "Study visual language and design system.",
+    "summary": "Rose dark minimal theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "study",
+      "dark",
+      "mono",
+      "forms",
+      "glass",
+      "interactive",
       "education"
     ],
     "archetype": "Application Interface",
@@ -8279,9 +9180,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "flashcard",
     "category": "26. EDUCATION / KNOWLEDGE",
     "categoryNumber": "26",
-    "summary": "Flashcard visual language and design system.",
+    "summary": "Vivid blue dark minimal theme, monospace typography with interactive widgets.",
     "tags": [
-      "flashcard",
+      "dark",
+      "mono",
+      "glass",
+      "interactive",
       "education"
     ],
     "archetype": "Application Interface",
@@ -8294,9 +9198,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "scholarly",
     "category": "26. EDUCATION / KNOWLEDGE",
     "categoryNumber": "26",
-    "summary": "Scholarly visual language and design system.",
+    "summary": "Blue editorial print theme, serif-driven typography.",
     "tags": [
-      "scholarly",
+      "editorial",
+      "serif",
+      "light",
+      "glass",
       "education"
     ],
     "archetype": "Application Interface",
@@ -8309,10 +9216,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "scientific-publishing",
     "category": "26. EDUCATION / KNOWLEDGE",
     "categoryNumber": "26",
-    "summary": "Scientific Publishing visual language and design system.",
+    "summary": "Vivid magenta light product theme, monospace typography with forms.",
     "tags": [
-      "scientific",
-      "publishing",
+      "light",
+      "mono",
+      "forms",
       "education"
     ],
     "archetype": "Editorial Publication & Journal",
@@ -8325,10 +9233,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "educational-editorial",
     "category": "26. EDUCATION / KNOWLEDGE",
     "categoryNumber": "26",
-    "summary": "Educational Editorial visual language and design system.",
+    "summary": "Deep amber editorial print theme, serif-driven typography.",
     "tags": [
-      "educational",
       "editorial",
+      "serif",
+      "light",
+      "glass",
       "education"
     ],
     "archetype": "Editorial Publication & Journal",
@@ -8341,9 +9251,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "lecture",
     "category": "26. EDUCATION / KNOWLEDGE",
     "categoryNumber": "26",
-    "summary": "Lecture visual language and design system.",
+    "summary": "Indigo dark minimal theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "lecture",
+      "dark",
+      "mono",
+      "forms",
+      "interactive",
       "education"
     ],
     "archetype": "Application Interface",
@@ -8356,9 +9269,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "reference",
     "category": "26. EDUCATION / KNOWLEDGE",
     "categoryNumber": "26",
-    "summary": "Reference visual language and design system.",
+    "summary": "Rich blue editorial print theme, serif-driven typography with forms.",
     "tags": [
-      "reference",
+      "editorial",
+      "serif",
+      "light",
+      "forms",
+      "glass",
       "education"
     ],
     "archetype": "Application Interface",
@@ -8371,10 +9288,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "travel-editorial",
     "category": "27. TRAVEL / LOCATION / EXPLORATION",
     "categoryNumber": "27",
-    "summary": "Travel Editorial visual language and design system.",
+    "summary": "Pale amber light product theme, serif-driven typography.",
     "tags": [
-      "travel",
-      "editorial"
+      "light",
+      "serif",
+      "glass",
+      "travel"
     ],
     "archetype": "Editorial Publication & Journal",
     "archetypeFamily": "editorial",
@@ -8386,10 +9305,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "travel-journal",
     "category": "27. TRAVEL / LOCATION / EXPLORATION",
     "categoryNumber": "27",
-    "summary": "Travel Journal visual language and design system.",
+    "summary": "Muted amber editorial print theme, monospace typography.",
     "tags": [
-      "travel",
-      "journal"
+      "editorial",
+      "mono",
+      "serif",
+      "dark",
+      "glass",
+      "travel"
     ],
     "archetype": "Editorial Publication & Journal",
     "archetypeFamily": "editorial",
@@ -8401,9 +9324,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "map",
     "category": "27. TRAVEL / LOCATION / EXPLORATION",
     "categoryNumber": "27",
-    "summary": "Map visual language and design system.",
+    "summary": "Blue terminal console theme, monospace typography.",
     "tags": [
-      "map",
+      "terminal",
+      "mono",
+      "dark",
       "travel"
     ],
     "archetype": "Application Interface",
@@ -8416,9 +9341,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "cartographic",
     "category": "27. TRAVEL / LOCATION / EXPLORATION",
     "categoryNumber": "27",
-    "summary": "Cartographic visual language and design system.",
+    "summary": "Vivid green terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "cartographic",
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "interactive",
       "travel"
     ],
     "archetype": "Application Interface",
@@ -8431,9 +9360,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "atlas",
     "category": "27. TRAVEL / LOCATION / EXPLORATION",
     "categoryNumber": "27",
-    "summary": "Atlas visual language and design system.",
+    "summary": "Vivid blue dark minimal theme, monospace typography with interactive widgets.",
     "tags": [
-      "atlas",
+      "dark",
+      "mono",
+      "glass",
+      "interactive",
       "travel"
     ],
     "archetype": "Application Interface",
@@ -8446,9 +9378,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "expedition",
     "category": "27. TRAVEL / LOCATION / EXPLORATION",
     "categoryNumber": "27",
-    "summary": "Expedition visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "expedition",
+      "terminal",
+      "mono",
+      "dark",
       "travel"
     ],
     "archetype": "Application Interface",
@@ -8461,9 +9395,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "adventure",
     "category": "27. TRAVEL / LOCATION / EXPLORATION",
     "categoryNumber": "27",
-    "summary": "Adventure visual language and design system.",
+    "summary": "Orange dark minimal theme, monospace typography.",
     "tags": [
-      "adventure",
+      "dark",
+      "mono",
+      "glass",
       "travel"
     ],
     "archetype": "Application Interface",
@@ -8476,10 +9412,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "road-trip",
     "category": "27. TRAVEL / LOCATION / EXPLORATION",
     "categoryNumber": "27",
-    "summary": "Road Trip visual language and design system.",
+    "summary": "Light amber dark minimal theme, monospace typography.",
     "tags": [
-      "road",
-      "trip",
+      "dark",
+      "mono",
+      "glass",
       "travel"
     ],
     "archetype": "Application Interface",
@@ -8492,9 +9429,10 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "outdoor",
     "category": "27. TRAVEL / LOCATION / EXPLORATION",
     "categoryNumber": "27",
-    "summary": "Outdoor visual language and design system.",
+    "summary": "Light emerald dark minimal theme, monospace typography.",
     "tags": [
-      "outdoor",
+      "dark",
+      "mono",
       "travel"
     ],
     "archetype": "Application Interface",
@@ -8507,10 +9445,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "national-park",
     "category": "27. TRAVEL / LOCATION / EXPLORATION",
     "categoryNumber": "27",
-    "summary": "National Park visual language and design system.",
+    "summary": "Cyan flat bordered grid theme, monospace typography.",
     "tags": [
-      "national",
-      "park",
+      "flat",
+      "mono",
+      "serif",
+      "dark",
+      "glass",
       "travel"
     ],
     "archetype": "Application Interface",
@@ -8523,10 +9464,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "urban-explorer",
     "category": "27. TRAVEL / LOCATION / EXPLORATION",
     "categoryNumber": "27",
-    "summary": "Urban Explorer visual language and design system.",
+    "summary": "Light yellow terminal console theme, monospace typography.",
     "tags": [
-      "urban",
-      "explorer",
+      "terminal",
+      "mono",
+      "dark",
       "travel"
     ],
     "archetype": "Application Interface",
@@ -8535,13 +9477,16 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-552",
-    "name": "Hospitality",
+    "name": "Bespoke Concierge",
     "slug": "hospitality",
     "category": "27. TRAVEL / LOCATION / EXPLORATION",
     "categoryNumber": "27",
-    "summary": "Hospitality visual language and design system.",
+    "summary": "Muted amber editorial print theme, serif-driven typography.",
     "tags": [
-      "hospitality",
+      "editorial",
+      "serif",
+      "dark",
+      "glass",
       "travel"
     ],
     "archetype": "Application Interface",
@@ -8554,9 +9499,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "hotel",
     "category": "27. TRAVEL / LOCATION / EXPLORATION",
     "categoryNumber": "27",
-    "summary": "Hotel visual language and design system.",
+    "summary": "Vivid amber editorial print theme, serif-driven typography with pricing.",
     "tags": [
-      "hotel",
+      "editorial",
+      "serif",
+      "dark",
+      "pricing",
+      "glass",
       "travel"
     ],
     "archetype": "Application Interface",
@@ -8569,9 +9518,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "resort",
     "category": "27. TRAVEL / LOCATION / EXPLORATION",
     "categoryNumber": "27",
-    "summary": "Resort visual language and design system.",
+    "summary": "Vivid blue dark minimal theme, monospace typography with pricing.",
     "tags": [
-      "resort",
+      "dark",
+      "mono",
+      "serif",
+      "pricing",
+      "glass",
       "travel"
     ],
     "archetype": "Application Interface",
@@ -8584,9 +9537,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "airline",
     "category": "27. TRAVEL / LOCATION / EXPLORATION",
     "categoryNumber": "27",
-    "summary": "Airline visual language and design system.",
+    "summary": "Light amber dark minimal theme, monospace typography with pricing, interactive widgets.",
     "tags": [
-      "airline",
+      "dark",
+      "mono",
+      "pricing",
+      "glass",
+      "interactive",
       "travel"
     ],
     "archetype": "Application Interface",
@@ -8599,9 +9556,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "aviation",
     "category": "27. TRAVEL / LOCATION / EXPLORATION",
     "categoryNumber": "27",
-    "summary": "Aviation visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "aviation",
+      "terminal",
+      "mono",
+      "dark",
+      "interactive",
       "travel"
     ],
     "archetype": "Application Interface",
@@ -8614,9 +9574,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "maritime",
     "category": "27. TRAVEL / LOCATION / EXPLORATION",
     "categoryNumber": "27",
-    "summary": "Maritime visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "maritime",
+      "terminal",
+      "mono",
+      "dark",
       "travel"
     ],
     "archetype": "Application Interface",
@@ -8629,9 +9591,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "navigation",
     "category": "27. TRAVEL / LOCATION / EXPLORATION",
     "categoryNumber": "27",
-    "summary": "Navigation visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "navigation",
+      "terminal",
+      "mono",
+      "dark",
       "travel"
     ],
     "archetype": "Application Interface",
@@ -8644,9 +9608,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "geospatial",
     "category": "27. TRAVEL / LOCATION / EXPLORATION",
     "categoryNumber": "27",
-    "summary": "Geospatial visual language and design system.",
+    "summary": "Light emerald terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "geospatial",
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "interactive",
       "travel"
     ],
     "archetype": "Application Interface",
@@ -8659,9 +9627,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "restaurant",
     "category": "28. FOOD / HOSPITALITY / LIFESTYLE",
     "categoryNumber": "28",
-    "summary": "Restaurant visual language and design system.",
+    "summary": "Muted amber editorial print theme, serif-driven typography with pricing.",
     "tags": [
-      "restaurant",
+      "editorial",
+      "serif",
+      "dark",
+      "pricing",
+      "glass",
       "food"
     ],
     "archetype": "Application Interface",
@@ -8674,10 +9646,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "fine-dining",
     "category": "28. FOOD / HOSPITALITY / LIFESTYLE",
     "categoryNumber": "28",
-    "summary": "Fine Dining visual language and design system.",
+    "summary": "Vivid amber editorial print theme, serif-driven typography.",
     "tags": [
-      "fine",
-      "dining",
+      "editorial",
+      "serif",
+      "dark",
       "food"
     ],
     "archetype": "Application Interface",
@@ -8690,10 +9663,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "cafe",
     "category": "28. FOOD / HOSPITALITY / LIFESTYLE",
     "categoryNumber": "28",
-    "summary": "Cafe visual language and design system.",
+    "summary": "Near-black amber dark minimal theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "cafe",
-      "food"
+      "dark",
+      "mono",
+      "serif",
+      "forms",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -8705,9 +9682,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "bakery",
     "category": "28. FOOD / HOSPITALITY / LIFESTYLE",
     "categoryNumber": "28",
-    "summary": "Bakery visual language and design system.",
+    "summary": "Near-black amber editorial print theme, serif-driven typography with pricing.",
     "tags": [
-      "bakery",
+      "editorial",
+      "serif",
+      "light",
+      "pricing",
+      "glass",
       "food"
     ],
     "archetype": "Application Interface",
@@ -8720,10 +9701,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "food-magazine",
     "category": "28. FOOD / HOSPITALITY / LIFESTYLE",
     "categoryNumber": "28",
-    "summary": "Food Magazine visual language and design system.",
+    "summary": "Deep orange editorial print theme, serif-driven typography.",
     "tags": [
-      "food",
-      "magazine"
+      "editorial",
+      "serif",
+      "light",
+      "glass",
+      "food"
     ],
     "archetype": "Editorial Publication & Journal",
     "archetypeFamily": "editorial",
@@ -8735,9 +9719,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "recipe",
     "category": "28. FOOD / HOSPITALITY / LIFESTYLE",
     "categoryNumber": "28",
-    "summary": "Recipe visual language and design system.",
+    "summary": "Deep amber light product theme, serif-driven typography with interactive widgets.",
     "tags": [
-      "recipe",
+      "light",
+      "serif",
+      "glass",
+      "interactive",
       "food"
     ],
     "archetype": "Application Interface",
@@ -8750,9 +9737,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "culinary",
     "category": "28. FOOD / HOSPITALITY / LIFESTYLE",
     "categoryNumber": "28",
-    "summary": "Culinary visual language and design system.",
+    "summary": "Amber dark minimal theme, monospace typography.",
     "tags": [
-      "culinary",
+      "dark",
+      "mono",
+      "glass",
       "food"
     ],
     "archetype": "Application Interface",
@@ -8765,10 +9754,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "gourmet",
     "category": "28. FOOD / HOSPITALITY / LIFESTYLE",
     "categoryNumber": "28",
-    "summary": "Gourmet visual language and design system.",
+    "summary": "Amber editorial print theme, monospace typography with pricing.",
     "tags": [
-      "gourmet",
-      "food"
+      "editorial",
+      "mono",
+      "serif",
+      "dark",
+      "pricing",
+      "glass"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -8780,9 +9773,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "organic-food",
     "category": "28. FOOD / HOSPITALITY / LIFESTYLE",
     "categoryNumber": "28",
-    "summary": "Organic Food visual language and design system.",
+    "summary": "Near-black emerald light product theme, serif-driven typography with pricing.",
     "tags": [
-      "organic",
+      "light",
+      "serif",
+      "pricing",
+      "glass",
       "food"
     ],
     "archetype": "Application Interface",
@@ -8795,9 +9791,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "farm-to-table",
     "category": "28. FOOD / HOSPITALITY / LIFESTYLE",
     "categoryNumber": "28",
-    "summary": "Farm-to-Table visual language and design system.",
+    "summary": "Amber editorial print theme, monospace typography.",
     "tags": [
-      "farm-to-table",
+      "editorial",
+      "mono",
+      "serif",
+      "dark",
+      "glass",
       "food"
     ],
     "archetype": "Application Interface",
@@ -8806,13 +9806,16 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-570",
-    "name": "Hospitality",
+    "name": "Heritage Auberge",
     "slug": "hospitality-2",
     "category": "28. FOOD / HOSPITALITY / LIFESTYLE",
     "categoryNumber": "28",
-    "summary": "Hospitality visual language and design system.",
+    "summary": "Violet editorial print theme, serif-driven typography.",
     "tags": [
-      "hospitality",
+      "editorial",
+      "serif",
+      "light",
+      "glass",
       "food"
     ],
     "archetype": "Application Interface",
@@ -8825,11 +9828,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "bar-lounge",
     "category": "28. FOOD / HOSPITALITY / LIFESTYLE",
     "categoryNumber": "28",
-    "summary": "Bar / Lounge visual language and design system.",
+    "summary": "Magenta editorial print theme, monospace typography with pricing.",
     "tags": [
-      "bar",
-      "lounge",
-      "food"
+      "editorial",
+      "mono",
+      "serif",
+      "dark",
+      "pricing",
+      "glass"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -8841,9 +9847,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "coffee",
     "category": "28. FOOD / HOSPITALITY / LIFESTYLE",
     "categoryNumber": "28",
-    "summary": "Coffee visual language and design system.",
+    "summary": "Vivid amber editorial print theme, serif-driven typography.",
     "tags": [
-      "coffee",
+      "editorial",
+      "serif",
+      "dark",
       "food"
     ],
     "archetype": "Application Interface",
@@ -8856,10 +9864,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "wine-editorial",
     "category": "28. FOOD / HOSPITALITY / LIFESTYLE",
     "categoryNumber": "28",
-    "summary": "Wine Editorial visual language and design system.",
+    "summary": "Magenta editorial print theme, monospace typography.",
     "tags": [
-      "wine",
       "editorial",
+      "mono",
+      "serif",
+      "dark",
+      "glass",
       "food"
     ],
     "archetype": "Editorial Publication & Journal",
@@ -8872,10 +9883,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "luxury-hospitality",
     "category": "28. FOOD / HOSPITALITY / LIFESTYLE",
     "categoryNumber": "28",
-    "summary": "Luxury Hospitality visual language and design system.",
+    "summary": "Soft gray dark minimal theme, monospace typography.",
     "tags": [
-      "luxury",
-      "hospitality",
+      "dark",
+      "mono",
+      "serif",
+      "glass",
       "food"
     ],
     "archetype": "Maison & Lookbook Showroom",
@@ -8888,9 +9901,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "street-food",
     "category": "28. FOOD / HOSPITALITY / LIFESTYLE",
     "categoryNumber": "28",
-    "summary": "Street Food visual language and design system.",
+    "summary": "Light yellow dark minimal theme, monospace typography with pricing.",
     "tags": [
-      "street",
+      "dark",
+      "mono",
+      "pricing",
+      "glass",
       "food"
     ],
     "archetype": "Application Interface",
@@ -8903,11 +9919,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "indie-web",
     "category": "29. FASHIONABLE INTERNET / CULTURE",
     "categoryNumber": "29",
-    "summary": "Indie Web visual language and design system.",
+    "summary": "Rich orange editorial print theme, monospace typography.",
     "tags": [
-      "indie",
-      "web",
-      "fashionable-internet"
+      "editorial",
+      "mono",
+      "serif",
+      "light",
+      "glass",
+      "fashionable"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -8919,11 +9938,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "web-experimentalist",
     "category": "29. FASHIONABLE INTERNET / CULTURE",
     "categoryNumber": "29",
-    "summary": "Web Experimentalist visual language and design system.",
+    "summary": "Vivid violet terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "web",
-      "experimentalist",
-      "fashionable-internet"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -8935,12 +9957,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "digital-art-gallery",
     "category": "29. FASHIONABLE INTERNET / CULTURE",
     "categoryNumber": "29",
-    "summary": "Digital Art Gallery visual language and design system.",
+    "summary": "Light emerald terminal console theme, monospace typography with pricing, interactive widgets.",
     "tags": [
-      "digital",
-      "art",
-      "gallery",
-      "fashionable-internet"
+      "terminal",
+      "mono",
+      "serif",
+      "dark",
+      "pricing",
+      "glass"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -8952,11 +9976,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "internet-core",
     "category": "29. FASHIONABLE INTERNET / CULTURE",
     "categoryNumber": "29",
-    "summary": "Internet Core visual language and design system.",
+    "summary": "Vivid cyan terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "internet",
-      "core",
-      "fashionable-internet"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "interactive",
+      "fashionable"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -8968,10 +9995,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "neo-web",
     "category": "29. FASHIONABLE INTERNET / CULTURE",
     "categoryNumber": "29",
-    "summary": "Neo-Web visual language and design system.",
+    "summary": "Cyan terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "neo-web",
-      "fashionable-internet"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "glass",
+      "gradient"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -8983,11 +10014,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "creative-coding",
     "category": "29. FASHIONABLE INTERNET / CULTURE",
     "categoryNumber": "29",
-    "summary": "Creative Coding visual language and design system.",
+    "summary": "Light cyan terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "creative",
-      "coding",
-      "fashionable-internet"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -8999,11 +10033,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "design-studio",
     "category": "29. FASHIONABLE INTERNET / CULTURE",
     "categoryNumber": "29",
-    "summary": "Design Studio visual language and design system.",
+    "summary": "Vivid blue monospace technical theme, monospace typography with pricing, interactive widgets.",
     "tags": [
-      "design",
-      "studio",
-      "fashionable-internet"
+      "monospace",
+      "mono",
+      "serif",
+      "light",
+      "pricing",
+      "glass"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9015,11 +10052,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "creative-agency",
     "category": "29. FASHIONABLE INTERNET / CULTURE",
     "categoryNumber": "29",
-    "summary": "Creative Agency visual language and design system.",
+    "summary": "Orange terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "creative",
-      "agency",
-      "fashionable-internet"
+      "terminal",
+      "mono",
+      "dark",
+      "glass",
+      "interactive",
+      "fashionable"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9027,14 +10067,18 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-584",
-    "name": "Portfolio",
+    "name": "Studio Portfolio",
     "slug": "portfolio-2",
     "category": "29. FASHIONABLE INTERNET / CULTURE",
     "categoryNumber": "29",
-    "summary": "Portfolio visual language and design system.",
+    "summary": "Indigo monospace technical theme, monospace typography with modal dialogs, interactive widgets.",
     "tags": [
-      "portfolio",
-      "fashionable-internet"
+      "monospace",
+      "mono",
+      "light",
+      "modal",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9046,11 +10090,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "personal-brand",
     "category": "29. FASHIONABLE INTERNET / CULTURE",
     "categoryNumber": "29",
-    "summary": "Personal Brand visual language and design system.",
+    "summary": "Vivid amber flat bordered grid theme, serif-driven typography with pricing, forms, interactive widgets.",
     "tags": [
-      "personal",
-      "brand",
-      "fashionable-internet"
+      "flat",
+      "serif",
+      "light",
+      "pricing",
+      "forms",
+      "glass"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9062,11 +10109,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "creator-economy",
     "category": "29. FASHIONABLE INTERNET / CULTURE",
     "categoryNumber": "29",
-    "summary": "Creator Economy visual language and design system.",
+    "summary": "Rose terminal console theme, monospace typography with pricing, forms, interactive widgets.",
     "tags": [
-      "creator",
-      "economy",
-      "fashionable-internet"
+      "terminal",
+      "mono",
+      "dark",
+      "pricing",
+      "forms",
+      "glass"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9078,11 +10128,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "music-artist",
     "category": "29. FASHIONABLE INTERNET / CULTURE",
     "categoryNumber": "29",
-    "summary": "Music Artist visual language and design system.",
+    "summary": "Purple terminal console theme, monospace typography with pricing, interactive widgets.",
     "tags": [
-      "music",
-      "artist",
-      "fashionable-internet"
+      "terminal",
+      "mono",
+      "dark",
+      "pricing",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9094,10 +10147,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "film",
     "category": "29. FASHIONABLE INTERNET / CULTURE",
     "categoryNumber": "29",
-    "summary": "Film visual language and design system.",
+    "summary": "Amber terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "film",
-      "fashionable-internet"
+      "terminal",
+      "mono",
+      "serif",
+      "dark",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9109,10 +10166,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "photography",
     "category": "29. FASHIONABLE INTERNET / CULTURE",
     "categoryNumber": "29",
-    "summary": "Photography visual language and design system.",
+    "summary": "Near-black blue terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "photography",
-      "fashionable-internet"
+      "terminal",
+      "mono",
+      "serif",
+      "dark",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9124,11 +10185,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "digital-museum",
     "category": "29. FASHIONABLE INTERNET / CULTURE",
     "categoryNumber": "29",
-    "summary": "Digital Museum visual language and design system.",
+    "summary": "Light amber terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "digital",
-      "museum",
-      "fashionable-internet"
+      "terminal",
+      "mono",
+      "serif",
+      "dark",
+      "forms",
+      "glass"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9140,11 +10204,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "online-archive",
     "category": "29. FASHIONABLE INTERNET / CULTURE",
     "categoryNumber": "29",
-    "summary": "Online Archive visual language and design system.",
+    "summary": "Cyan terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "online",
-      "archive",
-      "fashionable-internet"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "interactive",
+      "fashionable"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9156,10 +10223,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "hud",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "HUD visual language and design system.",
+    "summary": "Vivid cyan terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "hud",
-      "specialized-visual-systems"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "interactive",
+      "specialized"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9171,11 +10242,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "control-panel",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Control Panel visual language and design system.",
+    "summary": "Light emerald terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "control",
-      "panel",
-      "specialized-visual-systems"
+      "terminal",
+      "mono",
+      "dark",
+      "interactive",
+      "specialized"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9187,10 +10260,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "dashboard",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Dashboard visual language and design system.",
+    "summary": "Cyan terminal console theme, monospace typography with tabular data, interactive widgets.",
     "tags": [
-      "dashboard",
-      "specialized-visual-systems"
+      "terminal",
+      "mono",
+      "dark",
+      "data",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9202,11 +10279,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "command-center",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Command Center visual language and design system.",
+    "summary": "Light red monospace technical theme, monospace typography with interactive widgets.",
     "tags": [
-      "command",
-      "center",
-      "specialized-visual-systems"
+      "monospace",
+      "mono",
+      "light",
+      "interactive",
+      "specialized"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9218,11 +10297,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "instrument-panel",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Instrument Panel visual language and design system.",
+    "summary": "Light emerald terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "instrument",
-      "panel",
-      "specialized-visual-systems"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "interactive",
+      "specialized"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9234,11 +10316,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "monitoring-system",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Monitoring System visual language and design system.",
+    "summary": "Light emerald terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "monitoring",
-      "system",
-      "specialized-visual-systems"
+      "terminal",
+      "mono",
+      "dark",
+      "interactive",
+      "specialized"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9250,10 +10334,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "ticketing",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Ticketing visual language and design system.",
+    "summary": "Rich purple terminal console theme, monospace typography with pricing, interactive widgets.",
     "tags": [
-      "ticketing",
-      "specialized-visual-systems"
+      "terminal",
+      "mono",
+      "dark",
+      "pricing",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9265,10 +10353,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "pos",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "POS visual language and design system.",
+    "summary": "Light emerald monospace technical theme, monospace typography with pricing, interactive widgets.",
     "tags": [
-      "pos",
-      "specialized-visual-systems"
+      "monospace",
+      "mono",
+      "light",
+      "pricing",
+      "interactive",
+      "specialized"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9280,10 +10372,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "inventory",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Inventory visual language and design system.",
+    "summary": "Amber terminal console theme, monospace typography with tabular data, forms, interactive widgets.",
     "tags": [
-      "inventory",
-      "specialized-visual-systems"
+      "terminal",
+      "mono",
+      "dark",
+      "data",
+      "forms",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9295,11 +10391,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "map-interface",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Map Interface visual language and design system.",
+    "summary": "Vivid blue dark minimal theme, monospace typography with interactive widgets.",
     "tags": [
-      "map",
-      "interface",
-      "specialized-visual-systems"
+      "dark",
+      "mono",
+      "glass",
+      "interactive",
+      "specialized"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9311,11 +10409,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "timeline-interface",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Timeline Interface visual language and design system.",
+    "summary": "Rich indigo terminal console theme, monospace typography.",
     "tags": [
-      "timeline",
-      "interface",
-      "specialized-visual-systems"
+      "terminal",
+      "mono",
+      "dark",
+      "specialized"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9327,11 +10426,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "calendar-interface",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Calendar Interface visual language and design system.",
+    "summary": "Indigo terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "calendar",
-      "interface",
-      "specialized-visual-systems"
+      "terminal",
+      "mono",
+      "dark",
+      "interactive",
+      "specialized"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9343,10 +10444,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "spreadsheet",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Spreadsheet visual language and design system.",
+    "summary": "Vivid green monospace technical theme, monospace typography with pricing, tabular data.",
     "tags": [
-      "spreadsheet",
-      "specialized-visual-systems"
+      "monospace",
+      "mono",
+      "light",
+      "pricing",
+      "data",
+      "specialized"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9358,10 +10463,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "kanban",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Kanban visual language and design system.",
+    "summary": "Vivid blue dark minimal theme, monospace typography.",
     "tags": [
-      "kanban",
-      "specialized-visual-systems"
+      "dark",
+      "mono",
+      "specialized"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9373,11 +10479,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "file-manager",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "File Manager visual language and design system.",
+    "summary": "Rich blue terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "file",
-      "manager",
-      "specialized-visual-systems"
+      "terminal",
+      "mono",
+      "dark",
+      "interactive",
+      "specialized"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9389,10 +10497,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "explorer",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Explorer visual language and design system.",
+    "summary": "Purple terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "explorer",
-      "specialized-visual-systems"
+      "terminal",
+      "mono",
+      "dark",
+      "glass",
+      "interactive",
+      "specialized"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9404,10 +10516,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "messaging",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Messaging visual language and design system.",
+    "summary": "Cyan terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "messaging",
-      "specialized-visual-systems"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "interactive",
+      "specialized"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9419,10 +10535,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "chat",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Chat visual language and design system.",
+    "summary": "Fuchsia terminal console theme, monospace typography with pricing, forms, interactive widgets.",
     "tags": [
-      "chat",
-      "specialized-visual-systems"
+      "terminal",
+      "mono",
+      "dark",
+      "pricing",
+      "forms",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9434,11 +10554,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "social-feed",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Social Feed visual language and design system.",
+    "summary": "Cyan terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "social",
-      "feed",
-      "specialized-visual-systems"
+      "terminal",
+      "mono",
+      "dark",
+      "glass",
+      "interactive",
+      "specialized"
     ],
     "archetype": "Developer Tool & Console",
     "archetypeFamily": "terminal",
@@ -9450,10 +10573,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "forum",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Forum visual language and design system.",
+    "summary": "Amber terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "forum",
-      "specialized-visual-systems"
+      "terminal",
+      "mono",
+      "dark",
+      "interactive",
+      "specialized"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9465,10 +10591,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "wiki",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Wiki visual language and design system.",
+    "summary": "Rich blue monospace technical theme, monospace typography.",
     "tags": [
-      "wiki",
-      "specialized-visual-systems"
+      "monospace",
+      "mono",
+      "serif",
+      "light",
+      "glass",
+      "specialized"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9480,11 +10610,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "knowledge-graph",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Knowledge Graph visual language and design system.",
+    "summary": "Light cyan terminal console theme, monospace typography.",
     "tags": [
-      "knowledge",
-      "graph",
-      "specialized-visual-systems"
+      "terminal",
+      "mono",
+      "dark",
+      "glass",
+      "specialized"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9496,11 +10628,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "node-graph",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Node Graph visual language and design system.",
+    "summary": "Indigo terminal console theme, monospace typography.",
     "tags": [
-      "node",
-      "graph",
-      "specialized-visual-systems"
+      "terminal",
+      "mono",
+      "dark",
+      "glass",
+      "specialized"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9512,10 +10646,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "canvas",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Canvas visual language and design system.",
+    "summary": "Rose monospace technical theme, monospace typography with interactive widgets.",
     "tags": [
-      "canvas",
-      "specialized-visual-systems"
+      "monospace",
+      "mono",
+      "light",
+      "interactive",
+      "specialized"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9527,10 +10664,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "whiteboard",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Whiteboard visual language and design system.",
+    "summary": "Light amber monospace technical theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "whiteboard",
-      "specialized-visual-systems"
+      "monospace",
+      "mono",
+      "light",
+      "forms",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9542,10 +10683,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "diagrammatic",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Diagrammatic visual language and design system.",
+    "summary": "Cyan terminal console theme, monospace typography.",
     "tags": [
-      "diagrammatic",
-      "specialized-visual-systems"
+      "terminal",
+      "mono",
+      "dark",
+      "specialized"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9557,10 +10700,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "flowchart",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Flowchart visual language and design system.",
+    "summary": "Light emerald terminal console theme, monospace typography.",
     "tags": [
-      "flowchart",
-      "specialized-visual-systems"
+      "terminal",
+      "mono",
+      "dark",
+      "specialized"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9568,15 +10713,18 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-619",
-    "name": "Data Grid",
+    "name": "Virtual Data Grid",
     "slug": "data-grid-2",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Data Grid visual language and design system.",
+    "summary": "Cyan terminal console theme, monospace typography with pricing, tabular data, forms.",
     "tags": [
+      "terminal",
+      "mono",
+      "dark",
+      "pricing",
       "data",
-      "grid",
-      "specialized-visual-systems"
+      "forms"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9588,11 +10736,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "command-palette",
     "category": "30. SPECIALIZED VISUAL SYSTEMS",
     "categoryNumber": "30",
-    "summary": "Command Palette visual language and design system.",
+    "summary": "Light indigo terminal console theme, monospace typography with forms, modal dialogs, interactive widgets.",
     "tags": [
-      "command",
-      "palette",
-      "specialized-visual-systems"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "modal",
+      "glass"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9604,11 +10755,9 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "these-should-exist-specifically-so-the-library-doesn-t-become-another-collection-of-interchangeable-saas-designs",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "These should exist specifically so the library doesn't become another collection of interchangeable SaaS designs. visual language and design system.",
+    "summary": "Vivid amber dark minimal theme, sans-driven typography.",
     "tags": [
-      "these",
-      "should",
-      "exist",
+      "dark",
       "extreme"
     ],
     "archetype": "Application Interface",
@@ -9621,9 +10770,9 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "anti-design",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Anti-Design visual language and design system.",
+    "summary": "Vivid magenta dark minimal theme, sans-driven typography.",
     "tags": [
-      "anti-design",
+      "dark",
       "extreme"
     ],
     "archetype": "Application Interface",
@@ -9636,10 +10785,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "anti-ux",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Anti-UX visual language and design system.",
+    "summary": "Deep purple monospace technical theme, monospace typography with pricing, forms, modal dialogs.",
     "tags": [
-      "anti-ux",
-      "extreme"
+      "monospace",
+      "mono",
+      "light",
+      "pricing",
+      "forms",
+      "modal"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9651,10 +10804,9 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "chaotic-brutalism",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Chaotic Brutalism visual language and design system.",
+    "summary": "Near-white dark minimal theme, sans-driven typography.",
     "tags": [
-      "chaotic",
-      "brutalism",
+      "dark",
       "extreme"
     ],
     "archetype": "Digital Product Hub",
@@ -9667,10 +10819,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "intentional-ugly",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Intentional Ugly visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "intentional",
-      "ugly",
+      "terminal",
+      "mono",
+      "dark",
       "extreme"
     ],
     "archetype": "Application Interface",
@@ -9683,11 +10836,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "raw-html",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Raw HTML visual language and design system.",
+    "summary": "Soft gray editorial print theme, serif-driven typography with tabular data, forms, interactive widgets.",
     "tags": [
-      "raw",
-      "html",
-      "extreme"
+      "editorial",
+      "serif",
+      "light",
+      "data",
+      "forms",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9699,10 +10855,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "broken-grid",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Broken Grid visual language and design system.",
+    "summary": "Rose terminal console theme, monospace typography.",
     "tags": [
-      "broken",
-      "grid",
+      "terminal",
+      "mono",
+      "dark",
       "extreme"
     ],
     "archetype": "Application Interface",
@@ -9715,9 +10872,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "asymmetric",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Asymmetric visual language and design system.",
+    "summary": "Light amber terminal console theme, monospace typography.",
     "tags": [
-      "asymmetric",
+      "terminal",
+      "mono",
+      "serif",
+      "dark",
       "extreme"
     ],
     "archetype": "Application Interface",
@@ -9730,10 +10890,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "disorienting",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Disorienting visual language and design system.",
+    "summary": "Light cyan terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "disorienting",
-      "extreme"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9745,9 +10909,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "overlapping",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Overlapping visual language and design system.",
+    "summary": "Purple terminal console theme, monospace typography.",
     "tags": [
-      "overlapping",
+      "terminal",
+      "mono",
+      "dark",
+      "glass",
       "extreme"
     ],
     "archetype": "Application Interface",
@@ -9760,10 +10927,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "dense-information",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Dense Information visual language and design system.",
+    "summary": "Vivid amber terminal console theme, monospace typography with pricing, tabular data.",
     "tags": [
-      "dense",
-      "information",
+      "terminal",
+      "mono",
+      "dark",
+      "pricing",
+      "data",
       "extreme"
     ],
     "archetype": "Application Interface",
@@ -9776,10 +10946,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "extreme-typography",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Extreme Typography visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "extreme",
-      "typography"
+      "terminal",
+      "mono",
+      "dark",
+      "extreme"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9791,9 +10963,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "overscaled",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Overscaled visual language and design system.",
+    "summary": "Near-white terminal console theme, monospace typography.",
     "tags": [
-      "overscaled",
+      "terminal",
+      "mono",
+      "dark",
       "extreme"
     ],
     "archetype": "Application Interface",
@@ -9806,10 +10980,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "microscopic",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Microscopic visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "microscopic",
-      "extreme"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9821,9 +10999,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "monumental",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Monumental visual language and design system.",
+    "summary": "Amber terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "monumental",
+      "terminal",
+      "mono",
+      "dark",
+      "interactive",
       "extreme"
     ],
     "archetype": "Application Interface",
@@ -9836,10 +11017,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "deconstructed",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Deconstructed visual language and design system.",
+    "summary": "Vivid magenta monospace technical theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "deconstructed",
-      "extreme"
+      "monospace",
+      "mono",
+      "serif",
+      "light",
+      "forms",
+      "glass"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9851,11 +11036,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "spatial-chaos",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Spatial Chaos visual language and design system.",
+    "summary": "Near-black terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "spatial",
-      "chaos",
-      "extreme"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9867,11 +11055,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "interactive-art",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Interactive Art visual language and design system.",
+    "summary": "Vivid cyan terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "interactive",
-      "art",
-      "extreme"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9883,10 +11074,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "experimental-editorial",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Experimental Editorial visual language and design system.",
+    "summary": "Rich rose editorial print theme, monospace typography with interactive widgets.",
     "tags": [
-      "experimental",
       "editorial",
+      "mono",
+      "serif",
+      "dark",
+      "interactive",
       "extreme"
     ],
     "archetype": "Editorial Publication & Journal",
@@ -9899,10 +11093,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "cinematic",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Cinematic visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "cinematic",
-      "extreme"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9914,10 +11112,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "immersive-3d",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Immersive 3D visual language and design system.",
+    "summary": "Blue terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "immersive",
-      "extreme"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9929,10 +11131,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "web-art",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Web Art visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "web",
-      "art",
+      "terminal",
+      "mono",
+      "dark",
+      "interactive",
       "extreme"
     ],
     "archetype": "Application Interface",
@@ -9945,9 +11149,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "conceptual",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Conceptual visual language and design system.",
+    "summary": "Vivid blue flat bordered grid theme, sans-driven typography with interactive widgets.",
     "tags": [
-      "conceptual",
+      "flat",
+      "dark",
+      "interactive",
       "extreme"
     ],
     "archetype": "Application Interface",
@@ -9960,10 +11166,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "surreal-interface",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Surreal Interface visual language and design system.",
+    "summary": "Vivid blue dark minimal theme, monospace typography with interactive widgets.",
     "tags": [
-      "surreal",
-      "interface",
+      "dark",
+      "mono",
+      "serif",
+      "glass",
+      "interactive",
       "extreme"
     ],
     "archetype": "Application Interface",
@@ -9976,10 +11185,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "dreamlike",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Dreamlike visual language and design system.",
+    "summary": "Vivid violet monospace technical theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "dreamlike",
-      "extreme"
+      "monospace",
+      "mono",
+      "light",
+      "forms",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -9991,10 +11204,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "psychological",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Psychological visual language and design system.",
+    "summary": "Deep rose terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "psychological",
-      "extreme"
+      "terminal",
+      "mono",
+      "serif",
+      "dark",
+      "forms",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -10006,10 +11223,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "uncanny",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Uncanny visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "uncanny",
-      "extreme"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -10021,9 +11242,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "absurdist",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Absurdist visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "absurdist",
+      "terminal",
+      "mono",
+      "dark",
+      "interactive",
       "extreme"
     ],
     "archetype": "Application Interface",
@@ -10036,10 +11260,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "alien",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Alien visual language and design system.",
+    "summary": "Cyan terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "alien",
-      "extreme"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -10051,10 +11279,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "post-digital",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Post-Digital visual language and design system.",
+    "summary": "Light amber terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "post-digital",
-      "extreme"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -10066,9 +11298,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "anti-commercial",
     "category": "31. EXTREME / EXPERIMENTAL THEMES",
     "categoryNumber": "31",
-    "summary": "Anti-Commercial visual language and design system.",
+    "summary": "Vivid cyan monospace technical theme, monospace typography.",
     "tags": [
-      "anti-commercial",
+      "monospace",
+      "mono",
+      "light",
       "extreme"
     ],
     "archetype": "Application Interface",
@@ -10077,15 +11311,16 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-652",
-    "name": "These should be treated as design traditions, not superficial “cultural skins.”",
-    "slug": "these-should-be-treated-as-design-traditions-not-superficial-cultural-skins",
+    "name": "Design Traditions",
+    "slug": "design-traditions",
     "category": "32. JAPANESE / SCANDINAVIAN / REGIONAL-INSPIRED SYSTEMS",
     "categoryNumber": "32",
-    "summary": "These should be treated as design traditions, not superficial “cultural skins.” visual language and design system.",
+    "summary": "Near-black amber terminal console theme, monospace typography.",
     "tags": [
-      "these",
-      "should",
-      "treated",
+      "terminal",
+      "mono",
+      "serif",
+      "dark",
       "japanese"
     ],
     "archetype": "Application Interface",
@@ -10094,14 +11329,18 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-653",
-    "name": "Japanese Minimalism",
+    "name": "Wabi-Sabi Refuge",
     "slug": "japanese-minimalism-2",
     "category": "32. JAPANESE / SCANDINAVIAN / REGIONAL-INSPIRED SYSTEMS",
     "categoryNumber": "32",
-    "summary": "Japanese Minimalism visual language and design system.",
+    "summary": "Charcoal monospace technical theme, monospace typography.",
     "tags": [
-      "japanese",
-      "minimalism"
+      "monospace",
+      "mono",
+      "serif",
+      "light",
+      "glass",
+      "japanese"
     ],
     "archetype": "Minimalist Platform",
     "archetypeFamily": "minimalism",
@@ -10113,10 +11352,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "japanese-editorial",
     "category": "32. JAPANESE / SCANDINAVIAN / REGIONAL-INSPIRED SYSTEMS",
     "categoryNumber": "32",
-    "summary": "Japanese Editorial visual language and design system.",
+    "summary": "Rich rose terminal console theme, monospace typography.",
     "tags": [
-      "japanese",
-      "editorial"
+      "terminal",
+      "mono",
+      "serif",
+      "dark",
+      "japanese"
     ],
     "archetype": "Editorial Publication & Journal",
     "archetypeFamily": "editorial",
@@ -10128,10 +11370,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "japanese-industrial",
     "category": "32. JAPANESE / SCANDINAVIAN / REGIONAL-INSPIRED SYSTEMS",
     "categoryNumber": "32",
-    "summary": "Japanese Industrial visual language and design system.",
+    "summary": "Blue monospace technical theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "japanese",
-      "industrial"
+      "monospace",
+      "mono",
+      "light",
+      "forms",
+      "interactive",
+      "japanese"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -10143,10 +11389,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "japanese-zen",
     "category": "32. JAPANESE / SCANDINAVIAN / REGIONAL-INSPIRED SYSTEMS",
     "categoryNumber": "32",
-    "summary": "Japanese Zen visual language and design system.",
+    "summary": "Charcoal monospace technical theme, monospace typography with interactive widgets.",
     "tags": [
-      "japanese",
-      "zen"
+      "monospace",
+      "mono",
+      "serif",
+      "light",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -10158,11 +11408,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "tokyo-neon",
     "category": "32. JAPANESE / SCANDINAVIAN / REGIONAL-INSPIRED SYSTEMS",
     "categoryNumber": "32",
-    "summary": "Tokyo Neon visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "tokyo",
-      "neon",
-      "japanese"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -10174,10 +11427,9 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "scandinavian-minimalism",
     "category": "32. JAPANESE / SCANDINAVIAN / REGIONAL-INSPIRED SYSTEMS",
     "categoryNumber": "32",
-    "summary": "Scandinavian Minimalism visual language and design system.",
+    "summary": "Near-black light product theme, sans-driven typography.",
     "tags": [
-      "scandinavian",
-      "minimalism",
+      "light",
       "japanese"
     ],
     "archetype": "Minimalist Platform",
@@ -10190,10 +11442,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "nordic-editorial",
     "category": "32. JAPANESE / SCANDINAVIAN / REGIONAL-INSPIRED SYSTEMS",
     "categoryNumber": "32",
-    "summary": "Nordic Editorial visual language and design system.",
+    "summary": "Near-black editorial print theme, serif-driven typography.",
     "tags": [
-      "nordic",
       "editorial",
+      "serif",
+      "light",
       "japanese"
     ],
     "archetype": "Editorial Publication & Journal",
@@ -10206,10 +11459,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "nordic-organic",
     "category": "32. JAPANESE / SCANDINAVIAN / REGIONAL-INSPIRED SYSTEMS",
     "categoryNumber": "32",
-    "summary": "Nordic Organic visual language and design system.",
+    "summary": "Cyan monospace technical theme, monospace typography.",
     "tags": [
-      "nordic",
-      "organic",
+      "monospace",
+      "mono",
+      "serif",
+      "light",
+      "glass",
       "japanese"
     ],
     "archetype": "Application Interface",
@@ -10222,9 +11478,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "mediterranean",
     "category": "32. JAPANESE / SCANDINAVIAN / REGIONAL-INSPIRED SYSTEMS",
     "categoryNumber": "32",
-    "summary": "Mediterranean visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "mediterranean",
+      "terminal",
+      "mono",
+      "serif",
+      "dark",
+      "glass",
       "japanese"
     ],
     "archetype": "Application Interface",
@@ -10237,10 +11497,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "european-editorial",
     "category": "32. JAPANESE / SCANDINAVIAN / REGIONAL-INSPIRED SYSTEMS",
     "categoryNumber": "32",
-    "summary": "European Editorial visual language and design system.",
+    "summary": "Deep rose terminal console theme, monospace typography.",
     "tags": [
-      "european",
-      "editorial",
+      "terminal",
+      "mono",
+      "serif",
+      "dark",
       "japanese"
     ],
     "archetype": "Editorial Publication & Journal",
@@ -10253,10 +11515,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "american-mid-century",
     "category": "32. JAPANESE / SCANDINAVIAN / REGIONAL-INSPIRED SYSTEMS",
     "categoryNumber": "32",
-    "summary": "American Mid-Century visual language and design system.",
+    "summary": "Amber monospace technical theme, monospace typography.",
     "tags": [
-      "american",
-      "mid-century",
+      "monospace",
+      "mono",
+      "light",
       "japanese"
     ],
     "archetype": "Application Interface",
@@ -10269,10 +11532,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "mid-century-modern",
     "category": "32. JAPANESE / SCANDINAVIAN / REGIONAL-INSPIRED SYSTEMS",
     "categoryNumber": "32",
-    "summary": "Mid-Century Modern visual language and design system.",
+    "summary": "Vivid amber monospace technical theme, monospace typography.",
     "tags": [
-      "mid-century",
-      "modern",
+      "monospace",
+      "mono",
+      "light",
       "japanese"
     ],
     "archetype": "Application Interface",
@@ -10285,10 +11549,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "swiss-modern",
     "category": "32. JAPANESE / SCANDINAVIAN / REGIONAL-INSPIRED SYSTEMS",
     "categoryNumber": "32",
-    "summary": "Swiss Modern visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "swiss",
-      "modern",
+      "terminal",
+      "mono",
+      "dark",
+      "interactive",
       "japanese"
     ],
     "archetype": "Design Studio & Cultural Archive",
@@ -10301,10 +11567,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "british-editorial",
     "category": "32. JAPANESE / SCANDINAVIAN / REGIONAL-INSPIRED SYSTEMS",
     "categoryNumber": "32",
-    "summary": "British Editorial visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography with pricing.",
     "tags": [
-      "british",
-      "editorial",
+      "terminal",
+      "mono",
+      "serif",
+      "dark",
+      "pricing",
       "japanese"
     ],
     "archetype": "Editorial Publication & Journal",
@@ -10317,10 +11586,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "french-editorial",
     "category": "32. JAPANESE / SCANDINAVIAN / REGIONAL-INSPIRED SYSTEMS",
     "categoryNumber": "32",
-    "summary": "French Editorial visual language and design system.",
+    "summary": "Vivid magenta monospace technical theme, monospace typography.",
     "tags": [
-      "french",
-      "editorial",
+      "monospace",
+      "mono",
+      "serif",
+      "light",
       "japanese"
     ],
     "archetype": "Editorial Publication & Journal",
@@ -10333,9 +11604,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "parisian",
     "category": "32. JAPANESE / SCANDINAVIAN / REGIONAL-INSPIRED SYSTEMS",
     "categoryNumber": "32",
-    "summary": "Parisian visual language and design system.",
+    "summary": "Vivid amber monospace technical theme, monospace typography.",
     "tags": [
-      "parisian",
+      "monospace",
+      "mono",
+      "serif",
+      "light",
+      "glass",
       "japanese"
     ],
     "archetype": "Application Interface",
@@ -10348,10 +11623,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "italian-modern",
     "category": "32. JAPANESE / SCANDINAVIAN / REGIONAL-INSPIRED SYSTEMS",
     "categoryNumber": "32",
-    "summary": "Italian Modern visual language and design system.",
+    "summary": "Blue monospace technical theme, monospace typography.",
     "tags": [
-      "italian",
-      "modern",
+      "monospace",
+      "mono",
+      "light",
       "japanese"
     ],
     "archetype": "Application Interface",
@@ -10364,10 +11640,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "german-functionalism",
     "category": "32. JAPANESE / SCANDINAVIAN / REGIONAL-INSPIRED SYSTEMS",
     "categoryNumber": "32",
-    "summary": "German Functionalism visual language and design system.",
+    "summary": "Vivid green terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "german",
-      "functionalism",
+      "terminal",
+      "mono",
+      "dark",
+      "interactive",
       "japanese"
     ],
     "archetype": "Application Interface",
@@ -10380,10 +11658,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "dutch-modernism",
     "category": "32. JAPANESE / SCANDINAVIAN / REGIONAL-INSPIRED SYSTEMS",
     "categoryNumber": "32",
-    "summary": "Dutch Modernism visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "dutch",
-      "modernism",
+      "terminal",
+      "mono",
+      "dark",
       "japanese"
     ],
     "archetype": "Application Interface",
@@ -10396,11 +11675,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "brutalist-eastern-european",
     "category": "32. JAPANESE / SCANDINAVIAN / REGIONAL-INSPIRED SYSTEMS",
     "categoryNumber": "32",
-    "summary": "Brutalist Eastern European visual language and design system.",
+    "summary": "Vivid magenta monospace technical theme, monospace typography.",
     "tags": [
-      "brutalist",
-      "eastern",
-      "european",
+      "monospace",
+      "mono",
+      "light",
       "japanese"
     ],
     "archetype": "Digital Product Hub",
@@ -10413,10 +11692,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "california-modern",
     "category": "32. JAPANESE / SCANDINAVIAN / REGIONAL-INSPIRED SYSTEMS",
     "categoryNumber": "32",
-    "summary": "California Modern visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "california",
-      "modern",
+      "terminal",
+      "mono",
+      "dark",
       "japanese"
     ],
     "archetype": "Application Interface",
@@ -10429,11 +11709,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "new-york-editorial",
     "category": "32. JAPANESE / SCANDINAVIAN / REGIONAL-INSPIRED SYSTEMS",
     "categoryNumber": "32",
-    "summary": "New York Editorial visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography.",
     "tags": [
-      "new",
-      "york",
-      "editorial",
+      "terminal",
+      "mono",
+      "serif",
+      "dark",
       "japanese"
     ],
     "archetype": "Editorial Publication & Journal",
@@ -10446,9 +11727,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "1920s",
     "category": "33. PERIOD / ERA SYSTEMS",
     "categoryNumber": "33",
-    "summary": "1920s visual language and design system.",
+    "summary": "Amber terminal console theme, monospace typography.",
     "tags": [
-      "1920s",
+      "terminal",
+      "mono",
+      "serif",
+      "dark",
+      "glass",
       "period"
     ],
     "archetype": "Application Interface",
@@ -10461,9 +11746,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "1930s",
     "category": "33. PERIOD / ERA SYSTEMS",
     "categoryNumber": "33",
-    "summary": "1930s visual language and design system.",
+    "summary": "Blue monospace technical theme, monospace typography.",
     "tags": [
-      "1930s",
+      "monospace",
+      "mono",
+      "light",
       "period"
     ],
     "archetype": "Application Interface",
@@ -10476,10 +11763,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "1940s",
     "category": "33. PERIOD / ERA SYSTEMS",
     "categoryNumber": "33",
-    "summary": "1940s visual language and design system.",
+    "summary": "Vivid amber monospace technical theme, monospace typography with pricing, interactive widgets.",
     "tags": [
-      "1940s",
-      "period"
+      "monospace",
+      "mono",
+      "serif",
+      "light",
+      "pricing",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -10491,9 +11782,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "1950s",
     "category": "33. PERIOD / ERA SYSTEMS",
     "categoryNumber": "33",
-    "summary": "1950s visual language and design system.",
+    "summary": "Vivid magenta soft gradient product theme, sans-driven typography with pricing, interactive widgets.",
     "tags": [
-      "1950s",
+      "soft",
+      "dark",
+      "pricing",
+      "gradient",
+      "interactive",
       "period"
     ],
     "archetype": "Application Interface",
@@ -10506,9 +11801,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "1960s",
     "category": "33. PERIOD / ERA SYSTEMS",
     "categoryNumber": "33",
-    "summary": "1960s visual language and design system.",
+    "summary": "Vivid violet monospace technical theme, monospace typography with interactive widgets.",
     "tags": [
-      "1960s",
+      "monospace",
+      "mono",
+      "light",
+      "interactive",
       "period"
     ],
     "archetype": "Application Interface",
@@ -10521,9 +11819,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "1970s",
     "category": "33. PERIOD / ERA SYSTEMS",
     "categoryNumber": "33",
-    "summary": "1970s visual language and design system.",
+    "summary": "Vivid amber monospace technical theme, monospace typography with interactive widgets.",
     "tags": [
-      "1970s",
+      "monospace",
+      "mono",
+      "light",
+      "interactive",
       "period"
     ],
     "archetype": "Application Interface",
@@ -10536,10 +11837,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "1980s",
     "category": "33. PERIOD / ERA SYSTEMS",
     "categoryNumber": "33",
-    "summary": "1980s visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "1980s",
-      "period"
+      "terminal",
+      "mono",
+      "dark",
+      "glass",
+      "gradient",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -10551,9 +11856,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "1990s",
     "category": "33. PERIOD / ERA SYSTEMS",
     "categoryNumber": "33",
-    "summary": "1990s visual language and design system.",
+    "summary": "Vivid cyan terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "1990s",
+      "terminal",
+      "mono",
+      "dark",
+      "interactive",
       "period"
     ],
     "archetype": "Application Interface",
@@ -10562,14 +11870,18 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-683",
-    "name": "2000s",
+    "name": "Aqua Gloss OS",
     "slug": "2000s-2",
     "category": "33. PERIOD / ERA SYSTEMS",
     "categoryNumber": "33",
-    "summary": "2000s visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "2000s",
-      "period"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "glass",
+      "gradient"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -10581,9 +11893,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "2010s",
     "category": "33. PERIOD / ERA SYSTEMS",
     "categoryNumber": "33",
-    "summary": "2010s visual language and design system.",
+    "summary": "Muted blue dark minimal theme, sans-driven typography with pricing, forms, interactive widgets.",
     "tags": [
-      "2010s",
+      "dark",
+      "pricing",
+      "forms",
+      "interactive",
       "period"
     ],
     "archetype": "Application Interface",
@@ -10596,10 +11911,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "2020s",
     "category": "33. PERIOD / ERA SYSTEMS",
     "categoryNumber": "33",
-    "summary": "2020s visual language and design system.",
+    "summary": "Blue terminal console theme, monospace typography with modal dialogs, interactive widgets.",
     "tags": [
-      "2020s",
-      "period"
+      "terminal",
+      "mono",
+      "dark",
+      "modal",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -10611,10 +11930,9 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "retro-50s",
     "category": "33. PERIOD / ERA SYSTEMS",
     "categoryNumber": "33",
-    "summary": "Retro 50s visual language and design system.",
+    "summary": "Vivid magenta dark minimal theme, sans-driven typography.",
     "tags": [
-      "retro",
-      "50s",
+      "dark",
       "period"
     ],
     "archetype": "Application Interface",
@@ -10627,10 +11945,9 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "retro-60s",
     "category": "33. PERIOD / ERA SYSTEMS",
     "categoryNumber": "33",
-    "summary": "Retro 60s visual language and design system.",
+    "summary": "Vivid magenta dark minimal theme, sans-driven typography.",
     "tags": [
-      "retro",
-      "60s",
+      "dark",
       "period"
     ],
     "archetype": "Application Interface",
@@ -10643,10 +11960,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "retro-70s",
     "category": "33. PERIOD / ERA SYSTEMS",
     "categoryNumber": "33",
-    "summary": "Retro 70s visual language and design system.",
+    "summary": "Vivid amber editorial print theme, serif-driven typography.",
     "tags": [
-      "retro",
-      "70s",
+      "editorial",
+      "serif",
+      "light",
       "period"
     ],
     "archetype": "Application Interface",
@@ -10659,10 +11977,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "retro-80s",
     "category": "33. PERIOD / ERA SYSTEMS",
     "categoryNumber": "33",
-    "summary": "Retro 80s visual language and design system.",
+    "summary": "Vivid cyan cinematic dark theme, monospace typography.",
     "tags": [
-      "retro",
-      "80s",
+      "cinematic",
+      "mono",
+      "dark",
+      "glass",
+      "gradient",
       "period"
     ],
     "archetype": "Application Interface",
@@ -10675,10 +11996,9 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "retro-90s",
     "category": "33. PERIOD / ERA SYSTEMS",
     "categoryNumber": "33",
-    "summary": "Retro 90s visual language and design system.",
+    "summary": "Vivid magenta dark minimal theme, sans-driven typography.",
     "tags": [
-      "retro",
-      "90s",
+      "dark",
       "period"
     ],
     "archetype": "Application Interface",
@@ -10687,13 +12007,16 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-691",
-    "name": "Y2K",
+    "name": "Cyber Y2K",
     "slug": "y2k-2",
     "category": "33. PERIOD / ERA SYSTEMS",
     "categoryNumber": "33",
-    "summary": "Y2K visual language and design system.",
+    "summary": "Vivid magenta luminous glass theme, monospace typography.",
     "tags": [
-      "y2k",
+      "luminous",
+      "mono",
+      "dark",
+      "glass",
       "period"
     ],
     "archetype": "Application Interface",
@@ -10706,9 +12029,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "post-y2k",
     "category": "33. PERIOD / ERA SYSTEMS",
     "categoryNumber": "33",
-    "summary": "Post-Y2K visual language and design system.",
+    "summary": "Vivid magenta terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "post-y2k",
+      "terminal",
+      "mono",
+      "dark",
+      "gradient",
+      "interactive",
       "period"
     ],
     "archetype": "Application Interface",
@@ -10721,10 +12048,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "early-web",
     "category": "33. PERIOD / ERA SYSTEMS",
     "categoryNumber": "33",
-    "summary": "Early Web visual language and design system.",
+    "summary": "Vivid blue editorial print theme, monospace typography.",
     "tags": [
-      "early",
-      "web",
+      "editorial",
+      "mono",
+      "serif",
+      "light",
       "period"
     ],
     "archetype": "Application Interface",
@@ -10733,14 +12062,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-694",
-    "name": "Web 2.0",
+    "name": "Glossy Web 2.0",
     "slug": "web-2-0-2",
     "category": "33. PERIOD / ERA SYSTEMS",
     "categoryNumber": "33",
-    "summary": "Web 2.0 visual language and design system.",
+    "summary": "Green light product theme, sans-driven typography.",
     "tags": [
-      "web",
-      "2-0",
+      "light",
+      "gradient",
       "period"
     ],
     "archetype": "Application Interface",
@@ -10753,9 +12082,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "post-mobile",
     "category": "33. PERIOD / ERA SYSTEMS",
     "categoryNumber": "33",
-    "summary": "Post-Mobile visual language and design system.",
+    "summary": "Vivid violet terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "post-mobile",
+      "terminal",
+      "mono",
+      "dark",
+      "glass",
+      "interactive",
       "period"
     ],
     "archetype": "Application Interface",
@@ -10768,9 +12101,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "ai-native",
     "category": "33. PERIOD / ERA SYSTEMS",
     "categoryNumber": "33",
-    "summary": "AI-Native visual language and design system.",
+    "summary": "Vivid violet dark minimal theme, monospace typography.",
     "tags": [
-      "ai-native",
+      "dark",
+      "mono",
+      "glass",
       "period"
     ],
     "archetype": "Agentic UI & Living Canvas",
@@ -10779,13 +12114,17 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
   },
   {
     "id": "theme-697",
-    "name": "AI-Native",
+    "name": "Autonomous Cognitive Canvas",
     "slug": "ai-native-2",
     "category": "34. FUTURE / EMERGING VISUAL LANGUAGES",
     "categoryNumber": "34",
-    "summary": "AI-Native visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "ai-native",
+      "terminal",
+      "mono",
+      "dark",
+      "glass",
+      "interactive",
       "future"
     ],
     "archetype": "Agentic UI & Living Canvas",
@@ -10798,9 +12137,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "agentic-ui",
     "category": "34. FUTURE / EMERGING VISUAL LANGUAGES",
     "categoryNumber": "34",
-    "summary": "Agentic UI visual language and design system.",
+    "summary": "Blue terminal console theme, monospace typography.",
     "tags": [
-      "agentic",
+      "terminal",
+      "mono",
+      "dark",
       "future"
     ],
     "archetype": "Agentic UI & Living Canvas",
@@ -10813,10 +12154,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "generative-ui",
     "category": "34. FUTURE / EMERGING VISUAL LANGUAGES",
     "categoryNumber": "34",
-    "summary": "Generative UI visual language and design system.",
+    "summary": "Vivid violet terminal console theme, monospace typography with pricing, forms, interactive widgets.",
     "tags": [
-      "generative",
-      "future"
+      "terminal",
+      "mono",
+      "dark",
+      "pricing",
+      "forms",
+      "interactive"
     ],
     "archetype": "Agentic UI & Living Canvas",
     "archetypeFamily": "agentic",
@@ -10828,10 +12173,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "ambient-computing",
     "category": "34. FUTURE / EMERGING VISUAL LANGUAGES",
     "categoryNumber": "34",
-    "summary": "Ambient Computing visual language and design system.",
+    "summary": "Light amber monospace technical theme, monospace typography with interactive widgets.",
     "tags": [
-      "ambient",
-      "computing",
+      "monospace",
+      "mono",
+      "light",
+      "interactive",
       "future"
     ],
     "archetype": "Agentic UI & Living Canvas",
@@ -10844,11 +12191,14 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "spatial-computing",
     "category": "34. FUTURE / EMERGING VISUAL LANGUAGES",
     "categoryNumber": "34",
-    "summary": "Spatial Computing visual language and design system.",
+    "summary": "Vivid green terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "spatial",
-      "computing",
-      "future"
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "glass",
+      "interactive"
     ],
     "archetype": "Application Interface",
     "archetypeFamily": "dynamic",
@@ -10860,10 +12210,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "mixed-reality",
     "category": "34. FUTURE / EMERGING VISUAL LANGUAGES",
     "categoryNumber": "34",
-    "summary": "Mixed Reality visual language and design system.",
+    "summary": "Vivid violet dark minimal theme, sans-driven typography with interactive widgets.",
     "tags": [
-      "mixed",
-      "reality",
+      "dark",
+      "glass",
+      "interactive",
       "future"
     ],
     "archetype": "Application Interface",
@@ -10876,9 +12227,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "voice-first",
     "category": "34. FUTURE / EMERGING VISUAL LANGUAGES",
     "categoryNumber": "34",
-    "summary": "Voice-First visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "voice-first",
+      "terminal",
+      "mono",
+      "dark",
+      "glass",
+      "interactive",
       "future"
     ],
     "archetype": "Application Interface",
@@ -10891,9 +12246,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "conversation-first",
     "category": "34. FUTURE / EMERGING VISUAL LANGUAGES",
     "categoryNumber": "34",
-    "summary": "Conversation-First visual language and design system.",
+    "summary": "Blue terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "conversation-first",
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "interactive",
       "future"
     ],
     "archetype": "Application Interface",
@@ -10906,10 +12265,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "agent-console",
     "category": "34. FUTURE / EMERGING VISUAL LANGUAGES",
     "categoryNumber": "34",
-    "summary": "Agent Console visual language and design system.",
+    "summary": "Muted cyan terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "agent",
-      "console",
+      "terminal",
+      "mono",
+      "dark",
+      "interactive",
       "future"
     ],
     "archetype": "Developer Tool & Console",
@@ -10922,10 +12283,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "human-ai-hybrid",
     "category": "34. FUTURE / EMERGING VISUAL LANGUAGES",
     "categoryNumber": "34",
-    "summary": "Human-AI Hybrid visual language and design system.",
+    "summary": "Vivid violet terminal console theme, monospace typography with forms.",
     "tags": [
-      "human-ai",
-      "hybrid",
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
       "future"
     ],
     "archetype": "Application Interface",
@@ -10938,10 +12301,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "machine-interface",
     "category": "34. FUTURE / EMERGING VISUAL LANGUAGES",
     "categoryNumber": "34",
-    "summary": "Machine Interface visual language and design system.",
+    "summary": "Vivid amber monospace technical theme, monospace typography with interactive widgets.",
     "tags": [
-      "machine",
-      "interface",
+      "monospace",
+      "mono",
+      "light",
+      "interactive",
       "future"
     ],
     "archetype": "Application Interface",
@@ -10954,10 +12319,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "autonomous-system",
     "category": "34. FUTURE / EMERGING VISUAL LANGUAGES",
     "categoryNumber": "34",
-    "summary": "Autonomous System visual language and design system.",
+    "summary": "Muted cyan terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "autonomous",
-      "system",
+      "terminal",
+      "mono",
+      "dark",
+      "interactive",
       "future"
     ],
     "archetype": "Agentic UI & Living Canvas",
@@ -10970,9 +12337,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "robotic",
     "category": "34. FUTURE / EMERGING VISUAL LANGUAGES",
     "categoryNumber": "34",
-    "summary": "Robotic visual language and design system.",
+    "summary": "Blue terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "robotic",
+      "terminal",
+      "mono",
+      "dark",
+      "interactive",
       "future"
     ],
     "archetype": "Application Interface",
@@ -10985,9 +12355,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "post-screen",
     "category": "34. FUTURE / EMERGING VISUAL LANGUAGES",
     "categoryNumber": "34",
-    "summary": "Post-Screen visual language and design system.",
+    "summary": "Vivid magenta dark minimal theme, monospace typography with interactive widgets.",
     "tags": [
-      "post-screen",
+      "dark",
+      "mono",
+      "interactive",
       "future"
     ],
     "archetype": "Application Interface",
@@ -11000,9 +12372,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "invisible-ui",
     "category": "34. FUTURE / EMERGING VISUAL LANGUAGES",
     "categoryNumber": "34",
-    "summary": "Invisible UI visual language and design system.",
+    "summary": "Blue terminal console theme, monospace typography.",
     "tags": [
-      "invisible",
+      "terminal",
+      "mono",
+      "dark",
       "future"
     ],
     "archetype": "Application Interface",
@@ -11015,9 +12389,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "contextual-ui",
     "category": "34. FUTURE / EMERGING VISUAL LANGUAGES",
     "categoryNumber": "34",
-    "summary": "Contextual UI visual language and design system.",
+    "summary": "Vivid cyan terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "contextual",
+      "terminal",
+      "mono",
+      "dark",
+      "glass",
+      "interactive",
       "future"
     ],
     "archetype": "Application Interface",
@@ -11030,9 +12408,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "adaptive-ui",
     "category": "34. FUTURE / EMERGING VISUAL LANGUAGES",
     "categoryNumber": "34",
-    "summary": "Adaptive UI visual language and design system.",
+    "summary": "Vivid violet terminal console theme, monospace typography.",
     "tags": [
-      "adaptive",
+      "terminal",
+      "mono",
+      "dark",
       "future"
     ],
     "archetype": "Application Interface",
@@ -11045,9 +12425,11 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "dynamic-ui",
     "category": "34. FUTURE / EMERGING VISUAL LANGUAGES",
     "categoryNumber": "34",
-    "summary": "Dynamic UI visual language and design system.",
+    "summary": "Vivid blue terminal console theme, monospace typography.",
     "tags": [
-      "dynamic",
+      "terminal",
+      "mono",
+      "dark",
       "future"
     ],
     "archetype": "Application Interface",
@@ -11060,10 +12442,12 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "living-interface",
     "category": "34. FUTURE / EMERGING VISUAL LANGUAGES",
     "categoryNumber": "34",
-    "summary": "Living Interface visual language and design system.",
+    "summary": "Vivid cyan terminal console theme, monospace typography with interactive widgets.",
     "tags": [
-      "living",
-      "interface",
+      "terminal",
+      "mono",
+      "dark",
+      "interactive",
       "future"
     ],
     "archetype": "Agentic UI & Living Canvas",
@@ -11076,11 +12460,13 @@ export const TAXONOMY_THEMES: TaxonomyThemeItem[] = [
     "slug": "generative-design-system",
     "category": "34. FUTURE / EMERGING VISUAL LANGUAGES",
     "categoryNumber": "34",
-    "summary": "Generative Design System visual language and design system.",
+    "summary": "Vivid violet terminal console theme, monospace typography with forms, interactive widgets.",
     "tags": [
-      "generative",
-      "design",
-      "system",
+      "terminal",
+      "mono",
+      "dark",
+      "forms",
+      "interactive",
       "future"
     ],
     "archetype": "Application Interface",

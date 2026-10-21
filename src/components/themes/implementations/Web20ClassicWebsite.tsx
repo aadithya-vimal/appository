@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, ThumbsUp, Tag, Share2 } from "lucide-react";
 
 export const Web20ClassicWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

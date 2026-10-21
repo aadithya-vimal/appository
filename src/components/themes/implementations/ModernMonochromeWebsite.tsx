@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Eye, Shield, Compass, Sparkles } from "lucide-react";
 
 interface ModernMonochromeWebsiteProps {

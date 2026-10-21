@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Code2, Sparkles, Compass, Sliders, Play } from "lucide-react";
 
 export const GenerativeCanvasFlowWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

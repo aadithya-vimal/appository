@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Terminal, AlertTriangle, ShieldAlert, Sparkles } from "lucide-react";
 
 export const HexDumpCorruptedFileWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

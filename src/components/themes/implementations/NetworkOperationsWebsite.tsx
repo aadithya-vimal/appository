@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Globe, Radio, ShieldCheck, Activity, Server } from "lucide-react";
 
 export const NetworkOperationsWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {

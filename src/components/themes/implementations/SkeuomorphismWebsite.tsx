@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Camera, Aperture, Clock, Sliders, Shield, CircleDot } from "lucide-react";
 
 export const SkeuomorphismWebsite: React.FC<{ isStandalone?: boolean }> = ({

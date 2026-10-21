@@ -1,16 +1,11 @@
 export interface VisualTokens {
-  surfaceBlur: string;
-  translucency: string;
-  borderSpec: string;
-  specularHighlight: string;
-  shadowDepth: string;
-  ambientLight: string;
-  primaryColors: string[];
-  accentGlow: string;
-  typography: {
+  background: string;
+  foreground: string;
+  accent: string;
+  palette: string[];
+  fonts: {
     display: string;
     body: string;
-    mono?: string;
   };
 }
 
@@ -69,23 +64,10 @@ export interface AIRecipe {
   rawPrompt: string;
 }
 
-export interface CodeFile {
-  filename: string;
-  language: string;
-  description: string;
-  code: string;
-}
-
 export interface ThemeModifier {
   category: "Color" | "Typography" | "Geometry" | "Density" | "Depth" | "Motion" | "Texture";
   name: string;
   value: string;
-}
-
-export interface ThemeContext {
-  application: string;
-  archetype: string;
-  recommendedUseCases: string[];
 }
 
 export interface CanonicalTheme {
@@ -101,8 +83,11 @@ export interface CanonicalTheme {
   archetype: string;
   visualTokens: VisualTokens;
   modifiers: ThemeModifier[];
-  context: ThemeContext;
+  context: {
+    application: string;
+    archetype: string;
+    recommendedUseCases: string[];
+  };
   relatedThemes: string[];
-  codeFiles?: CodeFile[];
   aiRecipe?: AIRecipe;
 }

@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Diamond, Crown, Sparkles, Shield } from "lucide-react";
 
 interface MonochromeLuxuryWebsiteProps {

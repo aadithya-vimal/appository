@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { useViewport } from "../glassmorphism/ViewportContext";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { CheckSquare, Sliders, Battery, Radio } from "lucide-react";
 
 export const UtilitarianWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
