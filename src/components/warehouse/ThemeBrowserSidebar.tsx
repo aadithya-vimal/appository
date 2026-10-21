@@ -1,19 +1,23 @@
 "use client";
 
 import React, { useState, useRef, useEffect } from "react";
-import { Search, ChevronDown, Check } from "lucide-react";
+import { Search, ChevronDown, Check, X } from "lucide-react";
 import { TaxonomyThemeItem, CANONICAL_CATEGORIES } from "@/data/themes/catalogue-taxonomy";
 
 interface ThemeBrowserSidebarProps {
   themes: TaxonomyThemeItem[];
   activeSlug: string;
   onSelectTheme: (slug: string) => void;
+  isOpen?: boolean;
+  onClose?: () => void;
 }
 
 export const ThemeBrowserSidebar: React.FC<ThemeBrowserSidebarProps> = ({
   themes,
   activeSlug,
   onSelectTheme,
+  isOpen = false,
+  onClose,
 }) => {
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedCategory, setSelectedCategory] = useState("All Themes");
@@ -30,6 +34,15 @@ export const ThemeBrowserSidebar: React.FC<ThemeBrowserSidebarProps> = ({
     return () => document.removeEventListener("mousedown", handleClickOutside);
   }, []);
 
+  useEffect(() => {
+    if (!isOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onClose?.();
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [isOpen, onClose]);
+
   const query = searchQuery.toLowerCase();
   const filteredThemes = themes.filter((t) => {
     const matchesSearch =
@@ -42,8 +55,32 @@ export const ThemeBrowserSidebar: React.FC<ThemeBrowserSidebarProps> = ({
   });
 
   return (
-    <aside className="w-full md:w-72 lg:w-80 flex flex-col h-full bg-white dark:bg-[#0D1117] border-r border-gray-200 dark:border-[#30363D] flex-shrink-0 select-none relative z-20">
-      <div className="p-3 border-b border-gray-200 dark:border-[#30363D] space-y-2">
+    <>
+      {isOpen && (
+        <button
+          aria-label="Close theme browser"
+          onClick={onClose}
+          className="fixed inset-0 z-40 bg-black/40 md:hidden"
+        />
+      )}
+      <aside
+        className={`fixed inset-y-0 left-0 z-50 w-80 max-w-[85vw] md:static md:z-auto md:w-72 lg:w-80 md:max-w-none md:translate-x-0 flex flex-col h-full bg-white dark:bg-[#0D1117] border-r border-gray-200 dark:border-[#30363D] flex-shrink-0 select-none transition-transform duration-200 ease-out ${
+          isOpen ? "translate-x-0" : "-translate-x-full"
+        }`}
+      >
+        <div className="md:hidden flex items-center justify-between px-3 h-12 border-b border-gray-200 dark:border-[#30363D]">
+          <span className="text-[11px] font-medium uppercase tracking-wide text-gray-500 dark:text-[#8B949E]">
+            Themes
+          </span>
+          <button
+            onClick={onClose}
+            aria-label="Close"
+            className="p-1.5 -mr-1 rounded-md text-gray-500 dark:text-[#8B949E] hover:bg-gray-100 dark:hover:bg-[#161B22] transition-colors"
+          >
+            <X className="w-4 h-4" />
+          </button>
+        </div>
+        <div className="p-3 border-b border-gray-200 dark:border-[#30363D] space-y-2">
         <div className="flex items-center justify-between">
           <span className="text-[11px] font-medium uppercase tracking-wide text-gray-500 dark:text-[#8B949E]">
             Themes
@@ -156,6 +193,7 @@ export const ThemeBrowserSidebar: React.FC<ThemeBrowserSidebarProps> = ({
           </div>
         )}
       </div>
-    </aside>
+      </aside>
+    </>
   );
 };

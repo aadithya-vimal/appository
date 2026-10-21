@@ -33,9 +33,9 @@ function Section({
 
 function Row({ label, value }: { label: string; value: string }) {
   return (
-    <div className="flex gap-2">
-      <span className="text-gray-400 dark:text-gray-500 w-28 flex-shrink-0">{label}</span>
-      <span className="text-gray-700 dark:text-[#C9D1D9]">{value}</span>
+    <div className="flex flex-col sm:flex-row sm:gap-2 gap-0.5">
+      <span className="text-gray-400 dark:text-gray-500 sm:w-28 flex-shrink-0">{label}</span>
+      <span className="text-gray-700 dark:text-[#C9D1D9] min-w-0 break-words">{value}</span>
     </div>
   );
 }

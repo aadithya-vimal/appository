@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { CanonicalTheme } from "@/types/theme";
 import { ThemeRenderer } from "@/components/themes/ThemeRenderer";
 import { CodeViewer } from "./CodeViewer";
@@ -26,44 +26,36 @@ export const PreviewViewport: React.FC<PreviewViewportProps> = ({ theme }) => {
   const [deviceMode, setDeviceMode] = useState<DeviceMode>("desktop");
   const [showSpecs, setShowSpecs] = useState(false);
 
+  // Default the preview to mobile width on small screens so themes
+  // rendering through useViewport() get their responsive layout.
+  useEffect(() => {
+    if (window.matchMedia("(max-width: 639px)").matches) {
+      setDeviceMode("mobile");
+    }
+  }, []);
+
   const stageClass =
     deviceMode === "mobile"
-      ? "max-w-[390px] h-[780px] my-4 border border-gray-800 rounded-lg overflow-hidden"
+      ? "max-w-[390px] h-[780px] my-3 sm:my-4 border border-gray-800 rounded-lg overflow-hidden"
       : deviceMode === "tablet"
-      ? "max-w-[768px] h-[900px] my-4 border border-gray-800 rounded-lg overflow-hidden"
+      ? "max-w-[768px] h-[900px] my-3 sm:my-4 border border-gray-800 rounded-lg overflow-hidden"
       : "w-full h-full";
 
   return (
     <div className="flex-1 flex flex-col h-full overflow-hidden bg-white dark:bg-[#0D1117] text-gray-900 dark:text-[#F0F6FC]">
-      <div className="h-12 px-3 sm:px-4 bg-white dark:bg-[#0D1117] border-b border-gray-200 dark:border-[#30363D] flex items-center justify-between gap-3 flex-shrink-0 select-none">
-        <div className="flex items-baseline gap-2.5 min-w-0">
+      <div className="px-3 sm:px-4 py-2 sm:h-12 sm:py-0 bg-white dark:bg-[#0D1117] border-b border-gray-200 dark:border-[#30363D] flex flex-wrap sm:flex-nowrap items-center gap-x-3 gap-y-2 flex-shrink-0 select-none">
+        <div className="flex items-baseline gap-2.5 min-w-0 flex-1 sm:flex-none order-1">
           <h1 className="text-sm font-semibold text-gray-900 dark:text-[#F0F6FC] truncate">
             {theme.name}
           </h1>
-          <span className="hidden sm:inline text-[11px] text-gray-400 dark:text-gray-500 truncate flex-shrink-0">
+          <span className="hidden lg:inline text-[11px] text-gray-400 dark:text-gray-500 truncate flex-shrink-0">
             {theme.category}
           </span>
         </div>
 
-        <nav className="flex items-center gap-4 self-stretch">
-          {TABS.map((tab) => (
-            <button
-              key={tab.id}
-              onClick={() => setActiveTab(tab.id)}
-              className={`text-xs font-medium border-b-2 -mb-px transition-colors ${
-                activeTab === tab.id
-                  ? "border-blue-600 text-blue-600 dark:text-blue-400 dark:border-blue-400"
-                  : "border-transparent text-gray-500 dark:text-[#8B949E] hover:text-gray-900 dark:hover:text-[#F0F6FC]"
-              }`}
-            >
-              {tab.label}
-            </button>
-          ))}
-        </nav>
-
-        <div className="flex items-center gap-1.5 flex-shrink-0">
+        <div className="flex items-center gap-1.5 flex-shrink-0 ml-auto sm:ml-0 order-2 sm:order-3">
           {activeTab === "preview" && (
-            <div className="hidden lg:flex items-center gap-0.5 mr-1">
+            <div className="hidden sm:flex items-center gap-0.5 mr-0.5">
               {(
                 [
                   ["desktop", Monitor, "Desktop"],
@@ -103,16 +95,32 @@ export const PreviewViewport: React.FC<PreviewViewportProps> = ({ theme }) => {
             rel="noopener noreferrer"
             className="px-2.5 py-1 text-xs font-medium text-gray-600 dark:text-[#C9D1D9] border border-gray-200 dark:border-[#30363D] rounded-md hover:bg-gray-50 dark:hover:bg-[#161B22] transition-colors flex items-center gap-1"
           >
-            Open
+            <span className="hidden sm:inline">Open</span>
             <ArrowUpRight className="w-3 h-3" />
           </a>
         </div>
+
+        <nav className="w-full sm:w-auto order-3 sm:order-2 flex items-center gap-4 -mx-3 sm:mx-0 px-3 sm:px-0 pt-1.5 sm:pt-0 border-t sm:border-t-0 border-gray-100 dark:border-[#21262D]">
+          {TABS.map((tab) => (
+            <button
+              key={tab.id}
+              onClick={() => setActiveTab(tab.id)}
+              className={`text-xs font-medium border-b-2 -mb-px transition-colors ${
+                activeTab === tab.id
+                  ? "border-blue-600 text-blue-600 dark:text-blue-400 dark:border-blue-400"
+                  : "border-transparent text-gray-500 dark:text-[#8B949E] hover:text-gray-900 dark:hover:text-[#F0F6FC]"
+              }`}
+            >
+              {tab.label}
+            </button>
+          ))}
+        </nav>
       </div>
 
       <div className="flex-1 overflow-hidden relative flex flex-col">
         <div className="flex-1 overflow-auto flex justify-center bg-[#F6F8FA] dark:bg-[#010409] relative isolate">
           {activeTab === "preview" && (
-            <div className={`transition-none overflow-y-auto overflow-x-hidden relative isolate ${stageClass}`}>
+            <div className={`overflow-y-auto overflow-x-auto relative isolate ${stageClass}`}>
               <ThemeRenderer theme={theme} isStandalone={false} viewportMode={deviceMode} />
             </div>
           )}
