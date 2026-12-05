@@ -10,6 +10,7 @@ import {
   type AestheticArchetype,
   type ThemeDesignTokens,
 } from "@/components/themes/shared/themeTokensCore";
+import { resolveDomainProfile, type DomainProfile } from "@/components/themes/shared/themeDomainContent";
 
 function categoryLabel(item: TaxonomyThemeItem): string {
   return item.category.replace(/^\d+\.\s*/, "").toLowerCase();
@@ -158,16 +159,19 @@ function archetypeRecipes(t: ThemeDesignTokens): {
   return map[t.archetype];
 }
 
-function buildRawPrompt(item: TaxonomyThemeItem, f: ThemeFact, t: ThemeDesignTokens): string {
+function buildRawPrompt(item: TaxonomyThemeItem, f: ThemeFact, t: ThemeDesignTokens, d: DomainProfile): string {
   const recipes = archetypeRecipes(t);
   const sectionHeadings = f.headings.slice(0, 6).map((h) => `"${h}"`).join(", ");
+  const navSpec = d.navLinks.map((l) => `${l.label} (${l.href})`).join(", ");
+  const controlSpec = d.controls.map((c) => `${c.label} (${c.min}–${c.max}${c.unit})`).join(", ");
+  const tierSpec = d.tiers.map((tr) => `${tr.name} (${tr.priceAnnual}/${tr.period})`).join(" | ");
 
   return `<role>
-You are a Principal Frontend Design Engineer specializing in React 18+, TypeScript, Tailwind CSS v3, and accessible design systems. Build a complete, production-ready, zero-overflow implementation of the "${item.name}" theme (\`${item.slug}\`) for ${categoryLabel(item)}.
+You are a Principal Frontend Design Engineer specializing in React 18+, TypeScript, Tailwind CSS v3, and domain-authentic visual systems. Build a complete, production-ready, zero-overflow implementation of the "${item.name}" theme (\`${item.slug}\`) for ${categoryLabel(item)}.
 </role>
 
 <context>
-- Theme Identity: ${item.name} (${t.styleLabel} · Archetype: ${t.archetype})
+- Theme Identity: ${item.name} (${t.styleLabel} · Archetype: ${t.archetype} · Layout Grammar: \`${d.layoutVariant}\`)
 - Polarity: ${t.isDark ? "Dark mode ground" : "Light mode ground"} (${t.bg})
 - Domain Opening Headline: "${f.heroHeadline}"
 - Domain Lede: "${t.lede}"
@@ -199,7 +203,7 @@ Define these exact CSS custom properties on the theme root and stay strictly wit
 </design_tokens>
 
 <component_recipes>
-Apply these concrete visual patterns consistently across every section:
+Apply these concrete visual patterns consistently across every section using the \`${d.layoutVariant}\` layout grammar:
 - Sticky Navbar: \`${recipes.navRecipe}\`
 - Surface Card: \`${recipes.cardRecipe}\`
 - Primary CTA Button: \`${recipes.primaryBtnRecipe}\`
@@ -208,17 +212,17 @@ Apply these concrete visual patterns consistently across every section:
 </component_recipes>
 
 <architecture_and_sections>
-Implement a cohesive single-page experience with \`overflow-x-clip\` on the root container (never \`overflow-x-hidden\`, which breaks \`position: sticky\`) and these exact 8 sections:
-1. **Sticky Responsive Navbar**: Brand badge + truncated title left; section links (\`#hero\`, \`#studio\`, \`#features\`, \`#metrics\`, \`#tiers\`) center; primary \`Connect\` modal trigger right. Use a \`ResizeObserver\` on the \`<header>\` (\`containerWidth >= 700\`) so inline links collapse cleanly into a hamburger drawer (\`aria-expanded\`) inside narrow preview panes or mobile screens.
-2. **Hero & Domain Showcase (\`#hero\`)**: Domain-authentic masthead, display \`<h1>\` leading with "${f.heroHeadline}", lede copy, and the theme's signature interactive showcase/widget.
-3. **Interactive Token Workbench (\`#studio\`)**: 2-column \`grid-cols-1 lg:grid-cols-12\` (\`min-w-0\` on both columns) with 3 tabs (\`Live Specimen\`, \`Telemetry\`, \`CSS Tokens\`):
-   - Left (\`lg:col-span-4\`): Sliders for Corner Radius (\`0–28px\`), Border Weight (\`0–4px\`), Elevation Depth (\`0–100%\`), a palette swatch switcher from \`[${t.palette.join(", ")}]\`, and a Reset button.
-   - Right (\`lg:col-span-8\`): Live Specimen card reflecting every slider/swatch change in real time, Telemetry metrics grid, and Copyable CSS Custom Properties \`<pre className="overflow-x-auto">\`.
-4. **Filterable Primitives Grid (\`#features\`)**: Category filter pills (\`All\`, \`Surface\`, \`Typography\`, \`Layout\`, \`Interaction\`) controlling a 6-card \`grid-cols-1 md:grid-cols-2 lg:grid-cols-3\` showcase with Lucide icons, category badges, descriptions, and spec footers.
-5. **Architecture & Contrast Telemetry (\`#metrics\`)**: \`lg:col-span-5\` specification checklist paired with \`lg:col-span-7\` 2x2 stat cards displaying measured contrast (\`${t.contrast}:1 ${t.contrastGrade}\`), palette token count (\`${t.palette.length}\`), max grid columns, and archetype engine.
-6. **Editions & Licensing Tiers (\`#tiers\`)**: Monthly/Annual cadence toggle + 3 tier cards (\`Core Specification\`, \`Production Studio\` highlighted with accent border, \`Enterprise System\`) with feature checklists and modal-opening CTAs.
-7. **Closing Deployment CTA (\`#cta\`)**: Email/workspace input form with submission confirmation state that opens the workspace modal.
-8. **Multi-Column Footer + Accessible Modal**: 4-column responsive footer (\`md:grid-cols-12\`) with section anchor links and provenance note, plus a \`role="dialog" aria-modal="true"\` modal supporting \`Escape\` key and backdrop click dismissal.
+Implement a cohesive, domain-authentic experience (NOT a generic SaaS template!) with \`overflow-x-clip\` on the root container and these exact 8 sections tailored to **${item.name}**:
+1. **Sticky Domain Navbar**: Brand badge left, links [${navSpec}] center, \`${d.navCta}\` modal button right. Use a \`ResizeObserver\` on \`<header>\` (\`containerWidth >= 700\`) so inline links collapse cleanly into an accessible drawer (\`aria-expanded\`).
+2. **Hero & Domain Showcase (\`#hero\`)**: Domain-authentic masthead, display \`<h1>\` leading with "${f.heroHeadline}", lede copy, and the signature interactive centerpiece for ${item.name}.
+3. **Interactive Domain Workbench (\`#studio\` — "${d.studioTitle}")**: 2-column \`grid-cols-1 lg:grid-cols-12\` (\`min-w-0\` on both columns) with tabs [${d.studioTabs.join(", ")}]:
+   - Left (\`lg:col-span-4\`): Interactive controls for ${controlSpec}, palette accent swatches \`[${t.palette.join(", ")}]\`, and Reset.
+   - Right (\`lg:col-span-8\`): Live specimen card ("${d.specimenStatus}"), domain telemetry, and copyable export manifest (\`${d.exportHeader}\`).
+4. **Domain Catalog / Index (\`#features\` — "${d.featuresTitle}")**: Category filter [${d.featureCategories.map((c) => c.label).join(", ")}] controlling 6 domain-specific items (${d.cards.map((c) => c.title).join(", ")}) rendered in the \`${d.layoutVariant}\` grammar.
+5. **Domain Telemetry & Standards (\`#metrics\` — "${d.metricsTitle}")**: Specification checklist paired with 2x2 metrics [${d.statTiles.map((s) => `${s.label}: ${s.value}`).join(", ")}].
+6. **Domain Editions / Reservations / Access (\`#tiers\` — "${d.tiersTitle}")**: Toggle [${d.cadenceLabels.join(" / ")}] + 3 options: ${tierSpec}.
+7. **Closing Domain CTA (\`#cta\` — "${d.ctaTitle}")**: Input (\`${d.ctaPlaceholder}\`) + "${d.ctaButton}" submission opening the modal.
+8. **Multi-Column Footer + Accessible Modal**: 4-column responsive footer (${d.footerCol1Title} / ${d.footerCol2Title} / Appository) + \`role="dialog" aria-modal="true"\` modal ("${d.modalTitle}") supporting \`Escape\` and backdrop dismissal.
 </architecture_and_sections>
 
 <responsive_and_a11y_contract>
@@ -229,15 +233,15 @@ Implement a cohesive single-page experience with \`overflow-x-clip\` on the root
 
 <negative_constraints>
 ${recipes.antiPatterns.map((a) => `- ${a}`).join("\n")}
+- Never replace domain terminology (${item.name}) with generic SaaS boilerplate ("Production Studio", "Design Tokens") unless the theme itself is a UI design system.
 - Never use \`position: fixed\` on navbars or sidebars (it escapes embedded preview containers).
-- Never invent off-palette brand colors or leave placeholder "Lorem ipsum" copy.
 </negative_constraints>
 
 <verification_checklist>
 Before finalizing your output, verify:
 1. TypeScript compiles cleanly (\`tsc --noEmit\`) with zero missing imports or \`any\` escapes.
 2. At \`390px\` mobile width and \`768px\` tablet width, \`document.documentElement.scrollWidth <= document.documentElement.clientWidth\` (zero horizontal scroll).
-3. All interactive states work: navbar drawer toggle, workbench tabs/sliders/swatches, feature category filters, billing cadence toggle, CTA form submit, and modal open/ESC close.
+3. All interactive states work: navbar drawer toggle, workbench tabs/controls/swatches, category filters, cadence toggle, CTA submit, and modal open/ESC close.
 </verification_checklist>`;
 }
 
@@ -249,14 +253,15 @@ export function buildAIRecipe(item: TaxonomyThemeItem, f: ThemeFact): AIRecipe {
     summary: item.summary,
     fact: f,
   });
+  const d = resolveDomainProfile(t);
   const recipes = archetypeRecipes(t);
   const paletteList = t.palette.join(", ");
   const sectionCount = Math.max(f.headings.length, 6);
 
   const philosophy =
-    `${item.name} applies a ${t.styleLabel.toLowerCase()} visual system (${t.archetype} archetype) tailored to ${categoryLabel(item)}. ` +
+    `${item.name} applies a ${t.styleLabel.toLowerCase()} visual system (${t.archetype} archetype, \`${d.layoutVariant}\` layout) tailored to ${categoryLabel(item)}. ` +
     `Anchored on "${f.heroHeadline}" — "${t.lede.slice(0, 140)}${t.lede.length > 140 ? "…" : ""}" — ` +
-    `it balances authentic domain expression in the hero with a full 8-section interactive system (${t.contrast}:1 ${t.contrastGrade} contrast on ${t.bg}).`;
+    `every section from navbar (${d.navLinks.map((l) => l.label).join(" / ")}) to ${d.tiersEyebrow.toLowerCase()} uses authentic ${item.name} domain language (${t.contrast}:1 ${t.contrastGrade} contrast on ${t.bg}).`;
 
   const visualDirection =
     `${prettifyToken(t.accent)} primary accent (${t.accent}) and ${prettifyToken(t.fg)} foreground (${t.fg}) on a ${prettifyToken(t.bg)} ${t.isDark ? "dark" : "light"} ground (${t.bg}). ` +
@@ -337,7 +342,7 @@ export function buildAIRecipe(item: TaxonomyThemeItem, f: ThemeFact): AIRecipe {
       "Never use position: fixed on navbars (breaks embedded viewports) or overflow-x-hidden on sticky ancestors.",
       "Never leave unguarded multi-column grids or fixed pixel widths (w-72+) on mobile.",
     ],
-    rawPrompt: buildRawPrompt(item, f, t),
+    rawPrompt: buildRawPrompt(item, f, t, d),
   };
 }
 

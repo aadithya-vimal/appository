@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { resolveDomainProfile } from "../src/components/themes/shared/themeDomainCore.mjs";
 
 const TAILWIND_HEX_FALLBACKS = {
   "slate-950": "#020617",
@@ -282,12 +283,91 @@ const PORTABLE_USE_VIEWPORT = `function useViewport() {
 export function buildPortableSharedSectionsSource(sharedSectionsPath) {
   const raw = fs.readFileSync(sharedSectionsPath, "utf8");
   const { reactHooks, lucideIcons, body } = parseAndStripImports(raw);
-  // Replace resolveThemeDesignSystem(slug) calls with inline __THEME_TOKENS
+  // Replace resolveThemeDesignSystem(slug) and resolveDomainProfile(tokens) calls with inlined theme-specific constants
   const portableBody = body
     .replace(/const tokens = useMemo\(\(\) => resolveThemeDesignSystem\(slug\), \[slug\]\);/g, "const tokens = __THEME_TOKENS;")
-    .replace(/resolveThemeDesignSystem\(slug\)/g, "__THEME_TOKENS");
+    .replace(/resolveThemeDesignSystem\(slug\)/g, "__THEME_TOKENS")
+    .replace(/const domain(?::\s*DomainProfile)? = useMemo\(\(\) => resolveDomainProfile\(tokens\), \[tokens\]\);/g, "const domain: DomainProfile = __DOMAIN_PROFILE;")
+    .replace(/resolveDomainProfile\(tokens\)/g, "__DOMAIN_PROFILE");
   return { reactHooks, lucideIcons, portableBody };
 }
+
+const PORTABLE_DOMAIN_TYPES = `type LayoutVariant =
+  | "editorial-print"
+  | "command-telemetry"
+  | "brutalist-poster"
+  | "atelier-showcase"
+  | "tactile-studio"
+  | "spatial-product";
+
+interface DomainControlSpec {
+  label: string;
+  unit: string;
+  min: number;
+  max: number;
+  defaultVal: number;
+}
+
+interface DomainCardItem {
+  id: string;
+  category: string;
+  title: string;
+  badge: string;
+  desc: string;
+  metric: string;
+}
+
+interface DomainTierItem {
+  name: string;
+  badge: string;
+  priceMonthly: string;
+  priceAnnual: string;
+  period: string;
+  desc: string;
+  items: string[];
+  popular?: boolean;
+  cta: string;
+}
+
+interface DomainProfile {
+  layoutVariant: LayoutVariant;
+  navLinks: { label: string; href: string }[];
+  navCta: string;
+  studioEyebrow: string;
+  studioTitle: string;
+  studioSubtitle: string;
+  studioTabs: [string, string, string];
+  controls: [DomainControlSpec, DomainControlSpec, DomainControlSpec];
+  specimenStatus: string;
+  specimenFooterLabel: string;
+  exportHeader: string;
+  featuresEyebrow: string;
+  featuresTitle: string;
+  featuresSubtitle: string;
+  featureCategories: { id: string; label: string }[];
+  cards: DomainCardItem[];
+  metricsEyebrow: string;
+  metricsTitle: string;
+  metricsSummary: string;
+  checklist: string[];
+  statTiles: { label: string; value: string; sub: string }[];
+  tiersEyebrow: string;
+  tiersTitle: string;
+  tiersSubtitle: string;
+  cadenceLabels: [string, string];
+  tiers: DomainTierItem[];
+  ctaBadge: string;
+  ctaTitle: string;
+  ctaSubtitle: string;
+  ctaPlaceholder: string;
+  ctaButton: string;
+  modalTitle: string;
+  modalInputLabel: string;
+  modalPlaceholder: string;
+  footerSummary: string;
+  footerCol1Title: string;
+  footerCol2Title: string;
+}`;
 
 const PORTABLE_TOKENS_TYPE = `interface ThemeDesignTokens {
   slug: string;
@@ -338,6 +418,8 @@ export function buildStandaloneThemeFile({
   const reactSpec = [...allReact].sort().join(", ");
   const lucideSpec = [...allLucide].sort().join(", ");
 
+  const domainProfile = resolveDomainProfile(tokens);
+
   return `"use client";
 
 import React, { ${reactSpec} } from "react";
@@ -347,7 +429,11 @@ ${lucideSpec ? `import { ${lucideSpec} } from "lucide-react";\n` : ""}
 
 ${PORTABLE_TOKENS_TYPE}
 
+${PORTABLE_DOMAIN_TYPES}
+
 const __THEME_TOKENS: ThemeDesignTokens = ${JSON.stringify(tokens, null, 2)};
+
+const __DOMAIN_PROFILE: DomainProfile = ${JSON.stringify(domainProfile, null, 2)};
 
 ${PORTABLE_USE_VIEWPORT}
 

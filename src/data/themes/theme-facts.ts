@@ -5346,7 +5346,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 16.4,
     "contrastGrade": "AAA",
     "lines": 117,
-    "bytes": 5660,
+    "bytes": 5654,
     "usesViewportHook": true
   },
   "quiet-luxury": {

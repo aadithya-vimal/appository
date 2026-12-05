@@ -459,7 +459,7 @@ if (fs.existsSync(sharedDir)) {
   const sharedDest = path.join(codeOutDir, "shared");
   fs.mkdirSync(sharedDest, { recursive: true });
   for (const file of fs.readdirSync(sharedDir)) {
-    if (file.endsWith(".tsx") || file.endsWith(".ts")) {
+    if (file.endsWith(".tsx") || file.endsWith(".ts") || file.endsWith(".mjs")) {
       fs.copyFileSync(path.join(sharedDir, file), path.join(sharedDest, file));
       sharedFiles.push(`/theme-code/shared/${file}`);
     }

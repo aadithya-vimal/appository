@@ -11,7 +11,7 @@ interface LuxuryThemeWebsiteProps {
 }
 
 export const LuxuryThemeWebsite: React.FC<LuxuryThemeWebsiteProps> = ({
-  themeName = "Quiet Luxury",
+  themeName = "Luxury",
   isStandalone = false,
 }) => {
   const { isMobileView } = useViewport();

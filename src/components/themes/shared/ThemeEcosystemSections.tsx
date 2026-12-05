@@ -26,6 +26,7 @@ import {
 } from "lucide-react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { resolveThemeDesignSystem, ThemeDesignTokens } from "./themeDesignSystem";
+import { resolveDomainProfile, DomainProfile } from "./themeDomainContent";
 
 // ---------------------------------------------------------------------------
 // Modal coordination (works inside ThemeRenderer or standalone)
@@ -95,7 +96,7 @@ function cardStyle(t: ThemeDesignTokens, extra?: React.CSSProperties): React.CSS
 }
 
 // ---------------------------------------------------------------------------
-// 1. Sticky Responsive ThemeNavbar (Zero-Overflow, Container-Aware)
+// 1. Sticky Responsive ThemeNavbar (Domain-Tailored & Container-Aware)
 // ---------------------------------------------------------------------------
 
 export interface ThemeNavbarProps {
@@ -110,6 +111,7 @@ export const ThemeNavbar: React.FC<ThemeNavbarProps> = ({
   brandLabel,
 }) => {
   const tokens = useMemo(() => resolveThemeDesignSystem(slug), [slug]);
+  const domain = useMemo(() => resolveDomainProfile(tokens), [tokens]);
   const { isMobileView, isTabletView } = useViewport();
   const triggerModal = useThemeModalTrigger(slug);
   const [menuOpen, setMenuOpen] = useState(false);
@@ -128,47 +130,75 @@ export const ThemeNavbar: React.FC<ThemeNavbarProps> = ({
 
   const showInlineNav = !isMobileView && !isTabletView && containerWidth >= 700;
   const displayName = brandLabel || tokens.name;
-
-  const navLinks = [
-    { label: "Studio", href: "#studio" },
-    { label: "Primitives", href: "#features" },
-    { label: "Metrics", href: "#metrics" },
-    { label: "Editions", href: "#tiers" },
-  ];
+  const variant = domain.layoutVariant;
+  const isFlatBar = variant === "editorial-print" || variant === "atelier-showcase";
+  const isBrutal = variant === "brutalist-poster";
+  const isTerminal = variant === "command-telemetry";
 
   return (
     <header
       ref={headerRef}
-      className={`sticky top-0 left-0 right-0 z-40 w-full max-w-full px-3 sm:px-6 py-2.5 sm:py-3 ${tokens.fontClass}`}
+      className={`sticky top-0 left-0 right-0 z-40 w-full max-w-full ${
+        isFlatBar ? "px-0 py-0" : "px-3 sm:px-6 py-2.5 sm:py-3"
+      } ${tokens.fontClass}`}
     >
-      <div className="max-w-7xl mx-auto w-full min-w-0">
+      <div className={`${isFlatBar ? "w-full" : "max-w-7xl mx-auto w-full"} min-w-0`}>
         <div
           style={{
             backgroundColor: tokens.navBg,
             color: tokens.fg,
             borderColor: tokens.border,
-            borderWidth: tokens.borderWidth,
+            borderWidth: isFlatBar ? "0 0 1px 0" : tokens.borderWidth,
             borderStyle: "solid",
-            borderRadius: `${Math.min(tokens.radiusPx, 16)}px`,
-            boxShadow: tokens.shadow,
+            borderRadius: isFlatBar ? "0px" : `${Math.min(tokens.radiusPx, 16)}px`,
+            boxShadow: isFlatBar ? "none" : tokens.shadow,
             backdropFilter: tokens.backdropBlur ? "blur(18px)" : undefined,
             WebkitBackdropFilter: tokens.backdropBlur ? "blur(18px)" : undefined,
           }}
-          className="px-3 sm:px-5 py-2.5 flex items-center justify-between gap-2 sm:gap-4 w-full min-w-0 transition-all"
+          className={`${
+            isFlatBar ? "px-4 sm:px-8 py-3 max-w-7xl mx-auto" : "px-3 sm:px-5 py-2.5"
+          } flex items-center justify-between gap-2 sm:gap-4 w-full min-w-0 transition-all`}
         >
           {/* Brand */}
           <a href="#hero" className="flex items-center gap-2 sm:gap-2.5 min-w-0 group">
-            <div
-              style={{
-                backgroundColor: tokens.accent,
-                color: tokens.accentFg,
-                borderRadius: `${Math.min(tokens.radiusPx, 10)}px`,
-              }}
-              className="w-7 h-7 sm:w-8 sm:h-8 flex items-center justify-center flex-shrink-0 font-bold text-xs shadow-sm"
+            {isTerminal ? (
+              <span
+                style={{ color: tokens.accent }}
+                className="font-mono text-xs font-bold flex-shrink-0"
+              >
+                &gt;_
+              </span>
+            ) : isFlatBar ? (
+              <span
+                style={{ backgroundColor: tokens.accent }}
+                className="w-2 h-2 flex-shrink-0"
+              />
+            ) : (
+              <div
+                style={{
+                  backgroundColor: tokens.accent,
+                  color: tokens.accentFg,
+                  borderRadius: isBrutal ? "0px" : `${Math.min(tokens.radiusPx, 10)}px`,
+                  border: isBrutal ? `2px solid ${tokens.fg}` : undefined,
+                }}
+                className="w-7 h-7 sm:w-8 sm:h-8 flex items-center justify-center flex-shrink-0 font-bold text-xs"
+              >
+                <span className="text-[11px] font-black uppercase">
+                  {displayName.slice(0, 2)}
+                </span>
+              </div>
+            )}
+            <span
+              className={`text-xs sm:text-sm md:text-base truncate ${
+                isBrutal
+                  ? "font-black uppercase tracking-tight"
+                  : isFlatBar
+                  ? "font-normal tracking-wide uppercase"
+                  : isTerminal
+                  ? "font-bold uppercase tracking-wider"
+                  : "font-bold tracking-tight"
+              }`}
             >
-              <Sparkles className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
-            </div>
-            <span className="font-bold text-xs sm:text-sm md:text-base tracking-tight truncate">
               {displayName}
             </span>
           </a>
@@ -176,14 +206,22 @@ export const ThemeNavbar: React.FC<ThemeNavbarProps> = ({
           {/* Inline links when space permits */}
           {showInlineNav && (
             <nav className="flex items-center gap-4 lg:gap-6 flex-shrink-0">
-              {navLinks.map((link) => (
+              {domain.navLinks.map((link, idx) => (
                 <a
                   key={link.label}
                   href={link.href}
                   style={{ color: tokens.muted }}
-                  className="text-xs font-medium hover:opacity-100 opacity-85 transition-opacity whitespace-nowrap"
+                  className={`text-xs hover:opacity-100 opacity-85 transition-opacity whitespace-nowrap ${
+                    isBrutal
+                      ? "font-black uppercase"
+                      : isFlatBar
+                      ? "uppercase tracking-widest text-[11px]"
+                      : isTerminal
+                      ? "font-mono uppercase"
+                      : "font-medium"
+                  }`}
                 >
-                  {link.label}
+                  {isFlatBar ? `0${idx + 1} ${link.label}` : isTerminal ? `[${link.label}]` : link.label}
                 </a>
               ))}
             </nav>
@@ -198,7 +236,7 @@ export const ThemeNavbar: React.FC<ThemeNavbarProps> = ({
                   borderColor: tokens.border,
                   borderWidth: "1px",
                   borderStyle: "solid",
-                  borderRadius: `${Math.min(tokens.radiusPx, 10)}px`,
+                  borderRadius: isFlatBar || isBrutal || isTerminal ? "2px" : `${Math.min(tokens.radiusPx, 10)}px`,
                   color: tokens.fg,
                 }}
                 className="inline-flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-medium hover:opacity-80 transition-opacity whitespace-nowrap"
@@ -214,11 +252,15 @@ export const ThemeNavbar: React.FC<ThemeNavbarProps> = ({
               style={{
                 backgroundColor: tokens.accent,
                 color: tokens.accentFg,
-                borderRadius: `${Math.min(tokens.radiusPx, 10)}px`,
+                borderRadius: isFlatBar || isBrutal || isTerminal ? "2px" : `${Math.min(tokens.radiusPx, 10)}px`,
+                border: isBrutal ? `2px solid ${tokens.fg}` : undefined,
+                boxShadow: isBrutal ? `2px 2px 0px ${tokens.fg}` : undefined,
               }}
-              className="px-2.5 py-1.5 sm:px-3.5 sm:py-1.5 text-xs font-semibold flex items-center gap-1 whitespace-nowrap hover:opacity-90 active:scale-[0.98] transition-all"
+              className={`px-2.5 py-1.5 sm:px-3.5 sm:py-1.5 text-xs flex items-center gap-1 whitespace-nowrap hover:opacity-90 active:scale-[0.98] transition-all ${
+                isBrutal || isTerminal ? "font-black uppercase" : isFlatBar ? "uppercase tracking-wider text-[11px] font-semibold" : "font-semibold"
+              }`}
             >
-              <span>Connect</span>
+              <span>{domain.navCta}</span>
               <ArrowUpRight className="w-3.5 h-3.5" />
             </button>
 
@@ -230,7 +272,7 @@ export const ThemeNavbar: React.FC<ThemeNavbarProps> = ({
                   borderColor: tokens.border,
                   borderWidth: "1px",
                   borderStyle: "solid",
-                  borderRadius: `${Math.min(tokens.radiusPx, 10)}px`,
+                  borderRadius: isFlatBar || isBrutal || isTerminal ? "2px" : `${Math.min(tokens.radiusPx, 10)}px`,
                   color: tokens.fg,
                 }}
                 className="inline-flex p-1.5 sm:p-2 flex-shrink-0 hover:opacity-80 transition-opacity"
@@ -248,11 +290,13 @@ export const ThemeNavbar: React.FC<ThemeNavbarProps> = ({
           <div
             style={cardStyle(tokens, {
               backgroundColor: tokens.isDark ? "#0d111a" : "#ffffff",
-              marginTop: "8px",
+              marginTop: "6px",
+              marginLeft: isFlatBar ? "12px" : undefined,
+              marginRight: isFlatBar ? "12px" : undefined,
             })}
             className="p-3 flex flex-col gap-1.5"
           >
-            {navLinks.map((link) => (
+            {domain.navLinks.map((link) => (
               <a
                 key={link.label}
                 href={link.href}
@@ -281,7 +325,7 @@ export const ThemeNavbar: React.FC<ThemeNavbarProps> = ({
               className="pt-2 mt-1 border-t flex items-center gap-2 text-[11px] px-3"
             >
               <ShieldCheck className="w-3.5 h-3.5 flex-shrink-0" style={{ color: tokens.accent }} />
-              <span className="truncate">{tokens.styleLabel} · {tokens.contrast}:1</span>
+              <span className="truncate">{domain.specimenStatus}</span>
             </div>
           </div>
         )}
@@ -291,7 +335,7 @@ export const ThemeNavbar: React.FC<ThemeNavbarProps> = ({
 };
 
 // ---------------------------------------------------------------------------
-// 2. Full Multi-Section Theme Ecosystem Suite (Studio, Features, Metrics, Tiers, CTA, Footer, Modal)
+// 2. Domain-Matched Multi-Section Suite (6 Visually Distinct Layout Grammars)
 // ---------------------------------------------------------------------------
 
 export interface ThemeEcosystemSuiteProps {
@@ -299,43 +343,40 @@ export interface ThemeEcosystemSuiteProps {
   footerNote?: string;
 }
 
+const FEATURE_ICONS = [Layers, Palette, Type, Grid, Sliders, Shield];
+
 export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
   slug,
   footerNote,
 }) => {
   const tokens = useMemo(() => resolveThemeDesignSystem(slug), [slug]);
+  const domain: DomainProfile = useMemo(() => resolveDomainProfile(tokens), [tokens]);
   const { isMobileView, isTabletView } = useViewport();
 
-  // Interactive Studio State
-  const [studioTab, setStudioTab] = useState<"specimen" | "telemetry" | "tokens">("specimen");
-  const [radiusVal, setRadiusVal] = useState<number>(tokens.radiusPx);
-  const [borderVal, setBorderVal] = useState<number>(tokens.archetype === "brutalist" ? 2 : 1);
-  const [depthVal, setDepthVal] = useState<number>(tokens.archetype === "editorial" || tokens.archetype === "swiss" ? 15 : 65);
+  const [studioTab, setStudioTab] = useState<0 | 1 | 2>(0);
+  const [c0, setC0] = useState<number>(domain.controls[0].defaultVal);
+  const [c1, setC1] = useState<number>(domain.controls[1].defaultVal);
+  const [c2, setC2] = useState<number>(domain.controls[2].defaultVal);
   const [activeAccent, setActiveAccent] = useState<string>(tokens.accent);
-  const [copiedCss, setCopiedCss] = useState(false);
+  const [copiedSpec, setCopiedSpec] = useState(false);
 
-  // Features Filter State
-  const [featureCat, setFeatureCat] = useState<"all" | "surface" | "typography" | "layout" | "interaction">("all");
-
-  // Pricing Billing Cycle
-  const [billingCycle, setBillingCycle] = useState<"monthly" | "annual">("annual");
-
-  // CTA Form State
+  const [featureCat, setFeatureCat] = useState<string>("all");
+  const [billingCycle, setBillingCycle] = useState<0 | 1>(1);
   const [email, setEmail] = useState("");
   const [ctaSubmitted, setCtaSubmitted] = useState(false);
 
-  // Modal State (receives triggers from ThemeNavbar + Tier buttons + CTA)
   const [activeModal, setActiveModal] = useState<ModalType | null>(null);
   const [sessionId, setSessionId] = useState("");
   const [modalStatus, setModalStatus] = useState<"idle" | "syncing" | "ready">("idle");
 
-  // Reset controls if slug changes
   useEffect(() => {
-    setRadiusVal(tokens.radiusPx);
-    setBorderVal(tokens.archetype === "brutalist" ? 2 : 1);
-    setDepthVal(tokens.archetype === "editorial" || tokens.archetype === "swiss" ? 15 : 65);
+    setC0(domain.controls[0].defaultVal);
+    setC1(domain.controls[1].defaultVal);
+    setC2(domain.controls[2].defaultVal);
     setActiveAccent(tokens.accent);
-  }, [tokens]);
+    setFeatureCat("all");
+    setStudioTab(0);
+  }, [tokens, domain]);
 
   useEffect(() => {
     const onOpen = (e: Event) => {
@@ -358,135 +399,27 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
     return () => window.removeEventListener("keydown", onKey);
   }, [activeModal]);
 
-  const cssOutput = `:root[data-theme="${tokens.slug}"] {
-  --bg: ${tokens.bg};
-  --surface: ${tokens.surface};
-  --fg: ${tokens.fg};
-  --accent: ${activeAccent};
-  --radius: ${radiusVal}px;
-  --border-width: ${borderVal}px;
-  --depth-intensity: ${depthVal}%;
-  --font-stack: ${tokens.fontLabel};
-}`;
+  const specOutput = `${domain.exportHeader}
+theme: "${tokens.name}" (${tokens.slug})
+category: "${tokens.category}"
+${domain.controls[0].label.toLowerCase().replace(/\s+/g, "_")}: ${c0}${domain.controls[0].unit}
+${domain.controls[1].label.toLowerCase().replace(/\s+/g, "_")}: ${c1}${domain.controls[1].unit}
+${domain.controls[2].label.toLowerCase().replace(/\s+/g, "_")}: ${c2}${domain.controls[2].unit}
+primary_accent: ${activeAccent}
+ground_palette: [${tokens.palette.join(", ")}]`;
 
-  const copyCss = () => {
+  const copySpec = () => {
     try {
-      navigator.clipboard?.writeText(cssOutput)?.catch(() => {});
+      navigator.clipboard?.writeText(specOutput)?.catch(() => {});
     } catch {
-      /* ignore clipboard error in restricted contexts */
+      /* ignore clipboard error */
     }
-    setCopiedCss(true);
-    setTimeout(() => setCopiedCss(false), 1800);
+    setCopiedSpec(true);
+    setTimeout(() => setCopiedSpec(false), 1800);
   };
 
-  const features = [
-    {
-      id: "surface-physics",
-      category: "surface" as const,
-      icon: Layers,
-      title: `${tokens.styleLabel} Surface Matrix`,
-      badge: "Surface",
-      desc: `Calibrated elevation and surface polarity anchored on ${tokens.bg} with ${tokens.archetype} edge treatment.`,
-      metric: `${radiusVal}px radius`,
-    },
-    {
-      id: "color-polarity",
-      category: "surface" as const,
-      icon: Palette,
-      title: "Verified Palette Contrast",
-      badge: "Color",
-      desc: `Primary foreground ${tokens.fg} paired with accent ${activeAccent} achieving ${tokens.contrast}:1 contrast.`,
-      metric: `WCAG ${tokens.contrastGrade}`,
-    },
-    {
-      id: "type-hierarchy",
-      category: "typography" as const,
-      icon: Type,
-      title: `${tokens.fontLabel} Typographic System`,
-      badge: "Typography",
-      desc: `Intentional display-to-body hierarchy using ${tokens.fontLabel} scale with consistent optical rhythm.`,
-      metric: `${tokens.headings.length} headings`,
-    },
-    {
-      id: "grid-architecture",
-      category: "layout" as const,
-      icon: Grid,
-      title: "Responsive Grid Topology",
-      badge: "Layout",
-      desc: `Adaptive ${tokens.gridCols.join("-col / ")}-col architecture collapsing cleanly to single-column mobile frames.`,
-      metric: `${Math.max(...tokens.gridCols)}-col max`,
-    },
-    {
-      id: "interactive-state",
-      category: "interaction" as const,
-      icon: Sliders,
-      title: "Live Token Manipulation",
-      badge: "Interaction",
-      desc: "State-driven parameter controls for radius, stroke, and palette accents with zero layout shift.",
-      metric: "60 FPS reactive",
-    },
-    {
-      id: "accessibility-guard",
-      category: "typography" as const,
-      icon: Shield,
-      title: "Semantic Structure & Guardrails",
-      badge: "Compliance",
-      desc: "Keyboard-dismissible dialogs, focus-visible controls, and overflow-safe navigation across viewports.",
-      metric: "Zero overflow",
-    },
-  ];
-
-  const visibleFeatures =
-    featureCat === "all" ? features : features.filter((f) => f.category === featureCat);
-
-  const tiers = [
-    {
-      name: "Core Specification",
-      badge: "Open Blueprint",
-      price: billingCycle === "annual" ? "$0" : "$0",
-      period: "forever",
-      desc: `Essential ${tokens.name} design tokens, palette definitions, and canonical component structure.`,
-      items: [
-        `${tokens.name} AI Design Recipe`,
-        "Verbatim React + Tailwind source",
-        "Interactive Token Workbench access",
-        "MIT open-source blueprint",
-      ],
-      popular: false,
-      cta: "Inspect Blueprint",
-    },
-    {
-      name: "Production Studio",
-      badge: "Recommended",
-      price: billingCycle === "annual" ? "$24" : "$29",
-      period: "per seat / mo",
-      desc: `Complete ${tokens.styleLabel.toLowerCase()} kit with multi-viewport primitives and automated token export.`,
-      items: [
-        "Everything in Core Specification",
-        "Responsive desktop/tablet/mobile parity",
-        "Live CSS variable synchronization",
-        "WCAG contrast telemetry audit",
-        "Commercial production license",
-      ],
-      popular: true,
-      cta: "Deploy Studio Kit",
-    },
-    {
-      name: "Enterprise System",
-      badge: "Architecture",
-      price: billingCycle === "annual" ? "$89" : "$99",
-      period: "per seat / mo",
-      desc: `Multi-brand governance built around ${tokens.name} principles for distributed engineering teams.`,
-      items: [
-        "Everything in Production Studio",
-        "Custom token pipeline integration",
-        "Design system architecture review",
-        "Dedicated SLA & regression suite",
-      ],
-      popular: false,
-      cta: "Request Architecture",
-    },
-  ];
+  const visibleCards =
+    featureCat === "all" ? domain.cards : domain.cards.filter((c) => c.category === featureCat);
 
   const handleCtaSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -509,70 +442,102 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
 
   const singleCol = isMobileView;
   const twoCol = isMobileView ? "grid-cols-1" : "grid-cols-1 md:grid-cols-2";
-  const threeCol = singleCol ? "grid-cols-1" : isTabletView ? "grid-cols-2" : "grid-cols-1 md:grid-cols-2 lg:grid-cols-3";
+  const threeCol = singleCol
+    ? "grid-cols-1"
+    : isTabletView
+    ? "grid-cols-2"
+    : "grid-cols-1 md:grid-cols-2 lg:grid-cols-3";
+
+  const v = domain.layoutVariant;
+  const isEditorial = v === "editorial-print";
+  const isTerminal = v === "command-telemetry";
+  const isBrutal = v === "brutalist-poster";
+  const isAtelier = v === "atelier-showcase";
+
+  const controlValues = [
+    { spec: domain.controls[0], val: c0, set: setC0 },
+    { spec: domain.controls[1], val: c1, set: setC1 },
+    { spec: domain.controls[2], val: c2, set: setC2 },
+  ];
 
   return (
     <div
-      className={`w-full max-w-full px-3 sm:px-6 pb-12 pt-8 sm:pt-10 space-y-12 sm:space-y-24 text-left overflow-x-clip ${tokens.fontClass}`}
+      className={`w-full max-w-full px-3 sm:px-6 pb-12 pt-8 sm:pt-12 space-y-12 sm:space-y-20 text-left overflow-x-clip ${tokens.fontClass}`}
       style={{ color: tokens.fg }}
     >
       {/* ------------------------------------------------------------------- */}
-      {/* STUDIO WORKBENCH (#studio)                                          */}
+      {/* 1. DOMAIN INTERACTIVE WORKBENCH (#studio)                           */}
       {/* ------------------------------------------------------------------- */}
       <section id="studio" className="max-w-7xl mx-auto w-full min-w-0">
-        <div style={cardStyle(tokens)} className={`${singleCol ? "p-4" : "p-5 sm:p-8"} space-y-6 w-full min-w-0`}>
+        <div
+          style={
+            isEditorial
+              ? { borderColor: tokens.border, borderTopWidth: "2px", borderBottomWidth: "1px", borderStyle: "solid" }
+              : cardStyle(tokens)
+          }
+          className={`${isEditorial ? "py-6 sm:py-8 px-1" : singleCol ? "p-4" : "p-5 sm:p-8"} space-y-6 w-full min-w-0`}
+        >
           <div
             style={{ borderColor: tokens.border }}
-            className={`flex gap-4 pb-5 border-b ${singleCol ? "flex-col items-start" : "flex-col sm:flex-row sm:items-center justify-between"}`}
+            className={`flex gap-4 pb-5 border-b ${
+              singleCol ? "flex-col items-start" : "flex-col sm:flex-row sm:items-center justify-between"
+            }`}
           >
             <div className="space-y-1 min-w-0 w-full">
               <div className="flex items-center gap-2 min-w-0">
                 <span
-                  className="w-2.5 h-2.5 rounded-full flex-shrink-0"
-                  style={{ backgroundColor: activeAccent }}
+                  className="w-2.5 h-2.5 flex-shrink-0"
+                  style={{
+                    backgroundColor: activeAccent,
+                    borderRadius: isBrutal || isEditorial || isTerminal ? "0px" : "999px",
+                  }}
                 />
-                <h2 className={`${singleCol ? "text-base" : "text-base sm:text-xl"} font-bold tracking-tight break-words`}>
-                  {tokens.name} Interactive Token Workbench
-                </h2>
+                <span
+                  className="text-[10px] font-mono uppercase tracking-widest truncate"
+                  style={{ color: activeAccent }}
+                >
+                  {domain.studioEyebrow}
+                </span>
               </div>
+              <h2
+                className={`${singleCol ? "text-lg" : "text-lg sm:text-2xl"} tracking-tight break-words ${
+                  isBrutal ? "font-black uppercase" : isEditorial || isAtelier ? "font-normal" : "font-bold"
+                }`}
+              >
+                {domain.studioTitle}
+              </h2>
               <p style={{ color: tokens.muted }} className="text-xs sm:text-sm">
-                Calibrate surface geometry, border weight, and palette accents in real time.
+                {domain.studioSubtitle}
               </p>
             </div>
 
             <div
               style={{
-                backgroundColor: tokens.surfaceAlt,
+                backgroundColor: isEditorial ? "transparent" : tokens.surfaceAlt,
                 borderColor: tokens.border,
                 borderWidth: "1px",
                 borderStyle: "solid",
-                borderRadius: `${Math.min(tokens.radiusPx, 12)}px`,
+                borderRadius: isBrutal || isEditorial || isTerminal ? "2px" : `${Math.min(tokens.radiusPx, 12)}px`,
               }}
               className="inline-flex flex-wrap max-w-full p-1 gap-1 self-start sm:self-auto"
             >
-              {(
-                [
-                  { id: "specimen", label: "Live Specimen", icon: Eye },
-                  { id: "telemetry", label: "Telemetry", icon: Cpu },
-                  { id: "tokens", label: "CSS Tokens", icon: Layers },
-                ] as const
-              ).map((tab) => {
-                const Icon = tab.icon;
-                const active = studioTab === tab.id;
+              {domain.studioTabs.map((label, idx) => {
+                const active = studioTab === idx;
+                const Icon = idx === 0 ? Eye : idx === 1 ? Cpu : Layers;
                 return (
                   <button
-                    key={tab.id}
+                    key={label}
                     type="button"
-                    onClick={() => setStudioTab(tab.id)}
+                    onClick={() => setStudioTab(idx as 0 | 1 | 2)}
                     style={{
                       backgroundColor: active ? activeAccent : "transparent",
                       color: active ? tokens.accentFg : tokens.muted,
-                      borderRadius: `${Math.min(tokens.radiusPx, 8)}px`,
+                      borderRadius: isBrutal || isEditorial || isTerminal ? "0px" : `${Math.min(tokens.radiusPx, 8)}px`,
                     }}
-                    className="px-3 py-1.5 text-xs font-medium flex items-center gap-1.5 transition-all"
+                    className="px-3 py-1.5 text-xs font-medium flex items-center gap-1.5 transition-all whitespace-nowrap"
                   >
                     <Icon className="w-3.5 h-3.5" />
-                    <span>{tab.label}</span>
+                    <span>{label}</span>
                   </button>
                 );
               })}
@@ -580,97 +545,63 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
           </div>
 
           <div className={`grid gap-6 items-start ${singleCol ? "grid-cols-1" : "grid-cols-1 lg:grid-cols-12"}`}>
-            {/* Controls Column */}
+            {/* Domain Controls */}
             <div
               style={{
                 backgroundColor: tokens.surfaceAlt,
                 borderColor: tokens.border,
                 borderWidth: "1px",
                 borderStyle: "solid",
-                borderRadius: `${Math.min(tokens.radiusPx, 14)}px`,
+                borderRadius: isBrutal || isEditorial || isTerminal ? "2px" : `${Math.min(tokens.radiusPx, 14)}px`,
               }}
               className={`${singleCol ? "w-full min-w-0" : "lg:col-span-4 min-w-0"} p-4 sm:p-5 space-y-5`}
             >
-              <div className="flex items-center justify-between">
+              <div className="flex items-center justify-between gap-2">
                 <span
                   style={{ color: activeAccent }}
                   className="text-xs font-bold uppercase tracking-wider flex items-center gap-1.5"
                 >
                   <Sliders className="w-3.5 h-3.5" />
-                  <span>Design Controls</span>
+                  <span>Parameters</span>
                 </span>
                 <button
                   type="button"
                   onClick={() => {
-                    setRadiusVal(tokens.radiusPx);
-                    setBorderVal(tokens.archetype === "brutalist" ? 2 : 1);
-                    setDepthVal(tokens.archetype === "editorial" || tokens.archetype === "swiss" ? 15 : 65);
+                    setC0(domain.controls[0].defaultVal);
+                    setC1(domain.controls[1].defaultVal);
+                    setC2(domain.controls[2].defaultVal);
                     setActiveAccent(tokens.accent);
                   }}
                   style={{ color: tokens.muted }}
-                  className="text-[11px] flex items-center gap-1 hover:opacity-100 opacity-80"
+                  className="text-[11px] flex items-center gap-1 hover:opacity-100 opacity-80 whitespace-nowrap"
                 >
                   <RefreshCw className="w-3 h-3" />
                   <span>Reset</span>
                 </button>
               </div>
 
-              <div>
-                <div className="flex justify-between text-xs mb-1.5">
-                  <span>Corner Radius</span>
-                  <span className="font-mono font-semibold" style={{ color: activeAccent }}>
-                    {radiusVal}px
-                  </span>
+              {controlValues.map(({ spec, val, set }) => (
+                <div key={spec.label}>
+                  <div className="flex justify-between text-xs mb-1.5">
+                    <span>{spec.label}</span>
+                    <span className="font-mono font-semibold" style={{ color: activeAccent }}>
+                      {val} {spec.unit}
+                    </span>
+                  </div>
+                  <input
+                    type="range"
+                    min={spec.min}
+                    max={spec.max}
+                    value={val}
+                    onChange={(e) => set(Number(e.target.value))}
+                    style={{ accentColor: activeAccent }}
+                    className="w-full cursor-pointer"
+                  />
                 </div>
-                <input
-                  type="range"
-                  min={0}
-                  max={28}
-                  value={radiusVal}
-                  onChange={(e) => setRadiusVal(Number(e.target.value))}
-                  style={{ accentColor: activeAccent }}
-                  className="w-full cursor-pointer"
-                />
-              </div>
+              ))}
 
               <div>
-                <div className="flex justify-between text-xs mb-1.5">
-                  <span>Border Weight</span>
-                  <span className="font-mono font-semibold" style={{ color: activeAccent }}>
-                    {borderVal}px
-                  </span>
-                </div>
-                <input
-                  type="range"
-                  min={0}
-                  max={4}
-                  value={borderVal}
-                  onChange={(e) => setBorderVal(Number(e.target.value))}
-                  style={{ accentColor: activeAccent }}
-                  className="w-full cursor-pointer"
-                />
-              </div>
-
-              <div>
-                <div className="flex justify-between text-xs mb-1.5">
-                  <span>Elevation Depth</span>
-                  <span className="font-mono font-semibold" style={{ color: activeAccent }}>
-                    {depthVal}%
-                  </span>
-                </div>
-                <input
-                  type="range"
-                  min={0}
-                  max={100}
-                  value={depthVal}
-                  onChange={(e) => setDepthVal(Number(e.target.value))}
-                  style={{ accentColor: activeAccent }}
-                  className="w-full cursor-pointer"
-                />
-              </div>
-
-              <div>
-                <div className="text-xs mb-2">Theme Palette Swatches</div>
+                <div className="text-xs mb-2">Palette Accent</div>
                 <div className="flex flex-wrap gap-2">
                   {tokens.palette.map((hex) => (
                     <button
@@ -683,7 +614,7 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
                         borderColor: activeAccent === hex ? tokens.fg : tokens.border,
                         borderWidth: activeAccent === hex ? "2px" : "1px",
                         borderStyle: "solid",
-                        borderRadius: `${Math.min(radiusVal, 8)}px`,
+                        borderRadius: isBrutal || isEditorial ? "0px" : "6px",
                       }}
                       className="w-7 h-7 transition-transform hover:scale-110"
                     />
@@ -692,16 +623,16 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
               </div>
             </div>
 
-            {/* Live Viewport Column */}
+            {/* Domain Interactive Panel */}
             <div className={singleCol ? "w-full min-w-0" : "lg:col-span-8 min-w-0"}>
-              {studioTab === "specimen" && (
+              {studioTab === 0 && (
                 <div
                   style={{
                     backgroundColor: tokens.bg,
                     borderColor: tokens.border,
                     borderWidth: "1px",
                     borderStyle: "solid",
-                    borderRadius: `${radiusVal}px`,
+                    borderRadius: isBrutal || isEditorial || isTerminal ? "2px" : `${tokens.radiusPx}px`,
                   }}
                   className={`${singleCol ? "p-4 min-h-[240px]" : "p-6 sm:p-10 min-h-[290px]"} flex items-center justify-center relative overflow-hidden`}
                 >
@@ -710,13 +641,14 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
                       backgroundColor: tokens.surface,
                       color: tokens.fg,
                       borderColor: activeAccent,
-                      borderWidth: `${borderVal}px`,
+                      borderWidth: isBrutal ? "3px" : tokens.borderWidth,
                       borderStyle: "solid",
-                      borderRadius: `${radiusVal}px`,
-                      boxShadow:
-                        tokens.archetype === "brutalist"
-                          ? `${Math.round(depthVal / 12)}px ${Math.round(depthVal / 12)}px 0px ${tokens.fg}`
-                          : `0 ${Math.round(depthVal / 3)}px ${Math.round(depthVal * 0.7)}px rgba(0,0,0,${(depthVal / 220).toFixed(2)})`,
+                      borderRadius: isBrutal || isEditorial || isTerminal ? "2px" : `${tokens.radiusPx}px`,
+                      boxShadow: isBrutal
+                        ? `6px 6px 0px ${tokens.fg}`
+                        : isEditorial
+                        ? "none"
+                        : tokens.shadow,
                       backdropFilter: tokens.backdropBlur ? "blur(16px)" : undefined,
                     }}
                     className="w-full max-w-lg p-5 sm:p-6 space-y-4 transition-all"
@@ -727,16 +659,16 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
                           style={{
                             backgroundColor: activeAccent,
                             color: tokens.accentFg,
-                            borderRadius: `${Math.min(radiusVal, 10)}px`,
+                            borderRadius: isBrutal || isEditorial || isTerminal ? "2px" : "8px",
                           }}
-                          className="w-9 h-9 flex items-center justify-center flex-shrink-0"
+                          className="w-9 h-9 flex items-center justify-center flex-shrink-0 font-bold text-xs"
                         >
                           <Sparkles className="w-4 h-4" />
                         </div>
                         <div className="min-w-0">
-                          <div className="text-sm font-bold truncate">{tokens.name} Surface Unit</div>
+                          <div className="text-sm font-bold truncate">{tokens.name}</div>
                           <div style={{ color: tokens.muted }} className="text-[11px] font-mono truncate">
-                            radius({radiusVal}px) · border({borderVal}px) · depth({depthVal}%)
+                            {domain.controls[0].label}: {c0}{domain.controls[0].unit} · {domain.controls[1].label}: {c1}{domain.controls[1].unit}
                           </div>
                         </div>
                       </div>
@@ -746,11 +678,11 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
                           color: activeAccent,
                           borderWidth: "1px",
                           borderStyle: "solid",
-                          borderRadius: `${Math.min(radiusVal, 999)}px`,
+                          borderRadius: isBrutal || isEditorial || isTerminal ? "2px" : "999px",
                         }}
-                        className="px-2 py-0.5 text-[10px] font-mono uppercase flex-shrink-0"
+                        className="px-2 py-0.5 text-[10px] font-mono uppercase flex-shrink-0 whitespace-nowrap"
                       >
-                        Live
+                        {domain.specimenStatus}
                       </span>
                     </div>
 
@@ -763,56 +695,54 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
                       className="pt-3 border-t flex flex-wrap items-center justify-between gap-2 text-xs"
                     >
                       <span style={{ color: tokens.muted }} className="font-mono text-[11px]">
-                        Contrast {tokens.contrast}:1 ({tokens.contrastGrade})
+                        {domain.specimenFooterLabel}
                       </span>
                       <button
                         type="button"
-                        onClick={copyCss}
+                        onClick={copySpec}
                         style={{
                           backgroundColor: activeAccent,
                           color: tokens.accentFg,
-                          borderRadius: `${Math.min(radiusVal, 8)}px`,
+                          borderRadius: isBrutal || isEditorial || isTerminal ? "2px" : "8px",
                         }}
-                        className="px-3 py-1 text-xs font-semibold flex items-center gap-1.5"
+                        className="px-3 py-1 text-xs font-semibold flex items-center gap-1.5 flex-shrink-0 whitespace-nowrap"
                       >
-                        {copiedCss ? <Check className="w-3 h-3" /> : <Copy className="w-3 h-3" />}
-                        <span>{copiedCss ? "Copied" : "Copy CSS"}</span>
+                        {copiedSpec ? <Check className="w-3 h-3" /> : <Copy className="w-3 h-3" />}
+                        <span>{copiedSpec ? "Copied" : "Copy Spec"}</span>
                       </button>
                     </div>
                   </div>
                 </div>
               )}
 
-              {studioTab === "telemetry" && (
+              {studioTab === 1 && (
                 <div
                   style={{
                     backgroundColor: tokens.surfaceAlt,
                     borderColor: tokens.border,
                     borderWidth: "1px",
                     borderStyle: "solid",
-                    borderRadius: `${radiusVal}px`,
+                    borderRadius: isBrutal || isEditorial || isTerminal ? "2px" : `${tokens.radiusPx}px`,
                   }}
                   className="p-5 sm:p-6 space-y-4"
                 >
-                  <div className="flex items-center justify-between">
-                    <span className="text-sm font-bold">Measured Theme Telemetry</span>
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <span className="text-sm font-bold">{domain.metricsEyebrow}</span>
                     <span className="text-xs font-mono" style={{ color: activeAccent }}>
-                      {tokens.styleLabel}
+                      {domain.specimenStatus}
                     </span>
                   </div>
                   <div className={`grid gap-3 ${singleCol ? "grid-cols-1" : "grid-cols-1 sm:grid-cols-3"}`}>
-                    {[
-                      { label: "Contrast Ratio", val: `${tokens.contrast}:1`, sub: `Grade ${tokens.contrastGrade}` },
-                      { label: "Typography Stack", val: tokens.fontLabel, sub: `${tokens.headings.length} tracked headings` },
-                      { label: "Color Polarity", val: tokens.isDark ? "Dark Ground" : "Light Ground", sub: `${tokens.palette.length} palette tokens` },
-                    ].map((m) => (
+                    {domain.statTiles.slice(0, 3).map((m) => (
                       <div
                         key={m.label}
-                        style={cardStyle(tokens, { borderRadius: `${Math.min(radiusVal, 12)}px` })}
+                        style={cardStyle(tokens, {
+                          borderRadius: isBrutal || isEditorial || isTerminal ? "2px" : "10px",
+                        })}
                         className="p-3.5"
                       >
                         <div style={{ color: tokens.muted }} className="text-[11px]">{m.label}</div>
-                        <div className="text-base font-bold font-mono mt-1">{m.val}</div>
+                        <div className="text-base font-bold font-mono mt-1">{m.value}</div>
                         <div className="text-[10px] font-mono mt-0.5" style={{ color: activeAccent }}>{m.sub}</div>
                       </div>
                     ))}
@@ -820,34 +750,34 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
                 </div>
               )}
 
-              {studioTab === "tokens" && (
+              {studioTab === 2 && (
                 <div
                   style={{
                     backgroundColor: tokens.surfaceAlt,
                     borderColor: tokens.border,
                     borderWidth: "1px",
                     borderStyle: "solid",
-                    borderRadius: `${radiusVal}px`,
+                    borderRadius: isBrutal || isEditorial || isTerminal ? "2px" : `${tokens.radiusPx}px`,
                   }}
                   className="p-5 sm:p-6 space-y-3"
                 >
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <span className="text-xs font-mono uppercase tracking-wider" style={{ color: activeAccent }}>
-                      Computed CSS Custom Properties
+                      {domain.studioTabs[2]}
                     </span>
                     <button
                       type="button"
-                      onClick={copyCss}
+                      onClick={copySpec}
                       style={{
                         borderColor: tokens.border,
                         borderWidth: "1px",
                         borderStyle: "solid",
-                        borderRadius: `${Math.min(radiusVal, 8)}px`,
+                        borderRadius: isBrutal || isEditorial || isTerminal ? "2px" : "8px",
                       }}
                       className="px-3 py-1 text-xs font-medium flex items-center gap-1.5 flex-shrink-0 whitespace-nowrap"
                     >
-                      {copiedCss ? <Check className="w-3 h-3" /> : <Copy className="w-3 h-3" />}
-                      <span>{copiedCss ? "Copied" : "Copy"}</span>
+                      {copiedSpec ? <Check className="w-3 h-3" /> : <Copy className="w-3 h-3" />}
+                      <span>{copiedSpec ? "Copied" : "Copy"}</span>
                     </button>
                   </div>
                   <pre
@@ -857,11 +787,11 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
                       borderColor: tokens.border,
                       borderWidth: "1px",
                       borderStyle: "solid",
-                      borderRadius: `${Math.min(radiusVal, 10)}px`,
+                      borderRadius: isBrutal || isEditorial || isTerminal ? "2px" : "10px",
                     }}
                     className="p-4 font-mono text-xs overflow-x-auto leading-relaxed"
                   >
-                    {cssOutput}
+                    {specOutput}
                   </pre>
                 </div>
               )}
@@ -871,42 +801,44 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
       </section>
 
       {/* ------------------------------------------------------------------- */}
-      {/* ARCHITECTURAL PRIMITIVES (#features)                                */}
+      {/* 2. DOMAIN CATALOG / INDEX / PRIMITIVES (#features)                  */}
       {/* ------------------------------------------------------------------- */}
-      <section id="features" className="max-w-7xl mx-auto w-full space-y-8">
-        <div className="text-center max-w-3xl mx-auto space-y-3">
+      <section id="features" className="max-w-7xl mx-auto w-full space-y-8 min-w-0">
+        <div
+          className={`${
+            isEditorial || isTerminal ? "text-left" : "text-center mx-auto"
+          } max-w-3xl space-y-3`}
+        >
           <span
             className="text-xs font-mono uppercase tracking-widest block"
             style={{ color: activeAccent }}
           >
-            Core System Primitives
+            {domain.featuresEyebrow}
           </span>
-          <h2 className="text-2xl sm:text-4xl font-extrabold tracking-tight">
-            Engineered for {tokens.name} fidelity
+          <h2
+            className={`text-2xl sm:text-4xl tracking-tight ${
+              isBrutal ? "font-black uppercase" : isEditorial || isAtelier ? "font-normal" : "font-extrabold"
+            }`}
+          >
+            {domain.featuresTitle}
           </h2>
           <p style={{ color: tokens.muted }} className="text-xs sm:text-base leading-relaxed">
-            {tokens.summary}
+            {domain.featuresSubtitle}
           </p>
 
           <div
             style={{
-              backgroundColor: tokens.surfaceAlt,
+              backgroundColor: isEditorial ? "transparent" : tokens.surfaceAlt,
               borderColor: tokens.border,
-              borderWidth: "1px",
+              borderWidth: isEditorial ? "0 0 1px 0" : "1px",
               borderStyle: "solid",
-              borderRadius: `${Math.min(tokens.radiusPx, 14)}px`,
+              borderRadius: isBrutal || isEditorial || isTerminal ? "0px" : `${Math.min(tokens.radiusPx, 14)}px`,
             }}
-            className="mt-4 inline-flex flex-wrap justify-center max-w-full p-1 gap-1"
+            className={`mt-4 inline-flex flex-wrap max-w-full p-1 gap-1 ${
+              isEditorial || isTerminal ? "justify-start" : "justify-center"
+            }`}
           >
-            {(
-              [
-                { id: "all", label: "All Primitives" },
-                { id: "surface", label: "Surface" },
-                { id: "typography", label: "Typography" },
-                { id: "layout", label: "Layout" },
-                { id: "interaction", label: "Interaction" },
-              ] as const
-            ).map((cat) => {
+            {domain.featureCategories.map((cat) => {
               const active = featureCat === cat.id;
               return (
                 <button
@@ -916,9 +848,9 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
                   style={{
                     backgroundColor: active ? activeAccent : "transparent",
                     color: active ? tokens.accentFg : tokens.muted,
-                    borderRadius: `${Math.min(tokens.radiusPx, 10)}px`,
+                    borderRadius: isBrutal || isEditorial || isTerminal ? "0px" : `${Math.min(tokens.radiusPx, 10)}px`,
                   }}
-                  className="px-3.5 py-1.5 text-xs font-medium transition-all"
+                  className="px-3.5 py-1.5 text-xs font-medium transition-all whitespace-nowrap"
                 >
                   {cat.label}
                 </button>
@@ -927,90 +859,174 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
           </div>
         </div>
 
-        <div className={`grid gap-5 ${threeCol}`}>
-          {visibleFeatures.map((feat) => {
-            const Icon = feat.icon;
-            return (
+        {/* Distinct Layouts per Archetype! */}
+        {isEditorial ? (
+          /* Editorial / Minimal / Swiss: Numbered 2-column Index List with hairline rules */
+          <div style={{ borderColor: tokens.border }} className="border-t">
+            {visibleCards.map((item, idx) => (
               <div
-                key={feat.id}
-                style={cardStyle(tokens)}
-                className="p-6 flex flex-col justify-between transition-transform hover:-translate-y-0.5"
+                key={item.id}
+                style={{ borderColor: tokens.border }}
+                className={`py-5 border-b grid gap-4 items-baseline ${
+                  singleCol ? "grid-cols-1" : "grid-cols-1 md:grid-cols-12"
+                }`}
               >
-                <div>
-                  <div className="flex items-center justify-between mb-4">
-                    <div
-                      style={{
-                        backgroundColor: tokens.surfaceAlt,
-                        borderColor: tokens.border,
-                        borderWidth: "1px",
-                        borderStyle: "solid",
-                        borderRadius: `${Math.min(tokens.radiusPx, 10)}px`,
-                        color: activeAccent,
-                      }}
-                      className="w-10 h-10 flex items-center justify-center"
-                    >
-                      <Icon className="w-5 h-5" />
-                    </div>
-                    <span
-                      style={{
-                        borderColor: tokens.border,
-                        borderWidth: "1px",
-                        borderStyle: "solid",
-                        color: tokens.muted,
-                        borderRadius: `${Math.min(tokens.radiusPx, 999)}px`,
-                      }}
-                      className="text-[10px] font-mono uppercase px-2.5 py-0.5"
-                    >
-                      {feat.badge}
-                    </span>
-                  </div>
-                  <h3 className="text-base sm:text-lg font-bold tracking-tight">{feat.title}</h3>
-                  <p style={{ color: tokens.muted }} className="mt-2 text-xs sm:text-sm leading-relaxed">
-                    {feat.desc}
-                  </p>
-                </div>
-
-                <div
-                  style={{ borderColor: tokens.border }}
-                  className="mt-5 pt-3 border-t flex items-center justify-between text-[11px] font-mono"
-                >
-                  <span style={{ color: tokens.muted }}>Specification</span>
-                  <span className="font-semibold" style={{ color: activeAccent }}>
-                    {feat.metric}
+                <div className="md:col-span-4 flex items-baseline gap-3 min-w-0">
+                  <span className="font-mono text-xs font-bold" style={{ color: activeAccent }}>
+                    {String(idx + 1).padStart(2, "0")}
                   </span>
+                  <h3 className="text-base sm:text-lg font-medium tracking-tight">{item.title}</h3>
+                </div>
+                <p style={{ color: tokens.muted }} className="md:col-span-6 text-xs sm:text-sm leading-relaxed">
+                  {item.desc}
+                </p>
+                <div className="md:col-span-2 md:text-right font-mono text-xs" style={{ color: activeAccent }}>
+                  {item.metric}
                 </div>
               </div>
-            );
-          })}
-        </div>
+            ))}
+          </div>
+        ) : isTerminal ? (
+          /* Terminal / Cyber / Finance / Medical: Tabular Diagnostic Rows */
+          <div
+            style={{ borderColor: tokens.border, backgroundColor: tokens.surface }}
+            className="border overflow-x-auto"
+          >
+            {visibleCards.map((item, idx) => (
+              <div
+                key={item.id}
+                style={{ borderColor: tokens.border }}
+                className={`p-4 border-b last:border-b-0 grid gap-3 items-center ${
+                  singleCol ? "grid-cols-1" : "grid-cols-1 md:grid-cols-12"
+                }`}
+              >
+                <div className="md:col-span-3 flex items-center gap-2.5 min-w-0">
+                  <span className="text-[11px] font-mono px-1.5 py-0.5" style={{ backgroundColor: activeAccent, color: tokens.accentFg }}>
+                    0x0{idx + 1}
+                  </span>
+                  <span className="text-xs font-bold uppercase tracking-wider truncate">{item.title}</span>
+                </div>
+                <p style={{ color: tokens.muted }} className="md:col-span-6 text-xs leading-relaxed">
+                  {item.desc}
+                </p>
+                <div className="md:col-span-3 flex items-center justify-between md:justify-end gap-3 text-[11px] font-mono">
+                  <span style={{ color: tokens.muted }}>{item.badge}</span>
+                  <span className="font-bold" style={{ color: activeAccent }}>{item.metric}</span>
+                </div>
+              </div>
+            ))}
+          </div>
+        ) : (
+          /* Atelier / Brutalist / Tactile / Spatial: Distinctly styled 3-col cards */
+          <div className={`grid gap-5 ${threeCol}`}>
+            {visibleCards.map((feat, idx) => {
+              const Icon = FEATURE_ICONS[idx % FEATURE_ICONS.length];
+              return (
+                <div
+                  key={feat.id}
+                  style={cardStyle(tokens, {
+                    boxShadow: isBrutal ? `5px 5px 0px ${tokens.fg}` : tokens.shadow,
+                  })}
+                  className="p-6 flex flex-col justify-between transition-transform hover:-translate-y-0.5 min-w-0"
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-2 mb-4">
+                      {isBrutal ? (
+                        <span
+                          style={{ backgroundColor: activeAccent, color: tokens.accentFg, border: `2px solid ${tokens.fg}` }}
+                          className="px-2 py-1 text-xs font-black uppercase"
+                        >
+                          NO. 0{idx + 1}
+                        </span>
+                      ) : isAtelier ? (
+                        <span style={{ color: activeAccent }} className="text-[11px] font-mono uppercase tracking-[0.25em]">
+                          PLATE 0{idx + 1}
+                        </span>
+                      ) : (
+                        <div
+                          style={{
+                            backgroundColor: tokens.surfaceAlt,
+                            borderColor: tokens.border,
+                            borderWidth: "1px",
+                            borderStyle: "solid",
+                            borderRadius: `${Math.min(tokens.radiusPx, 10)}px`,
+                            color: activeAccent,
+                          }}
+                          className="w-10 h-10 flex items-center justify-center"
+                        >
+                          <Icon className="w-5 h-5" />
+                        </div>
+                      )}
+                      <span
+                        style={{
+                          borderColor: tokens.border,
+                          borderWidth: "1px",
+                          borderStyle: "solid",
+                          color: tokens.muted,
+                          borderRadius: isBrutal || isAtelier ? "0px" : "999px",
+                        }}
+                        className="text-[10px] font-mono uppercase px-2.5 py-0.5 whitespace-nowrap"
+                      >
+                        {feat.badge}
+                      </span>
+                    </div>
+                    <h3 className={`text-base sm:text-lg tracking-tight ${isBrutal ? "font-black uppercase" : isAtelier ? "font-normal" : "font-bold"}`}>
+                      {feat.title}
+                    </h3>
+                    <p style={{ color: tokens.muted }} className="mt-2 text-xs sm:text-sm leading-relaxed">
+                      {feat.desc}
+                    </p>
+                  </div>
+
+                  <div
+                    style={{ borderColor: tokens.border }}
+                    className="mt-5 pt-3 border-t flex items-center justify-between text-[11px] font-mono"
+                  >
+                    <span style={{ color: tokens.muted }}>{domain.featuresEyebrow}</span>
+                    <span className="font-semibold" style={{ color: activeAccent }}>
+                      {feat.metric}
+                    </span>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        )}
       </section>
 
       {/* ------------------------------------------------------------------- */}
-      {/* SYSTEM METRICS (#metrics)                                           */}
+      {/* 3. DOMAIN BENCHMARKS & TELEMETRY (#metrics)                         */}
       {/* ------------------------------------------------------------------- */}
       <section id="metrics" className="max-w-7xl mx-auto w-full min-w-0">
-        <div style={cardStyle(tokens)} className={`${singleCol ? "p-4" : "p-6 sm:p-10"} w-full min-w-0`}>
+        <div
+          style={
+            isEditorial
+              ? { borderColor: tokens.border, borderTopWidth: "2px", borderBottomWidth: "1px", borderStyle: "solid" }
+              : cardStyle(tokens)
+          }
+          className={`${isEditorial ? "py-8 px-1" : singleCol ? "p-4" : "p-6 sm:p-10"} w-full min-w-0`}
+        >
           <div className={`grid gap-8 items-center ${singleCol ? "grid-cols-1" : "grid-cols-1 lg:grid-cols-12"}`}>
             <div className={`${singleCol ? "w-full min-w-0" : "lg:col-span-5 min-w-0"} space-y-4`}>
               <span
                 className="text-xs font-mono uppercase tracking-widest block"
                 style={{ color: activeAccent }}
               >
-                Architecture Telemetry
+                {domain.metricsEyebrow}
               </span>
-              <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight">
-                Calibrated for {tokens.category.toLowerCase()}
+              <h2
+                className={`text-2xl sm:text-3xl tracking-tight leading-tight ${
+                  isBrutal ? "font-black uppercase" : isEditorial || isAtelier ? "font-normal" : "font-extrabold"
+                }`}
+              >
+                {domain.metricsTitle}
               </h2>
               <p style={{ color: tokens.muted }} className="text-xs sm:text-sm leading-relaxed">
-                Every token in {tokens.name} is verified for legibility, polarity discipline, and responsive grid stability across desktop, tablet, and mobile viewports.
+                {domain.metricsSummary}
               </p>
 
               <div className="pt-2 space-y-2 text-xs">
-                {[
-                  `Verified ${tokens.contrast}:1 foreground-to-ground contrast (${tokens.contrastGrade})`,
-                  `Responsive ${tokens.gridCols.join("-col / ")}-col adaptive container layout`,
-                  `Strict adherence to ${tokens.palette.slice(0, 3).join(" · ")} palette`,
-                ].map((line) => (
+                {domain.checklist.map((line) => (
                   <div key={line} className="flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 flex-shrink-0" style={{ color: activeAccent }} />
                     <span>{line}</span>
@@ -1020,20 +1036,16 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
             </div>
 
             <div className={`${singleCol ? "w-full min-w-0" : "lg:col-span-7 min-w-0"} grid ${twoCol} gap-4`}>
-              {[
-                { label: "Contrast Ratio", value: `${tokens.contrast}:1`, sub: `WCAG ${tokens.contrastGrade} verified` },
-                { label: "Palette Tokens", value: `${tokens.palette.length}`, sub: "Extracted hex values" },
-                { label: "Grid Density", value: `${Math.max(...tokens.gridCols)}-Col`, sub: "Responsive breakpoint scale" },
-                { label: "Style Engine", value: tokens.archetype.toUpperCase(), sub: tokens.styleLabel },
-              ].map((stat) => (
+              {domain.statTiles.map((stat) => (
                 <div
                   key={stat.label}
                   style={{
-                    backgroundColor: tokens.surfaceAlt,
+                    backgroundColor: isEditorial ? "transparent" : tokens.surfaceAlt,
                     borderColor: tokens.border,
-                    borderWidth: "1px",
+                    borderWidth: isBrutal ? "2px" : "1px",
                     borderStyle: "solid",
-                    borderRadius: `${Math.min(tokens.radiusPx, 14)}px`,
+                    borderRadius: isBrutal || isEditorial || isTerminal ? "2px" : `${Math.min(tokens.radiusPx, 14)}px`,
+                    boxShadow: isBrutal ? `3px 3px 0px ${tokens.fg}` : undefined,
                   }}
                   className="p-5"
                 >
@@ -1052,18 +1064,22 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
       </section>
 
       {/* ------------------------------------------------------------------- */}
-      {/* EDITIONS & PRICING TIERS (#tiers)                                   */}
+      {/* 4. DOMAIN EDITIONS / RESERVATIONS / ACCESS (#tiers)                 */}
       {/* ------------------------------------------------------------------- */}
-      <section id="tiers" className="max-w-7xl mx-auto w-full space-y-10">
-        <div className="text-center max-w-2xl mx-auto space-y-3">
+      <section id="tiers" className="max-w-7xl mx-auto w-full space-y-10 min-w-0">
+        <div className={`${isEditorial || isTerminal ? "text-left" : "text-center mx-auto"} max-w-2xl space-y-3`}>
           <span className="text-xs font-mono uppercase tracking-widest block" style={{ color: activeAccent }}>
-            System Editions
+            {domain.tiersEyebrow}
           </span>
-          <h2 className="text-2xl sm:text-4xl font-extrabold tracking-tight">
-            Deploy {tokens.name} at scale
+          <h2
+            className={`text-2xl sm:text-4xl tracking-tight ${
+              isBrutal ? "font-black uppercase" : isEditorial || isAtelier ? "font-normal" : "font-extrabold"
+            }`}
+          >
+            {domain.tiersTitle}
           </h2>
           <p style={{ color: tokens.muted }} className="text-xs sm:text-sm">
-            Structured licensing and blueprint access for solo builders and product teams.
+            {domain.tiersSubtitle}
           </p>
 
           <div
@@ -1072,25 +1088,25 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
               borderColor: tokens.border,
               borderWidth: "1px",
               borderStyle: "solid",
-              borderRadius: `${Math.min(tokens.radiusPx, 14)}px`,
+              borderRadius: isBrutal || isEditorial || isTerminal ? "2px" : `${Math.min(tokens.radiusPx, 14)}px`,
             }}
             className="mt-4 inline-flex flex-wrap justify-center max-w-full items-center gap-1 p-1"
           >
-            {(["monthly", "annual"] as const).map((cycle) => {
-              const active = billingCycle === cycle;
+            {domain.cadenceLabels.map((label, idx) => {
+              const active = billingCycle === idx;
               return (
                 <button
-                  key={cycle}
+                  key={label}
                   type="button"
-                  onClick={() => setBillingCycle(cycle)}
+                  onClick={() => setBillingCycle(idx as 0 | 1)}
                   style={{
                     backgroundColor: active ? activeAccent : "transparent",
                     color: active ? tokens.accentFg : tokens.muted,
-                    borderRadius: `${Math.min(tokens.radiusPx, 10)}px`,
+                    borderRadius: isBrutal || isEditorial || isTerminal ? "0px" : `${Math.min(tokens.radiusPx, 10)}px`,
                   }}
-                  className="px-3.5 py-1.5 text-xs font-medium flex items-center gap-1.5 transition-all"
+                  className="px-3.5 py-1.5 text-xs font-medium flex items-center gap-1.5 transition-all whitespace-nowrap"
                 >
-                  <span>{cycle === "monthly" ? "Monthly" : "Annual (Save 20%)"}</span>
+                  <span>{label}</span>
                 </button>
               );
             })}
@@ -1098,32 +1114,37 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
         </div>
 
         <div className={`grid gap-6 items-stretch ${threeCol}`}>
-          {tiers.map((tier) => (
+          {domain.tiers.map((tier) => (
             <div
               key={tier.name}
               style={cardStyle(tokens, {
                 borderColor: tier.popular ? activeAccent : tokens.border,
                 borderWidth: tier.popular ? "2px" : tokens.borderWidth,
+                boxShadow: isBrutal ? `6px 6px 0px ${tier.popular ? activeAccent : tokens.fg}` : tokens.shadow,
               })}
-              className="p-6 sm:p-7 flex flex-col justify-between relative"
+              className="p-6 sm:p-7 flex flex-col justify-between relative min-w-0"
             >
               <div>
                 <div className="flex items-center justify-between gap-2">
-                  <h3 className="text-lg font-bold tracking-tight">{tier.name}</h3>
+                  <h3 className={`text-lg tracking-tight ${isBrutal ? "font-black uppercase" : isAtelier || isEditorial ? "font-normal" : "font-bold"}`}>
+                    {tier.name}
+                  </h3>
                   <span
                     style={{
                       backgroundColor: tier.popular ? activeAccent : tokens.surfaceAlt,
                       color: tier.popular ? tokens.accentFg : tokens.muted,
-                      borderRadius: `${Math.min(tokens.radiusPx, 6)}px`,
+                      borderRadius: isBrutal || isEditorial || isTerminal ? "0px" : `${Math.min(tokens.radiusPx, 6)}px`,
                     }}
-                    className="text-[10px] font-mono uppercase px-2 py-0.5 flex-shrink-0"
+                    className="text-[10px] font-mono uppercase px-2 py-0.5 flex-shrink-0 whitespace-nowrap"
                   >
                     {tier.badge}
                   </span>
                 </div>
 
-                <div className="mt-4 flex items-baseline gap-1">
-                  <span className="text-3xl sm:text-4xl font-black font-mono">{tier.price}</span>
+                <div className="mt-4 flex items-baseline gap-1.5">
+                  <span className="text-3xl sm:text-4xl font-black font-mono">
+                    {billingCycle === 0 ? tier.priceMonthly : tier.priceAnnual}
+                  </span>
                   <span style={{ color: tokens.muted }} className="text-xs font-mono">
                     /{tier.period}
                   </span>
@@ -1155,9 +1176,9 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
                   borderColor: tokens.border,
                   borderWidth: tier.popular ? "0px" : "1px",
                   borderStyle: "solid",
-                  borderRadius: `${Math.min(tokens.radiusPx, 10)}px`,
+                  borderRadius: isBrutal || isEditorial || isTerminal ? "2px" : `${Math.min(tokens.radiusPx, 10)}px`,
                 }}
-                className="w-full py-2.5 px-4 text-xs font-semibold flex items-center justify-center gap-2 hover:opacity-90 transition-opacity"
+                className="w-full py-2.5 px-4 text-xs font-semibold flex items-center justify-center gap-2 hover:opacity-90 transition-opacity whitespace-nowrap"
               >
                 <span>{tier.cta}</span>
                 <ArrowRight className="w-3.5 h-3.5" />
@@ -1168,10 +1189,13 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
       </section>
 
       {/* ------------------------------------------------------------------- */}
-      {/* CLOSING CTA (#cta)                                                  */}
+      {/* 5. CLOSING DOMAIN CTA (#cta)                                        */}
       {/* ------------------------------------------------------------------- */}
       <section id="cta" className="max-w-7xl mx-auto w-full min-w-0">
-        <div style={cardStyle(tokens)} className={`${singleCol ? "p-5" : "p-6 sm:p-12"} text-center space-y-5 w-full min-w-0`}>
+        <div
+          style={cardStyle(tokens)}
+          className={`${singleCol ? "p-5" : "p-6 sm:p-12"} text-center space-y-5 w-full min-w-0`}
+        >
           <div className="max-w-2xl mx-auto space-y-4">
             <span
               style={{
@@ -1179,19 +1203,23 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
                 borderWidth: "1px",
                 borderStyle: "solid",
                 color: activeAccent,
-                borderRadius: `${Math.min(tokens.radiusPx, 999)}px`,
+                borderRadius: isBrutal || isEditorial || isTerminal ? "2px" : "999px",
               }}
               className="inline-flex items-center gap-1.5 px-3 py-1 text-xs font-mono uppercase"
             >
               <Zap className="w-3.5 h-3.5" />
-              <span>Ready for Deployment</span>
+              <span>{domain.ctaBadge}</span>
             </span>
 
-            <h2 className="text-2xl sm:text-4xl font-black tracking-tight">
-              Ship interfaces in {tokens.name}
+            <h2
+              className={`text-2xl sm:text-4xl tracking-tight ${
+                isBrutal ? "font-black uppercase" : isEditorial || isAtelier ? "font-normal" : "font-black"
+              }`}
+            >
+              {domain.ctaTitle}
             </h2>
             <p style={{ color: tokens.muted }} className="text-xs sm:text-sm leading-relaxed">
-              Copy the AI design recipe, inspect the verbatim React implementation, or initialize a token workspace below.
+              {domain.ctaSubtitle}
             </p>
 
             <form
@@ -1203,14 +1231,14 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
                 required
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="architect@appository.dev"
+                placeholder={domain.ctaPlaceholder}
                 style={{
                   backgroundColor: tokens.bg,
                   color: tokens.fg,
                   borderColor: tokens.border,
                   borderWidth: "1px",
                   borderStyle: "solid",
-                  borderRadius: `${Math.min(tokens.radiusPx, 10)}px`,
+                  borderRadius: isBrutal || isEditorial || isTerminal ? "2px" : `${Math.min(tokens.radiusPx, 10)}px`,
                 }}
                 className="flex-1 min-w-0 px-3.5 py-2.5 text-xs sm:text-sm focus:outline-none placeholder:opacity-60"
               />
@@ -1219,11 +1247,11 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
                 style={{
                   backgroundColor: activeAccent,
                   color: tokens.accentFg,
-                  borderRadius: `${Math.min(tokens.radiusPx, 10)}px`,
+                  borderRadius: isBrutal || isEditorial || isTerminal ? "2px" : `${Math.min(tokens.radiusPx, 10)}px`,
                 }}
-                className="px-5 py-2.5 text-xs sm:text-sm font-semibold flex items-center justify-center gap-1.5 flex-shrink-0 hover:opacity-90 transition-opacity"
+                className="px-5 py-2.5 text-xs sm:text-sm font-semibold flex items-center justify-center gap-1.5 flex-shrink-0 hover:opacity-90 transition-opacity whitespace-nowrap"
               >
-                <span>{ctaSubmitted ? "Initialized" : "Get Blueprint"}</span>
+                <span>{ctaSubmitted ? "Confirmed" : domain.ctaButton}</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </button>
             </form>
@@ -1232,18 +1260,28 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
       </section>
 
       {/* ------------------------------------------------------------------- */}
-      {/* STRUCTURED MULTI-COLUMN FOOTER                                      */}
+      {/* 6. STRUCTURED MULTI-COLUMN FOOTER                                   */}
       {/* ------------------------------------------------------------------- */}
       <footer className="max-w-7xl mx-auto w-full pt-2 min-w-0">
-        <div style={cardStyle(tokens)} className={`${singleCol ? "p-5" : "p-6 sm:p-10"} space-y-8 w-full min-w-0`}>
-          <div className={`grid gap-8 pb-6 border-b ${singleCol ? "grid-cols-1" : "grid-cols-1 md:grid-cols-12"}`} style={{ borderColor: tokens.border }}>
+        <div
+          style={
+            isEditorial
+              ? { borderColor: tokens.border, borderTopWidth: "2px", borderStyle: "solid" }
+              : cardStyle(tokens)
+          }
+          className={`${isEditorial ? "py-8 px-1" : singleCol ? "p-5" : "p-6 sm:p-10"} space-y-8 w-full min-w-0`}
+        >
+          <div
+            className={`grid gap-8 pb-6 border-b ${singleCol ? "grid-cols-1" : "grid-cols-1 md:grid-cols-12"}`}
+            style={{ borderColor: tokens.border }}
+          >
             <div className={singleCol ? "" : "md:col-span-5 space-y-3"}>
               <div className="flex items-center gap-2">
                 <span
                   style={{
                     backgroundColor: activeAccent,
                     color: tokens.accentFg,
-                    borderRadius: `${Math.min(tokens.radiusPx, 8)}px`,
+                    borderRadius: isBrutal || isEditorial || isTerminal ? "2px" : "8px",
                   }}
                   className="w-6 h-6 flex items-center justify-center text-xs font-bold"
                 >
@@ -1252,33 +1290,33 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
                 <span className="font-bold text-sm sm:text-base">{tokens.name}</span>
               </div>
               <p style={{ color: tokens.muted }} className="text-xs leading-relaxed max-w-sm mt-2">
-                Canonical {tokens.styleLabel.toLowerCase()} reference implementation inside the Appository theme warehouse.
+                {domain.footerSummary}
               </p>
             </div>
 
             <div className={singleCol ? "space-y-2" : "md:col-span-2 space-y-2"}>
-              <div className="text-xs font-bold uppercase tracking-wider">Sections</div>
+              <div className="text-xs font-bold uppercase tracking-wider">{domain.footerCol1Title}</div>
               <ul style={{ color: tokens.muted }} className="space-y-1.5 text-xs">
                 <li><a href="#hero" className="hover:underline">Overview</a></li>
-                <li><a href="#studio" className="hover:underline">Token Workbench</a></li>
-                <li><a href="#features" className="hover:underline">Primitives</a></li>
-                <li><a href="#metrics" className="hover:underline">Telemetry</a></li>
+                {domain.navLinks.slice(0, 3).map((l) => (
+                  <li key={l.label}><a href={l.href} className="hover:underline">{l.label}</a></li>
+                ))}
               </ul>
             </div>
 
             <div className={singleCol ? "space-y-2" : "md:col-span-2 space-y-2"}>
-              <div className="text-xs font-bold uppercase tracking-wider">System</div>
+              <div className="text-xs font-bold uppercase tracking-wider">{domain.footerCol2Title}</div>
               <ul style={{ color: tokens.muted }} className="space-y-1.5 text-xs">
-                <li><a href="#tiers" className="hover:underline">Editions</a></li>
-                <li><span>{tokens.fontLabel}</span></li>
-                <li><span>{tokens.contrast}:1 ({tokens.contrastGrade})</span></li>
+                <li><a href="#tiers" className="hover:underline">{domain.navLinks[3]?.label ?? "Editions"}</a></li>
+                <li><span>{domain.specimenStatus}</span></li>
+                <li><span>{tokens.category}</span></li>
               </ul>
             </div>
 
             <div className={singleCol ? "space-y-2" : "md:col-span-3 space-y-2"}>
               <div className="text-xs font-bold uppercase tracking-wider">Appository</div>
               <p style={{ color: tokens.muted }} className="text-xs leading-relaxed">
-                Open-source visual architecture catalogue for AI coding agents.
+                Part of the open-source multi-theme architecture catalogue.
               </p>
               <a
                 href="/"
@@ -1295,14 +1333,14 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
             style={{ color: tokens.muted }}
             className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono"
           >
-            <span>{footerNote || `© ${new Date().getFullYear()} Appository · ${tokens.name}`}</span>
-            <span>{tokens.category} · MIT Blueprint</span>
+            <span>{footerNote || `© ${new Date().getFullYear()} · ${tokens.name}`}</span>
+            <span>{tokens.category}</span>
           </div>
         </div>
       </footer>
 
       {/* ------------------------------------------------------------------- */}
-      {/* INTERACTIVE ACTION MODAL                                            */}
+      {/* 7. ACCESSIBLE DOMAIN MODAL                                          */}
       {/* ------------------------------------------------------------------- */}
       {activeModal && (
         <div role="dialog" aria-modal="true" className="fixed inset-0 z-50 flex items-center justify-center p-4">
@@ -1319,10 +1357,10 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
             <div style={{ borderColor: tokens.border }} className="flex items-center justify-between pb-3 border-b">
               <div className="min-w-0">
                 <h3 className="text-sm sm:text-base font-bold truncate">
-                  {activeModal === "tier" ? `Deploy ${tokens.name} Edition` : `Connect ${tokens.name} Workspace`}
+                  {domain.modalTitle}
                 </h3>
                 <p style={{ color: tokens.muted }} className="text-[11px] font-mono truncate">
-                  {tokens.styleLabel} · {tokens.slug}
+                  {tokens.category} · {domain.specimenStatus}
                 </p>
               </div>
               <button
@@ -1338,19 +1376,19 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
 
             <form onSubmit={handleModalConnect} className="space-y-3">
               <div>
-                <label className="block text-xs font-medium mb-1">Workspace Session Key</label>
+                <label className="block text-xs font-medium mb-1">{domain.modalInputLabel}</label>
                 <input
                   type="text"
                   value={sessionId}
                   onChange={(e) => setSessionId(e.target.value)}
-                  placeholder={`appository_${tokens.slug}_live`}
+                  placeholder={domain.modalPlaceholder}
                   style={{
                     backgroundColor: tokens.bg,
                     color: tokens.fg,
                     borderColor: tokens.border,
                     borderWidth: "1px",
                     borderStyle: "solid",
-                    borderRadius: `${Math.min(tokens.radiusPx, 8)}px`,
+                    borderRadius: isBrutal || isEditorial || isTerminal ? "2px" : "8px",
                   }}
                   className="w-full px-3 py-2 text-xs font-mono focus:outline-none"
                 />
@@ -1362,13 +1400,13 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
                   borderColor: tokens.border,
                   borderWidth: "1px",
                   borderStyle: "solid",
-                  borderRadius: `${Math.min(tokens.radiusPx, 8)}px`,
+                  borderRadius: isBrutal || isEditorial || isTerminal ? "2px" : "8px",
                   color: activeAccent,
                 }}
                 className="p-3 text-[11px] font-mono flex items-center gap-2"
               >
                 <Terminal className="w-3.5 h-3.5 flex-shrink-0" />
-                <span>Tokens calibrated: {tokens.palette.slice(0, 3).join(", ")}</span>
+                <span>{domain.specimenFooterLabel}</span>
               </div>
 
               <div className="flex items-center justify-end gap-2 pt-1">
@@ -1379,9 +1417,9 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
                     borderColor: tokens.border,
                     borderWidth: "1px",
                     borderStyle: "solid",
-                    borderRadius: `${Math.min(tokens.radiusPx, 8)}px`,
+                    borderRadius: isBrutal || isEditorial || isTerminal ? "2px" : "8px",
                   }}
-                  className="px-3.5 py-1.5 text-xs font-medium"
+                  className="px-3.5 py-1.5 text-xs font-medium whitespace-nowrap"
                 >
                   Cancel
                 </button>
@@ -1390,15 +1428,15 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
                   style={{
                     backgroundColor: activeAccent,
                     color: tokens.accentFg,
-                    borderRadius: `${Math.min(tokens.radiusPx, 8)}px`,
+                    borderRadius: isBrutal || isEditorial || isTerminal ? "2px" : "8px",
                   }}
-                  className="px-4 py-1.5 text-xs font-semibold flex items-center gap-1.5"
+                  className="px-4 py-1.5 text-xs font-semibold flex items-center gap-1.5 whitespace-nowrap"
                 >
                   {modalStatus === "syncing"
-                    ? "Syncing..."
+                    ? "Confirming..."
                     : modalStatus === "ready"
-                    ? "Connected"
-                    : "Initialize"}
+                    ? "Confirmed"
+                    : domain.navCta}
                   {modalStatus === "ready" ? <Check className="w-3.5 h-3.5" /> : <ArrowRight className="w-3.5 h-3.5" />}
                 </button>
               </div>
