@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Code2, 
   Play, 
@@ -25,6 +26,7 @@ interface CreativeCodingProps {
 export const CreativeCodingAlgorithmicCanvasWebsite: React.FC<CreativeCodingProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [isPlaying, setIsPlaying] = useState(true);
   const [activeAlgorithm, setActiveAlgorithm] = useState<"noise" | "fractal" | "attractor">("noise");
   const [particleCount, setParticleCount] = useState(1200);
@@ -94,7 +96,7 @@ class LorenzAttractor {
       <ThemeNavbar slug="creative-coding" isStandalone={isStandalone} />
       <div id="hero">
       {/* Top Navbar */}
-      <header className="border-b border-neutral-800 bg-[#161b22] px-6 py-3 flex items-center justify-between">
+      <header className="border-b border-neutral-800 bg-[#161b22] px-6 py-3 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-7 w-7 rounded bg-gradient-to-tr from-cyan-400 to-fuchsia-500 flex items-center justify-center text-black font-black text-xs">
             λ
@@ -149,7 +151,7 @@ class LorenzAttractor {
             <div className="relative h-80 sm:h-[420px] w-full bg-black flex items-center justify-center overflow-hidden">
               {/* Dynamic Math Graphic Elements */}
               <div 
-                className="absolute w-80 h-80 rounded-full border border-cyan-500/30 transition-transform duration-75"
+                className="absolute w-56 h-56 sm:w-80 sm:h-80 max-w-full rounded-full border border-cyan-500/30 transition-transform duration-75"
                 style={{
                   transform: `scale(${1 + Math.sin(frameTick * 0.05) * 0.2}) rotate(${frameTick}deg)`
                 }}
@@ -161,7 +163,7 @@ class LorenzAttractor {
                 }}
               />
               <div 
-                className="absolute w-96 h-96 border border-emerald-400/20 rounded-3xl transition-transform duration-75"
+                className="absolute w-60 h-60 sm:w-96 sm:h-96 max-w-full border border-emerald-400/20 rounded-3xl transition-transform duration-75"
                 style={{
                   transform: `rotate(${frameTick * 0.5}deg) skew(${Math.sin(frameTick * 0.02) * 10}deg)`
                 }}

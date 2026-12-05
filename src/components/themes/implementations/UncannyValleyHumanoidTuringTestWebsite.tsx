@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Bot, 
@@ -34,6 +35,7 @@ interface UncannyProps {
 export const UncannyValleyHumanoidTuringTestWebsite: React.FC<UncannyProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedModelId, setSelectedModelId] = useState<string>("EVE-04");
   const [muscleTension, setMuscleTension] = useState<number>(88);
   const [eyeTrackingJitter, setEyeTrackingJitter] = useState<number>(12);

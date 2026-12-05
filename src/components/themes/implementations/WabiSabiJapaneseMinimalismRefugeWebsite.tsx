@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Sparkles, 
@@ -22,6 +23,7 @@ interface JapaneseMinimalismProps {
 export const WabiSabiJapaneseMinimalismRefugeWebsite: React.FC<JapaneseMinimalismProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedChamber, setSelectedChamber] = useState<"chashitsu" | "engawa" | "tsuboniwa">("chashitsu");
 
   return (

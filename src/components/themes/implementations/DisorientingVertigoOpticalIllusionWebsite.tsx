@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Eye, 
   RotateCw, 
@@ -18,6 +19,7 @@ interface DisorientingProps {
 export const DisorientingVertigoOpticalIllusionWebsite: React.FC<DisorientingProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [spinTick, setSpinTick] = useState(0);
   const [warpLevel, setWarpLevel] = useState(45);
 
@@ -33,7 +35,7 @@ export const DisorientingVertigoOpticalIllusionWebsite: React.FC<DisorientingPro
       <ThemeNavbar slug="disorienting" isStandalone={isStandalone} />
       <div id="hero">
       {/* Op-Art Header */}
-      <header className="border-b-2 border-white bg-black px-6 py-4 flex items-center justify-between ">
+      <header className="border-b-2 border-white bg-black px-6 py-4 flex flex-wrap gap-2 items-center justify-between ">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-full border-2 border-white flex items-center justify-center animate-spin" style={{ animationDuration: "8s" }}>
             <Eye className="w-4 h-4 text-white" />
@@ -57,11 +59,11 @@ export const DisorientingVertigoOpticalIllusionWebsite: React.FC<DisorientingPro
           {/* Rotating Moiré Pattern Rings */}
           <div className="absolute inset-0 flex items-center justify-center pointer-events-none opacity-40">
             <div 
-              className="w-96 h-96 border-4 border-dashed border-white rounded-full transition-transform duration-75"
+              className="w-60 h-60 sm:w-96 sm:h-96 max-w-full border-4 border-dashed border-white rounded-full transition-transform duration-75"
               style={{ transform: `rotate(${spinTick}deg) scale(${1 + warpLevel / 100})` }}
             />
             <div 
-              className="absolute w-72 h-72 border-4 border-dotted border-cyan-400 rounded-full transition-transform duration-75"
+              className="absolute w-full max-w-full sm:w-72 h-72 border-4 border-dotted border-cyan-400 rounded-full transition-transform duration-75"
               style={{ transform: `rotate(${-spinTick * 1.5}deg)` }}
             />
             <div 

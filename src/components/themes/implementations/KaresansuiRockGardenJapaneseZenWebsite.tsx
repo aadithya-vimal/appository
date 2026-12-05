@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Sun, 
@@ -22,6 +23,7 @@ interface JapaneseZenProps {
 export const KaresansuiRockGardenJapaneseZenWebsite: React.FC<JapaneseZenProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [breathPhase, setBreathPhase] = useState<"Inhale (吸)" | "Hold (止)" | "Exhale (呼)">("Inhale (吸)");
   const [selectedRockArrangement, setSelectedRockArrangement] = useState<"ryoanji" | "daitokuji" | "kenninji">("ryoanji");
 

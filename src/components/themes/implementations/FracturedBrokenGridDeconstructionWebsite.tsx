@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Grid, 
   Layers, 
@@ -18,12 +19,13 @@ interface BrokenGridProps {
 export const FracturedBrokenGridDeconstructionWebsite: React.FC<BrokenGridProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   return (
     <div className={`relative min-h-screen bg-[#0d0e12] text-neutral-100 font-sans antialiased selection:bg-rose-500 selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
       <ThemeNavbar slug="broken-grid" isStandalone={isStandalone} />
       <div id="hero">
       {/* Broken Grid Masthead */}
-      <header className="border-b border-neutral-800 bg-[#13151b] px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-neutral-800 bg-[#13151b] px-6 py-4 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 bg-rose-500 text-black font-black flex items-center justify-center rounded">
             ◫

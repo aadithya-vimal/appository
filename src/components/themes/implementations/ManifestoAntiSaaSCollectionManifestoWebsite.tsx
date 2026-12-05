@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Flame, 
   Sparkles, 
@@ -20,6 +21,7 @@ interface AntiSaaSManifestoProps {
 export const ManifestoAntiSaaSCollectionManifestoWebsite: React.FC<AntiSaaSManifestoProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeThesis, setActiveThesis] = useState(0);
 
   const theses = [
@@ -45,7 +47,7 @@ export const ManifestoAntiSaaSCollectionManifestoWebsite: React.FC<AntiSaaSManif
       <ThemeNavbar slug="these-should-exist-specifically-so-the-library-doesn-t-become-another-collection-of-interchangeable-saas-designs" isStandalone={isStandalone} />
       <div id="hero">
       {/* Manifesto Masthead */}
-      <header className="border-b-4 border-black bg-black text-[#fff01f] p-4 flex items-center justify-between">
+      <header className="border-b-4 border-black bg-black text-[#fff01f] p-4 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 bg-[#fff01f] text-black font-black flex items-center justify-center text-sm">
             ☠

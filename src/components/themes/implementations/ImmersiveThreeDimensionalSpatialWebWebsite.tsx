@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Box, 
@@ -34,6 +35,7 @@ interface Immersive3DProps {
 export const ImmersiveThreeDimensionalSpatialWebWebsite: React.FC<Immersive3DProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [fieldOfView, setFieldOfView] = useState<number>(75);
   const [depthOcclusion, setDepthOcclusion] = useState<number>(85);
   const [activePreset, setActivePreset] = useState<"orbit" | "first-person" | "volumetric">("volumetric");

@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Disc, Zap, Eye, Sparkles, Radio, Shield, Terminal, Globe } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const CyberY2KMetallicFuturismWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [cdDriveLoaded, setCdDriveLoaded] = useState(true);
   const [cyberFilter, setCyberFilter] = useState<'chrome' | 'matrix' | 'acid'>('chrome');
 

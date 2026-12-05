@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Mic, Volume2, Radio, Activity, Sparkles, MessageSquare, Shield, AudioWaveform } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const AcousticWaveformVoiceFirstInterfaceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [isListening, setIsListening] = useState(false);
   const [transcript, setTranscript] = useState('Schedule a deep-work sprint tomorrow from 9am to noon and mute notifications.');
 
@@ -11,7 +15,7 @@ export const AcousticWaveformVoiceFirstInterfaceWebsite: React.FC<{ isStandalone
       <ThemeNavbar slug="voice-first" isStandalone={isStandalone} />
       <div id="hero">
       {/* Voice Bar Header */}
-      <header className="border-b border-[#1E293B] bg-[#0F172A]/80 backdrop-blur-xl px-6 py-4 flex justify-between items-center">
+      <header className="border-b border-[#1E293B] bg-[#0F172A]/80 backdrop-blur-xl px-6 py-4 flex flex-wrap gap-2 justify-between items-center">
         <div className="flex items-center gap-3">
           <div className="w-9 h-9 rounded-full bg-cyan-500/20 border border-cyan-400 flex items-center justify-center text-cyan-400 shadow-[0_0_15px_rgba(6,182,212,0.4)]">
             <Mic className="w-5 h-5" />

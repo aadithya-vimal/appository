@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Sparkles, Heart, ShoppingBag, Plus, Award } from 'lucide-react';
 
@@ -66,6 +67,7 @@ const SWEETS: ConfectionItem[] = [
 export const ArtisanalCandyConfectioneryWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [basket, setBasket] = useState<Record<string, number>>({});
 
   const addToBasket = (id: string) => {
@@ -80,7 +82,7 @@ export const ArtisanalCandyConfectioneryWebsite: React.FC<{ isStandalone?: boole
       <div id="hero">
       {/* Confectionery Header */}
       <header className=" bg-white/90 backdrop-blur-md border-b-2 border-pink-200 px-6 py-4 shadow-sm">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

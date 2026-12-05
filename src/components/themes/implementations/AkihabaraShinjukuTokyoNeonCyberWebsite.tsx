@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Zap, 
@@ -31,6 +32,7 @@ interface TokyoNeonProps {
 export const AkihabaraShinjukuTokyoNeonCyberWebsite: React.FC<TokyoNeonProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedDistrictId, setSelectedDistrictId] = useState<string>("DST-01");
   const [neonPulseIntensity, setNeonPulseIntensity] = useState<number>(85);
 

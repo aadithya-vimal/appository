@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Box, 
   Layers, 
@@ -19,12 +20,13 @@ interface ChaoticBrutalismProps {
 export const ChaoticBrutalismPostStructuralistWebsite: React.FC<ChaoticBrutalismProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   return (
     <div className={`relative min-h-screen bg-[#1c1c1c] text-neutral-100 font-mono select-none antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
       <ThemeNavbar slug="chaotic-brutalism" isStandalone={isStandalone} />
       <div id="hero">
       {/* Brutalist Masthead */}
-      <header className="border-b-4 border-neutral-100 bg-black p-4 flex justify-between items-center">
+      <header className="border-b-4 border-neutral-100 bg-black p-4 flex flex-wrap gap-2 justify-between items-center">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 bg-neutral-100 text-black font-black flex items-center justify-center text-xs">
             ■

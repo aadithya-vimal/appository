@@ -11,12 +11,12 @@ export const SwissMinimalismWebsite: React.FC<{ isStandalone?: boolean }> = ({ i
       <ThemeNavbar slug="swiss-minimalism" isStandalone={isStandalone} />
       <div id="hero" className="p-4 sm:p-12">
       <div className="max-w-4xl mx-auto space-y-10">
-        <header className="grid grid-cols-4 gap-px bg-black">
-          <div className="col-span-3 p-8 bg-white space-y-4">
+        <header className={`grid gap-px bg-black ${isMobileView ? "grid-cols-1" : "grid-cols-4"}`}>
+          <div className={`${isMobileView ? "col-span-1 p-5" : "col-span-3 p-8"} bg-white space-y-4 min-w-0`}>
             <span className="text-[10px] font-mono uppercase tracking-[0.5em] text-neutral-400">ZURICH · HAAS'SCHE SCHRIFTGIESSEREI · 1957</span>
             <h1 className="text-6xl sm:text-9xl font-extrabold leading-none tracking-tighter uppercase">Helvetica</h1>
           </div>
-          <div className="col-span-1 bg-[#FF0000]" />
+          <div className={`${isMobileView ? "h-4 col-span-1" : "col-span-1"} bg-[#FF0000]`} />
         </header>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 text-xs">
           <p className="text-sm leading-relaxed text-neutral-700">Swiss International Typographic Style. Objective, neutral, mathematical grid systems. No decorative ornament. Total structural clarity through systematic spacing and optical alignment.</p>

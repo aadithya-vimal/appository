@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Headphones, Radio, Users, Sparkles, MessageCircle, Mic, Heart } from 'lucide-react';
 
@@ -52,6 +53,7 @@ const LOUNGES: AudioLounge[] = [
 export const VibeCircleSpatialSocialWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeLoungeIndex, setActiveLoungeIndex] = useState(0);
   const [micActive, setMicActive] = useState(false);
   const [reactionHearts, setReactionHearts] = useState(24);
@@ -64,7 +66,7 @@ export const VibeCircleSpatialSocialWebsite: React.FC<{ isStandalone?: boolean }
       <div id="hero">
       {/* Header */}
       <header className=" bg-slate-900/90 backdrop-blur-md border-b border-slate-800 px-6 py-4 shadow-lg">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"
@@ -129,7 +131,7 @@ export const VibeCircleSpatialSocialWebsite: React.FC<{ isStandalone?: boolean }
             </div>
 
             {/* Host Avatar Card */}
-            <div className="bg-slate-900/80 rounded-3xl p-6 border border-slate-700 text-center space-y-3 min-w-[200px]">
+            <div className="bg-slate-900/80 rounded-3xl p-6 border border-slate-700 text-center space-y-3 w-full sm:min-w-[200px]">
               <div className="text-5xl">{selectedLounge.avatarHost}</div>
               <div>
                 <p className="text-sm font-bold text-white">{selectedLounge.host}</p>

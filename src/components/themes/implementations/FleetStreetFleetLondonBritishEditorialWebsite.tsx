@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Newspaper, 
@@ -21,6 +22,7 @@ interface BritishEditorialProps {
 export const FleetStreetFleetLondonBritishEditorialWebsite: React.FC<BritishEditorialProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [editionDate, setEditionDate] = useState<string>("FRIDAY 4 SEPTEMBER 2026");
 
   return (

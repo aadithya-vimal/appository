@@ -16,7 +16,7 @@ export const PosterTypographyWebsite: React.FC<{ isStandalone?: boolean }> = ({ 
             <span className="text-[10px] font-mono uppercase tracking-[0.5em] text-neutral-400">POSTER TYPOGRAPHY SYSTEM</span>
             <span className="text-[10px] font-mono text-neutral-300">MCMXXVI</span>
           </div>
-          <h1 className="text-[clamp(64px,14vw,160px)] font-black uppercase leading-none tracking-tighter text-black">
+          <h1 className={`${isMobileView ? "text-4xl break-words" : "text-[clamp(64px,14vw,160px)]"} font-black uppercase leading-none tracking-tighter text-black`}>
             DISPLAY<br />TYPE
           </h1>
           <div className="w-full h-1 bg-black" />

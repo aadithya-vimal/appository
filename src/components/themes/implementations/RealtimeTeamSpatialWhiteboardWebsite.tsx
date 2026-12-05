@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   PenTool, 
   StickyNote, 
@@ -22,6 +23,7 @@ interface WhiteboardProps {
 export const RealtimeTeamSpatialWhiteboardWebsite: React.FC<WhiteboardProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [notes, setNotes] = useState([
     { id: 1, text: "Zero-latency WebGPU spatial shaders", author: "Maya", color: "bg-amber-100 text-amber-900 border-amber-300", votes: 8 },
     { id: 2, text: "Haptic feedback for spatial drag interactions", author: "Arthur", color: "bg-purple-100 text-purple-900 border-purple-300", votes: 12 },
@@ -47,7 +49,7 @@ export const RealtimeTeamSpatialWhiteboardWebsite: React.FC<WhiteboardProps> = (
       <ThemeNavbar slug="whiteboard" isStandalone={isStandalone} />
       <div id="hero">
       {/* Whiteboard Header */}
-      <header className="border-b border-neutral-300 bg-white/90 backdrop-blur px-6 py-3 flex items-center justify-between ">
+      <header className="border-b border-neutral-300 bg-white/90 backdrop-blur px-6 py-3 flex flex-wrap gap-2 items-center justify-between ">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-lg bg-amber-400 text-black flex items-center justify-center font-bold">
             <StickyNote className="w-4 h-4" />

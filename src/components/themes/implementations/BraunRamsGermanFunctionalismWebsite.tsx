@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Sliders, 
@@ -21,6 +22,7 @@ interface GermanFunctionalismProps {
 export const BraunRamsGermanFunctionalismWebsite: React.FC<GermanFunctionalismProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedProduct, setSelectedProduct] = useState<"sk4" | "t3" | "et66">("sk4");
   const [powerOn, setPowerOn] = useState<boolean>(true);
 

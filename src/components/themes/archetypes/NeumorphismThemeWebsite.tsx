@@ -27,7 +27,7 @@ export const NeumorphismThemeWebsite: React.FC<NeumorphismThemeWebsiteProps> = (
 
       <div className="max-w-4xl mx-auto space-y-10">
         {/* Soft UI Header */}
-        <header className="p-6 rounded-2xl bg-[#E0E5EC] shadow-[-6px_-6px_12px_rgba(255,255,255,0.8),6px_6px_12px_rgba(163,177,198,0.6)] flex items-center justify-between">
+        <header className="p-6 rounded-2xl bg-[#E0E5EC] shadow-[-6px_-6px_12px_rgba(255,255,255,0.8),6px_6px_12px_rgba(163,177,198,0.6)] flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-xl bg-[#E0E5EC] shadow-[-3px_-3px_6px_rgba(255,255,255,0.8),3px_3px_6px_rgba(163,177,198,0.6)] flex items-center justify-center text-blue-500">
               <Disc className={`w-5 h-5 ${isPlaying ? "animate-spin" : ""}`} />

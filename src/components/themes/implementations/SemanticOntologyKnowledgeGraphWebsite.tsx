@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Boxes, 
   Share2, 
@@ -21,6 +22,7 @@ interface KnowledgeGraphProps {
 export const SemanticOntologyKnowledgeGraphWebsite: React.FC<KnowledgeGraphProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedEntity, setSelectedEntity] = useState(0);
 
   const entities = [
@@ -51,7 +53,7 @@ export const SemanticOntologyKnowledgeGraphWebsite: React.FC<KnowledgeGraphProps
       <ThemeNavbar slug="knowledge-graph" isStandalone={isStandalone} />
       <div id="hero">
       {/* Knowledge Graph Header */}
-      <header className="border-b border-slate-800 bg-[#0f1422] px-6 py-3 flex items-center justify-between">
+      <header className="border-b border-slate-800 bg-[#0f1422] px-6 py-3 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded bg-cyan-500/20 border border-cyan-500/40 flex items-center justify-center text-cyan-400">
             <Share2 className="w-4 h-4" />
@@ -80,7 +82,7 @@ export const SemanticOntologyKnowledgeGraphWebsite: React.FC<KnowledgeGraphProps
 
           <div className="relative h-64 sm:h-80 bg-black rounded-xl border border-slate-800 flex items-center justify-center overflow-hidden">
             {/* Ambient Orbital Nodes */}
-            <div className="absolute w-72 h-72 border border-dashed border-cyan-500/30 rounded-full animate-spin" style={{ animationDuration: "30s" }} />
+            <div className="absolute w-full max-w-full sm:w-72 h-72 border border-dashed border-cyan-500/30 rounded-full animate-spin" style={{ animationDuration: "30s" }} />
             <div className="absolute w-48 h-48 border border-purple-500/40 rounded-full animate-spin" style={{ animationDuration: "18s", animationDirection: "reverse" }} />
 
             <div className="z-10 text-center bg-slate-950/80 backdrop-blur p-6 rounded-xl border border-slate-700">

@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Radio, Disc, Award, Shield, FileText, ChevronRight, Volume2, Calendar, MapPin, Compass } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const WarEffortBigBandNewsprint1940sWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [activeTab, setActiveTab] = useState<'frontpage' | 'morale' | 'broadcasting'>('frontpage');
   const [bondPledged, setBondPledged] = useState(18500);
 

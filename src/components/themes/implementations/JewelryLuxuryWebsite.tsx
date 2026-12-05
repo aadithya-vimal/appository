@@ -102,7 +102,7 @@ export const JewelryLuxuryWebsite: React.FC<{ isStandalone?: boolean }> = ({ isS
               </p>
             </div>
 
-            <div className="grid grid-cols-2 gap-3 pt-4 border-t border-white/10 text-xs font-sans">
+            <div className={`grid gap-3 pt-4 border-t border-white/10 text-xs font-sans ${isMobileView ? "grid-cols-1" : "grid-cols-2"}`}>
               <div>
                 <span className="text-neutral-400 text-[10px] uppercase tracking-wider block">
                   Clarity

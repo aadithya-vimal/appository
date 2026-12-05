@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   BarChart3, 
   Activity, 
@@ -24,6 +25,7 @@ interface DashboardProps {
 export const RealTimeTelemetryMissionDashboardWebsite: React.FC<DashboardProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [timeWindow, setTimeWindow] = useState<"1h" | "6h" | "24h" | "7d">("1h");
   const [cpuLoad, setCpuLoad] = useState(38);
   const [memoryUsage, setMemoryUsage] = useState(64);
@@ -49,7 +51,7 @@ export const RealTimeTelemetryMissionDashboardWebsite: React.FC<DashboardProps> 
       <ThemeNavbar slug="dashboard" isStandalone={isStandalone} />
       <div id="hero">
       {/* Dashboard Top Header */}
-      <header className="border-b border-slate-800 bg-[#0f172a]/90 backdrop-blur px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-slate-800 bg-[#0f172a]/90 backdrop-blur px-6 py-4 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-lg bg-cyan-500 flex items-center justify-center text-black font-black text-sm">
             <Activity className="w-5 h-5" />

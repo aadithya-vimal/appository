@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Heart, Sparkles, Star, ShoppingBag, Gift, Wand2, RefreshCw } from 'lucide-react';
 
@@ -62,6 +63,7 @@ const ITEMS: KawaiiItem[] = [
 export const KawaiiStationeryPetWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [petMood, setPetMood] = useState<'happy' | 'sleepy' | 'sparkle'>('happy');
   const [cartCount, setCartCount] = useState(2);
   const [petPats, setPetPats] = useState(18);
@@ -72,7 +74,7 @@ export const KawaiiStationeryPetWebsite: React.FC<{ isStandalone?: boolean }> = 
       <div id="hero">
       {/* Kawaii Cute Header */}
       <header className=" bg-white/90 backdrop-blur-md border-b-2 border-pink-200 px-6 py-3 shadow-xs">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-3">
             <Link
               href="/"
@@ -125,7 +127,7 @@ export const KawaiiStationeryPetWebsite: React.FC<{ isStandalone?: boolean }> = 
             </div>
 
             {/* Interactive Desktop Mascot */}
-            <div className="bg-white/90 rounded-2xl p-5 border-2 border-pink-300 shadow-md text-center space-y-3 min-w-[200px]">
+            <div className="bg-white/90 rounded-2xl p-5 border-2 border-pink-300 shadow-md text-center space-y-3 w-full sm:min-w-[200px]">
               <p className="text-xs font-bold text-pink-500 uppercase tracking-wider">Your Desk Pal</p>
               <div
                 onClick={() => {

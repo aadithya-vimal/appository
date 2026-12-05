@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Terminal, AlertCircle, RefreshCw, Layers, Shield } from 'lucide-react';
 
@@ -23,6 +24,7 @@ const COMMANDS: TerminalCommand[] = [
 export const AmberAmberOrangeMarketTerminalWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeCommand, setActiveCommand] = useState<string>('GP <GO>');
   const [cmdInput, setCmdInput] = useState('');
 
@@ -34,7 +36,7 @@ export const AmberAmberOrangeMarketTerminalWebsite: React.FC<{ isStandalone?: bo
       <div id="hero">
       {/* Bloomberg Amber Header Bar */}
       <header className=" bg-black border-b-2 border-[#FF9900] px-4 py-2">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-3">
             <Link
               href="/"
@@ -44,13 +46,13 @@ export const AmberAmberOrangeMarketTerminalWebsite: React.FC<{ isStandalone?: bo
             </Link>
             <div className="flex items-center gap-2">
               <span className="font-black text-sm tracking-widest text-[#FF9900]">BLOOMBERG PROFESSIONAL</span>
-              <span className="text-white text-[10px] bg-[#332200] px-2 py-0.5 border border-[#FF9900]/40">SEC: 4892-US</span>
+              <span className="text-white text-[10px] bg-[#332200] px-2 py-0.5 border border-[#FF9900]/40 whitespace-nowrap">SEC: 4892-US</span>
             </div>
           </div>
 
           <div className="flex items-center gap-3">
-            <span className="text-white font-bold text-[11px]">10:04:18 EST</span>
-            <span className="bg-[#FF9900] text-black font-black px-2 py-0.5">CONNECTED</span>
+            <span className="text-white font-bold text-[11px] whitespace-nowrap">10:04:18 EST</span>
+            <span className="bg-[#FF9900] text-black font-black px-2 py-0.5 whitespace-nowrap">CONNECTED</span>
           </div>
         </div>
       </header>
@@ -66,9 +68,9 @@ export const AmberAmberOrangeMarketTerminalWebsite: React.FC<{ isStandalone?: bo
               value={cmdInput}
               onChange={e => setCmdInput(e.target.value)}
               placeholder="ENTER MNEMONIC + <GO> (e.g. GP, DES, FA, ECO, WEI)..."
-              className="w-full bg-transparent border-none text-[#FF9900] placeholder:text-[#885500] focus:outline-none font-bold text-xs"
+              className="w-full min-w-0 bg-transparent border-none text-[#FF9900] placeholder:text-[#885500] focus:outline-none font-bold text-xs"
             />
-            <button className="bg-[#FF9900] text-black font-black px-4 py-1 text-xs">
+            <button className="bg-[#FF9900] text-black font-black px-4 py-1 text-xs flex-shrink-0 whitespace-nowrap">
               &lt;GO&gt;
             </button>
           </div>

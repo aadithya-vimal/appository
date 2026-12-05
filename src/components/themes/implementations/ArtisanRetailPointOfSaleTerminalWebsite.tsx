@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   ShoppingBag, 
   CreditCard, 
@@ -23,6 +24,7 @@ interface PosProps {
 export const ArtisanRetailPointOfSaleTerminalWebsite: React.FC<PosProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [cart, setCart] = useState<{ id: string; name: string; price: number; qty: number }[]>([
     { id: "ITEM-01", name: "Pour-Over Gesha Coffee", price: 8.50, qty: 2 },
     { id: "ITEM-02", name: "Cardamom Pistachio Croissant", price: 6.00, qty: 1 }
@@ -68,7 +70,7 @@ export const ArtisanRetailPointOfSaleTerminalWebsite: React.FC<PosProps> = ({
       <ThemeNavbar slug="pos" isStandalone={isStandalone} />
       <div id="hero">
       {/* POS Top Bar */}
-      <header className="border-b border-neutral-800 bg-[#1c1d24] px-6 py-3 flex items-center justify-between">
+      <header className="border-b border-neutral-800 bg-[#1c1d24] px-6 py-3 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-lg bg-emerald-500 text-black flex items-center justify-center font-bold">
             <ShoppingBag className="w-4 h-4" />
@@ -187,7 +189,7 @@ export const ArtisanRetailPointOfSaleTerminalWebsite: React.FC<PosProps> = ({
             {/* Tipping Selector */}
             <div>
               <span className="text-[10px] text-neutral-400 uppercase mb-1.5 block">GRATUITY / TIP:</span>
-              <div className="grid grid-cols-4 gap-2 text-center">
+              <div className={`grid gap-2 text-center ${isMobileView ? "grid-cols-1" : "grid-cols-4"}`}>
                 {[15, 18, 20, 25].map(rate => (
                   <button
                     key={rate}

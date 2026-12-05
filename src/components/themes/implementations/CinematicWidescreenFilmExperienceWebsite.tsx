@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Film, 
@@ -38,6 +39,7 @@ interface CinematicProps {
 export const CinematicWidescreenFilmExperienceWebsite: React.FC<CinematicProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [aspectRatio, setAspectRatio] = useState<"2.39:1" | "1.85:1" | "1.43:1">("2.39:1");
   const [activeLut, setActiveLut] = useState<"teal-orange" | "technicolor" | "bleach-bypass" | "monochrome-35mm">("teal-orange");
   const [filmGrain, setFilmGrain] = useState<number>(35);

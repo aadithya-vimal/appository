@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { EyeOff, Radio, Activity, Zap, Cpu, Compass, Shield } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const HapticNeuralDirectPostScreenInterfaceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [neuralBandwidth, setNeuralBandwidth] = useState(1.4);
   const [synapticFeedback, setSynapticFeedback] = useState<'tactile' | 'proprioceptive' | 'thermal'>('tactile');
 
@@ -11,7 +15,7 @@ export const HapticNeuralDirectPostScreenInterfaceWebsite: React.FC<{ isStandalo
       <ThemeNavbar slug="post-screen" isStandalone={isStandalone} />
       <div id="hero">
       {/* Header */}
-      <header className="border-b border-pink-900/30 bg-[#0B0B12] px-6 py-4 flex justify-between items-center">
+      <header className="border-b border-pink-900/30 bg-[#0B0B12] px-6 py-4 flex flex-wrap gap-2 justify-between items-center">
         <div className="flex items-center gap-3">
           <div className="w-8 h-8 rounded-full bg-pink-600/20 border border-pink-500 flex items-center justify-center text-pink-400">
             <EyeOff className="w-4 h-4" />

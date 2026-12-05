@@ -94,7 +94,7 @@ export const Web10Website: React.FC<{ isStandalone?: boolean }> = ({
           <div className={`${isMobileView ? "w-full" : "col-span-4"} space-y-4`}>
             <div className="p-3 bg-[#000040] border border-[#FF00FF] space-y-2">
               <span className="text-[11px] font-bold text-[#FFFF00] uppercase block">WEB BADGES (88x31):</span>
-              <div className="grid grid-cols-2 gap-2 text-[10px] font-bold font-mono">
+              <div className={`grid gap-2 text-[10px] font-bold font-mono ${isMobileView ? "grid-cols-1" : "grid-cols-2"}`}>
                 <div className="bg-[#C0C0C0] text-black p-1 border-2 border-t-white border-l-white border-r-black border-b-black text-center">
                   NETSCAPE 3.0
                 </div>

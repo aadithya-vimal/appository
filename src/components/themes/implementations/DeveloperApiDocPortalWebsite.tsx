@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Code2, Terminal, Copy, Check, ChevronRight, Layers, ShieldCheck, Play } from 'lucide-react';
 
@@ -69,6 +70,7 @@ const ENDPOINTS: ApiEndpoint[] = [
 export const DeveloperApiDocPortalWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedEndpoint, setSelectedEndpoint] = useState<ApiEndpoint>(ENDPOINTS[0]);
   const [copied, setCopied] = useState(false);
 
@@ -84,7 +86,7 @@ export const DeveloperApiDocPortalWebsite: React.FC<{ isStandalone?: boolean }> 
       <div id="hero">
       {/* Top Bar */}
       <header className=" bg-[#161b22] border-b border-slate-800 px-6 py-3">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
+        <div className="max-w-7xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

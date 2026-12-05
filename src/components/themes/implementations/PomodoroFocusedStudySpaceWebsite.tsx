@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Play, Pause, RotateCcw, Volume2, CheckCircle2, Circle, Flame, Sparkles, Music, Coffee } from 'lucide-react';
 
@@ -22,6 +23,7 @@ const INITIAL_TASKS: StudyTask[] = [
 export const PomodoroFocusedStudySpaceWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [secondsLeft, setSecondsLeft] = useState<number>(25 * 60);
   const [isRunning, setIsRunning] = useState<boolean>(false);
   const [soundscape, setSoundscape] = useState<string>('Gentle Rain & Lo-Fi');
@@ -62,7 +64,7 @@ export const PomodoroFocusedStudySpaceWebsite: React.FC<{ isStandalone?: boolean
       <div id="hero">
       {/* Top Navigation */}
       <header className=" bg-[#151922]/95 backdrop-blur border-b border-rose-900/30 px-6 py-3.5">
-        <div className="max-w-5xl mx-auto flex items-center justify-between">
+        <div className="max-w-5xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

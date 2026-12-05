@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Compass, Navigation, Crosshair, MapPin, Satellite, ShieldCheck, Activity } from 'lucide-react';
 
@@ -23,6 +24,7 @@ const FLIGHT_PLAN: NavigationWaypoint[] = [
 export const InertialWaypointNavigationWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeFix, setActiveFix] = useState<NavigationWaypoint>(FLIGHT_PLAN[1]);
 
   return (
@@ -31,7 +33,7 @@ export const InertialWaypointNavigationWebsite: React.FC<{ isStandalone?: boolea
       <div id="hero">
       {/* Navigation Header */}
       <header className=" bg-[#0c131d] border-b border-teal-900/40 px-6 py-3">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
+        <div className="max-w-7xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

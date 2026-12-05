@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Sparkles, 
   ArrowRight, 
@@ -17,12 +18,13 @@ interface AsymmetricProps {
 export const AsymmetricalDynamicEquilibriumEditorialWebsite: React.FC<AsymmetricProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   return (
     <div className={`relative min-h-screen bg-[#f3f4f6] text-neutral-900 font-sans antialiased selection:bg-black selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
       <ThemeNavbar slug="asymmetric" isStandalone={isStandalone} />
       <div id="hero">
       {/* Asymmetrical Top Navigation */}
-      <header className="border-b-2 border-black bg-white px-8 py-4 flex items-center justify-between">
+      <header className="border-b-2 border-black bg-white px-8 py-4 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-baseline space-x-4">
           <span className="text-3xl font-black font-serif tracking-tighter">A/</span>
           <div>
@@ -66,7 +68,7 @@ export const AsymmetricalDynamicEquilibriumEditorialWebsite: React.FC<Asymmetric
               </p>
             </div>
 
-            <div className="grid grid-cols-2 gap-4 text-xs font-mono">
+            <div className={`grid gap-4 text-xs font-mono ${isMobileView ? "grid-cols-1" : "grid-cols-2"}`}>
               <div className="p-4 bg-white border border-neutral-300">
                 <span className="text-neutral-400 block">PROPORTION</span>
                 <strong className="text-base text-neutral-900 mt-1 block">1 : 1.618 : 3.2</strong>

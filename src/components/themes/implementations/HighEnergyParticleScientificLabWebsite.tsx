@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Atom, Sparkles, Activity, ShieldCheck, Layers, Gauge } from 'lucide-react';
 
@@ -22,13 +23,14 @@ const EVENTS: CollisionEvent[] = [
 export const HighEnergyParticleScientificLabWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   return (
     <div className="relative min-h-screen bg-[#05060A] text-slate-200 font-mono selection:bg-purple-500 selection:text-white text-xs overflow-x-clip">
       <ThemeNavbar slug="scientific" isStandalone={isStandalone} />
       <div id="hero">
       {/* Header */}
       <header className=" bg-[#090C14] border-b border-purple-900/40 px-6 py-3">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

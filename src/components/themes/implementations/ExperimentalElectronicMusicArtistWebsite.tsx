@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Play, 
   Pause, 
@@ -24,6 +25,7 @@ interface MusicArtistProps {
 export const ExperimentalElectronicMusicArtistWebsite: React.FC<MusicArtistProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [isPlaying, setIsPlaying] = useState(false);
   const [activeTrack, setActiveTrack] = useState("01. RESONANCE HYPERION");
   const [bpm, setBpm] = useState(138);
@@ -55,7 +57,7 @@ export const ExperimentalElectronicMusicArtistWebsite: React.FC<MusicArtistProps
       <ThemeNavbar slug="music-artist" isStandalone={isStandalone} />
       <div id="hero">
       {/* Top Banner */}
-      <header className="border-b border-neutral-800 bg-[#050508]/90 backdrop-blur px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-neutral-800 bg-[#050508]/90 backdrop-blur px-6 py-4 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 bg-purple-600 rounded-full flex items-center justify-center font-black text-black text-xs animate-pulse">
             ≋

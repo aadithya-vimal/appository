@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Play, Music, Film, Sparkles, Volume2, RotateCcw } from 'lucide-react';
 
@@ -8,6 +9,7 @@ import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/The
 export const VintageToonRubberhoseAnimationWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [isPlaying, setIsPlaying] = useState(true);
   const [frameRate, setFrameRate] = useState<12 | 24>(12);
   const [pieEyeGag, setPieEyeGag] = useState(0);
@@ -28,7 +30,7 @@ export const VintageToonRubberhoseAnimationWebsite: React.FC<{ isStandalone?: bo
 
       {/* Header */}
       <header className=" bg-[#FDF8E4]/95 border-b-4 border-[#111111] px-6 py-4 shadow-md">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Gauge, Activity, AlertTriangle, Cpu, Sliders, Zap, RefreshCw, Power } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const IndustrialSCADAMachineTelemetryInterfaceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [turbineSpeed, setTurbineSpeed] = useState(3600);
   const [hydraulicsPressure, setHydraulicsPressure] = useState(240);
 
@@ -11,7 +15,7 @@ export const IndustrialSCADAMachineTelemetryInterfaceWebsite: React.FC<{ isStand
       <ThemeNavbar slug="machine-interface" isStandalone={isStandalone} />
       <div id="hero">
       {/* SCADA Industrial Bar */}
-      <header className="border-b-2 border-[#2A2E35] bg-[#1A1D23] px-6 py-4 flex justify-between items-center">
+      <header className="border-b-2 border-[#2A2E35] bg-[#1A1D23] px-6 py-4 flex flex-wrap gap-2 justify-between items-center">
         <div className="flex items-center gap-3">
           <div className="w-8 h-8 rounded bg-[#F59E0B] flex items-center justify-center text-black font-black">
             <Gauge className="w-5 h-5" />

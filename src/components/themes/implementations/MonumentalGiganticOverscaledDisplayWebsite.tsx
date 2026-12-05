@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Maximize2, 
   Sparkles, 
@@ -17,6 +18,7 @@ interface OverscaledProps {
 export const MonumentalGiganticOverscaledDisplayWebsite: React.FC<OverscaledProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [megapower, setMegapower] = useState(true);
 
   return (
@@ -24,7 +26,7 @@ export const MonumentalGiganticOverscaledDisplayWebsite: React.FC<OverscaledProp
       <ThemeNavbar slug="overscaled" isStandalone={isStandalone} />
       <div id="hero">
       {/* Overscaled Masthead */}
-      <header className="border-b-4 border-white p-6 sm:p-10 flex justify-between items-center">
+      <header className="border-b-4 border-white p-6 sm:p-10 flex flex-wrap gap-2 justify-between items-center">
         <h1 className="text-3xl sm:text-6xl font-black uppercase tracking-tighter">
           GIGANTIC.
         </h1>

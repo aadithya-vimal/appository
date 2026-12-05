@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, TrendingUp, TrendingDown, RefreshCw, Activity, ArrowUpRight, ArrowDownRight } from 'lucide-react';
 
@@ -26,6 +27,7 @@ const BIDS: OrderLevel[] = [
 export const HighFrequencyTradingOrderBookWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [spread, setSpread] = useState('0.25');
 
   return (
@@ -34,7 +36,7 @@ export const HighFrequencyTradingOrderBookWebsite: React.FC<{ isStandalone?: boo
       <div id="hero">
       {/* Header */}
       <header className=" bg-[#0A0D14] border-b border-slate-800 px-6 py-3">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"
@@ -107,7 +109,7 @@ export const HighFrequencyTradingOrderBookWebsite: React.FC<{ isStandalone?: boo
               <p className="text-slate-500 text-[11px]">Direct Market Access (DMA) to CME Globex</p>
             </div>
 
-            <div className="grid grid-cols-2 gap-3">
+            <div className={`grid gap-3 ${isMobileView ? "grid-cols-1" : "grid-cols-2"}`}>
               <button className="py-4 bg-emerald-600 hover:bg-emerald-500 text-slate-950 font-black text-sm rounded-lg transition-colors flex flex-col items-center justify-center">
                 <span>BUY MKT</span>
                 <span className="text-[11px] font-normal">@ 5,842.25</span>

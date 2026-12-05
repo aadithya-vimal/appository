@@ -70,7 +70,7 @@ export const HighFashion2Website: React.FC<HighFashion2WebsiteProps> = ({ isStan
               <p className="text-lg sm:text-2xl font-light leading-snug text-white">
                 Garments refuse the body and rebuild it: padding, exoskeletons, shells, and monument tailoring as contemporary sculpture.
               </p>
-              <div className="grid grid-cols-3 gap-px bg-neutral-800 border border-neutral-800">
+              <div className={`grid gap-px bg-neutral-800 border border-neutral-800 ${isMobileView ? "grid-cols-1" : "grid-cols-3"}`}>
                 {[
                   ["PLATES", "03"],
                   ["HOUSES", "03"],

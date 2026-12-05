@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, GraduationCap, MapPin, Calendar, BookOpen, Users, Award, ChevronRight, Search, Compass } from 'lucide-react';
 
@@ -23,6 +24,7 @@ const MAJORS: AcademicMajor[] = [
 export const CollegiateUniversityCampusWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [searchTerm, setSearchTerm] = useState('');
 
   const filteredMajors = MAJORS.filter((m) =>
@@ -50,7 +52,7 @@ export const CollegiateUniversityCampusWebsite: React.FC<{ isStandalone?: boolea
 
       {/* Main University Header */}
       <header className=" bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm px-8 py-4">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
+        <div className="max-w-7xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-5">
             <Link
               href="/"

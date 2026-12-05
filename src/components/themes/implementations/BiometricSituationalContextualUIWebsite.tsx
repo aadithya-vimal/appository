@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Heart, Activity, Sun, Shield, Compass, Sparkles, Sliders, Thermometer } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const BiometricSituationalContextualUIWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [heartRate, setHeartRate] = useState(72);
   const [contextEnvironment, setContextEnvironment] = useState<'focused-work' | 'intense-workout' | 'evening-rest'>('focused-work');
 
@@ -11,7 +15,7 @@ export const BiometricSituationalContextualUIWebsite: React.FC<{ isStandalone?: 
       <ThemeNavbar slug="contextual-ui" isStandalone={isStandalone} />
       <div id="hero">
       {/* Header */}
-      <header className="border-b border-emerald-900/30 bg-[#0F172A]/80 backdrop-blur-xl px-6 py-4 flex justify-between items-center">
+      <header className="border-b border-emerald-900/30 bg-[#0F172A]/80 backdrop-blur-xl px-6 py-4 flex flex-wrap gap-2 justify-between items-center">
         <div className="flex items-center gap-3">
           <div className="w-8 h-8 rounded-lg bg-emerald-600 flex items-center justify-center text-white">
             <Heart className="w-4 h-4" />

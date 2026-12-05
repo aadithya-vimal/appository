@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Utensils, MapPin, Compass, Sun, Flame, Trees, Heart } from 'lucide-react';
 
@@ -22,13 +23,14 @@ const FARM_MENU: FarmOriginDish[] = [
 export const PastoralFarmToTableBistroWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   return (
     <div className="relative min-h-screen bg-[#14120e] text-[#f2ece2] font-serif selection:bg-[#785938] selection:text-white overflow-x-clip">
       <ThemeNavbar slug="farm-to-table" isStandalone={isStandalone} />
       <div id="hero">
       {/* Top Banner */}
       <header className=" bg-[#1c1813]/95 backdrop-blur border-b border-[#3b3124] px-8 py-4 font-sans">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

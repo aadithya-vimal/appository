@@ -24,7 +24,7 @@ export const MinimalismThemeWebsite: React.FC<MinimalismThemeWebsiteProps> = ({
 
       <div className="max-w-4xl mx-auto space-y-24">
         {/* Minimal Header */}
-        <header className="flex items-center justify-between border-b border-black pb-4 text-xs font-mono tracking-widest uppercase">
+        <header className="flex flex-wrap gap-2 items-center justify-between border-b border-black pb-4 text-xs font-mono tracking-widest uppercase">
           <span>{themeName}</span>
           <span>01 / 01</span>
         </header>

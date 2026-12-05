@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Server, Activity, ShieldCheck, Cpu, HardDrive, Network, CheckCircle2 } from 'lucide-react';
 
@@ -24,6 +25,7 @@ const CLUSTERS: ClusterNode[] = [
 export const CloudScaleEnterpriseInfrastructureWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeCluster, setActiveCluster] = useState<string>('node-us-east');
 
   return (
@@ -32,7 +34,7 @@ export const CloudScaleEnterpriseInfrastructureWebsite: React.FC<{ isStandalone?
       <div id="hero">
       {/* Enterprise Infrastructure Header */}
       <header className=" bg-[#0E131F]/90 backdrop-blur-md border-b border-slate-800 px-6 py-4">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"
@@ -76,7 +78,7 @@ export const CloudScaleEnterpriseInfrastructureWebsite: React.FC<{ isStandalone?
               </p>
             </div>
 
-            <div className="grid grid-cols-2 gap-3 min-w-[240px]">
+            <div className={`grid gap-3 w-full sm:min-w-[240px] ${isMobileView ? "grid-cols-1" : "grid-cols-2"}`}>
               <div className="bg-slate-900/80 p-3 rounded border border-slate-800">
                 <span className="text-[10px] text-slate-500 block">TOTAL TRAFFIC</span>
                 <span className="text-lg font-bold text-cyan-400">4.82 Tbps</span>

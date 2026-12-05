@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Radio, Compass, Sparkles, Activity, Globe, Disc, Satellite } from 'lucide-react';
 
@@ -23,6 +24,7 @@ const PULSARS: PulsarTarget[] = [
 export const AstrophysicsRadioTelescopeDashboardWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeArrayBand, setActiveArrayBand] = useState<'L-Band (1.4 GHz)' | 'C-Band (5.0 GHz)' | 'X-Band (8.4 GHz)'>('L-Band (1.4 GHz)');
 
   return (
@@ -31,7 +33,7 @@ export const AstrophysicsRadioTelescopeDashboardWebsite: React.FC<{ isStandalone
       <div id="hero">
       {/* Header */}
       <header className=" bg-[#090D17] border-b border-cyan-900/40 px-6 py-3">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

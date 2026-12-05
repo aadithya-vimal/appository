@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, BookMarked, Search, Scroll, ShieldCheck, ZoomIn, Eye, Sparkles, Sliders } from 'lucide-react';
 
@@ -24,6 +25,7 @@ const MANUSCRIPTS: RareManuscript[] = [
 export const BibliothecaManuscriptArchiveWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedManuscript, setSelectedManuscript] = useState<RareManuscript>(MANUSCRIPTS[0]);
   const [searchTerm, setSearchTerm] = useState('');
 
@@ -53,7 +55,7 @@ export const BibliothecaManuscriptArchiveWebsite: React.FC<{ isStandalone?: bool
 
       {/* Header */}
       <header className=" bg-[#171310]/95 backdrop-blur border-b border-[#362a22] px-8 py-5">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-5">
             <Link
               href="/"

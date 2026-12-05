@@ -15,7 +15,7 @@ export const ArtDirectionWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSt
         <div className="flex-1 flex items-center px-8 sm:px-16 py-20">
           <div className="space-y-2">
             <span className="text-xs font-mono text-white/30 uppercase tracking-[0.5em]">ART DIRECTION · VISUAL AUTHORITY</span>
-            <h1 className="text-[clamp(60px,10vw,120px)] font-black uppercase leading-none tracking-tighter text-white">
+            <h1 className={`${isMobileView ? "text-4xl break-words" : "text-[clamp(60px,10vw,120px)]"} font-black uppercase leading-none tracking-tighter text-white`}>
               The<br /><span className="text-white/20">Visual</span><br />Idea
             </h1>
           </div>

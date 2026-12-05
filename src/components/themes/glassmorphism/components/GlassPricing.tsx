@@ -106,7 +106,7 @@ export const GlassPricing: React.FC<GlassPricingProps> = ({ onSelectPlan }) => {
         {plans.map((plan, idx) => (
           <div
             key={idx}
-            className={`relative p-8 rounded-3xl backdrop-blur-2xl flex flex-col justify-between text-left transition-all duration-300 ${
+            className={`relative ${isMobileView ? "p-5" : "p-8"} rounded-3xl backdrop-blur-2xl flex flex-col justify-between text-left transition-all duration-300 min-w-0 ${
               plan.isPopular
                 ? "bg-white/[0.08] border-2 border-cyan-400/50 shadow-[0_20px_50px_rgba(6,182,212,0.2),inset_0_1px_0_0_rgba(255,255,255,0.4)] lg:-translate-y-2"
                 : "bg-white/[0.04] border border-white/12 shadow-[0_12px_36px_rgba(0,0,0,0.35),inset_0_1px_0_0_rgba(255,255,255,0.2)] hover:bg-white/[0.07] hover:border-white/20"

@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Globe, 
@@ -32,6 +33,7 @@ interface WebArtProps {
 export const InternetNetArtHypermediaCollageWebsite: React.FC<WebArtProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeArtifactId, setActiveArtifactId] = useState<string>("ART-01");
   const [hyperGlitch, setHyperGlitch] = useState<boolean>(true);
 

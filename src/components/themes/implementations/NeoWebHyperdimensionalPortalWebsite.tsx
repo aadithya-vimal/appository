@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Globe2, 
   Layers, 
@@ -24,6 +25,7 @@ interface NeoWebProps {
 export const NeoWebHyperdimensionalPortalWebsite: React.FC<NeoWebProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedDimension, setSelectedDimension] = useState(0);
   const [warpIntensity, setWarpIntensity] = useState(72);
   const [isHyperlinkActive, setIsHyperlinkActive] = useState(false);
@@ -78,7 +80,7 @@ export const NeoWebHyperdimensionalPortalWebsite: React.FC<NeoWebProps> = ({
       </div>
 
       {/* Futuristic Neo-Web Header */}
-      <header className="relative z-20 border-b border-white/10 bg-[#070913]/80 backdrop-blur-xl px-6 py-4 flex items-center justify-between">
+      <header className="relative z-20 border-b border-white/10 bg-[#070913]/80 backdrop-blur-xl px-6 py-4 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-9 w-9 rounded-xl bg-gradient-to-tr from-fuchsia-500 to-cyan-400 p-[1px] shadow-lg shadow-fuchsia-500/20">
             <div className="w-full h-full bg-black/80 rounded-xl flex items-center justify-center">
@@ -218,7 +220,7 @@ export const NeoWebHyperdimensionalPortalWebsite: React.FC<NeoWebProps> = ({
                 <h4 className="text-lg font-bold text-white mb-2">{realm.title}</h4>
                 <p className="text-xs text-slate-300 leading-relaxed mb-6 font-light">{realm.desc}</p>
 
-                <div className="grid grid-cols-3 gap-2 pt-4 border-t border-white/10 text-center font-mono text-[11px]">
+                <div className={`grid gap-2 pt-4 border-t border-white/10 text-center font-mono text-[11px] ${isMobileView ? "grid-cols-1" : "grid-cols-3"}`}>
                   <div>
                     <div className="text-slate-500 text-[9px]">NODES</div>
                     <div className="text-white font-semibold mt-0.5">{realm.nodes}</div>

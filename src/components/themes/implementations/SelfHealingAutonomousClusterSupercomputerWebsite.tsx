@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Server, Cpu, ShieldCheck, Activity, RefreshCw, Zap, Layers, HardDrive } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SelfHealingAutonomousClusterSupercomputerWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [nodesHealthy, setNodesHealthy] = useState(1024);
   const [repairedFailures, setRepairedFailures] = useState(19);
 
@@ -11,7 +15,7 @@ export const SelfHealingAutonomousClusterSupercomputerWebsite: React.FC<{ isStan
       <ThemeNavbar slug="autonomous-system" isStandalone={isStandalone} />
       <div id="hero">
       {/* Header */}
-      <header className="border-b border-[#2E3440] bg-[#0E1117] px-6 py-4 flex justify-between items-center">
+      <header className="border-b border-[#2E3440] bg-[#0E1117] px-6 py-4 flex flex-wrap gap-2 justify-between items-center">
         <div className="flex items-center gap-3">
           <div className="w-8 h-8 rounded bg-[#88C0D0] flex items-center justify-center text-[#2E3440] font-black">
             <Server className="w-5 h-5" />

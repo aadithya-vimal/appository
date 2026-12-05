@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Compass, MapPin, Mountain, Wind, Sun, CloudRain, Clock, Feather, Sparkles } from 'lucide-react';
 
@@ -24,6 +25,7 @@ const ENTRIES: JournalEntry[] = [
 export const ExpeditionLogTravelJournalWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedEntry, setSelectedEntry] = useState<JournalEntry>(ENTRIES[0]);
 
   return (
@@ -32,7 +34,7 @@ export const ExpeditionLogTravelJournalWebsite: React.FC<{ isStandalone?: boolea
       <div id="hero">
       {/* Top Banner */}
       <header className=" bg-[#1c1914]/95 backdrop-blur border-b border-[#3b3327] px-6 py-3.5 font-sans">
-        <div className="max-w-5xl mx-auto flex items-center justify-between">
+        <div className="max-w-5xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

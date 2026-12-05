@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Split, 
@@ -37,6 +38,7 @@ interface DeconstructedProps {
 export const DeconstructedPostModernAnatomyWebsite: React.FC<DeconstructedProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [explosionDistance, setExplosionDistance] = useState<number>(35);
   const [activePhilosophy, setActivePhilosophy] = useState<"derrida" | "eisenman" | "tschumi">("derrida");
   const [selectedFragment, setSelectedFragment] = useState<string>("FRAG-01");

@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, CreditCard, Send, Smartphone, ShieldCheck, ArrowDownLeft, ArrowUpRight, Plus, Sparkles } from 'lucide-react';
 
@@ -24,6 +25,7 @@ const TXS: FintechTransaction[] = [
 export const NeoBankingCardWalletFintechWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [balance, setBalance] = useState('$18,420.50');
   const [cardFrozen, setCardFrozen] = useState(false);
 
@@ -33,7 +35,7 @@ export const NeoBankingCardWalletFintechWebsite: React.FC<{ isStandalone?: boole
       <div id="hero">
       {/* Header */}
       <header className=" bg-white/95 backdrop-blur-md border-b border-slate-200 px-6 py-4 shadow-xs">
-        <div className="max-w-4xl mx-auto flex items-center justify-between">
+        <div className="max-w-4xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"
@@ -78,7 +80,7 @@ export const NeoBankingCardWalletFintechWebsite: React.FC<{ isStandalone?: boole
           </div>
 
           {/* Virtual Titanium Debit Card */}
-          <div className={`w-72 h-44 rounded-2xl p-5 border flex flex-col justify-between transition-all duration-300 shadow-2xl ${
+          <div className={`w-full max-w-[18rem] h-44 rounded-2xl p-5 border flex flex-col justify-between transition-all duration-300 shadow-2xl ${
             cardFrozen ? 'bg-slate-800 border-slate-700 opacity-70' : 'bg-gradient-to-br from-indigo-600 to-violet-800 border-indigo-400/40'
           }`}>
             <div className="flex justify-between items-start">

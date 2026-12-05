@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Dna, Activity, FileSpreadsheet, Server, BarChart3, CheckCircle, Database } from 'lucide-react';
 
@@ -24,6 +25,7 @@ const NGS_RUNS: SequencingRun[] = [
 export const GenomicSequencingPipelineWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedRun, setSelectedRun] = useState<SequencingRun>(NGS_RUNS[0]);
 
   return (
@@ -31,7 +33,7 @@ export const GenomicSequencingPipelineWebsite: React.FC<{ isStandalone?: boolean
       <ThemeNavbar slug="genomics" isStandalone={isStandalone} />
       <div id="hero">
       <header className=" bg-[#0d1020]/95 backdrop-blur border-b border-indigo-900/40 px-6 py-3.5">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
+        <div className="max-w-7xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

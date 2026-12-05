@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState, useEffect, useRef } from "react";
+import React, { useState, useEffect, useRef } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Palette, 
@@ -27,6 +28,7 @@ interface GenerativeArtProps {
 export const GenerativeAutonomousInteractiveArtCanvasWebsite: React.FC<GenerativeArtProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [isPlaying, setIsPlaying] = useState<boolean>(true);
   const [activeAlgorithm, setActiveAlgorithm] = useState<"flow-field" | "lissajous" | "reaction-diffusion">("flow-field");
   const [particleDensity, setParticleDensity] = useState<number>(300);

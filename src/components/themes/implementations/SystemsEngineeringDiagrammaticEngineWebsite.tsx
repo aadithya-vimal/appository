@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Layers, 
   ArrowRight, 
@@ -21,6 +22,7 @@ interface DiagrammaticProps {
 export const SystemsEngineeringDiagrammaticEngineWebsite: React.FC<DiagrammaticProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedLayer, setSelectedLayer] = useState<"gateway" | "services" | "storage">("services");
 
   return (
@@ -28,7 +30,7 @@ export const SystemsEngineeringDiagrammaticEngineWebsite: React.FC<DiagrammaticP
       <ThemeNavbar slug="diagrammatic" isStandalone={isStandalone} />
       <div id="hero">
       {/* Diagram Header */}
-      <header className="border-b border-slate-800 bg-[#161b22] px-6 py-3 flex items-center justify-between">
+      <header className="border-b border-slate-800 bg-[#161b22] px-6 py-3 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded bg-cyan-500/20 border border-cyan-500/40 flex items-center justify-center text-cyan-400">
             <Layers className="w-4 h-4" />

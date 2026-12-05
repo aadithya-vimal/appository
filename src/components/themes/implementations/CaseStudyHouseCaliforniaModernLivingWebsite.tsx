@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Sun, 
@@ -21,6 +22,7 @@ interface CaliforniaModernProps {
 export const CaseStudyHouseCaliforniaModernLivingWebsite: React.FC<CaliforniaModernProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedHouse, setSelectedHouse] = useState<"csh-22" | "csh-8" | "csh-21">("csh-22");
 
   return (

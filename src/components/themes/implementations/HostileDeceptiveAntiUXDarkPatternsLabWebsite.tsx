@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   AlertTriangle, 
   HelpCircle, 
@@ -19,6 +20,7 @@ interface AntiUxProps {
 export const HostileDeceptiveAntiUXDarkPatternsLabWebsite: React.FC<AntiUxProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [modalStage, setModalStage] = useState(1);
   const [optOutChecked, setOptOutChecked] = useState(false);
 
@@ -27,7 +29,7 @@ export const HostileDeceptiveAntiUXDarkPatternsLabWebsite: React.FC<AntiUxProps>
       <ThemeNavbar slug="anti-ux" isStandalone={isStandalone} />
       <div id="hero">
       {/* Anti-UX Masthead */}
-      <header className="border-b border-purple-900/60 bg-[#251f30] px-6 py-3 flex items-center justify-between">
+      <header className="border-b border-purple-900/60 bg-[#251f30] px-6 py-3 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 bg-rose-600 text-white flex items-center justify-center font-bold text-xs rounded">
             ⚠

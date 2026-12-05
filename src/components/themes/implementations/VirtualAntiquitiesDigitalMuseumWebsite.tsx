@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Landmark, 
   Sparkles, 
@@ -23,6 +24,7 @@ interface DigitalMuseumProps {
 export const VirtualAntiquitiesDigitalMuseumWebsite: React.FC<DigitalMuseumProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedArtifact, setSelectedArtifact] = useState(0);
   const [rotationAngle, setRotationAngle] = useState(45);
   const [isAudioGuideActive, setIsAudioGuideActive] = useState(false);
@@ -71,7 +73,7 @@ export const VirtualAntiquitiesDigitalMuseumWebsite: React.FC<DigitalMuseumProps
       <ThemeNavbar slug="digital-museum" isStandalone={isStandalone} />
       <div id="hero">
       {/* Museum Masthead */}
-      <header className="border-b border-neutral-800 bg-[#0c0d10]/95 backdrop-blur px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-neutral-800 bg-[#0c0d10]/95 backdrop-blur px-6 py-4 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded bg-amber-600/20 border border-amber-500/40 flex items-center justify-center text-amber-400">
             <Landmark className="w-4 h-4" />

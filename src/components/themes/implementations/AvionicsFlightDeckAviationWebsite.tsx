@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Compass, Gauge, Radio, Shield, Zap, AlertTriangle, ChevronUp } from 'lucide-react';
 
@@ -8,6 +9,7 @@ import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/The
 export const AvionicsFlightDeckAviationWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [autopilotEngaged, setAutopilotEngaged] = useState<boolean>(true);
   const [altitudeFt, setAltitudeFt] = useState<number>(38000);
   const [iasKnots, setIasKnots] = useState<number>(320);
@@ -18,7 +20,7 @@ export const AvionicsFlightDeckAviationWebsite: React.FC<{ isStandalone?: boolea
       <div id="hero">
       {/* Flight Deck Header */}
       <header className=" bg-[#080d14] border-b border-[#00ffcc]/30 px-6 py-3">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
+        <div className="max-w-7xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

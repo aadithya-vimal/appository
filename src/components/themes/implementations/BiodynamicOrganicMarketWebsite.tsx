@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Sprout, Sun, Droplets, CheckCircle2, ShieldCheck, ShoppingCart, Calendar, Heart } from 'lucide-react';
 
@@ -23,13 +24,14 @@ const PRODUCE_BOX: HarvestProduce[] = [
 export const BiodynamicOrganicMarketWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   return (
     <div className="relative min-h-screen bg-[#f7f9f4] text-slate-800 font-sans selection:bg-emerald-200 overflow-x-clip">
       <ThemeNavbar slug="organic-food" isStandalone={isStandalone} />
       <div id="hero">
       {/* Top Header */}
       <header className=" bg-white/95 backdrop-blur border-b border-emerald-900/10 px-8 py-4">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

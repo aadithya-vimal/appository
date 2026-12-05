@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Building2, 
@@ -21,6 +22,7 @@ interface EasternBrutalismProps {
 export const ConstructivistMonumentEasternEuropeanBrutalismWebsite: React.FC<EasternBrutalismProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedMonolith, setSelectedMonolith] = useState<"genex" | "buzludzha" | "kadinjaca">("genex");
 
   return (

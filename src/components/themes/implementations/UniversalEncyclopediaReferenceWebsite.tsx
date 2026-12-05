@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, BookOpen, Search, Compass, Globe, History, Layers, ExternalLink, Bookmark } from 'lucide-react';
 
@@ -8,13 +9,14 @@ import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/The
 export const UniversalEncyclopediaReferenceWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   return (
     <div className="relative min-h-screen bg-[#fcfbf9] text-slate-800 font-serif selection:bg-blue-100 overflow-x-clip">
       <ThemeNavbar slug="reference" isStandalone={isStandalone} />
       <div id="hero">
       {/* Top Header */}
       <header className=" bg-white/95 backdrop-blur border-b border-slate-200 px-8 py-3.5 font-sans">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-5">
             <Link
               href="/"

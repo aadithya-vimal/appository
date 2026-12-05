@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Sparkles, Award, ShieldCheck, MapPin, Package, Star, ShoppingBag } from 'lucide-react';
 
@@ -23,6 +24,7 @@ const DELICACIES: GourmetDelicacy[] = [
 export const GourmetEpicureanPantryWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedItem, setSelectedItem] = useState<GourmetDelicacy>(DELICACIES[0]);
 
   return (
@@ -31,7 +33,7 @@ export const GourmetEpicureanPantryWebsite: React.FC<{ isStandalone?: boolean }>
       <div id="hero">
       {/* Top Gold Ribbon */}
       <header className=" bg-[#16120e]/95 backdrop-blur border-b border-[#30261c] px-8 py-4 font-sans">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

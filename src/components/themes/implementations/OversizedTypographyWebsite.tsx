@@ -12,7 +12,7 @@ export const OversizedTypographyWebsite: React.FC<{ isStandalone?: boolean }> = 
       <div id="hero">
       <div className="p-4 sm:p-10 space-y-0">
         <span className="text-[10px] font-mono text-neutral-300 uppercase tracking-[0.5em]">OVERSIZED TYPOGRAPHY · WHEN TEXT IS THE IMAGE</span>
-        <h1 className="text-[clamp(70px,15vw,200px)] font-black leading-[0.85] tracking-tighter uppercase text-black mt-4">
+        <h1 className={`${isMobileView ? "text-4xl break-words" : "text-[clamp(70px,15vw,200px)]"} font-black leading-[0.85] tracking-tighter uppercase text-black mt-4`}>
           BIG.<br />BOLD.<br />HERE.
         </h1>
         <div className="border-t border-neutral-100 mt-8 pt-8 max-w-2xl">

@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Globe, Disc, Flame, Terminal, FileCode, Sparkles, AlertTriangle, Monitor } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const GrungeGeocitiesCDRom1990sWebWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [visitorCount, setVisitorCount] = useState(133742);
   const [activeTab, setActiveTab] = useState<'guestbook' | 'webring' | 'cdrom'>('guestbook');
 

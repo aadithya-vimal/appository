@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Cpu, 
@@ -32,6 +33,7 @@ interface JapaneseIndustrialProps {
 export const ShinkansenEngineeringJapaneseIndustrialWebsite: React.FC<JapaneseIndustrialProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedSpecId, setSelectedSpecId] = useState<string>("IND-01");
   const [activeSpeedKmH, setActiveSpeedKmH] = useState<number>(320);
 
@@ -110,7 +112,7 @@ export const ShinkansenEngineeringJapaneseIndustrialWebsite: React.FC<JapaneseIn
               {currentSpec.description}
             </p>
 
-            <div className="grid grid-cols-2 gap-4 border-t border-[#283244] pt-4 text-xs">
+            <div className={`grid gap-4 border-t border-[#283244] pt-4 text-xs ${isMobileView ? "grid-cols-1" : "grid-cols-2"}`}>
               <div className="bg-[#12161f] p-3 border border-[#2b3547]">
                 <span className="text-neutral-500 block text-[10px] uppercase">MANUFACTURING TOLERANCE</span>
                 <span className="text-sm font-bold text-white">{currentSpec.tolerance}</span>

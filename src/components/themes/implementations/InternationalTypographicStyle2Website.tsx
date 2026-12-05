@@ -87,7 +87,7 @@ export const InternationalTypographicStyle2Website: React.FC<InternationalTypogr
                 To design programmes is to establish a systematic set of combinatorial rules from which solutions generate themselves with rigorous objective necessity.
               </p>
             </div>
-            <div className={`${isMobileView ? "border-t-2" : "border-l-2"} border-black p-6 flex flex-col justify-between gap-6 min-w-[200px]`}>
+            <div className={`${isMobileView ? "border-t-2" : "border-l-2"} border-black p-6 flex flex-col justify-between gap-6 w-full sm:min-w-[200px]`}>
               <span className="text-[10px] font-mono uppercase tracking-[0.25em] font-bold text-neutral-500">
                 PROGRAMME MATRIX
               </span>

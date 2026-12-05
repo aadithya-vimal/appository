@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Droplet, Sun, Wind, Sparkles, Monitor, Disc, Compass, Volume2, Shield } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const FrutigerAeroAquaGloss2000sOSWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [activeWindow, setActiveWindow] = useState<'mediaPlayer' | 'aurora' | 'ecoSphere'>('mediaPlayer');
   const [glassTransparency, setGlassTransparency] = useState(85);
 

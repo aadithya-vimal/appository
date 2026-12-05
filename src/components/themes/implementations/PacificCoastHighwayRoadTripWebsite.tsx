@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Car, MapPin, Fuel, Radio, Sunset, Camera, Sparkles, Navigation } from 'lucide-react';
 
@@ -23,6 +24,7 @@ const WAYPOINTS: RoadTripWaypoint[] = [
 export const PacificCoastHighwayRoadTripWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedWaypoint, setSelectedWaypoint] = useState<RoadTripWaypoint>(WAYPOINTS[2]);
 
   return (
@@ -31,7 +33,7 @@ export const PacificCoastHighwayRoadTripWebsite: React.FC<{ isStandalone?: boole
       <div id="hero">
       {/* Top Header */}
       <header className=" bg-[#161c26]/95 backdrop-blur border-b border-amber-900/30 px-6 py-3.5">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

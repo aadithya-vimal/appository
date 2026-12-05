@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Globe, Map, Layers, Compass, Sliders, Eye, Sparkles, Navigation } from 'lucide-react';
 
@@ -22,6 +23,7 @@ const ATLAS_LAYERS: AtlasLayer[] = [
 export const GlobalThematicAtlasWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeLayer, setActiveLayer] = useState<AtlasLayer>(ATLAS_LAYERS[0]);
   const [projection, setProjection] = useState<string>('Winkel Tripel');
 
@@ -31,7 +33,7 @@ export const GlobalThematicAtlasWebsite: React.FC<{ isStandalone?: boolean }> = 
       <div id="hero">
       {/* Top Header */}
       <header className=" bg-[#0d1830]/95 backdrop-blur border-b border-cyan-900/40 px-6 py-3.5">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
+        <div className="max-w-7xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

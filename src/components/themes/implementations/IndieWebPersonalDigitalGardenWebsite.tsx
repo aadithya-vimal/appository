@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Rss, Globe, Sparkles, Sprout, Compass, Bookmark, ExternalLink, Heart } from 'lucide-react';
 
@@ -22,13 +23,14 @@ const NOTES: GardenNote[] = [
 export const IndieWebPersonalDigitalGardenWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   return (
     <div className="relative min-h-screen bg-[#f7f5ed] text-[#2c2b29] font-serif selection:bg-[#cde4ca] overflow-x-clip">
       <ThemeNavbar slug="indie-web" isStandalone={isStandalone} />
       <div id="hero">
       {/* Top Header */}
       <header className=" bg-[#f7f5ed]/95 backdrop-blur border-b border-[#ded9cb] px-8 py-4 font-sans">
-        <div className="max-w-4xl mx-auto flex items-center justify-between">
+        <div className="max-w-4xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

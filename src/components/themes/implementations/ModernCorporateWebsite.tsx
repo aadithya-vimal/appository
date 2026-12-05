@@ -31,7 +31,7 @@ export const ModernCorporateWebsite: React.FC<ModernCorporateWebsiteProps> = ({ 
               Investor Relations →
             </button>
           </div>
-          <div className="grid grid-cols-2 gap-4">
+          <div className={`grid gap-4 ${isMobileView ? "grid-cols-1" : "grid-cols-2"}`}>
             {[{ val: "$42B", label: "AUM" }, { val: "18", label: "Offices" }, { val: "94%", label: "Retention" }, { val: "28yr", label: "Track Record" }].map(s => (
               <div key={s.label} className="p-4 bg-white border border-[#E2E8F0] text-center shadow-sm">
                 <div className="text-2xl font-bold text-[#1A5AFF]">{s.val}</div>

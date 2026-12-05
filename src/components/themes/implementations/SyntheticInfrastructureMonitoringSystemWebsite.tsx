@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Activity, 
   Globe2, 
@@ -23,6 +24,7 @@ interface MonitoringSystemProps {
 export const SyntheticInfrastructureMonitoringSystemWebsite: React.FC<MonitoringSystemProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedProbe, setSelectedProbe] = useState(0);
   const [isTestRunning, setIsTestRunning] = useState(false);
   const [activeRegion, setActiveRegion] = useState("all");
@@ -81,7 +83,7 @@ export const SyntheticInfrastructureMonitoringSystemWebsite: React.FC<Monitoring
       <ThemeNavbar slug="monitoring-system" isStandalone={isStandalone} />
       <div id="hero">
       {/* Top Header */}
-      <header className="border-b border-slate-800 bg-[#0f1420] px-6 py-3 flex items-center justify-between">
+      <header className="border-b border-slate-800 bg-[#0f1420] px-6 py-3 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center text-emerald-400">
             <Activity className="w-5 h-5" />

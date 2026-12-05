@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Sliders, RefreshCw, Layers, Code2, Palette, Check, ShieldCheck } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const AlgorithmicTokenGenerativeDesignSystemWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [primaryHue, setPrimaryHue] = useState(260);
   const [baseRadius, setBaseRadius] = useState(16);
   const [contrastRatio, setContrastRatio] = useState(7.5);

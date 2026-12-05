@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Zap, Flame, Coffee, Music, Tv, Disc, Award } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const DinerAtomicBoomChrome1950sWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [jukeboxSong, setJukeboxSong] = useState('Rock Around the Clock');
   const [selectedMilkshake, setSelectedMilkshake] = useState('Classic Strawberry Malt');
 

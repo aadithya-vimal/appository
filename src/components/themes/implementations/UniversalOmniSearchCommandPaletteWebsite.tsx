@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Command, 
   Search, 
@@ -23,6 +24,7 @@ interface CommandPaletteProps {
 export const UniversalOmniSearchCommandPaletteWebsite: React.FC<CommandPaletteProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [query, setQuery] = useState("");
   const [selectedIndex, setSelectedIndex] = useState(0);
 
@@ -44,7 +46,7 @@ export const UniversalOmniSearchCommandPaletteWebsite: React.FC<CommandPalettePr
       <ThemeNavbar slug="command-palette" isStandalone={isStandalone} />
       <div id="hero">
       {/* Top Header */}
-      <header className="border-b border-neutral-800 bg-[#10121a] px-6 py-3 flex items-center justify-between">
+      <header className="border-b border-neutral-800 bg-[#10121a] px-6 py-3 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-lg bg-indigo-600 text-white flex items-center justify-center font-bold">
             <Command className="w-4 h-4" />

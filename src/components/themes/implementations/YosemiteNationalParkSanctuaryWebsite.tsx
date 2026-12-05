@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Trees, ShieldAlert, Mountain, AlertTriangle, CheckCircle, Compass, Sun, MapPin } from 'lucide-react';
 
@@ -22,6 +23,7 @@ const TRAILS: TrailStatus[] = [
 export const YosemiteNationalParkSanctuaryWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedTrail, setSelectedTrail] = useState<TrailStatus>(TRAILS[0]);
 
   return (
@@ -44,7 +46,7 @@ export const YosemiteNationalParkSanctuaryWebsite: React.FC<{ isStandalone?: boo
 
       {/* Main Ranger Header */}
       <header className=" bg-[#191f14]/95 backdrop-blur border-b border-[#36422b] px-8 py-4">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-5">
             <Link
               href="/"

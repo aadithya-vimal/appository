@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Scale, BookOpen, ShieldAlert, FileText, CheckCircle, Award } from 'lucide-react';
 
@@ -44,6 +45,7 @@ const PRECEDENTS: PrecedentCase[] = [
 export const AppellateJurisLawChambersWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedCaseIndex, setSelectedCaseIndex] = useState(0);
 
   const activeCase = PRECEDENTS[selectedCaseIndex];
@@ -54,7 +56,7 @@ export const AppellateJurisLawChambersWebsite: React.FC<{ isStandalone?: boolean
       <div id="hero">
       {/* Header */}
       <header className=" bg-[#16191F]/95 backdrop-blur-md border-b border-stone-800 px-6 py-4 font-sans">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

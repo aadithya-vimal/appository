@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Clock, 
   Calendar, 
@@ -21,6 +22,7 @@ interface TimelineProps {
 export const InteractiveChronologicalTimelineExplorerWebsite: React.FC<TimelineProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeEra, setActiveEra] = useState(1);
 
   const timelineEvents = [
@@ -63,7 +65,7 @@ export const InteractiveChronologicalTimelineExplorerWebsite: React.FC<TimelineP
       <ThemeNavbar slug="timeline-interface" isStandalone={isStandalone} />
       <div id="hero">
       {/* Timeline Header */}
-      <header className="border-b border-neutral-800 bg-[#12151d] px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-neutral-800 bg-[#12151d] px-6 py-4 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-lg bg-indigo-600 flex items-center justify-center font-bold text-white text-xs">
             <Milestone className="w-4 h-4" />

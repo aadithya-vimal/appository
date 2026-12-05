@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Workflow, GitCommit, CheckCircle2, Clock, Plus, Filter, Users } from 'lucide-react';
 
@@ -22,6 +23,7 @@ const INITIAL_CARDS: KanbanCard[] = [
 export const KanbanBpmWorkflowOrchestratorWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [cards, setCards] = useState<KanbanCard[]>(INITIAL_CARDS);
 
   const moveCard = (id: string, nextStage: 'Backlog' | 'In Review' | 'Done') => {
@@ -36,7 +38,7 @@ export const KanbanBpmWorkflowOrchestratorWebsite: React.FC<{ isStandalone?: boo
       <div id="hero">
       {/* Header */}
       <header className=" bg-[#131722] border-b border-slate-800 px-6 py-3">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

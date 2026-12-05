@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Activity, Gauge, Server, Cpu, Radio, ShieldCheck, Zap } from 'lucide-react';
 
@@ -23,6 +24,7 @@ const STREAMS: MetricStream[] = [
 export const RealTimeTelemetryAnalyticsWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeWindow, setActiveWindow] = useState<'1m' | '5m' | '1h' | '24h'>('5m');
 
   return (
@@ -31,7 +33,7 @@ export const RealTimeTelemetryAnalyticsWebsite: React.FC<{ isStandalone?: boolea
       <div id="hero">
       {/* Header */}
       <header className=" bg-[#0C1018] border-b border-slate-800 px-6 py-3">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

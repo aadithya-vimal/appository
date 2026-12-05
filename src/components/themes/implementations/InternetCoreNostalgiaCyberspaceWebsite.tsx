@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Sparkles, 
   Volume2, 
@@ -26,6 +27,7 @@ interface InternetCoreProps {
 export const InternetCoreNostalgiaCyberspaceWebsite: React.FC<InternetCoreProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [visitorCount, setVisitorCount] = useState(133742);
   const [isAudioMuted, setIsAudioMuted] = useState(true);
   const [guestbookName, setGuestbookName] = useState("");
@@ -147,7 +149,7 @@ export const InternetCoreNostalgiaCyberspaceWebsite: React.FC<InternetCoreProps>
             <h4 className="text-xs font-bold text-yellow-300 text-center mb-2 uppercase">
               ★ OFFICIAL CYBER BADGES ★
             </h4>
-            <div className="grid grid-cols-2 gap-2 text-[10px] font-bold text-center">
+            <div className={`grid gap-2 text-[10px] font-bold text-center ${isMobileView ? "grid-cols-1" : "grid-cols-2"}`}>
               <div className="border border-cyan-400 bg-cyan-950 p-1 text-cyan-300">NETSCAPE NOW!</div>
               <div className="border border-rose-500 bg-rose-950 p-1 text-rose-300">MADE WITH NOTEPAD</div>
               <div className="border border-lime-400 bg-lime-950 p-1 text-lime-300">VALID HTML 4.01</div>

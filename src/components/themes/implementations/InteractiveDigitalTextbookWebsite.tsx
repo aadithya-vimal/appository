@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, BookOpen, Bookmark, CheckCircle2, ChevronLeft, ChevronRight, HelpCircle, Highlighter, Sparkles } from 'lucide-react';
 
@@ -8,6 +9,7 @@ import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/The
 export const InteractiveDigitalTextbookWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedAnswer, setSelectedAnswer] = useState<number | null>(null);
   const [showAnswer, setShowAnswer] = useState<boolean>(false);
 
@@ -17,7 +19,7 @@ export const InteractiveDigitalTextbookWebsite: React.FC<{ isStandalone?: boolea
       <div id="hero">
       {/* Textbook Header */}
       <header className=" bg-white/95 backdrop-blur border-b border-slate-200 px-8 py-3.5 font-sans">
-        <div className="max-w-5xl mx-auto flex items-center justify-between">
+        <div className="max-w-5xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

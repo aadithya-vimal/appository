@@ -87,7 +87,7 @@ export const CyberMinimal2Website: React.FC<CyberMinimal2WebsiteProps> = ({ isSt
             </p>
           </header>
 
-          <section className="border border-[#00E5FF]/30 bg-black">
+          <section className="border border-[#00E5FF]/30 bg-black overflow-x-auto">
             <div className="grid grid-cols-[auto_1fr_auto_auto] gap-x-4 px-4 py-2 text-[10px] uppercase text-sky-400 border-b border-[#00E5FF]/30">
               <span>ADR</span>
               <span>UNIT</span>

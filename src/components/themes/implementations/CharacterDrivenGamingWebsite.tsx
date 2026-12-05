@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Shield, Sword, Sparkles, Heart, Zap, Award, UserCheck } from 'lucide-react';
 
@@ -64,6 +65,7 @@ const HEROES: RPGHero[] = [
 export const CharacterDrivenGamingWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedHeroIndex, setSelectedHeroIndex] = useState(0);
   const [party, setParty] = useState<string[]>(['h1']);
 
@@ -81,7 +83,7 @@ export const CharacterDrivenGamingWebsite: React.FC<{ isStandalone?: boolean }> 
       <div id="hero">
       {/* Header */}
       <header className=" bg-slate-900/90 backdrop-blur-md border-b border-amber-500/30 px-6 py-4 shadow-xl">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"
@@ -136,7 +138,7 @@ export const CharacterDrivenGamingWebsite: React.FC<{ isStandalone?: boolean }> 
             </div>
 
             {/* Vitals */}
-            <div className="grid grid-cols-2 gap-3 pt-2">
+            <div className={`grid gap-3 pt-2 ${isMobileView ? "grid-cols-1" : "grid-cols-2"}`}>
               <div className="bg-slate-900/80 p-3 rounded-xl border border-slate-800">
                 <span className="text-xs text-rose-400 flex items-center gap-1 font-bold"><Heart size={12} /> HP</span>
                 <span className="text-lg font-black text-white">{activeHero.hp}</span>

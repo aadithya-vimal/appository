@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Eye, Sun, Compass, Disc, Sparkles, Heart, Zap, Play } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const PsychedelicCarnabyStreet1960sModWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [kalColor, setKalColor] = useState<'orange' | 'purple' | 'green'>('orange');
   const [isPlaying, setIsPlaying] = useState(false);
 

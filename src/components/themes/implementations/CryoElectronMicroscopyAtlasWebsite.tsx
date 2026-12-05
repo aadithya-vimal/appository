@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Eye, Disc, Sliders, Shield, Layers, ZoomIn } from 'lucide-react';
 
@@ -24,6 +25,7 @@ const CRYO_DATASETS: DensityMap[] = [
 export const CryoElectronMicroscopyAtlasWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeMap, setActiveMap] = useState<DensityMap>(CRYO_DATASETS[0]);
   const [contourLevel, setContourLevel] = useState<number>(3.5);
   const [sliceIndex, setSliceIndex] = useState<number>(128);
@@ -33,7 +35,7 @@ export const CryoElectronMicroscopyAtlasWebsite: React.FC<{ isStandalone?: boole
       <ThemeNavbar slug="microscopy" isStandalone={isStandalone} />
       <div id="hero">
       <header className=" bg-[#0b0e18] border-b border-teal-900/40 px-6 py-3">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
+        <div className="max-w-7xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"
@@ -95,7 +97,7 @@ export const CryoElectronMicroscopyAtlasWebsite: React.FC<{ isStandalone?: boole
             </div>
 
             {/* Slider Controls */}
-            <div className="grid grid-cols-2 gap-4 bg-[#05070d] p-3 rounded-lg border border-teal-950">
+            <div className={`grid gap-4 bg-[#05070d] p-3 rounded-lg border border-teal-950 ${isMobileView ? "grid-cols-1" : "grid-cols-2"}`}>
               <div className="space-y-1">
                 <div className="flex justify-between text-[10px] text-slate-400">
                   <span>Isosurface Contour (σ)</span>

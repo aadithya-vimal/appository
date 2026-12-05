@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Wine, Compass, Award, BookOpen, Clock, Globe, ShieldCheck } from 'lucide-react';
 
@@ -24,6 +25,7 @@ const GRAND_CRUS: GrandCruWine[] = [
 export const GrandCruTerroirWineEditorialWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedWine, setSelectedWine] = useState<GrandCruWine>(GRAND_CRUS[0]);
 
   return (
@@ -32,7 +34,7 @@ export const GrandCruTerroirWineEditorialWebsite: React.FC<{ isStandalone?: bool
       <div id="hero">
       {/* Top Wine Review Header */}
       <header className=" bg-[#170e12]/95 backdrop-blur border-b border-[#3b1c26] px-8 py-4 font-sans">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

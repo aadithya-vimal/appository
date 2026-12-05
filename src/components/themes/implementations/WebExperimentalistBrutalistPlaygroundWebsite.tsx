@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Terminal, 
   Cpu, 
@@ -27,6 +28,7 @@ interface WebExperimentalistProps {
 export const WebExperimentalistBrutalistPlaygroundWebsite: React.FC<WebExperimentalistProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [shaderMode, setShaderMode] = useState<"wireframe" | "chromatic" | "glitch" | "raymarch">("chromatic");
   const [entropyLevel, setEntropyLevel] = useState(64);
   const [tick, setTick] = useState(0);
@@ -180,7 +182,7 @@ export const WebExperimentalistBrutalistPlaygroundWebsite: React.FC<WebExperimen
           <div className="relative my-6 h-64 sm:h-96 w-full bg-black border border-neutral-800 flex items-center justify-center overflow-hidden">
             {/* Dynamic Geometry Rings */}
             <div 
-              className="absolute w-72 h-72 sm:w-96 sm:h-96 border-2 border-dashed border-lime-400/40 rounded-full transition-transform duration-75"
+              className="absolute w-full max-w-full sm:w-72 h-72 sm:w-96 sm:h-96 border-2 border-dashed border-lime-400/40 rounded-full transition-transform duration-75"
               style={{
                 transform: `rotate(${tick * 1.5}deg) scale(${1 + (entropyLevel / 200)})`,
                 filter: shaderMode === "chromatic" ? "drop-shadow(3px 0px 0px cyan) drop-shadow(-3px 0px 0px red)" : "none"

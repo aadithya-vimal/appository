@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Sparkles, 
@@ -21,6 +22,7 @@ interface ParisianProps {
 export const HaussmannianAtelierParisianBoutiqueWebsite: React.FC<ParisianProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeAtelier, setActiveAtelier] = useState<"vendome" | "montaigne" | "marais">("vendome");
 
   return (

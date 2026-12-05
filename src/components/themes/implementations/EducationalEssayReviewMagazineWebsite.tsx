@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, BookOpen, Clock, Volume2, Share2, Bookmark, Sparkles, Feather } from 'lucide-react';
 
@@ -8,6 +9,7 @@ import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/The
 export const EducationalEssayReviewMagazineWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [isPlayingAudio, setIsPlayingAudio] = useState(false);
 
   return (
@@ -16,7 +18,7 @@ export const EducationalEssayReviewMagazineWebsite: React.FC<{ isStandalone?: bo
       <div id="hero">
       {/* Editorial Masthead */}
       <header className="border-b border-slate-200 bg-white/80 backdrop-blur px-8 py-4 font-sans">
-        <div className="max-w-4xl mx-auto flex items-center justify-between">
+        <div className="max-w-4xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

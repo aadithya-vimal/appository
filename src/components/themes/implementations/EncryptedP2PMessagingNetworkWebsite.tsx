@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   MessageSquare, 
   ShieldCheck, 
@@ -22,6 +23,7 @@ interface MessagingProps {
 export const EncryptedP2PMessagingNetworkWebsite: React.FC<MessagingProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeContact, setActiveContact] = useState(0);
   const [inputMessage, setInputMessage] = useState("");
   const [messages, setMessages] = useState([
@@ -48,7 +50,7 @@ export const EncryptedP2PMessagingNetworkWebsite: React.FC<MessagingProps> = ({
       <ThemeNavbar slug="messaging" isStandalone={isStandalone} />
       <div id="hero">
       {/* Messaging Header */}
-      <header className="border-b border-slate-800 bg-[#141824] px-6 py-3 flex items-center justify-between">
+      <header className="border-b border-slate-800 bg-[#141824] px-6 py-3 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-full bg-cyan-500 text-black flex items-center justify-center font-bold">
             <Lock className="w-4 h-4" />

@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   MessageSquare, 
   ArrowUp, 
@@ -20,6 +21,7 @@ interface ForumProps {
 export const TechnicalArchitectureDiscourseForumWebsite: React.FC<ForumProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedTopic, setSelectedTopic] = useState(0);
   const [votes, setVotes] = useState<{ [key: number]: number }>({ 0: 342, 1: 512, 2: 189 });
 
@@ -68,7 +70,7 @@ export const TechnicalArchitectureDiscourseForumWebsite: React.FC<ForumProps> = 
       <ThemeNavbar slug="forum" isStandalone={isStandalone} />
       <div id="hero">
       {/* Forum Header */}
-      <header className="border-b border-slate-800 bg-[#161b26] px-6 py-3 flex items-center justify-between ">
+      <header className="border-b border-slate-800 bg-[#161b26] px-6 py-3 flex flex-wrap gap-2 items-center justify-between ">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-lg bg-amber-500 text-black flex items-center justify-center font-bold text-sm">
             <MessageSquare className="w-4 h-4" />

@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Database, Layers, GitFork, ShieldCheck, HardDrive, Cpu, Terminal } from 'lucide-react';
 
@@ -24,6 +25,7 @@ const TABLES: DatasetTable[] = [
 export const DataLakehouseEnterprisePlatformWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedFormat, setSelectedFormat] = useState<string>('All');
 
   const filteredTables =
@@ -35,7 +37,7 @@ export const DataLakehouseEnterprisePlatformWebsite: React.FC<{ isStandalone?: b
       <div id="hero">
       {/* Header */}
       <header className=" bg-[#0B0E17] border-b border-slate-800 px-6 py-3">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

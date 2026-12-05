@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sun, Moon, Wind, BellOff, VolumeX, EyeOff, ShieldCheck, Thermometer, Sparkles } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ZeroInterferenceAmbientCalmComputingWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [calmLevel, setCalmLevel] = useState<'deep' | 'subtle' | 'standby'>('deep');
   const [temperature, setTemperature] = useState(21.5);
 
@@ -11,7 +15,7 @@ export const ZeroInterferenceAmbientCalmComputingWebsite: React.FC<{ isStandalon
       <ThemeNavbar slug="ambient-computing" isStandalone={isStandalone} />
       <div id="hero">
       {/* Calm Header */}
-      <header className="border-b border-[#1F2428] px-8 py-6 flex justify-between items-center bg-[#15181B]">
+      <header className="border-b border-[#1F2428] px-8 py-6 flex flex-wrap gap-2 justify-between items-center bg-[#15181B]">
         <div className="flex items-center gap-3">
           <div className="w-8 h-8 rounded-full bg-[#282D32] flex items-center justify-center text-slate-300">
             <BellOff className="w-4 h-4" />

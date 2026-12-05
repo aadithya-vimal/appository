@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Compass, 
@@ -32,6 +33,7 @@ interface DesignTraditionsProps {
 export const DesignTraditionsLivingCultureManifestoWebsite: React.FC<DesignTraditionsProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeTraditionId, setActiveTraditionId] = useState<string>("TRAD-01");
 
   const traditions: DesignTradition[] = [

@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Landmark, ShieldCheck, PieChart, TrendingUp, Globe, FileText, CheckCircle2 } from 'lucide-react';
 
@@ -23,6 +24,7 @@ const ALLOCATIONS: AllocationSlice[] = [
 export const SovereignWealthEndowmentWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedAssetIndex, setSelectedAssetIndex] = useState(0);
 
   const activeAsset = ALLOCATIONS[selectedAssetIndex];
@@ -33,7 +35,7 @@ export const SovereignWealthEndowmentWebsite: React.FC<{ isStandalone?: boolean 
       <div id="hero">
       {/* Header */}
       <header className=" bg-[#0E1520]/90 backdrop-blur-md border-b border-slate-800 px-6 py-4">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"
@@ -77,7 +79,7 @@ export const SovereignWealthEndowmentWebsite: React.FC<{ isStandalone?: boolean 
               </p>
             </div>
 
-            <div className="bg-[#0A0E17] p-5 rounded-xl border border-slate-800 space-y-2 min-w-[220px]">
+            <div className="bg-[#0A0E17] p-5 rounded-xl border border-slate-800 space-y-2 w-full sm:min-w-[220px]">
               <span className="text-[10px] uppercase font-bold text-slate-500 tracking-wider">Annual Real Return</span>
               <p className="text-3xl font-mono font-bold text-emerald-400">+6.84%</p>
               <span className="text-xs text-slate-400">Net of sovereign inflation</span>

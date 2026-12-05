@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Crosshair, ShieldAlert, Cpu, Activity, Gauge, CheckCircle2, Sliders } from 'lucide-react';
 
@@ -26,6 +27,7 @@ const ROBOTIC_ARMS: RoboticArm[] = [
 export const SurgicalRoboticsTelemetryWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedArm, setSelectedArm] = useState<RoboticArm>(ROBOTIC_ARMS[0]);
   const [tremorFilterHz, setTremorFilterHz] = useState<number>(10);
 
@@ -34,7 +36,7 @@ export const SurgicalRoboticsTelemetryWebsite: React.FC<{ isStandalone?: boolean
       <ThemeNavbar slug="medical-instrument" isStandalone={isStandalone} />
       <div id="hero">
       <header className=" bg-[#0f1420] border-b border-cyan-900/40 px-6 py-3">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
+        <div className="max-w-7xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

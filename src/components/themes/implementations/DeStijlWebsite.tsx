@@ -21,8 +21,8 @@ export const DeStijlWebsite: React.FC<{ isStandalone?: boolean }> = ({
       {/* Main Mondrian Orthogonal Frame */}
       <div className="max-w-6xl mx-auto border-8 border-black bg-white shadow-[12px_12px_0px_#000] relative">
         {/* Top Neoplasticism Header Banner */}
-        <header className="border-b-8 border-black grid grid-cols-12">
-          <div className="col-span-8 p-6 sm:p-8 bg-[#F5F3ED] flex flex-col justify-between border-r-8 border-black">
+        <header className={`border-b-8 border-black grid ${isMobileView ? "grid-cols-1" : "grid-cols-12"}`}>
+          <div className={`${isMobileView ? "col-span-1 border-b-8 p-5" : "col-span-8 border-r-8 p-6 sm:p-8"} bg-[#F5F3ED] flex flex-col justify-between border-black min-w-0`}>
             <span className="text-xs font-black uppercase tracking-[0.3em] text-[#D02020]">
               DE STIJL · THE STYLE · 1917–1931
             </span>
@@ -34,7 +34,7 @@ export const DeStijlWebsite: React.FC<{ isStandalone?: boolean }> = ({
             </p>
           </div>
 
-          <div className="col-span-4 grid grid-rows-2">
+          <div className={`${isMobileView ? "col-span-1 grid-cols-2" : "col-span-4 grid-rows-2"} grid`}>
             <div className="bg-[#D02020] border-b-8 border-black p-4 flex items-end justify-end">
               <span className="text-white font-black text-xs uppercase tracking-widest">
                 CADMIUM RED

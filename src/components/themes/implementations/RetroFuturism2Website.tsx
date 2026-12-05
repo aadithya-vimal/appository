@@ -83,7 +83,7 @@ export const RetroFuturism2Website: React.FC<RetroFuturism2WebsiteProps> = ({ is
                 <button
                   key={d.era}
                   onClick={() => setActiveEra(d.era)}
-                  className={`snap-start shrink-0 w-72 sm:w-80 text-left pt-0 transition-opacity ${
+                  className={`snap-start shrink-0 w-[260px] sm:w-80 max-w-full text-left pt-0 transition-opacity ${
                     activeEra === d.era ? "opacity-100" : "opacity-60 hover:opacity-90"
                   }`}
                 >

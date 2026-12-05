@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Sparkles, Key, Bell, Utensils, Wine, Clock, HeartHandshake, PhoneCall } from 'lucide-react';
 
@@ -21,6 +22,7 @@ const SERVICES: ConciergeService[] = [
 export const GrandConciergeBespokeHospitalityWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   return (
     <div className="relative min-h-screen bg-[#0e0d0c] text-[#f2ede4] font-serif selection:bg-[#c5a059] selection:text-black overflow-x-clip">
       <ThemeNavbar slug="hospitality" isStandalone={isStandalone} />
@@ -39,7 +41,7 @@ export const GrandConciergeBespokeHospitalityWebsite: React.FC<{ isStandalone?: 
 
       {/* Main Luxury Header */}
       <header className=" bg-[#141210]/95 backdrop-blur border-b border-[#2e2924] px-8 py-5">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-5">
             <Link
               href="/"

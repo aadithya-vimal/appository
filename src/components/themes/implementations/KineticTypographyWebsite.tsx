@@ -23,7 +23,7 @@ export const KineticTypographyWebsite: React.FC<{ isStandalone?: boolean }> = ({
       <div className="max-w-4xl mx-auto space-y-8">
         <span className="text-[10px] font-mono text-white/30 uppercase tracking-[0.5em]">KINETIC TYPOGRAPHY · TYPE IN TIME</span>
         <div className="min-h-48 flex items-center">
-          <h1 key={current} className="text-[clamp(60px,12vw,140px)] font-black leading-none tracking-tight text-white transition-all duration-500">
+          <h1 key={current} className={`${isMobileView ? "text-4xl break-words" : "text-[clamp(60px,12vw,140px)]"} font-black leading-none tracking-tight text-white transition-all duration-500`}>
             {current}
           </h1>
         </div>

@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Layers, Layout, Smartphone, Monitor, Tablet, Sparkles, Sliders, Box } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MorphingPolymorphicAdaptiveUIWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [deviceTarget, setDeviceTarget] = useState<'watch' | 'foldable' | 'ultrawide'>('foldable');
 
   return (
@@ -10,7 +14,7 @@ export const MorphingPolymorphicAdaptiveUIWebsite: React.FC<{ isStandalone?: boo
       <ThemeNavbar slug="adaptive-ui" isStandalone={isStandalone} />
       <div id="hero">
       {/* Header */}
-      <header className="border-b border-purple-900/40 bg-[#161224] px-6 py-4 flex justify-between items-center">
+      <header className="border-b border-purple-900/40 bg-[#161224] px-6 py-4 flex flex-wrap gap-2 justify-between items-center">
         <div className="flex items-center gap-3">
           <div className="w-8 h-8 rounded-lg bg-purple-600 flex items-center justify-center text-white">
             <Layers className="w-4 h-4" />

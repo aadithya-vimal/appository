@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Eye, Layers, Compass, Box, Sparkles, Navigation, Globe2, Radio, Maximize } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const VisionProVolumetricSpatialComputingMeshWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [immersionLevel, setImmersionLevel] = useState(75);
   const [selectedSpatialWindow, setSelectedSpatialWindow] = useState<'safari' | 'keynote' | 'mindfulness'>('safari');
 

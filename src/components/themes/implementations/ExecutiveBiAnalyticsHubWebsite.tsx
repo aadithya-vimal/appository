@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, BarChart3, TrendingUp, PieChart, Layers, Download, Filter, Calendar } from 'lucide-react';
 
@@ -23,6 +24,7 @@ const KPIS: MetricKpi[] = [
 export const ExecutiveBiAnalyticsHubWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedCohort, setSelectedCohort] = useState<string>('Enterprise');
 
   return (
@@ -31,7 +33,7 @@ export const ExecutiveBiAnalyticsHubWebsite: React.FC<{ isStandalone?: boolean }
       <div id="hero">
       {/* Header */}
       <header className=" bg-[#141824]/90 backdrop-blur-md border-b border-slate-800 px-6 py-4">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

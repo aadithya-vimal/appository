@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Boxes, 
   Search, 
@@ -21,6 +22,7 @@ interface ExplorerProps {
 export const SpatialDataTopologyExplorerWebsite: React.FC<ExplorerProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [method, setMethod] = useState<"UMAP" | "t-SNE" | "PCA">("UMAP");
   const [selectedCluster, setSelectedCluster] = useState(0);
 
@@ -35,7 +37,7 @@ export const SpatialDataTopologyExplorerWebsite: React.FC<ExplorerProps> = ({
       <ThemeNavbar slug="explorer" isStandalone={isStandalone} />
       <div id="hero">
       {/* Topology Explorer Header */}
-      <header className="border-b border-slate-800 bg-[#0d121c] px-6 py-3 flex items-center justify-between">
+      <header className="border-b border-slate-800 bg-[#0d121c] px-6 py-3 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded bg-gradient-to-tr from-purple-500 to-cyan-400 flex items-center justify-center text-black font-black text-xs">
             ∇
@@ -75,7 +77,7 @@ export const SpatialDataTopologyExplorerWebsite: React.FC<ExplorerProps> = ({
           {/* Simulated 3D Vector Graph Canvas */}
           <div className="relative h-72 sm:h-96 bg-black rounded-xl border border-slate-800 flex items-center justify-center overflow-hidden">
             {/* Concentric Vector Ellipses */}
-            <div className="absolute w-80 h-80 border border-dashed border-purple-500/40 rounded-full animate-spin" style={{ animationDuration: "35s" }} />
+            <div className="absolute w-56 h-56 sm:w-80 sm:h-80 max-w-full border border-dashed border-purple-500/40 rounded-full animate-spin" style={{ animationDuration: "35s" }} />
             <div className="absolute w-60 h-60 border border-cyan-500/40 rounded-full animate-spin" style={{ animationDuration: "20s", animationDirection: "reverse" }} />
             
             <div className="z-10 text-center bg-slate-950/80 backdrop-blur p-6 rounded-xl border border-slate-700">

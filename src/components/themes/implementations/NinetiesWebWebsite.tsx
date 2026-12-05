@@ -38,6 +38,7 @@ export const NinetiesWebWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSta
           </ul>
 
           <h2 className="text-xl font-bold pt-2">Browser Compatibility Note:</h2>
+          <div className="w-full overflow-x-auto">
           <table className="w-full border-4 border-t-white border-l-white border-b-black border-r-black text-xs bg-[#E8E8E8]">
             <thead>
               <tr className="border-b-2 border-black bg-[#D4D0C8]">
@@ -64,6 +65,7 @@ export const NinetiesWebWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSta
               </tr>
             </tbody>
           </table>
+          </div>
         </div>
 
         <hr className="border-t-2 border-b-2 border-t-[#808080] border-b-white my-4" />

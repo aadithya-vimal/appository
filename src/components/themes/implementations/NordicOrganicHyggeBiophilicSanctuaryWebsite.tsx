@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   TreePine, 
@@ -22,6 +23,7 @@ interface NordicOrganicProps {
 export const NordicOrganicHyggeBiophilicSanctuaryWebsite: React.FC<NordicOrganicProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedWood, setSelectedWood] = useState<"birch" | "pine" | "oak">("birch");
 
   return (

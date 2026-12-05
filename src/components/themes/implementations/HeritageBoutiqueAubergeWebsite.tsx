@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Sun, Flower2, Sparkles, Coffee, Calendar, Bed, Heart } from 'lucide-react';
 
@@ -21,13 +22,14 @@ const SUITES: AubergeMasSuite[] = [
 export const HeritageBoutiqueAubergeWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   return (
     <div className="relative min-h-screen bg-[#fcf9f2] text-slate-800 font-serif selection:bg-purple-200 overflow-x-clip">
       <ThemeNavbar slug="hospitality-2" isStandalone={isStandalone} />
       <div id="hero">
       {/* Top Header */}
       <header className=" bg-white/95 backdrop-blur border-b border-amber-900/10 px-8 py-4 font-sans">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

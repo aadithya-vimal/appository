@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Briefcase, ChevronRight, BarChart, Target, CheckCircle2, TrendingUp, Layers } from 'lucide-react';
 
@@ -40,6 +41,7 @@ const CASE_STUDIES: CaseStudy[] = [
 export const BespokeManagementAdvisoryWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedCaseIndex, setSelectedCaseIndex] = useState(0);
 
   const activeCase = CASE_STUDIES[selectedCaseIndex];
@@ -50,7 +52,7 @@ export const BespokeManagementAdvisoryWebsite: React.FC<{ isStandalone?: boolean
       <div id="hero">
       {/* Header */}
       <header className=" bg-white/95 backdrop-blur-md border-b border-[#E0E0E0] px-6 py-4">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Cog, Disc, Award, Play, RotateCw, Wrench } from 'lucide-react';
 
@@ -52,6 +53,7 @@ const TOYS: TinToy[] = [
 export const VintageTinToyRoboticsWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [toys, setToys] = useState<TinToy[]>(TOYS);
   const [mainSpringEnergy, setMainSpringEnergy] = useState(65);
   const [activeToyIndex, setActiveToyIndex] = useState(0);
@@ -71,7 +73,7 @@ export const VintageTinToyRoboticsWebsite: React.FC<{ isStandalone?: boolean }> 
       <div id="hero">
       {/* Header */}
       <header className=" bg-stone-950/90 backdrop-blur-md border-b-2 border-amber-600/40 px-6 py-4 shadow-xl">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"
@@ -111,7 +113,7 @@ export const VintageTinToyRoboticsWebsite: React.FC<{ isStandalone?: boolean }> 
               <h2 className="text-3xl md:text-4xl font-black text-white tracking-tight">
                 {selectedToy.name}
               </h2>
-              <div className="grid grid-cols-2 gap-3 text-xs pt-2">
+              <div className={`grid gap-3 text-xs pt-2 ${isMobileView ? "grid-cols-1" : "grid-cols-2"}`}>
                 <div className="bg-stone-800/80 p-3 rounded border border-stone-700">
                   <span className="text-stone-400 block text-[10px]">PRODUCTION YEAR</span>
                   <span className="text-amber-400 font-bold text-sm">{selectedToy.year}</span>

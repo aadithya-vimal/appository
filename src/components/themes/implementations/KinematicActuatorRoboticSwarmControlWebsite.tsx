@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Bot, Navigation, Target, Activity, Cpu, Sliders, Shield, Zap } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const KinematicActuatorRoboticSwarmControlWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [swarmSize, setSwarmSize] = useState(48);
   const [formation, setFormation] = useState<'perimeter' | 'search' | 'cluster'>('perimeter');
 
@@ -11,7 +15,7 @@ export const KinematicActuatorRoboticSwarmControlWebsite: React.FC<{ isStandalon
       <ThemeNavbar slug="robotic" isStandalone={isStandalone} />
       <div id="hero">
       {/* Header */}
-      <header className="border-b border-[#2E3440] bg-[#141824] px-6 py-4 flex justify-between items-center">
+      <header className="border-b border-[#2E3440] bg-[#141824] px-6 py-4 flex flex-wrap gap-2 justify-between items-center">
         <div className="flex items-center gap-3">
           <div className="w-8 h-8 rounded bg-[#EBCB8B] flex items-center justify-center text-[#2E3440] font-black">
             <Bot className="w-5 h-5" />

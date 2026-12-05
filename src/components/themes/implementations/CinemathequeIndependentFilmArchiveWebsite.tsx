@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Film, 
   Play, 
@@ -22,6 +23,7 @@ interface FilmProps {
 export const CinemathequeIndependentFilmArchiveWebsite: React.FC<FilmProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedFilm, setSelectedFilm] = useState(0);
   const [aspectRatio, setAspectRatio] = useState<"4:3" | "1.85:1" | "2.39:1">("2.39:1");
 
@@ -72,7 +74,7 @@ export const CinemathequeIndependentFilmArchiveWebsite: React.FC<FilmProps> = ({
       <ThemeNavbar slug="film" isStandalone={isStandalone} />
       <div id="hero">
       {/* Cinematheque Header */}
-      <header className="border-b border-neutral-800 bg-[#0a0a0c]/90 backdrop-blur px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-neutral-800 bg-[#0a0a0c]/90 backdrop-blur px-6 py-4 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 bg-amber-500 text-black rounded flex items-center justify-center font-bold text-xs">
             <Film className="w-4 h-4" />

@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Sparkles, 
   Flame, 
@@ -17,12 +18,13 @@ interface ExtremeTypoProps {
 export const DavidCarsonExtremeTypographyZineWebsite: React.FC<ExtremeTypoProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   return (
     <div className={`relative min-h-screen bg-[#111] text-[#fff] font-sans antialiased selection:bg-[#ff0055] selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
       <ThemeNavbar slug="extreme-typography" isStandalone={isStandalone} />
       <div id="hero">
       {/* Extreme Typography Masthead */}
-      <header className="border-b-4 border-white bg-black p-4 flex justify-between items-center">
+      <header className="border-b-4 border-white bg-black p-4 flex flex-wrap gap-2 justify-between items-center">
         <div className="flex items-baseline space-x-2">
           <span className="text-4xl sm:text-6xl font-black uppercase tracking-tighter transform -rotate-2">
             RAY.GUN

@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   ShieldCheck, 
@@ -31,6 +32,7 @@ interface AntiCommercialProps {
 export const AntiCommercialUnbrandedCommonsWebsite: React.FC<AntiCommercialProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedDossierId, setSelectedDossierId] = useState<string>("COM-01");
 
   const dossiers: CommonsDossier[] = [
@@ -108,7 +110,7 @@ export const AntiCommercialUnbrandedCommonsWebsite: React.FC<AntiCommercialProps
               {currentDossier.mission}
             </p>
 
-            <div className="grid grid-cols-2 gap-4 border-t border-neutral-200 pt-4 font-mono text-xs">
+            <div className={`grid gap-4 border-t border-neutral-200 pt-4 font-mono text-xs ${isMobileView ? "grid-cols-1" : "grid-cols-2"}`}>
               <div className="bg-[#f7f5ef] p-3 border border-neutral-300">
                 <span className="text-neutral-500 block text-[10px] uppercase">MIRRORED ARCHIVE SIZE</span>
                 <span className="text-base font-bold text-black">{currentDossier.bytesSaved}</span>

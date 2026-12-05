@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Dna, Activity, ShieldCheck, Zap, Layers, ChevronRight, CheckCircle2, Sparkles } from 'lucide-react';
 
@@ -25,6 +26,7 @@ const PIPELINE_TARGETS: GuideRNA[] = [
 export const CRISPRGeneticsBiotechWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedTarget, setSelectedTarget] = useState<GuideRNA>(PIPELINE_TARGETS[0]);
   const [activeNucleotide, setActiveNucleotide] = useState<number | null>(null);
 
@@ -33,7 +35,7 @@ export const CRISPRGeneticsBiotechWebsite: React.FC<{ isStandalone?: boolean }> 
       <ThemeNavbar slug="biotech" isStandalone={isStandalone} />
       <div id="hero">
       <header className=" bg-[#071720]/95 backdrop-blur border-b border-emerald-900/40 px-6 py-3.5">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
+        <div className="max-w-7xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"
@@ -172,7 +174,7 @@ export const CRISPRGeneticsBiotechWebsite: React.FC<{ isStandalone?: boolean }> 
             </div>
 
             {/* Score Metrics */}
-            <div className="grid grid-cols-2 gap-4">
+            <div className={`grid gap-4 ${isMobileView ? "grid-cols-1" : "grid-cols-2"}`}>
               <div className="bg-[#05131a] p-4 rounded-lg border border-emerald-900/40 space-y-2">
                 <div className="flex justify-between text-xs">
                   <span className="text-slate-400">CFD On-Target Score</span>

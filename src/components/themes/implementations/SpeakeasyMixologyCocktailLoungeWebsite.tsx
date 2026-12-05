@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Wine, Sparkles, Flame, Key, Lock, Eye, Compass } from 'lucide-react';
 
@@ -23,6 +24,7 @@ const COCKTAILS: CraftCocktail[] = [
 export const SpeakeasyMixologyCocktailLoungeWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedDrink, setSelectedDrink] = useState<CraftCocktail>(COCKTAILS[0]);
 
   return (
@@ -31,7 +33,7 @@ export const SpeakeasyMixologyCocktailLoungeWebsite: React.FC<{ isStandalone?: b
       <div id="hero">
       {/* Top Header */}
       <header className=" bg-[#140e12]/95 backdrop-blur border-b border-[#3b1c2b] px-8 py-4 font-sans">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

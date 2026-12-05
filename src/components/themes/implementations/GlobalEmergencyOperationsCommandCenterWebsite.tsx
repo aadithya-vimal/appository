@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   ShieldAlert, 
   Radio, 
@@ -22,6 +23,7 @@ interface CommandCenterProps {
 export const GlobalEmergencyOperationsCommandCenterWebsite: React.FC<CommandCenterProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [threatLevel, setThreatLevel] = useState<"ALPHA" | "BRAVO" | "CHARLIE">("BRAVO");
   const [activeIncident, setActiveIncident] = useState(0);
 
@@ -53,7 +55,7 @@ export const GlobalEmergencyOperationsCommandCenterWebsite: React.FC<CommandCent
       <ThemeNavbar slug="command-center" isStandalone={isStandalone} />
       <div id="hero">
       {/* Command Center Masthead */}
-      <header className="border-b-2 border-red-700/60 bg-[#1c1212] px-6 py-3 flex items-center justify-between">
+      <header className="border-b-2 border-red-700/60 bg-[#1c1212] px-6 py-3 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 bg-red-600 text-white font-black flex items-center justify-center rounded animate-pulse">
             <ShieldAlert className="w-5 h-5" />

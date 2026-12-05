@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Building, 
@@ -21,6 +22,7 @@ interface NewYorkEditorialProps {
 export const ManhattanBroadsheetNewYorkEditorialWebsite: React.FC<NewYorkEditorialProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeSection, setActiveSection] = useState<string>("THE TALK OF THE TOWN");
 
   return (

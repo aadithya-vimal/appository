@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Radio, Globe, Activity, TrendingUp, TrendingDown, RefreshCw } from 'lucide-react';
 
@@ -25,13 +26,14 @@ const FEEDS: FeedInstrument[] = [
 export const RealTimeMarketDataConsensusFeedWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   return (
     <div className="relative min-h-screen bg-[#07090E] text-slate-200 font-mono selection:bg-cyan-500 selection:text-black text-xs overflow-x-clip">
       <ThemeNavbar slug="market-data" isStandalone={isStandalone} />
       <div id="hero">
       {/* Header */}
       <header className=" bg-[#0C0F17] border-b border-slate-800 px-6 py-3">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

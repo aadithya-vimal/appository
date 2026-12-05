@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Coins, ShieldCheck, Zap, Lock, ArrowUpRight, CheckCircle2, Sparkles } from 'lucide-react';
 
@@ -24,6 +25,7 @@ const VAULTS: VaultStrategy[] = [
 export const DeFiProtocolYieldVaultWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [walletConnected, setWalletConnected] = useState(false);
 
   return (
@@ -32,7 +34,7 @@ export const DeFiProtocolYieldVaultWebsite: React.FC<{ isStandalone?: boolean }>
       <div id="hero">
       {/* Web3 Header */}
       <header className=" bg-[#0C0E17] border-b border-purple-900/30 px-6 py-3">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

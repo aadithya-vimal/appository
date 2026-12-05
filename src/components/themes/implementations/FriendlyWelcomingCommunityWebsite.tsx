@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import {
   ArrowLeft,
@@ -60,6 +61,7 @@ const INITIAL_STORIES: NeighborStory[] = [
 export const FriendlyWelcomingCommunityWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [stories, setStories] = useState<NeighborStory[]>(INITIAL_STORIES);
   const [greetingIndex, setGreetingIndex] = useState(0);
   const [likedMap, setLikedMap] = useState<Record<string, boolean>>({});
@@ -104,7 +106,7 @@ export const FriendlyWelcomingCommunityWebsite: React.FC<{ isStandalone?: boolea
       <div id="hero">
       {/* Friendly Top Navigation */}
       <header className=" bg-white/90 backdrop-blur-md border-b border-amber-200/80 px-6 py-4 shadow-sm">
-        <div className="max-w-5xl mx-auto flex items-center justify-between">
+        <div className="max-w-5xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"
@@ -189,7 +191,7 @@ export const FriendlyWelcomingCommunityWebsite: React.FC<{ isStandalone?: boolea
               <h4 className="text-xs font-bold uppercase tracking-wider text-orange-800 flex items-center gap-1.5">
                 <Sparkles size={14} className="text-amber-500" /> Weekly Sunshine Stats
               </h4>
-              <div className="grid grid-cols-2 gap-3 pt-1">
+              <div className={`grid gap-3 pt-1 ${isMobileView ? "grid-cols-1" : "grid-cols-2"}`}>
                 <div className="bg-white rounded-2xl p-3 border border-orange-100 text-center">
                   <p className="text-2xl font-black text-amber-600">84</p>
                   <p className="text-[11px] font-medium text-amber-800">Warm Pies Shared</p>

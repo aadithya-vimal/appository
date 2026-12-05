@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Compass, Wind, Snowflake, Thermometer, ShieldAlert, Radio, BatteryCharging } from 'lucide-react';
 
@@ -22,6 +23,7 @@ const BOREHOLES: SubglacialTelemetry[] = [
 export const AntarcticPolarExpeditionWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedBorehole, setSelectedBorehole] = useState<SubglacialTelemetry>(BOREHOLES[0]);
 
   return (
@@ -30,7 +32,7 @@ export const AntarcticPolarExpeditionWebsite: React.FC<{ isStandalone?: boolean 
       <div id="hero">
       {/* Polar Banner */}
       <header className=" bg-[#081224] border-b border-cyan-900/40 px-6 py-3">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
+        <div className="max-w-7xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

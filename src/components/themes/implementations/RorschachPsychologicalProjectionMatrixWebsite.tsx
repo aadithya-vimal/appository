@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Activity, 
@@ -33,6 +34,7 @@ interface PsychologicalProps {
 export const RorschachPsychologicalProjectionMatrixWebsite: React.FC<PsychologicalProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedPlateId, setSelectedPlateId] = useState<string>("PLATE-I");
   const [symmDensity, setSymmDensity] = useState<number>(60);
   const [userInterpretation, setUserInterpretation] = useState<string>("");

@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Sparkles, 
@@ -32,6 +33,7 @@ interface SurrealProps {
 export const MagritteSurrealDreamlogicInterfaceWebsite: React.FC<SurrealProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeParadoxId, setActiveParadoxId] = useState<string>("SUR-01");
   const [isDayInsideNight, setIsDayInsideNight] = useState<boolean>(true);
 

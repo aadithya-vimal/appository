@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Box, Sliders, Layers, Eye, RefreshCw, Palette, Compass } from 'lucide-react';
 
@@ -23,6 +24,7 @@ const PRESETS: VisualizerPreset[] = [
 export const VolumetricScientificVisualizerWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [activePreset, setActivePreset] = useState<VisualizerPreset>(PRESETS[0]);
   const [colormap, setColormap] = useState<string>('Inferno');
   const [stepSize, setStepSize] = useState<number>(0.005);
@@ -34,7 +36,7 @@ export const VolumetricScientificVisualizerWebsite: React.FC<{ isStandalone?: bo
       <div id="hero">
       {/* Header */}
       <header className=" bg-[#0c0e17] border-b border-orange-900/40 px-6 py-3">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
+        <div className="max-w-7xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"
@@ -109,7 +111,7 @@ export const VolumetricScientificVisualizerWebsite: React.FC<{ isStandalone?: bo
             </div>
 
             {/* Shader Parameters Slider Bar */}
-            <div className="grid grid-cols-2 gap-4 bg-[#05060b] p-3 rounded-lg border border-orange-950">
+            <div className={`grid gap-4 bg-[#05060b] p-3 rounded-lg border border-orange-950 ${isMobileView ? "grid-cols-1" : "grid-cols-2"}`}>
               <div className="space-y-1">
                 <div className="flex justify-between text-[10px] text-slate-400">
                   <span>Raymarch Step Size (dt)</span>
@@ -179,7 +181,7 @@ export const VolumetricScientificVisualizerWebsite: React.FC<{ isStandalone?: bo
               <label className="text-slate-400 text-[11px] font-bold flex items-center gap-1.5">
                 <Palette size={13} className="text-orange-400" /> Colormap Transfer Function
               </label>
-              <div className="grid grid-cols-3 gap-2">
+              <div className={`grid gap-2 ${isMobileView ? "grid-cols-1" : "grid-cols-3"}`}>
                 {['Inferno', 'Viridis', 'Plasma'].map((cm) => (
                   <button
                     key={cm}

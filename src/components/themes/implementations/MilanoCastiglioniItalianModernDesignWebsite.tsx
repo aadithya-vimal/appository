@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Lamp, 
@@ -21,6 +22,7 @@ interface ItalianModernProps {
 export const MilanoCastiglioniItalianModernDesignWebsite: React.FC<ItalianModernProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedIcon, setSelectedIcon] = useState<"arco" | "parentesi" | "snoopy">("arco");
 
   return (

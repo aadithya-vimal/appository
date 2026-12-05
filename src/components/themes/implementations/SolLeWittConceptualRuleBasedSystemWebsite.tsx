@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Grid, 
@@ -32,6 +33,7 @@ interface ConceptualProps {
 export const SolLeWittConceptualRuleBasedSystemWebsite: React.FC<ConceptualProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeRuleId, setActiveRuleId] = useState<string>("RULE-01");
   const [gridDensity, setGridDensity] = useState<number>(6); // 6x6 grid
 

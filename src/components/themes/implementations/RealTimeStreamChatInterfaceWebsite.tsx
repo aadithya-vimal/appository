@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   MessageCircle, 
   Send, 
@@ -22,6 +23,7 @@ interface ChatProps {
 export const RealTimeStreamChatInterfaceWebsite: React.FC<ChatProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [chatLog, setChatLog] = useState([
     { user: "NeonCyber99", badge: "VIP", color: "text-fuchsia-400", message: "THE SYNTH BASS DROP IS INSANE!! 🔥🔥", isSuper: false },
     { user: "QuantumDev", badge: "MOD", color: "text-emerald-400", message: "Welcome everyone to the live stream keynote!", isSuper: false },
@@ -58,7 +60,7 @@ export const RealTimeStreamChatInterfaceWebsite: React.FC<ChatProps> = ({
       <ThemeNavbar slug="chat" isStandalone={isStandalone} />
       <div id="hero">
       {/* Stream Chat Header */}
-      <header className="border-b border-neutral-800 bg-[#161720] px-6 py-3 flex items-center justify-between">
+      <header className="border-b border-neutral-800 bg-[#161720] px-6 py-3 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-lg bg-gradient-to-tr from-fuchsia-500 to-rose-500 flex items-center justify-center font-bold text-white">
             <MessageCircle className="w-4 h-4" />

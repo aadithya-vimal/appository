@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Sparkles, Flame, Trophy, CheckCircle, Brain, Target, Play, ChevronRight } from 'lucide-react';
 
@@ -24,6 +25,7 @@ const SKILL_NODES: SkillNode[] = [
 export const AdaptiveLearningPlatformWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeSkill, setActiveSkill] = useState<SkillNode>(SKILL_NODES[1]);
 
   return (
@@ -32,7 +34,7 @@ export const AdaptiveLearningPlatformWebsite: React.FC<{ isStandalone?: boolean 
       <div id="hero">
       {/* Top Header */}
       <header className=" bg-[#121324]/95 backdrop-blur border-b border-purple-900/40 px-6 py-3.5">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
+        <div className="max-w-7xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   GitBranch, 
   Play, 
@@ -20,6 +21,7 @@ interface FlowchartProps {
 export const StatechartBusinessLogicFlowchartWebsite: React.FC<FlowchartProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [currentState, setCurrentState] = useState<"idle" | "validating" | "processing" | "completed">("processing");
 
   return (
@@ -27,7 +29,7 @@ export const StatechartBusinessLogicFlowchartWebsite: React.FC<FlowchartProps> =
       <ThemeNavbar slug="flowchart" isStandalone={isStandalone} />
       <div id="hero">
       {/* Flowchart Header */}
-      <header className="border-b border-slate-800 bg-[#161b26] px-6 py-3 flex items-center justify-between">
+      <header className="border-b border-slate-800 bg-[#161b26] px-6 py-3 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded bg-emerald-500 text-black flex items-center justify-center font-bold text-xs">
             <GitBranch className="w-4 h-4" />

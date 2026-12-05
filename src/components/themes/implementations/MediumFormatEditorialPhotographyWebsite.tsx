@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Camera, 
   Maximize2, 
@@ -22,6 +23,7 @@ interface PhotographyProps {
 export const MediumFormatEditorialPhotographyWebsite: React.FC<PhotographyProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedPhoto, setSelectedPhoto] = useState(0);
   const [viewMode, setViewMode] = useState<"gallery" | "contact-sheet">("gallery");
 
@@ -69,7 +71,7 @@ export const MediumFormatEditorialPhotographyWebsite: React.FC<PhotographyProps>
       <ThemeNavbar slug="photography" isStandalone={isStandalone} />
       <div id="hero">
       {/* Photo Studio Navigation */}
-      <header className="border-b border-neutral-800/80 bg-[#070709]/90 backdrop-blur px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-neutral-800/80 bg-[#070709]/90 backdrop-blur px-6 py-4 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-7 w-7 rounded-full bg-white text-black flex items-center justify-center font-bold text-xs">
             <Camera className="w-3.5 h-3.5" />

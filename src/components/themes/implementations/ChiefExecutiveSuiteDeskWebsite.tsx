@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, User, BarChart3, TrendingUp, Bell, Calendar, ShieldCheck, CheckSquare } from 'lucide-react';
 
@@ -23,6 +24,7 @@ const DECISIONS: BoardDecision[] = [
 export const ChiefExecutiveSuiteDeskWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [boardDecisions, setBoardDecisions] = useState<BoardDecision[]>(DECISIONS);
 
   const signDecision = (id: string) => {
@@ -37,7 +39,7 @@ export const ChiefExecutiveSuiteDeskWebsite: React.FC<{ isStandalone?: boolean }
       <div id="hero">
       {/* Header */}
       <header className=" bg-[#131720]/95 backdrop-blur-md border-b border-slate-800 px-6 py-4 shadow-md">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"
@@ -83,7 +85,7 @@ export const ChiefExecutiveSuiteDeskWebsite: React.FC<{ isStandalone?: boolean }
               </p>
             </div>
 
-            <div className="grid grid-cols-2 gap-3 min-w-[260px]">
+            <div className={`grid gap-3 w-full sm:min-w-[260px] ${isMobileView ? "grid-cols-1" : "grid-cols-2"}`}>
               <div className="bg-slate-900/90 p-4 rounded-xl border border-slate-800">
                 <span className="text-[10px] text-slate-500 block">Q3 CONSOLIDATED REVENUE</span>
                 <span className="text-xl font-bold font-mono text-white">$4.84B</span>

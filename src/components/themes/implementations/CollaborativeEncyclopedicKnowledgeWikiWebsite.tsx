@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   BookOpen, 
   Search, 
@@ -22,6 +23,7 @@ interface WikiProps {
 export const CollaborativeEncyclopedicKnowledgeWikiWebsite: React.FC<WikiProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeSection, setActiveSection] = useState("overview");
 
   const sections = [
@@ -36,7 +38,7 @@ export const CollaborativeEncyclopedicKnowledgeWikiWebsite: React.FC<WikiProps> 
       <ThemeNavbar slug="wiki" isStandalone={isStandalone} />
       <div id="hero">
       {/* Wiki Header */}
-      <header className="border-b border-neutral-200 bg-white/90 backdrop-blur px-6 py-3 flex items-center justify-between">
+      <header className="border-b border-neutral-200 bg-white/90 backdrop-blur px-6 py-3 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded bg-blue-600 flex items-center justify-center text-white font-serif font-black text-base">
             W

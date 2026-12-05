@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Cloud, Feather, Moon, Volume2, Shield, Heart, Bell } from 'lucide-react';
 
@@ -8,6 +9,7 @@ import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/The
 export const SoftCloudUiWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [calmLevel, setCalmLevel] = useState(85);
   const [ambientSound, setAmbientSound] = useState(true);
   const [activePreset, setActivePreset] = useState<'cloud' | 'lavender' | 'mint'>('cloud');
@@ -24,7 +26,7 @@ export const SoftCloudUiWebsite: React.FC<{ isStandalone?: boolean }> = ({
       <div id="hero">
       {/* Soft Header */}
       <header className=" backdrop-blur-lg bg-white/40 border-b border-white/60 px-6 py-4 shadow-[0_4px_20px_rgba(0,0,0,0.02)]">
-        <div className="max-w-5xl mx-auto flex items-center justify-between">
+        <div className="max-w-5xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

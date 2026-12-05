@@ -71,7 +71,7 @@ export const Arcade2Website: React.FC<Arcade2WebsiteProps> = ({ isStandalone = f
                 </div>
                 <div className="text-center text-[10px] text-neutral-400 uppercase mt-2 font-bold">8-WAY JLF</div>
               </div>
-              <div className="grid grid-cols-3 gap-3">
+              <div className={`grid gap-3 ${isMobileView ? "grid-cols-1" : "grid-cols-3"}`}>
                 {buttons.map((b) => (
                   <button
                     key={b.id}

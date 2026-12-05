@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Palmtree, Waves, Sun, Sparkles, Utensils, Heart, Calendar } from 'lucide-react';
 
@@ -22,6 +23,7 @@ const VILLAS: ResortVilla[] = [
 export const OverwaterBungalowTropicalResortWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedVilla, setSelectedVilla] = useState<ResortVilla>(VILLAS[0]);
 
   return (
@@ -30,7 +32,7 @@ export const OverwaterBungalowTropicalResortWebsite: React.FC<{ isStandalone?: b
       <div id="hero">
       {/* Top Banner */}
       <header className=" bg-[#0d222b]/95 backdrop-blur border-b border-teal-900/40 px-6 py-3.5">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

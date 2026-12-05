@@ -127,7 +127,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 21,
     "contrastGrade": "AAA",
     "lines": 83,
-    "bytes": 3532,
+    "bytes": 3548,
     "usesViewportHook": true
   },
   "maximalism": {
@@ -353,7 +353,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 5.3,
     "contrastGrade": "AA",
     "lines": 104,
-    "bytes": 5446,
+    "bytes": 5462,
     "usesViewportHook": true
   },
   "skeuomorphism": {
@@ -2784,7 +2784,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 15.4,
     "contrastGrade": "AAA",
     "lines": 64,
-    "bytes": 3582,
+    "bytes": 3620,
     "usesViewportHook": true
   },
   "modern-luxury": {
@@ -3305,7 +3305,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 21,
     "contrastGrade": "AAA",
     "lines": 38,
-    "bytes": 2117,
+    "bytes": 2245,
     "usesViewportHook": true
   },
   "international-typographic-style": {
@@ -3824,7 +3824,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 19.2,
     "contrastGrade": "AAA",
     "lines": 37,
-    "bytes": 1833,
+    "bytes": 1880,
     "usesViewportHook": true
   },
   "typography-first": {
@@ -3886,7 +3886,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 18.1,
     "contrastGrade": "AAA",
     "lines": 37,
-    "bytes": 1853,
+    "bytes": 1900,
     "usesViewportHook": true
   },
   "type-specimen": {
@@ -4166,7 +4166,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 21,
     "contrastGrade": "AAA",
     "lines": 36,
-    "bytes": 1853,
+    "bytes": 1900,
     "usesViewportHook": true
   },
   "kinetic-typography": {
@@ -4231,7 +4231,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 19.8,
     "contrastGrade": "AAA",
     "lines": 46,
-    "bytes": 2082,
+    "bytes": 2129,
     "usesViewportHook": true
   },
   "serif-editorial": {
@@ -5266,7 +5266,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 18,
     "contrastGrade": "AAA",
     "lines": 42,
-    "bytes": 2259,
+    "bytes": 2306,
     "usesViewportHook": true
   },
   "luxury": {
@@ -5346,7 +5346,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 16.4,
     "contrastGrade": "AAA",
     "lines": 117,
-    "bytes": 5644,
+    "bytes": 5660,
     "usesViewportHook": true
   },
   "quiet-luxury": {
@@ -5807,7 +5807,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 16.6,
     "contrastGrade": "AAA",
     "lines": 133,
-    "bytes": 5916,
+    "bytes": 5954,
     "usesViewportHook": true
   },
   "automotive-luxury": {
@@ -7259,7 +7259,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
       "animationClasses": 5
     },
     "responsive": {
-      "sm": 4,
+      "sm": 5,
       "md": 0,
       "lg": 0,
       "xl": 0
@@ -7284,7 +7284,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 14.8,
     "contrastGrade": "AAA",
     "lines": 169,
-    "bytes": 9445,
+    "bytes": 9477,
     "usesViewportHook": true
   },
   "workshop": {
@@ -8490,7 +8490,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 14.5,
     "contrastGrade": "AAA",
     "lines": 186,
-    "bytes": 8009,
+    "bytes": 8025,
     "usesViewportHook": true
   },
   "retro-terminal": {
@@ -8714,7 +8714,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 14,
     "contrastGrade": "AAA",
     "lines": 92,
-    "bytes": 4488,
+    "bytes": 4504,
     "usesViewportHook": true
   },
   "command-line": {
@@ -9183,7 +9183,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 13.7,
     "contrastGrade": "AAA",
     "lines": 132,
-    "bytes": 6556,
+    "bytes": 6572,
     "usesViewportHook": true
   },
   "matrix": {
@@ -10379,6 +10379,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
       "Stellar Science"
     ],
     "gridColumns": [
+      1,
       2,
       3,
       4
@@ -10428,7 +10429,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 9.8,
     "contrastGrade": "AAA",
     "lines": 75,
-    "bytes": 3732,
+    "bytes": 3770,
     "usesViewportHook": true
   },
   "hard-sci-fi": {
@@ -10672,7 +10673,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 15.7,
     "contrastGrade": "AAA",
     "lines": 85,
-    "bytes": 4550,
+    "bytes": 4561,
     "usesViewportHook": true
   },
   "mission-control-2": {
@@ -12385,7 +12386,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 17.2,
     "contrastGrade": "AAA",
     "lines": 125,
-    "bytes": 6055,
+    "bytes": 6071,
     "usesViewportHook": true
   },
   "y2k": {
@@ -12724,7 +12725,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 18.7,
     "contrastGrade": "AAA",
     "lines": 152,
-    "bytes": 8032,
+    "bytes": 8070,
     "usesViewportHook": true
   },
   "web-2-0": {
@@ -13100,8 +13101,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 11.5,
     "contrastGrade": "AAA",
-    "lines": 76,
-    "bytes": 3838,
+    "lines": 78,
+    "bytes": 3908,
     "usesViewportHook": true
   },
   "2000s-web": {
@@ -13657,7 +13658,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 18.3,
     "contrastGrade": "AAA",
     "lines": 190,
-    "bytes": 9433,
+    "bytes": 9471,
     "usesViewportHook": true
   },
   "dos": {
@@ -19554,6 +19555,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "gridColumns": [
       1,
       12,
+      2,
       3
     ],
     "style": "Flat bordered grid",
@@ -19588,7 +19590,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
       "backdropBlur": 0,
       "blur": 0,
       "shadows": 1,
-      "borders": 30,
+      "borders": 31,
       "rounded": 0,
       "opacityLayers": 0
     },
@@ -19601,7 +19603,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 17,
     "contrastGrade": "AAA",
     "lines": 139,
-    "bytes": 7653,
+    "bytes": 7800,
     "usesViewportHook": true
   },
   "constructivism": {
@@ -20104,7 +20106,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
       "animationClasses": 0
     },
     "responsive": {
-      "sm": 11,
+      "sm": 12,
       "md": 0,
       "lg": 0,
       "xl": 0
@@ -20122,7 +20124,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 21,
     "contrastGrade": "AAA",
     "lines": 140,
-    "bytes": 6464,
+    "bytes": 6474,
     "usesViewportHook": true
   },
   "swiss-style": {
@@ -21753,7 +21755,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 18.2,
     "contrastGrade": "AAA",
     "lines": 112,
-    "bytes": 5733,
+    "bytes": 5771,
     "usesViewportHook": true
   },
   "streetwear": {
@@ -22930,7 +22932,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 15.8,
     "contrastGrade": "AAA",
     "lines": 133,
-    "bytes": 7802,
+    "bytes": 7840,
     "usesViewportHook": true
   },
   "dungeon": {
@@ -34649,8 +34651,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 17.9,
     "contrastGrade": "AAA",
-    "lines": 242,
-    "bytes": 12687,
+    "lines": 244,
+    "bytes": 12816,
     "usesViewportHook": true
   },
   "friendly": {
@@ -34722,8 +34724,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 21,
     "contrastGrade": "AAA",
-    "lines": 271,
-    "bytes": 11891,
+    "lines": 273,
+    "bytes": 12058,
     "usesViewportHook": true
   },
   "cute": {
@@ -34777,7 +34779,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
       "animationClasses": 1
     },
     "responsive": {
-      "sm": 1,
+      "sm": 2,
       "md": 4,
       "lg": 1,
       "xl": 0
@@ -34794,8 +34796,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 21,
     "contrastGrade": "AAA",
-    "lines": 204,
-    "bytes": 9021,
+    "lines": 206,
+    "bytes": 9160,
     "usesViewportHook": true
   },
   "soft": {
@@ -34869,8 +34871,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 21,
     "contrastGrade": "AAA",
-    "lines": 152,
-    "bytes": 7862,
+    "lines": 154,
+    "bytes": 7991,
     "usesViewportHook": true
   },
   "colorful": {
@@ -34952,8 +34954,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 21,
     "contrastGrade": "AAA",
-    "lines": 197,
-    "bytes": 9326,
+    "lines": 199,
+    "bytes": 9455,
     "usesViewportHook": true
   },
   "bubble": {
@@ -35024,8 +35026,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 21,
     "contrastGrade": "AAA",
-    "lines": 159,
-    "bytes": 7422,
+    "lines": 161,
+    "bytes": 7551,
     "usesViewportHook": true
   },
   "toy": {
@@ -35097,8 +35099,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 21,
     "contrastGrade": "AAA",
-    "lines": 192,
-    "bytes": 8346,
+    "lines": 194,
+    "bytes": 8513,
     "usesViewportHook": true
   },
   "candy": {
@@ -35171,8 +35173,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 21,
     "contrastGrade": "AAA",
-    "lines": 210,
-    "bytes": 9018,
+    "lines": 212,
+    "bytes": 9147,
     "usesViewportHook": true
   },
   "pastel": {
@@ -35244,8 +35246,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 21,
     "contrastGrade": "AAA",
-    "lines": 172,
-    "bytes": 6978,
+    "lines": 174,
+    "bytes": 7107,
     "usesViewportHook": true
   },
   "sticker": {
@@ -35317,8 +35319,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 21,
     "contrastGrade": "AAA",
-    "lines": 212,
-    "bytes": 8505,
+    "lines": 214,
+    "bytes": 8634,
     "usesViewportHook": true
   },
   "illustrative": {
@@ -35391,8 +35393,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 13.7,
     "contrastGrade": "AAA",
-    "lines": 170,
-    "bytes": 7397,
+    "lines": 172,
+    "bytes": 7526,
     "usesViewportHook": true
   },
   "mascot": {
@@ -35468,8 +35470,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 17.9,
     "contrastGrade": "AAA",
-    "lines": 171,
-    "bytes": 7152,
+    "lines": 173,
+    "bytes": 7281,
     "usesViewportHook": true
   },
   "character-driven": {
@@ -35541,8 +35543,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 21,
     "contrastGrade": "AAA",
-    "lines": 232,
-    "bytes": 10202,
+    "lines": 234,
+    "bytes": 10369,
     "usesViewportHook": true
   },
   "cartoon": {
@@ -35621,8 +35623,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 17.7,
     "contrastGrade": "AAA",
-    "lines": 145,
-    "bytes": 7439,
+    "lines": 147,
+    "bytes": 7568,
     "usesViewportHook": true
   },
   "children-s-editorial": {
@@ -35696,8 +35698,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 17.9,
     "contrastGrade": "AAA",
-    "lines": 185,
-    "bytes": 8325,
+    "lines": 187,
+    "bytes": 8454,
     "usesViewportHook": true
   },
   "youthful": {
@@ -35772,8 +35774,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 21,
     "contrastGrade": "AAA",
-    "lines": 183,
-    "bytes": 7498,
+    "lines": 185,
+    "bytes": 7627,
     "usesViewportHook": true
   },
   "fun-tech": {
@@ -35847,8 +35849,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 17.9,
     "contrastGrade": "AAA",
-    "lines": 165,
-    "bytes": 7492,
+    "lines": 167,
+    "bytes": 7621,
     "usesViewportHook": true
   },
   "consumer-app": {
@@ -35916,8 +35918,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 21,
     "contrastGrade": "AAA",
-    "lines": 158,
-    "bytes": 7456,
+    "lines": 160,
+    "bytes": 7585,
     "usesViewportHook": true
   },
   "social-app": {
@@ -35971,7 +35973,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
       "animationClasses": 2
     },
     "responsive": {
-      "sm": 0,
+      "sm": 1,
       "md": 5,
       "lg": 0,
       "xl": 0
@@ -35988,8 +35990,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 21,
     "contrastGrade": "AAA",
-    "lines": 189,
-    "bytes": 8176,
+    "lines": 191,
+    "bytes": 8315,
     "usesViewportHook": true
   },
   "lifestyle": {
@@ -36070,8 +36072,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 13.4,
     "contrastGrade": "AAA",
-    "lines": 170,
-    "bytes": 7066,
+    "lines": 172,
+    "bytes": 7195,
     "usesViewportHook": true
   },
   "corporate": {
@@ -36142,8 +36144,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 21,
     "contrastGrade": "AAA",
-    "lines": 148,
-    "bytes": 7032,
+    "lines": 150,
+    "bytes": 7161,
     "usesViewportHook": true
   },
   "enterprise": {
@@ -36207,7 +36209,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
       "animationClasses": 0
     },
     "responsive": {
-      "sm": 0,
+      "sm": 1,
       "md": 4,
       "lg": 1,
       "xl": 0
@@ -36224,8 +36226,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.2,
     "contrastGrade": "AAA",
-    "lines": 149,
-    "bytes": 7532,
+    "lines": 151,
+    "bytes": 7709,
     "usesViewportHook": true
   },
   "institutional": {
@@ -36288,7 +36290,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
       "animationClasses": 0
     },
     "responsive": {
-      "sm": 0,
+      "sm": 1,
       "md": 5,
       "lg": 0,
       "xl": 0
@@ -36305,8 +36307,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 18.3,
     "contrastGrade": "AAA",
-    "lines": 138,
-    "bytes": 7322,
+    "lines": 140,
+    "bytes": 7461,
     "usesViewportHook": true
   },
   "consulting": {
@@ -36377,8 +36379,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 16.5,
     "contrastGrade": "AAA",
-    "lines": 137,
-    "bytes": 6259,
+    "lines": 139,
+    "bytes": 6388,
     "usesViewportHook": true
   },
   "financial": {
@@ -36455,8 +36457,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.9,
     "contrastGrade": "AAA",
-    "lines": 144,
-    "bytes": 7309,
+    "lines": 146,
+    "bytes": 7438,
     "usesViewportHook": true
   },
   "banking": {
@@ -36535,8 +36537,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.4,
     "contrastGrade": "AAA",
-    "lines": 119,
-    "bytes": 6115,
+    "lines": 121,
+    "bytes": 6244,
     "usesViewportHook": true
   },
   "legal": {
@@ -36617,8 +36619,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 5.7,
     "contrastGrade": "AA",
-    "lines": 136,
-    "bytes": 6363,
+    "lines": 138,
+    "bytes": 6492,
     "usesViewportHook": true
   },
   "government": {
@@ -36692,8 +36694,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 15.3,
     "contrastGrade": "AAA",
-    "lines": 145,
-    "bytes": 7245,
+    "lines": 147,
+    "bytes": 7374,
     "usesViewportHook": true
   },
   "professional-services": {
@@ -36767,8 +36769,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.9,
     "contrastGrade": "AAA",
-    "lines": 141,
-    "bytes": 6447,
+    "lines": 143,
+    "bytes": 6576,
     "usesViewportHook": true
   },
   "executive-2": {
@@ -36804,6 +36806,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
       "Consolidated Enterprise Performance Matrix"
     ],
     "gridColumns": [
+      1,
       2
     ],
     "style": "Dark minimal",
@@ -36828,7 +36831,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
       "animationClasses": 0
     },
     "responsive": {
-      "sm": 0,
+      "sm": 1,
       "md": 5,
       "lg": 0,
       "xl": 0
@@ -36845,8 +36848,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 18.9,
     "contrastGrade": "AAA",
-    "lines": 161,
-    "bytes": 8247,
+    "lines": 163,
+    "bytes": 8424,
     "usesViewportHook": true
   },
   "b2b-saas": {
@@ -36919,8 +36922,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.4,
     "contrastGrade": "AAA",
-    "lines": 150,
-    "bytes": 7169,
+    "lines": 152,
+    "bytes": 7298,
     "usesViewportHook": true
   },
   "enterprise-saas": {
@@ -36978,7 +36981,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
       "animationClasses": 0
     },
     "responsive": {
-      "sm": 0,
+      "sm": 1,
       "md": 4,
       "lg": 0,
       "xl": 0
@@ -36995,8 +36998,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.6,
     "contrastGrade": "AAA",
-    "lines": 145,
-    "bytes": 7343,
+    "lines": 147,
+    "bytes": 7482,
     "usesViewportHook": true
   },
   "data-enterprise": {
@@ -37069,8 +37072,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.8,
     "contrastGrade": "AAA",
-    "lines": 162,
-    "bytes": 7688,
+    "lines": 164,
+    "bytes": 7817,
     "usesViewportHook": true
   },
   "operations": {
@@ -37144,8 +37147,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.2,
     "contrastGrade": "AAA",
-    "lines": 163,
-    "bytes": 8052,
+    "lines": 165,
+    "bytes": 8181,
     "usesViewportHook": true
   },
   "business-intelligence": {
@@ -37223,8 +37226,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 18.7,
     "contrastGrade": "AAA",
-    "lines": 132,
-    "bytes": 6639,
+    "lines": 134,
+    "bytes": 6768,
     "usesViewportHook": true
   },
   "analytics": {
@@ -37297,8 +37300,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.8,
     "contrastGrade": "AAA",
-    "lines": 143,
-    "bytes": 6816,
+    "lines": 145,
+    "bytes": 6945,
     "usesViewportHook": true
   },
   "productivity": {
@@ -37372,8 +37375,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 18.9,
     "contrastGrade": "AAA",
-    "lines": 163,
-    "bytes": 7097,
+    "lines": 165,
+    "bytes": 7226,
     "usesViewportHook": true
   },
   "workflow": {
@@ -37447,8 +37450,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 18.7,
     "contrastGrade": "AAA",
-    "lines": 141,
-    "bytes": 6291,
+    "lines": 143,
+    "bytes": 6420,
     "usesViewportHook": true
   },
   "project-management": {
@@ -37519,8 +37522,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.1,
     "contrastGrade": "AAA",
-    "lines": 120,
-    "bytes": 5465,
+    "lines": 122,
+    "bytes": 5594,
     "usesViewportHook": true
   },
   "developer-saas": {
@@ -37592,8 +37595,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.4,
     "contrastGrade": "AAA",
-    "lines": 137,
-    "bytes": 6337,
+    "lines": 139,
+    "bytes": 6466,
     "usesViewportHook": true
   },
   "financial-terminal": {
@@ -37747,8 +37750,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 20.2,
     "contrastGrade": "AAA",
-    "lines": 145,
-    "bytes": 6738,
+    "lines": 147,
+    "bytes": 6905,
     "usesViewportHook": true
   },
   "bloomberg-style": {
@@ -37813,8 +37816,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 9.8,
     "contrastGrade": "AAA",
-    "lines": 131,
-    "bytes": 6095,
+    "lines": 133,
+    "bytes": 6318,
     "usesViewportHook": true
   },
   "quantitative": {
@@ -37890,8 +37893,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 20,
     "contrastGrade": "AAA",
-    "lines": 136,
-    "bytes": 6887,
+    "lines": 138,
+    "bytes": 7016,
     "usesViewportHook": true
   },
   "market-data": {
@@ -37963,8 +37966,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.9,
     "contrastGrade": "AAA",
-    "lines": 103,
-    "bytes": 4921,
+    "lines": 105,
+    "bytes": 5050,
     "usesViewportHook": true
   },
   "crypto": {
@@ -38119,8 +38122,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 20,
     "contrastGrade": "AAA",
-    "lines": 145,
-    "bytes": 7144,
+    "lines": 147,
+    "bytes": 7273,
     "usesViewportHook": true
   },
   "fintech": {
@@ -38191,8 +38194,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.9,
     "contrastGrade": "AAA",
-    "lines": 131,
-    "bytes": 6622,
+    "lines": 133,
+    "bytes": 6767,
     "usesViewportHook": true
   },
   "banking-2": {
@@ -38265,8 +38268,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.1,
     "contrastGrade": "AAA",
-    "lines": 115,
-    "bytes": 5652,
+    "lines": 117,
+    "bytes": 5781,
     "usesViewportHook": true
   },
   "accounting": {
@@ -38427,8 +38430,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 15.8,
     "contrastGrade": "AAA",
-    "lines": 115,
-    "bytes": 6007,
+    "lines": 117,
+    "bytes": 6136,
     "usesViewportHook": true
   },
   "investment": {
@@ -38463,6 +38466,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
       "High-Conviction Frontier Tech Allocations"
     ],
     "gridColumns": [
+      1,
       2
     ],
     "style": "Flat bordered grid",
@@ -38487,7 +38491,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
       "animationClasses": 0
     },
     "responsive": {
-      "sm": 0,
+      "sm": 1,
       "md": 4,
       "lg": 0,
       "xl": 0
@@ -38504,8 +38508,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.4,
     "contrastGrade": "AAA",
-    "lines": 135,
-    "bytes": 6808,
+    "lines": 137,
+    "bytes": 6985,
     "usesViewportHook": true
   },
   "risk-management": {
@@ -38582,8 +38586,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.8,
     "contrastGrade": "AAA",
-    "lines": 119,
-    "bytes": 5974,
+    "lines": 121,
+    "bytes": 6103,
     "usesViewportHook": true
   },
   "economic": {
@@ -38660,8 +38664,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 18.7,
     "contrastGrade": "AAA",
-    "lines": 125,
-    "bytes": 6601,
+    "lines": 127,
+    "bytes": 6730,
     "usesViewportHook": true
   },
   "data-visualization": {
@@ -38738,8 +38742,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.7,
     "contrastGrade": "AAA",
-    "lines": 125,
-    "bytes": 5764,
+    "lines": 127,
+    "bytes": 5893,
     "usesViewportHook": true
   },
   "data-dense": {
@@ -38813,8 +38817,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 20.3,
     "contrastGrade": "AAA",
-    "lines": 106,
-    "bytes": 5307,
+    "lines": 108,
+    "bytes": 5436,
     "usesViewportHook": true
   },
   "scientific-dashboard": {
@@ -38887,8 +38891,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 20.2,
     "contrastGrade": "AAA",
-    "lines": 133,
-    "bytes": 6625,
+    "lines": 135,
+    "bytes": 6754,
     "usesViewportHook": true
   },
   "observability": {
@@ -38960,8 +38964,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.9,
     "contrastGrade": "AAA",
-    "lines": 110,
-    "bytes": 5200,
+    "lines": 112,
+    "bytes": 5329,
     "usesViewportHook": true
   },
   "monitoring": {
@@ -39033,8 +39037,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 20,
     "contrastGrade": "AAA",
-    "lines": 102,
-    "bytes": 4834,
+    "lines": 104,
+    "bytes": 4963,
     "usesViewportHook": true
   },
   "clinical": {
@@ -39104,8 +39108,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 20.1,
     "contrastGrade": "AAA",
-    "lines": 105,
-    "bytes": 5466,
+    "lines": 107,
+    "bytes": 5595,
     "usesViewportHook": true
   },
   "medical": {
@@ -39139,6 +39143,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
       "ST. JUDE LEVEL-1 TRAUMA CENTER TRIAGE"
     ],
     "gridColumns": [
+      1,
       4
     ],
     "style": "Terminal console",
@@ -39180,8 +39185,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.7,
     "contrastGrade": "AAA",
-    "lines": 127,
-    "bytes": 6852,
+    "lines": 129,
+    "bytes": 7019,
     "usesViewportHook": true
   },
   "healthcare": {
@@ -39252,8 +39257,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 20,
     "contrastGrade": "AAA",
-    "lines": 108,
-    "bytes": 5389,
+    "lines": 110,
+    "bytes": 5518,
     "usesViewportHook": true
   },
   "pharmaceutical": {
@@ -39325,8 +39330,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.8,
     "contrastGrade": "AAA",
-    "lines": 102,
-    "bytes": 5040,
+    "lines": 104,
+    "bytes": 5169,
     "usesViewportHook": true
   },
   "laboratory": {
@@ -39398,8 +39403,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 20,
     "contrastGrade": "AAA",
-    "lines": 100,
-    "bytes": 4586,
+    "lines": 102,
+    "bytes": 4715,
     "usesViewportHook": true
   },
   "scientific": {
@@ -39472,8 +39477,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 20.3,
     "contrastGrade": "AAA",
-    "lines": 129,
-    "bytes": 6512,
+    "lines": 131,
+    "bytes": 6641,
     "usesViewportHook": true
   },
   "research": {
@@ -39554,8 +39559,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.7,
     "contrastGrade": "AAA",
-    "lines": 250,
-    "bytes": 12668,
+    "lines": 252,
+    "bytes": 12797,
     "usesViewportHook": true
   },
   "biotech": {
@@ -39637,8 +39642,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.6,
     "contrastGrade": "AAA",
-    "lines": 206,
-    "bytes": 11706,
+    "lines": 208,
+    "bytes": 11873,
     "usesViewportHook": true
   },
   "genomics": {
@@ -39718,8 +39723,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.9,
     "contrastGrade": "AAA",
-    "lines": 168,
-    "bytes": 9218,
+    "lines": 170,
+    "bytes": 9347,
     "usesViewportHook": true
   },
   "microscopy": {
@@ -39797,8 +39802,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 20,
     "contrastGrade": "AAA",
-    "lines": 169,
-    "bytes": 8173,
+    "lines": 171,
+    "bytes": 8340,
     "usesViewportHook": true
   },
   "medical-instrument": {
@@ -39875,8 +39880,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.4,
     "contrastGrade": "AAA",
-    "lines": 175,
-    "bytes": 9393,
+    "lines": 177,
+    "bytes": 9522,
     "usesViewportHook": true
   },
   "hospital": {
@@ -39950,8 +39955,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 20.1,
     "contrastGrade": "AAA",
-    "lines": 184,
-    "bytes": 9638,
+    "lines": 186,
+    "bytes": 9805,
     "usesViewportHook": true
   },
   "diagnostics": {
@@ -40028,8 +40033,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.4,
     "contrastGrade": "AAA",
-    "lines": 191,
-    "bytes": 10463,
+    "lines": 193,
+    "bytes": 10592,
     "usesViewportHook": true
   },
   "clinical-dashboard": {
@@ -40193,8 +40198,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 8.8,
     "contrastGrade": "AAA",
-    "lines": 208,
-    "bytes": 9838,
+    "lines": 210,
+    "bytes": 10043,
     "usesViewportHook": true
   },
   "bioinformatics": {
@@ -40269,8 +40274,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 20,
     "contrastGrade": "AAA",
-    "lines": 158,
-    "bytes": 8365,
+    "lines": 160,
+    "bytes": 8494,
     "usesViewportHook": true
   },
   "neural-brain": {
@@ -40347,8 +40352,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 20.3,
     "contrastGrade": "AAA",
-    "lines": 186,
-    "bytes": 10182,
+    "lines": 188,
+    "bytes": 10311,
     "usesViewportHook": true
   },
   "molecular": {
@@ -40425,8 +40430,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 20,
     "contrastGrade": "AAA",
-    "lines": 175,
-    "bytes": 9237,
+    "lines": 177,
+    "bytes": 9366,
     "usesViewportHook": true
   },
   "academic-2": {
@@ -40497,8 +40502,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 14.7,
     "contrastGrade": "AAA",
-    "lines": 143,
-    "bytes": 7748,
+    "lines": 145,
+    "bytes": 7877,
     "usesViewportHook": true
   },
   "university": {
@@ -40577,8 +40582,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 9.7,
     "contrastGrade": "AAA",
-    "lines": 163,
-    "bytes": 8538,
+    "lines": 165,
+    "bytes": 8667,
     "usesViewportHook": true
   },
   "research-2": {
@@ -40655,8 +40660,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.5,
     "contrastGrade": "AAA",
-    "lines": 155,
-    "bytes": 8319,
+    "lines": 157,
+    "bytes": 8448,
     "usesViewportHook": true
   },
   "library": {
@@ -40725,8 +40730,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 13.7,
     "contrastGrade": "AAA",
-    "lines": 147,
-    "bytes": 7765,
+    "lines": 149,
+    "bytes": 7894,
     "usesViewportHook": true
   },
   "knowledge-base": {
@@ -40796,8 +40801,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 20.1,
     "contrastGrade": "AAA",
-    "lines": 161,
-    "bytes": 8425,
+    "lines": 163,
+    "bytes": 8554,
     "usesViewportHook": true
   },
   "documentation": {
@@ -40873,8 +40878,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 18.9,
     "contrastGrade": "AAA",
-    "lines": 209,
-    "bytes": 8590,
+    "lines": 211,
+    "bytes": 8719,
     "usesViewportHook": true
   },
   "textbook": {
@@ -40951,8 +40956,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 4.6,
     "contrastGrade": "AA",
-    "lines": 149,
-    "bytes": 7675,
+    "lines": 151,
+    "bytes": 7804,
     "usesViewportHook": true
   },
   "learning-platform": {
@@ -41031,8 +41036,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.5,
     "contrastGrade": "AAA",
-    "lines": 179,
-    "bytes": 9496,
+    "lines": 181,
+    "bytes": 9625,
     "usesViewportHook": true
   },
   "online-course": {
@@ -41107,8 +41112,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.8,
     "contrastGrade": "AAA",
-    "lines": 142,
-    "bytes": 7894,
+    "lines": 144,
+    "bytes": 8023,
     "usesViewportHook": true
   },
   "study": {
@@ -41183,8 +41188,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19,
     "contrastGrade": "AAA",
-    "lines": 246,
-    "bytes": 11348,
+    "lines": 248,
+    "bytes": 11477,
     "usesViewportHook": true
   },
   "flashcard": {
@@ -41217,6 +41222,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "lede": "Leitner 5-Box Memory Retention & Active Recall Trainer",
     "headings": [],
     "gridColumns": [
+      1,
       4
     ],
     "style": "Dark minimal",
@@ -41258,8 +41264,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.1,
     "contrastGrade": "AAA",
-    "lines": 157,
-    "bytes": 7859,
+    "lines": 159,
+    "bytes": 8026,
     "usesViewportHook": true
   },
   "scholarly": {
@@ -41332,8 +41338,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 13,
     "contrastGrade": "AAA",
-    "lines": 133,
-    "bytes": 6004,
+    "lines": 135,
+    "bytes": 6133,
     "usesViewportHook": true
   },
   "scientific-publishing": {
@@ -41405,8 +41411,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 9.7,
     "contrastGrade": "AAA",
-    "lines": 122,
-    "bytes": 6180,
+    "lines": 124,
+    "bytes": 6309,
     "usesViewportHook": true
   },
   "educational-editorial": {
@@ -41476,8 +41482,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.8,
     "contrastGrade": "AAA",
-    "lines": 94,
-    "bytes": 5000,
+    "lines": 96,
+    "bytes": 5129,
     "usesViewportHook": true
   },
   "lecture": {
@@ -41554,8 +41560,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 18.9,
     "contrastGrade": "AAA",
-    "lines": 158,
-    "bytes": 8097,
+    "lines": 160,
+    "bytes": 8226,
     "usesViewportHook": true
   },
   "reference": {
@@ -41631,8 +41637,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 20.3,
     "contrastGrade": "AAA",
-    "lines": 126,
-    "bytes": 6731,
+    "lines": 128,
+    "bytes": 6860,
     "usesViewportHook": true
   },
   "travel-editorial": {
@@ -41707,8 +41713,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.8,
     "contrastGrade": "AAA",
-    "lines": 122,
-    "bytes": 6211,
+    "lines": 124,
+    "bytes": 6340,
     "usesViewportHook": true
   },
   "travel-journal": {
@@ -41780,8 +41786,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 14.2,
     "contrastGrade": "AAA",
-    "lines": 126,
-    "bytes": 6624,
+    "lines": 128,
+    "bytes": 6753,
     "usesViewportHook": true
   },
   "map": {
@@ -41940,8 +41946,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 13.6,
     "contrastGrade": "AAA",
-    "lines": 178,
-    "bytes": 9654,
+    "lines": 180,
+    "bytes": 9783,
     "usesViewportHook": true
   },
   "atlas": {
@@ -42016,8 +42022,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.1,
     "contrastGrade": "AAA",
-    "lines": 169,
-    "bytes": 8787,
+    "lines": 171,
+    "bytes": 8916,
     "usesViewportHook": true
   },
   "expedition": {
@@ -42094,8 +42100,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.9,
     "contrastGrade": "AAA",
-    "lines": 168,
-    "bytes": 8519,
+    "lines": 170,
+    "bytes": 8648,
     "usesViewportHook": true
   },
   "adventure": {
@@ -42176,8 +42182,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.2,
     "contrastGrade": "AAA",
-    "lines": 144,
-    "bytes": 7853,
+    "lines": 146,
+    "bytes": 7982,
     "usesViewportHook": true
   },
   "road-trip": {
@@ -42254,8 +42260,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 18.6,
     "contrastGrade": "AAA",
-    "lines": 124,
-    "bytes": 6329,
+    "lines": 126,
+    "bytes": 6458,
     "usesViewportHook": true
   },
   "outdoor": {
@@ -42329,8 +42335,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.2,
     "contrastGrade": "AAA",
-    "lines": 128,
-    "bytes": 6537,
+    "lines": 130,
+    "bytes": 6666,
     "usesViewportHook": true
   },
   "national-park": {
@@ -42411,8 +42417,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 11.5,
     "contrastGrade": "AAA",
-    "lines": 136,
-    "bytes": 7031,
+    "lines": 138,
+    "bytes": 7160,
     "usesViewportHook": true
   },
   "urban-explorer": {
@@ -42489,8 +42495,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 15,
     "contrastGrade": "AAA",
-    "lines": 115,
-    "bytes": 5940,
+    "lines": 117,
+    "bytes": 6069,
     "usesViewportHook": true
   },
   "hospitality": {
@@ -42563,8 +42569,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 16.7,
     "contrastGrade": "AAA",
-    "lines": 123,
-    "bytes": 6454,
+    "lines": 125,
+    "bytes": 6583,
     "usesViewportHook": true
   },
   "hotel": {
@@ -42640,8 +42646,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 17,
     "contrastGrade": "AAA",
-    "lines": 136,
-    "bytes": 6686,
+    "lines": 138,
+    "bytes": 6815,
     "usesViewportHook": true
   },
   "resort": {
@@ -42720,8 +42726,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 18.4,
     "contrastGrade": "AAA",
-    "lines": 122,
-    "bytes": 6342,
+    "lines": 124,
+    "bytes": 6471,
     "usesViewportHook": true
   },
   "airline": {
@@ -42799,8 +42805,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.4,
     "contrastGrade": "AAA",
-    "lines": 142,
-    "bytes": 7514,
+    "lines": 144,
+    "bytes": 7643,
     "usesViewportHook": true
   },
   "aviation": {
@@ -42879,8 +42885,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 15.5,
     "contrastGrade": "AAA",
-    "lines": 137,
-    "bytes": 7570,
+    "lines": 139,
+    "bytes": 7699,
     "usesViewportHook": true
   },
   "maritime": {
@@ -42957,8 +42963,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.4,
     "contrastGrade": "AAA",
-    "lines": 153,
-    "bytes": 7849,
+    "lines": 155,
+    "bytes": 7978,
     "usesViewportHook": true
   },
   "navigation": {
@@ -43035,8 +43041,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 13.5,
     "contrastGrade": "AAA",
-    "lines": 135,
-    "bytes": 6737,
+    "lines": 137,
+    "bytes": 6866,
     "usesViewportHook": true
   },
   "geospatial": {
@@ -43112,8 +43118,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.7,
     "contrastGrade": "AAA",
-    "lines": 148,
-    "bytes": 7377,
+    "lines": 150,
+    "bytes": 7506,
     "usesViewportHook": true
   },
   "restaurant": {
@@ -43184,8 +43190,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 16.6,
     "contrastGrade": "AAA",
-    "lines": 101,
-    "bytes": 5086,
+    "lines": 103,
+    "bytes": 5215,
     "usesViewportHook": true
   },
   "fine-dining": {
@@ -43340,8 +43346,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 15.6,
     "contrastGrade": "AAA",
-    "lines": 147,
-    "bytes": 7394,
+    "lines": 149,
+    "bytes": 7523,
     "usesViewportHook": true
   },
   "bakery": {
@@ -43416,8 +43422,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.5,
     "contrastGrade": "AAA",
-    "lines": 113,
-    "bytes": 5688,
+    "lines": 115,
+    "bytes": 5817,
     "usesViewportHook": true
   },
   "food-magazine": {
@@ -43488,8 +43494,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.8,
     "contrastGrade": "AAA",
-    "lines": 85,
-    "bytes": 4384,
+    "lines": 87,
+    "bytes": 4513,
     "usesViewportHook": true
   },
   "recipe": {
@@ -43565,8 +43571,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.8,
     "contrastGrade": "AAA",
-    "lines": 178,
-    "bytes": 8680,
+    "lines": 180,
+    "bytes": 8809,
     "usesViewportHook": true
   },
   "culinary": {
@@ -43647,8 +43653,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 18.8,
     "contrastGrade": "AAA",
-    "lines": 139,
-    "bytes": 7569,
+    "lines": 141,
+    "bytes": 7698,
     "usesViewportHook": true
   },
   "gourmet": {
@@ -43725,8 +43731,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 17.1,
     "contrastGrade": "AAA",
-    "lines": 124,
-    "bytes": 6357,
+    "lines": 126,
+    "bytes": 6486,
     "usesViewportHook": true
   },
   "organic-food": {
@@ -43801,8 +43807,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.8,
     "contrastGrade": "AAA",
-    "lines": 114,
-    "bytes": 5985,
+    "lines": 116,
+    "bytes": 6114,
     "usesViewportHook": true
   },
   "farm-to-table": {
@@ -43876,8 +43882,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 15.9,
     "contrastGrade": "AAA",
-    "lines": 113,
-    "bytes": 5768,
+    "lines": 115,
+    "bytes": 5897,
     "usesViewportHook": true
   },
   "hospitality-2": {
@@ -43959,8 +43965,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 4.3,
     "contrastGrade": "AA-large",
-    "lines": 112,
-    "bytes": 5680,
+    "lines": 114,
+    "bytes": 5809,
     "usesViewportHook": true
   },
   "bar-lounge": {
@@ -44039,8 +44045,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 16.5,
     "contrastGrade": "AAA",
-    "lines": 126,
-    "bytes": 6305,
+    "lines": 128,
+    "bytes": 6434,
     "usesViewportHook": true
   },
   "coffee": {
@@ -44199,8 +44205,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 16.7,
     "contrastGrade": "AAA",
-    "lines": 130,
-    "bytes": 6604,
+    "lines": 132,
+    "bytes": 6733,
     "usesViewportHook": true
   },
   "luxury-hospitality": {
@@ -44283,8 +44289,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 16.6,
     "contrastGrade": "AAA",
-    "lines": 126,
-    "bytes": 6556,
+    "lines": 128,
+    "bytes": 6685,
     "usesViewportHook": true
   },
   "street-food": {
@@ -44365,8 +44371,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 20.1,
     "contrastGrade": "AAA",
-    "lines": 125,
-    "bytes": 6296,
+    "lines": 127,
+    "bytes": 6425,
     "usesViewportHook": true
   },
   "indie-web": {
@@ -44438,8 +44444,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 13,
     "contrastGrade": "AAA",
-    "lines": 107,
-    "bytes": 5503,
+    "lines": 109,
+    "bytes": 5632,
     "usesViewportHook": true
   },
   "web-experimentalist": {
@@ -44497,7 +44503,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
       "animationClasses": 2
     },
     "responsive": {
-      "sm": 9,
+      "sm": 10,
       "md": 4,
       "lg": 6,
       "xl": 0
@@ -44527,8 +44533,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 9.2,
     "contrastGrade": "AAA",
-    "lines": 337,
-    "bytes": 16073,
+    "lines": 339,
+    "bytes": 16207,
     "usesViewportHook": true
   },
   "digital-art-gallery": {
@@ -44619,8 +44625,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 20,
     "contrastGrade": "AAA",
-    "lines": 295,
-    "bytes": 14625,
+    "lines": 297,
+    "bytes": 14754,
     "usesViewportHook": true
   },
   "internet-core": {
@@ -44714,8 +44720,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 15.4,
     "contrastGrade": "AAA",
-    "lines": 240,
-    "bytes": 12728,
+    "lines": 242,
+    "bytes": 12879,
     "usesViewportHook": true
   },
   "neo-web": {
@@ -44802,8 +44808,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 19.9,
     "contrastGrade": "AAA",
-    "lines": 247,
-    "bytes": 12199,
+    "lines": 249,
+    "bytes": 12366,
     "usesViewportHook": true
   },
   "creative-coding": {
@@ -44860,7 +44866,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
       "animationClasses": 2
     },
     "responsive": {
-      "sm": 3,
+      "sm": 7,
       "md": 0,
       "lg": 3,
       "xl": 0
@@ -44890,8 +44896,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 18.9,
     "contrastGrade": "AAA",
-    "lines": 299,
-    "bytes": 12935,
+    "lines": 301,
+    "bytes": 13118,
     "usesViewportHook": true
   },
   "design-studio": {
@@ -44987,8 +44993,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 19.9,
     "contrastGrade": "AAA",
-    "lines": 244,
-    "bytes": 11699,
+    "lines": 246,
+    "bytes": 11828,
     "usesViewportHook": true
   },
   "creative-agency": {
@@ -45079,8 +45085,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 19.3,
     "contrastGrade": "AAA",
-    "lines": 233,
-    "bytes": 11250,
+    "lines": 235,
+    "bytes": 11417,
     "usesViewportHook": true
   },
   "portfolio-2": {
@@ -45169,8 +45175,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 18.7,
     "contrastGrade": "AAA",
-    "lines": 197,
-    "bytes": 8723,
+    "lines": 199,
+    "bytes": 8852,
     "usesViewportHook": true
   },
   "personal-brand": {
@@ -45267,8 +45273,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 16.5,
     "contrastGrade": "AAA",
-    "lines": 231,
-    "bytes": 10454,
+    "lines": 233,
+    "bytes": 10583,
     "usesViewportHook": true
   },
   "creator-economy": {
@@ -45359,8 +45365,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 19.5,
     "contrastGrade": "AAA",
-    "lines": 271,
-    "bytes": 12504,
+    "lines": 273,
+    "bytes": 12633,
     "usesViewportHook": true
   },
   "music-artist": {
@@ -45446,8 +45452,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 20.4,
     "contrastGrade": "AAA",
-    "lines": 185,
-    "bytes": 9547,
+    "lines": 187,
+    "bytes": 9676,
     "usesViewportHook": true
   },
   "film": {
@@ -45535,8 +45541,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 19.8,
     "contrastGrade": "AAA",
-    "lines": 226,
-    "bytes": 10503,
+    "lines": 228,
+    "bytes": 10632,
     "usesViewportHook": true
   },
   "photography": {
@@ -45622,8 +45628,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 20.1,
     "contrastGrade": "AAA",
-    "lines": 203,
-    "bytes": 9234,
+    "lines": 205,
+    "bytes": 9363,
     "usesViewportHook": true
   },
   "digital-museum": {
@@ -45713,8 +45719,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 15.3,
     "contrastGrade": "AAA",
-    "lines": 228,
-    "bytes": 11230,
+    "lines": 230,
+    "bytes": 11359,
     "usesViewportHook": true
   },
   "online-archive": {
@@ -45801,8 +45807,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 18.9,
     "contrastGrade": "AAA",
-    "lines": 200,
-    "bytes": 8627,
+    "lines": 202,
+    "bytes": 8756,
     "usesViewportHook": true
   },
   "hud": {
@@ -45885,8 +45891,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 7.9,
     "contrastGrade": "AAA",
-    "lines": 195,
-    "bytes": 8576,
+    "lines": 197,
+    "bytes": 8705,
     "usesViewportHook": true
   },
   "control-panel": {
@@ -45973,8 +45979,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 17.8,
     "contrastGrade": "AAA",
-    "lines": 163,
-    "bytes": 8018,
+    "lines": 165,
+    "bytes": 8185,
     "usesViewportHook": true
   },
   "dashboard": {
@@ -46060,8 +46066,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 19.4,
     "contrastGrade": "AAA",
-    "lines": 189,
-    "bytes": 8591,
+    "lines": 191,
+    "bytes": 8720,
     "usesViewportHook": true
   },
   "command-center": {
@@ -46150,8 +46156,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 19.2,
     "contrastGrade": "AAA",
-    "lines": 166,
-    "bytes": 7056,
+    "lines": 168,
+    "bytes": 7185,
     "usesViewportHook": true
   },
   "instrument-panel": {
@@ -46236,8 +46242,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 20,
     "contrastGrade": "AAA",
-    "lines": 187,
-    "bytes": 8864,
+    "lines": 189,
+    "bytes": 9107,
     "usesViewportHook": true
   },
   "monitoring-system": {
@@ -46325,8 +46331,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 19.4,
     "contrastGrade": "AAA",
-    "lines": 226,
-    "bytes": 10215,
+    "lines": 228,
+    "bytes": 10344,
     "usesViewportHook": true
   },
   "ticketing": {
@@ -46413,8 +46419,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 19.7,
     "contrastGrade": "AAA",
-    "lines": 189,
-    "bytes": 9021,
+    "lines": 191,
+    "bytes": 9150,
     "usesViewportHook": true
   },
   "pos": {
@@ -46503,8 +46509,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 18.2,
     "contrastGrade": "AAA",
-    "lines": 240,
-    "bytes": 10912,
+    "lines": 242,
+    "bytes": 11079,
     "usesViewportHook": true
   },
   "inventory": {
@@ -46585,8 +46591,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 19,
     "contrastGrade": "AAA",
-    "lines": 144,
-    "bytes": 7055,
+    "lines": 146,
+    "bytes": 7184,
     "usesViewportHook": true
   },
   "map-interface": {
@@ -46750,8 +46756,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 19.2,
     "contrastGrade": "AAA",
-    "lines": 168,
-    "bytes": 7463,
+    "lines": 170,
+    "bytes": 7592,
     "usesViewportHook": true
   },
   "calendar-interface": {
@@ -46836,8 +46842,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 18.9,
     "contrastGrade": "AAA",
-    "lines": 139,
-    "bytes": 6635,
+    "lines": 141,
+    "bytes": 6764,
     "usesViewportHook": true
   },
   "spreadsheet": {
@@ -47087,8 +47093,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 18.9,
     "contrastGrade": "AAA",
-    "lines": 154,
-    "bytes": 7393,
+    "lines": 156,
+    "bytes": 7522,
     "usesViewportHook": true
   },
   "explorer": {
@@ -47145,7 +47151,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
       "animationClasses": 3
     },
     "responsive": {
-      "sm": 2,
+      "sm": 4,
       "md": 1,
       "lg": 0,
       "xl": 0
@@ -47172,8 +47178,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 19.9,
     "contrastGrade": "AAA",
-    "lines": 116,
-    "bytes": 5615,
+    "lines": 118,
+    "bytes": 5771,
     "usesViewportHook": true
   },
   "messaging": {
@@ -47258,8 +47264,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 19.3,
     "contrastGrade": "AAA",
-    "lines": 158,
-    "bytes": 6840,
+    "lines": 160,
+    "bytes": 6969,
     "usesViewportHook": true
   },
   "chat": {
@@ -47341,8 +47347,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 19.1,
     "contrastGrade": "AAA",
-    "lines": 140,
-    "bytes": 6685,
+    "lines": 142,
+    "bytes": 6814,
     "usesViewportHook": true
   },
   "social-feed": {
@@ -47425,8 +47431,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 19.2,
     "contrastGrade": "AAA",
-    "lines": 171,
-    "bytes": 7028,
+    "lines": 173,
+    "bytes": 7157,
     "usesViewportHook": true
   },
   "forum": {
@@ -47507,8 +47513,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 19,
     "contrastGrade": "AAA",
-    "lines": 148,
-    "bytes": 6007,
+    "lines": 150,
+    "bytes": 6136,
     "usesViewportHook": true
   },
   "wiki": {
@@ -47596,8 +47602,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 20.5,
     "contrastGrade": "AAA",
-    "lines": 129,
-    "bytes": 5851,
+    "lines": 131,
+    "bytes": 5980,
     "usesViewportHook": true
   },
   "knowledge-graph": {
@@ -47652,7 +47658,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
       "animationClasses": 3
     },
     "responsive": {
-      "sm": 4,
+      "sm": 5,
       "md": 0,
       "lg": 0,
       "xl": 0
@@ -47679,8 +47685,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 19.6,
     "contrastGrade": "AAA",
-    "lines": 121,
-    "bytes": 5395,
+    "lines": 123,
+    "bytes": 5545,
     "usesViewportHook": true
   },
   "node-graph": {
@@ -47766,8 +47772,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 19.6,
     "contrastGrade": "AAA",
-    "lines": 148,
-    "bytes": 6191,
+    "lines": 150,
+    "bytes": 6358,
     "usesViewportHook": true
   },
   "canvas": {
@@ -47852,8 +47858,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 16.7,
     "contrastGrade": "AAA",
-    "lines": 134,
-    "bytes": 5725,
+    "lines": 136,
+    "bytes": 5854,
     "usesViewportHook": true
   },
   "whiteboard": {
@@ -47938,8 +47944,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 20.1,
     "contrastGrade": "AAA",
-    "lines": 114,
-    "bytes": 4719,
+    "lines": 116,
+    "bytes": 4848,
     "usesViewportHook": true
   },
   "diagrammatic": {
@@ -48023,8 +48029,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 18.9,
     "contrastGrade": "AAA",
-    "lines": 124,
-    "bytes": 5965,
+    "lines": 126,
+    "bytes": 6094,
     "usesViewportHook": true
   },
   "flowchart": {
@@ -48107,8 +48113,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 19,
     "contrastGrade": "AAA",
-    "lines": 136,
-    "bytes": 6297,
+    "lines": 138,
+    "bytes": 6426,
     "usesViewportHook": true
   },
   "data-grid-2": {
@@ -48188,8 +48194,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 19.7,
     "contrastGrade": "AAA",
-    "lines": 132,
-    "bytes": 5918,
+    "lines": 134,
+    "bytes": 6047,
     "usesViewportHook": true
   },
   "command-palette": {
@@ -48274,8 +48280,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 19.7,
     "contrastGrade": "AAA",
-    "lines": 141,
-    "bytes": 6136,
+    "lines": 143,
+    "bytes": 6265,
     "usesViewportHook": true
   },
   "these-should-exist-specifically-so-the-library-doesn-t-become-another-collection-of-interchangeable-saas-designs": {
@@ -48355,8 +48361,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 17.7,
     "contrastGrade": "AAA",
-    "lines": 108,
-    "bytes": 5015,
+    "lines": 110,
+    "bytes": 5144,
     "usesViewportHook": true
   },
   "anti-design": {
@@ -48434,8 +48440,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 3,
     "contrastGrade": "AA-large",
-    "lines": 88,
-    "bytes": 4037,
+    "lines": 90,
+    "bytes": 4150,
     "usesViewportHook": true
   },
   "anti-ux": {
@@ -48516,8 +48522,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 17.6,
     "contrastGrade": "AAA",
-    "lines": 111,
-    "bytes": 4886,
+    "lines": 113,
+    "bytes": 5015,
     "usesViewportHook": true
   },
   "chaotic-brutalism": {
@@ -48604,8 +48610,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 17,
     "contrastGrade": "AAA",
-    "lines": 105,
-    "bytes": 4780,
+    "lines": 107,
+    "bytes": 4909,
     "usesViewportHook": true
   },
   "intentional-ugly": {
@@ -48686,8 +48692,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 2.3,
     "contrastGrade": "low",
-    "lines": 69,
-    "bytes": 3165,
+    "lines": 71,
+    "bytes": 3278,
     "usesViewportHook": true
   },
   "raw-html": {
@@ -48750,8 +48756,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 21,
     "contrastGrade": "AAA",
-    "lines": 123,
-    "bytes": 5155,
+    "lines": 127,
+    "bytes": 5338,
     "usesViewportHook": true
   },
   "broken-grid": {
@@ -48831,8 +48837,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 19.3,
     "contrastGrade": "AAA",
-    "lines": 78,
-    "bytes": 3555,
+    "lines": 80,
+    "bytes": 3684,
     "usesViewportHook": true
   },
   "asymmetric": {
@@ -48913,8 +48919,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 19.1,
     "contrastGrade": "AAA",
-    "lines": 89,
-    "bytes": 4136,
+    "lines": 91,
+    "bytes": 4303,
     "usesViewportHook": true
   },
   "disorienting": {
@@ -48965,7 +48971,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
       "animationClasses": 1
     },
     "responsive": {
-      "sm": 3,
+      "sm": 6,
       "md": 0,
       "lg": 0,
       "xl": 0
@@ -48989,8 +48995,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 21,
     "contrastGrade": "AAA",
-    "lines": 116,
-    "bytes": 5129,
+    "lines": 118,
+    "bytes": 5306,
     "usesViewportHook": true
   },
   "overlapping": {
@@ -49069,8 +49075,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 19.9,
     "contrastGrade": "AAA",
-    "lines": 98,
-    "bytes": 4604,
+    "lines": 100,
+    "bytes": 4733,
     "usesViewportHook": true
   },
   "dense-information": {
@@ -49147,8 +49153,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 9.8,
     "contrastGrade": "AAA",
-    "lines": 131,
-    "bytes": 6970,
+    "lines": 137,
+    "bytes": 7239,
     "usesViewportHook": true
   },
   "extreme-typography": {
@@ -49221,8 +49227,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 18.9,
     "contrastGrade": "AAA",
-    "lines": 68,
-    "bytes": 3026,
+    "lines": 70,
+    "bytes": 3155,
     "usesViewportHook": true
   },
   "overscaled": {
@@ -49295,8 +49301,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 21,
     "contrastGrade": "AAA",
-    "lines": 74,
-    "bytes": 2918,
+    "lines": 76,
+    "bytes": 3047,
     "usesViewportHook": true
   },
   "microscopic": {
@@ -49384,8 +49390,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 11.2,
     "contrastGrade": "AAA",
-    "lines": 320,
-    "bytes": 14888,
+    "lines": 322,
+    "bytes": 15039,
     "usesViewportHook": true
   },
   "monumental": {
@@ -49483,8 +49489,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 13.1,
     "contrastGrade": "AAA",
-    "lines": 231,
-    "bytes": 9761,
+    "lines": 233,
+    "bytes": 9912,
     "usesViewportHook": true
   },
   "deconstructed": {
@@ -49572,8 +49578,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 15.1,
     "contrastGrade": "AAA",
-    "lines": 174,
-    "bytes": 6607,
+    "lines": 176,
+    "bytes": 6720,
     "usesViewportHook": true
   },
   "spatial-chaos": {
@@ -49662,8 +49668,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 11.6,
     "contrastGrade": "AAA",
-    "lines": 140,
-    "bytes": 5933,
+    "lines": 142,
+    "bytes": 6046,
     "usesViewportHook": true
   },
   "interactive-art": {
@@ -49755,8 +49761,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 17,
     "contrastGrade": "AAA",
-    "lines": 203,
-    "bytes": 7824,
+    "lines": 205,
+    "bytes": 7937,
     "usesViewportHook": true
   },
   "experimental-editorial": {
@@ -49841,8 +49847,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 18.9,
     "contrastGrade": "AAA",
-    "lines": 90,
-    "bytes": 4019,
+    "lines": 92,
+    "bytes": 4132,
     "usesViewportHook": true
   },
   "cinematic": {
@@ -49938,8 +49944,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 15.9,
     "contrastGrade": "AAA",
-    "lines": 262,
-    "bytes": 11634,
+    "lines": 264,
+    "bytes": 11747,
     "usesViewportHook": true
   },
   "immersive-3d": {
@@ -50034,8 +50040,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 13.4,
     "contrastGrade": "AAA",
-    "lines": 223,
-    "bytes": 9415,
+    "lines": 225,
+    "bytes": 9528,
     "usesViewportHook": true
   },
   "web-art": {
@@ -50121,8 +50127,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 14.9,
     "contrastGrade": "AAA",
-    "lines": 155,
-    "bytes": 6175,
+    "lines": 157,
+    "bytes": 6288,
     "usesViewportHook": true
   },
   "conceptual": {
@@ -50214,8 +50220,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 17.8,
     "contrastGrade": "AAA",
-    "lines": 200,
-    "bytes": 8296,
+    "lines": 202,
+    "bytes": 8409,
     "usesViewportHook": true
   },
   "surreal-interface": {
@@ -50303,8 +50309,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 14.1,
     "contrastGrade": "AAA",
-    "lines": 178,
-    "bytes": 7859,
+    "lines": 180,
+    "bytes": 7972,
     "usesViewportHook": true
   },
   "dreamlike": {
@@ -50399,8 +50405,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 15.1,
     "contrastGrade": "AAA",
-    "lines": 225,
-    "bytes": 9725,
+    "lines": 227,
+    "bytes": 9838,
     "usesViewportHook": true
   },
   "psychological": {
@@ -50496,8 +50502,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 15.9,
     "contrastGrade": "AAA",
-    "lines": 206,
-    "bytes": 9330,
+    "lines": 208,
+    "bytes": 9443,
     "usesViewportHook": true
   },
   "uncanny": {
@@ -50590,8 +50596,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 13.7,
     "contrastGrade": "AAA",
-    "lines": 238,
-    "bytes": 10397,
+    "lines": 240,
+    "bytes": 10510,
     "usesViewportHook": true
   },
   "absurdist": {
@@ -50677,8 +50683,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 13.6,
     "contrastGrade": "AAA",
-    "lines": 182,
-    "bytes": 7153,
+    "lines": 184,
+    "bytes": 7266,
     "usesViewportHook": true
   },
   "alien": {
@@ -50771,8 +50777,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 14.9,
     "contrastGrade": "AAA",
-    "lines": 229,
-    "bytes": 10064,
+    "lines": 231,
+    "bytes": 10177,
     "usesViewportHook": true
   },
   "post-digital": {
@@ -50863,8 +50869,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 14.2,
     "contrastGrade": "AAA",
-    "lines": 158,
-    "bytes": 7109,
+    "lines": 160,
+    "bytes": 7222,
     "usesViewportHook": true
   },
   "anti-commercial": {
@@ -50956,8 +50962,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 16.8,
     "contrastGrade": "AAA",
-    "lines": 175,
-    "bytes": 7647,
+    "lines": 177,
+    "bytes": 7798,
     "usesViewportHook": true
   },
   "design-traditions": {
@@ -51050,8 +51056,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 15.7,
     "contrastGrade": "AAA",
-    "lines": 165,
-    "bytes": 7785,
+    "lines": 167,
+    "bytes": 7898,
     "usesViewportHook": true
   },
   "japanese-minimalism-2": {
@@ -51138,8 +51144,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 12.9,
     "contrastGrade": "AAA",
-    "lines": 114,
-    "bytes": 5495,
+    "lines": 116,
+    "bytes": 5608,
     "usesViewportHook": true
   },
   "japanese-editorial": {
@@ -51225,8 +51231,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 17.8,
     "contrastGrade": "AAA",
-    "lines": 113,
-    "bytes": 5286,
+    "lines": 115,
+    "bytes": 5399,
     "usesViewportHook": true
   },
   "japanese-industrial": {
@@ -51317,8 +51323,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 13.1,
     "contrastGrade": "AAA",
-    "lines": 179,
-    "bytes": 7392,
+    "lines": 181,
+    "bytes": 7543,
     "usesViewportHook": true
   },
   "japanese-zen": {
@@ -51405,8 +51411,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 12,
     "contrastGrade": "AAA",
-    "lines": 128,
-    "bytes": 6049,
+    "lines": 130,
+    "bytes": 6162,
     "usesViewportHook": true
   },
   "tokyo-neon": {
@@ -51494,8 +51500,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 14.7,
     "contrastGrade": "AAA",
-    "lines": 174,
-    "bytes": 6921,
+    "lines": 176,
+    "bytes": 7034,
     "usesViewportHook": true
   },
   "scandinavian-minimalism": {
@@ -51739,8 +51745,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 13.1,
     "contrastGrade": "AAA",
-    "lines": 120,
-    "bytes": 5636,
+    "lines": 122,
+    "bytes": 5749,
     "usesViewportHook": true
   },
   "mediterranean": {
@@ -51829,8 +51835,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 13.9,
     "contrastGrade": "AAA",
-    "lines": 120,
-    "bytes": 5766,
+    "lines": 122,
+    "bytes": 5879,
     "usesViewportHook": true
   },
   "european-editorial": {
@@ -51917,8 +51923,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 16.5,
     "contrastGrade": "AAA",
-    "lines": 124,
-    "bytes": 5840,
+    "lines": 126,
+    "bytes": 5953,
     "usesViewportHook": true
   },
   "american-mid-century": {
@@ -52003,8 +52009,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 13.5,
     "contrastGrade": "AAA",
-    "lines": 119,
-    "bytes": 5915,
+    "lines": 121,
+    "bytes": 6028,
     "usesViewportHook": true
   },
   "mid-century-modern": {
@@ -52088,8 +52094,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 13.9,
     "contrastGrade": "AAA",
-    "lines": 119,
-    "bytes": 5869,
+    "lines": 121,
+    "bytes": 5982,
     "usesViewportHook": true
   },
   "swiss-modern": {
@@ -52174,8 +52180,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 18.9,
     "contrastGrade": "AAA",
-    "lines": 133,
-    "bytes": 6016,
+    "lines": 135,
+    "bytes": 6129,
     "usesViewportHook": true
   },
   "british-editorial": {
@@ -52259,8 +52265,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 17,
     "contrastGrade": "AAA",
-    "lines": 104,
-    "bytes": 5097,
+    "lines": 106,
+    "bytes": 5210,
     "usesViewportHook": true
   },
   "french-editorial": {
@@ -52344,8 +52350,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 16.2,
     "contrastGrade": "AAA",
-    "lines": 107,
-    "bytes": 5033,
+    "lines": 109,
+    "bytes": 5146,
     "usesViewportHook": true
   },
   "parisian": {
@@ -52433,8 +52439,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 15.7,
     "contrastGrade": "AAA",
-    "lines": 119,
-    "bytes": 5809,
+    "lines": 121,
+    "bytes": 5922,
     "usesViewportHook": true
   },
   "italian-modern": {
@@ -52517,8 +52523,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 16.1,
     "contrastGrade": "AAA",
-    "lines": 119,
-    "bytes": 5891,
+    "lines": 121,
+    "bytes": 6004,
     "usesViewportHook": true
   },
   "german-functionalism": {
@@ -52605,8 +52611,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 12.6,
     "contrastGrade": "AAA",
-    "lines": 128,
-    "bytes": 6243,
+    "lines": 130,
+    "bytes": 6356,
     "usesViewportHook": true
   },
   "dutch-modernism": {
@@ -52690,8 +52696,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 18.9,
     "contrastGrade": "AAA",
-    "lines": 126,
-    "bytes": 6198,
+    "lines": 128,
+    "bytes": 6311,
     "usesViewportHook": true
   },
   "brutalist-eastern-european": {
@@ -52777,8 +52783,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 11.4,
     "contrastGrade": "AAA",
-    "lines": 119,
-    "bytes": 5969,
+    "lines": 121,
+    "bytes": 6082,
     "usesViewportHook": true
   },
   "california-modern": {
@@ -52865,8 +52871,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 15.6,
     "contrastGrade": "AAA",
-    "lines": 119,
-    "bytes": 5853,
+    "lines": 121,
+    "bytes": 5966,
     "usesViewportHook": true
   },
   "new-york-editorial": {
@@ -52952,8 +52958,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 17.6,
     "contrastGrade": "AAA",
-    "lines": 102,
-    "bytes": 4765,
+    "lines": 104,
+    "bytes": 4878,
     "usesViewportHook": true
   },
   "1920s": {
@@ -53038,8 +53044,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 9.2,
     "contrastGrade": "AAA",
-    "lines": 135,
-    "bytes": 6779,
+    "lines": 137,
+    "bytes": 6892,
     "usesViewportHook": true
   },
   "1930s": {
@@ -53123,8 +53129,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     ],
     "contrast": 13.5,
     "contrastGrade": "AAA",
-    "lines": 123,
-    "bytes": 6195,
+    "lines": 125,
+    "bytes": 6308,
     "usesViewportHook": true
   },
   "1940s": {
@@ -53208,8 +53214,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 13,
     "contrastGrade": "AAA",
-    "lines": 208,
-    "bytes": 12485,
+    "lines": 212,
+    "bytes": 12615,
     "usesViewportHook": true
   },
   "1950s": {
@@ -53292,8 +53298,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 13,
     "contrastGrade": "AAA",
-    "lines": 148,
-    "bytes": 8993,
+    "lines": 152,
+    "bytes": 9123,
     "usesViewportHook": true
   },
   "1960s": {
@@ -53374,8 +53380,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 14,
     "contrastGrade": "AAA",
-    "lines": 129,
-    "bytes": 7842,
+    "lines": 133,
+    "bytes": 7972,
     "usesViewportHook": true
   },
   "1970s": {
@@ -53450,8 +53456,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 12.3,
     "contrastGrade": "AAA",
-    "lines": 150,
-    "bytes": 8239,
+    "lines": 154,
+    "bytes": 8369,
     "usesViewportHook": true
   },
   "1980s": {
@@ -53532,8 +53538,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 15.7,
     "contrastGrade": "AAA",
-    "lines": 123,
-    "bytes": 7503,
+    "lines": 127,
+    "bytes": 7633,
     "usesViewportHook": true
   },
   "1990s": {
@@ -53612,8 +53618,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 14.9,
     "contrastGrade": "AAA",
-    "lines": 141,
-    "bytes": 7821,
+    "lines": 145,
+    "bytes": 7951,
     "usesViewportHook": true
   },
   "2000s-2": {
@@ -53692,8 +53698,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 2.8,
     "contrastGrade": "low",
-    "lines": 133,
-    "bytes": 8493,
+    "lines": 137,
+    "bytes": 8623,
     "usesViewportHook": true
   },
   "2010s": {
@@ -53750,7 +53756,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
       "animationClasses": 0
     },
     "responsive": {
-      "sm": 1,
+      "sm": 2,
       "md": 5,
       "lg": 0,
       "xl": 0
@@ -53767,8 +53773,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 12.9,
     "contrastGrade": "AAA",
-    "lines": 145,
-    "bytes": 8248,
+    "lines": 149,
+    "bytes": 8399,
     "usesViewportHook": true
   },
   "2020s": {
@@ -53850,8 +53856,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 19.1,
     "contrastGrade": "AAA",
-    "lines": 142,
-    "bytes": 8568,
+    "lines": 146,
+    "bytes": 8698,
     "usesViewportHook": true
   },
   "retro-50s": {
@@ -54408,8 +54414,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 15.9,
     "contrastGrade": "AAA",
-    "lines": 112,
-    "bytes": 7264,
+    "lines": 116,
+    "bytes": 7394,
     "usesViewportHook": true
   },
   "early-web": {
@@ -54633,8 +54639,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 18.4,
     "contrastGrade": "AAA",
-    "lines": 109,
-    "bytes": 6606,
+    "lines": 113,
+    "bytes": 6736,
     "usesViewportHook": true
   },
   "ai-native": {
@@ -54794,8 +54800,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 16.2,
     "contrastGrade": "AAA",
-    "lines": 87,
-    "bytes": 5084,
+    "lines": 91,
+    "bytes": 5230,
     "usesViewportHook": true
   },
   "agentic-ui": {
@@ -54956,8 +54962,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 15.8,
     "contrastGrade": "AAA",
-    "lines": 133,
-    "bytes": 7394,
+    "lines": 137,
+    "bytes": 7524,
     "usesViewportHook": true
   },
   "ambient-computing": {
@@ -55038,8 +55044,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 12.6,
     "contrastGrade": "AAA",
-    "lines": 98,
-    "bytes": 5380,
+    "lines": 102,
+    "bytes": 5526,
     "usesViewportHook": true
   },
   "spatial-computing": {
@@ -55115,8 +55121,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 21,
     "contrastGrade": "AAA",
-    "lines": 103,
-    "bytes": 6113,
+    "lines": 107,
+    "bytes": 6243,
     "usesViewportHook": true
   },
   "mixed-reality": {
@@ -55195,8 +55201,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 16.2,
     "contrastGrade": "AAA",
-    "lines": 106,
-    "bytes": 6217,
+    "lines": 110,
+    "bytes": 6347,
     "usesViewportHook": true
   },
   "voice-first": {
@@ -55271,8 +55277,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 15.6,
     "contrastGrade": "AAA",
-    "lines": 85,
-    "bytes": 4442,
+    "lines": 89,
+    "bytes": 4588,
     "usesViewportHook": true
   },
   "conversation-first": {
@@ -55347,8 +55353,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 15.6,
     "contrastGrade": "AAA",
-    "lines": 83,
-    "bytes": 4216,
+    "lines": 87,
+    "bytes": 4362,
     "usesViewportHook": true
   },
   "agent-console": {
@@ -55421,8 +55427,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 14.5,
     "contrastGrade": "AAA",
-    "lines": 72,
-    "bytes": 3901,
+    "lines": 76,
+    "bytes": 4047,
     "usesViewportHook": true
   },
   "human-ai-hybrid": {
@@ -55498,8 +55504,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 15.7,
     "contrastGrade": "AAA",
-    "lines": 79,
-    "bytes": 4191,
+    "lines": 83,
+    "bytes": 4337,
     "usesViewportHook": true
   },
   "machine-interface": {
@@ -55571,8 +55577,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 14.2,
     "contrastGrade": "AAA",
-    "lines": 70,
-    "bytes": 3879,
+    "lines": 74,
+    "bytes": 4025,
     "usesViewportHook": true
   },
   "autonomous-system": {
@@ -55643,8 +55649,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 17.4,
     "contrastGrade": "AAA",
-    "lines": 61,
-    "bytes": 3330,
+    "lines": 65,
+    "bytes": 3476,
     "usesViewportHook": true
   },
   "robotic": {
@@ -55718,8 +55724,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 15.8,
     "contrastGrade": "AAA",
-    "lines": 69,
-    "bytes": 3585,
+    "lines": 73,
+    "bytes": 3731,
     "usesViewportHook": true
   },
   "post-screen": {
@@ -55797,8 +55803,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 13.8,
     "contrastGrade": "AAA",
-    "lines": 75,
-    "bytes": 4125,
+    "lines": 79,
+    "bytes": 4271,
     "usesViewportHook": true
   },
   "invisible-ui": {
@@ -55872,8 +55878,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 16.1,
     "contrastGrade": "AAA",
-    "lines": 70,
-    "bytes": 3883,
+    "lines": 74,
+    "bytes": 4029,
     "usesViewportHook": true
   },
   "contextual-ui": {
@@ -55948,8 +55954,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 15.8,
     "contrastGrade": "AAA",
-    "lines": 72,
-    "bytes": 4097,
+    "lines": 76,
+    "bytes": 4243,
     "usesViewportHook": true
   },
   "adaptive-ui": {
@@ -56021,8 +56027,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 14.6,
     "contrastGrade": "AAA",
-    "lines": 60,
-    "bytes": 3045,
+    "lines": 64,
+    "bytes": 3191,
     "usesViewportHook": true
   },
   "dynamic-ui": {
@@ -56091,8 +56097,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 15.8,
     "contrastGrade": "AAA",
-    "lines": 60,
-    "bytes": 3105,
+    "lines": 64,
+    "bytes": 3251,
     "usesViewportHook": true
   },
   "living-interface": {
@@ -56165,8 +56171,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 15.5,
     "contrastGrade": "AAA",
-    "lines": 62,
-    "bytes": 3227,
+    "lines": 66,
+    "bytes": 3373,
     "usesViewportHook": true
   },
   "generative-design-system": {
@@ -56246,8 +56252,8 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "icons": [],
     "contrast": 15.6,
     "contrastGrade": "AAA",
-    "lines": 132,
-    "bytes": 5934,
+    "lines": 136,
+    "bytes": 6064,
     "usesViewportHook": true
   }
 };

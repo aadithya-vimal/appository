@@ -508,25 +508,25 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
 
   return (
     <div
-      className={`w-full max-w-full px-3 sm:px-6 pb-12 pt-10 space-y-16 sm:space-y-24 text-left ${tokens.fontClass}`}
+      className={`w-full max-w-full px-3 sm:px-6 pb-12 pt-8 sm:pt-10 space-y-12 sm:space-y-24 text-left overflow-x-clip ${tokens.fontClass}`}
       style={{ color: tokens.fg }}
     >
       {/* ------------------------------------------------------------------- */}
       {/* STUDIO WORKBENCH (#studio)                                          */}
       {/* ------------------------------------------------------------------- */}
-      <section id="studio" className="max-w-7xl mx-auto w-full">
-        <div style={cardStyle(tokens)} className="p-5 sm:p-8 space-y-6">
+      <section id="studio" className="max-w-7xl mx-auto w-full min-w-0">
+        <div style={cardStyle(tokens)} className={`${singleCol ? "p-4" : "p-5 sm:p-8"} space-y-6 w-full min-w-0`}>
           <div
             style={{ borderColor: tokens.border }}
-            className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b"
+            className={`flex gap-4 pb-5 border-b ${singleCol ? "flex-col items-start" : "flex-col sm:flex-row sm:items-center justify-between"}`}
           >
-            <div className="space-y-1 min-w-0">
-              <div className="flex items-center gap-2">
+            <div className="space-y-1 min-w-0 w-full">
+              <div className="flex items-center gap-2 min-w-0">
                 <span
                   className="w-2.5 h-2.5 rounded-full flex-shrink-0"
                   style={{ backgroundColor: activeAccent }}
                 />
-                <h2 className="text-base sm:text-xl font-bold tracking-tight truncate">
+                <h2 className={`${singleCol ? "text-base" : "text-base sm:text-xl"} font-bold tracking-tight break-words`}>
                   {tokens.name} Interactive Token Workbench
                 </h2>
               </div>
@@ -584,7 +584,7 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
                 borderStyle: "solid",
                 borderRadius: `${Math.min(tokens.radiusPx, 14)}px`,
               }}
-              className={`${singleCol ? "w-full" : "lg:col-span-4"} p-4 sm:p-5 space-y-5`}
+              className={`${singleCol ? "w-full min-w-0" : "lg:col-span-4 min-w-0"} p-4 sm:p-5 space-y-5`}
             >
               <div className="flex items-center justify-between">
                 <span
@@ -688,7 +688,7 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
             </div>
 
             {/* Live Viewport Column */}
-            <div className={singleCol ? "w-full" : "lg:col-span-8"}>
+            <div className={singleCol ? "w-full min-w-0" : "lg:col-span-8 min-w-0"}>
               {studioTab === "specimen" && (
                 <div
                   style={{
@@ -698,7 +698,7 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
                     borderStyle: "solid",
                     borderRadius: `${radiusVal}px`,
                   }}
-                  className="p-6 sm:p-10 min-h-[290px] flex items-center justify-center relative overflow-hidden"
+                  className={`${singleCol ? "p-4 min-h-[240px]" : "p-6 sm:p-10 min-h-[290px]"} flex items-center justify-center relative overflow-hidden`}
                 >
                   <div
                     style={{
@@ -826,7 +826,7 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
                   }}
                   className="p-5 sm:p-6 space-y-3"
                 >
-                  <div className="flex items-center justify-between">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
                     <span className="text-xs font-mono uppercase tracking-wider" style={{ color: activeAccent }}>
                       Computed CSS Custom Properties
                     </span>
@@ -839,7 +839,7 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
                         borderStyle: "solid",
                         borderRadius: `${Math.min(radiusVal, 8)}px`,
                       }}
-                      className="px-3 py-1 text-xs font-medium flex items-center gap-1.5"
+                      className="px-3 py-1 text-xs font-medium flex items-center gap-1.5 flex-shrink-0 whitespace-nowrap"
                     >
                       {copiedCss ? <Check className="w-3 h-3" /> : <Copy className="w-3 h-3" />}
                       <span>{copiedCss ? "Copied" : "Copy"}</span>
@@ -983,10 +983,10 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
       {/* ------------------------------------------------------------------- */}
       {/* SYSTEM METRICS (#metrics)                                           */}
       {/* ------------------------------------------------------------------- */}
-      <section id="metrics" className="max-w-7xl mx-auto w-full">
-        <div style={cardStyle(tokens)} className="p-6 sm:p-10">
+      <section id="metrics" className="max-w-7xl mx-auto w-full min-w-0">
+        <div style={cardStyle(tokens)} className={`${singleCol ? "p-4" : "p-6 sm:p-10"} w-full min-w-0`}>
           <div className={`grid gap-8 items-center ${singleCol ? "grid-cols-1" : "grid-cols-1 lg:grid-cols-12"}`}>
-            <div className={`${singleCol ? "w-full" : "lg:col-span-5"} space-y-4`}>
+            <div className={`${singleCol ? "w-full min-w-0" : "lg:col-span-5 min-w-0"} space-y-4`}>
               <span
                 className="text-xs font-mono uppercase tracking-widest block"
                 style={{ color: activeAccent }}
@@ -1014,7 +1014,7 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
               </div>
             </div>
 
-            <div className={`${singleCol ? "w-full" : "lg:col-span-7"} grid ${twoCol} gap-4`}>
+            <div className={`${singleCol ? "w-full min-w-0" : "lg:col-span-7 min-w-0"} grid ${twoCol} gap-4`}>
               {[
                 { label: "Contrast Ratio", value: `${tokens.contrast}:1`, sub: `WCAG ${tokens.contrastGrade} verified` },
                 { label: "Palette Tokens", value: `${tokens.palette.length}`, sub: "Extracted hex values" },
@@ -1165,8 +1165,8 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
       {/* ------------------------------------------------------------------- */}
       {/* CLOSING CTA (#cta)                                                  */}
       {/* ------------------------------------------------------------------- */}
-      <section id="cta" className="max-w-7xl mx-auto w-full">
-        <div style={cardStyle(tokens)} className="p-6 sm:p-12 text-center space-y-5">
+      <section id="cta" className="max-w-7xl mx-auto w-full min-w-0">
+        <div style={cardStyle(tokens)} className={`${singleCol ? "p-5" : "p-6 sm:p-12"} text-center space-y-5 w-full min-w-0`}>
           <div className="max-w-2xl mx-auto space-y-4">
             <span
               style={{
@@ -1229,8 +1229,8 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
       {/* ------------------------------------------------------------------- */}
       {/* STRUCTURED MULTI-COLUMN FOOTER                                      */}
       {/* ------------------------------------------------------------------- */}
-      <footer className="max-w-7xl mx-auto w-full pt-2">
-        <div style={cardStyle(tokens)} className="p-6 sm:p-10 space-y-8">
+      <footer className="max-w-7xl mx-auto w-full pt-2 min-w-0">
+        <div style={cardStyle(tokens)} className={`${singleCol ? "p-5" : "p-6 sm:p-10"} space-y-8 w-full min-w-0`}>
           <div className={`grid gap-8 pb-6 border-b ${singleCol ? "grid-cols-1" : "grid-cols-1 md:grid-cols-12"}`} style={{ borderColor: tokens.border }}>
             <div className={singleCol ? "" : "md:col-span-5 space-y-3"}>
               <div className="flex items-center gap-2">

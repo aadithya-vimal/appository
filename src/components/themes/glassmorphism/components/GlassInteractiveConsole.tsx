@@ -42,7 +42,7 @@ export const GlassInteractiveConsole: React.FC = () => {
 
   return (
     <section id="console" className="px-4 sm:px-6 max-w-7xl mx-auto pt-8">
-      <div className="relative rounded-3xl p-6 sm:p-8 bg-white/[0.05] backdrop-blur-2xl border border-white/15 shadow-[0_20px_50px_rgba(0,0,0,0.5),inset_0_1px_0_0_rgba(255,255,255,0.25)]">
+      <div className={`relative rounded-3xl ${isMobileView ? "p-4" : "p-6 sm:p-8"} bg-white/[0.05] backdrop-blur-2xl border border-white/15 shadow-[0_20px_50px_rgba(0,0,0,0.5),inset_0_1px_0_0_rgba(255,255,255,0.25)]`}>
         {/* Header bar */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-white/10">
           <div className="text-left">
@@ -88,7 +88,7 @@ export const GlassInteractiveConsole: React.FC = () => {
         {/* Console Body */}
         <div className={`grid gap-6 mt-6 items-start ${isMobileView ? "grid-cols-1" : "grid-cols-1 lg:grid-cols-12"}`}>
           {/* Controls column */}
-          <div className={`${isMobileView ? "w-full" : "lg:col-span-4"} space-y-5 bg-white/[0.03] p-4 sm:p-5 rounded-2xl border border-white/10 text-left`}>
+          <div className={`${isMobileView ? "w-full min-w-0" : "lg:col-span-4 min-w-0"} space-y-5 bg-white/[0.03] p-4 sm:p-5 rounded-2xl border border-white/10 text-left`}>
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2 text-xs font-semibold text-cyan-300 uppercase tracking-wider">
                 <Sliders className="w-3.5 h-3.5" />
@@ -209,9 +209,9 @@ export const GlassInteractiveConsole: React.FC = () => {
           </div>
 
           {/* Interactive Live Surface Testbed */}
-          <div className={isMobileView ? "w-full" : "lg:col-span-8"}>
+          <div className={isMobileView ? "w-full min-w-0" : "lg:col-span-8 min-w-0"}>
             {activeTab === "viewport" && (
-              <div className="relative rounded-2xl overflow-hidden p-6 sm:p-10 min-h-[360px] border border-white/10 flex flex-col items-center justify-center">
+              <div className={`relative rounded-2xl overflow-hidden ${isMobileView ? "p-4 min-h-[280px]" : "p-6 sm:p-10 min-h-[360px]"} border border-white/10 flex flex-col items-center justify-center`}>
                 {/* Background optical gradient */}
                 <div className={`absolute inset-0 bg-gradient-to-tr ${getTintGradient()} transition-colors duration-500`} />
                 <div className="absolute w-44 h-44 rounded-full bg-cyan-400/35 blur-3xl top-2 left-6 animate-pulse-subtle" />
@@ -292,7 +292,7 @@ export const GlassInteractiveConsole: React.FC = () => {
                   </span>
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div className={`grid gap-3 ${isMobileView ? "grid-cols-1" : "grid-cols-1 sm:grid-cols-3"}`}>
                   {[
                     { label: "GPU Shader Overhead", value: "0.14ms", status: "Optimal" },
                     { label: "Refraction Index (n)", value: "1.52", status: "Calibrated" },

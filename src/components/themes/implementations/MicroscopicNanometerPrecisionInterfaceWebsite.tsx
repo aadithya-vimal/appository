@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Maximize2, 
@@ -43,6 +44,7 @@ interface MicroscopicProps {
 export const MicroscopicNanometerPrecisionInterfaceWebsite: React.FC<MicroscopicProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [zoomLevel, setZoomLevel] = useState<number>(500000);
   const [activeLayer, setActiveLayer] = useState<"stm" | "afm" | "tem" | "ebsd">("stm");
   const [scanVoltage, setScanVoltage] = useState<number>(1.25);
@@ -249,7 +251,7 @@ export const MicroscopicNanometerPrecisionInterfaceWebsite: React.FC<Microscopic
                   <span className="text-cyan-500 text-[10px] block">CLASSIFICATION:</span>
                   <span className="font-semibold text-cyan-100">{selectedDefect.type}</span>
                 </div>
-                <div className="grid grid-cols-2 gap-2 text-[11px]">
+                <div className={`grid gap-2 text-[11px] ${isMobileView ? "grid-cols-1" : "grid-cols-2"}`}>
                   <div>
                     <span className="text-cyan-500 text-[10px] block">ESTIMATED RADIUS:</span>
                     <span>{selectedDefect.nanometers} nm</span>

@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   BookOpen, 
@@ -21,6 +22,7 @@ interface FrenchEditorialProps {
 export const RiveGaucheParisianFrenchEditorialRevueWebsite: React.FC<FrenchEditorialProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeVolume, setActiveVolume] = useState<string>("TOME XLVIII");
 
   return (

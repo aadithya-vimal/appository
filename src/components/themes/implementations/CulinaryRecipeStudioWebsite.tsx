@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Clock, Users, Flame, Utensils, CheckCircle2, Circle, Scale, Bookmark, Heart } from 'lucide-react';
 
@@ -24,6 +25,7 @@ const INITIAL_INGREDIENTS: Ingredient[] = [
 export const CulinaryRecipeStudioWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [servings, setServings] = useState<number>(4);
   const [ingredients, setIngredients] = useState<Ingredient[]>(INITIAL_INGREDIENTS);
 
@@ -39,7 +41,7 @@ export const CulinaryRecipeStudioWebsite: React.FC<{ isStandalone?: boolean }> =
       <div id="hero">
       {/* Top Header */}
       <header className=" bg-white/95 backdrop-blur border-b border-slate-200 px-8 py-4">
-        <div className="max-w-5xl mx-auto flex items-center justify-between">
+        <div className="max-w-5xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Skull, 
   Flame, 
@@ -19,6 +20,7 @@ interface AntiDesignProps {
 export const SubversiveAntiDesignCounterCultureWebsite: React.FC<AntiDesignProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [chaosMode, setChaosMode] = useState(false);
 
   return (

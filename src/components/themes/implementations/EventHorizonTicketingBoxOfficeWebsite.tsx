@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Ticket, 
   MapPin, 
@@ -22,6 +23,7 @@ interface TicketingProps {
 export const EventHorizonTicketingBoxOfficeWebsite: React.FC<TicketingProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedTier, setSelectedTier] = useState<"vip" | "floor" | "bowl">("floor");
   const [ticketCount, setTicketCount] = useState(2);
   const [holdTimer, setHoldTimer] = useState(584); // seconds
@@ -39,7 +41,7 @@ export const EventHorizonTicketingBoxOfficeWebsite: React.FC<TicketingProps> = (
       <ThemeNavbar slug="ticketing" isStandalone={isStandalone} />
       <div id="hero">
       {/* Box Office Masthead */}
-      <header className="border-b border-neutral-800 bg-[#090b10]/95 backdrop-blur px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-neutral-800 bg-[#090b10]/95 backdrop-blur px-6 py-4 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-lg bg-gradient-to-tr from-purple-600 to-indigo-500 flex items-center justify-center text-white font-bold text-sm">
             <Ticket className="w-4 h-4" />

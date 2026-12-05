@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   BookOpen, 
@@ -25,6 +26,7 @@ interface EditorialProps {
 export const AvantGardeExperimentalEditorialMagazineWebsite: React.FC<EditorialProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [fontSizeScale, setFontSizeScale] = useState<number>(1.0);
   const [invertContrast, setInvertContrast] = useState<boolean>(false);
 

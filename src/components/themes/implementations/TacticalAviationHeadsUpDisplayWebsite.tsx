@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Crosshair, 
   Target, 
@@ -21,6 +22,7 @@ interface HudProps {
 export const TacticalAviationHeadsUpDisplayWebsite: React.FC<HudProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [pitch, setPitch] = useState(0);
   const [mach, setMach] = useState(2.14);
   const [altitude, setAltitude] = useState(38400);
@@ -41,7 +43,7 @@ export const TacticalAviationHeadsUpDisplayWebsite: React.FC<HudProps> = ({
       <ThemeNavbar slug="hud" isStandalone={isStandalone} />
       <div id="hero">
       {/* HUD Frame */}
-      <header className="border-b-2 border-emerald-500/40 bg-black/80 px-6 py-3 flex items-center justify-between">
+      <header className="border-b-2 border-emerald-500/40 bg-black/80 px-6 py-3 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-6 w-6 border border-emerald-400 flex items-center justify-center font-bold text-xs animate-pulse">
             +

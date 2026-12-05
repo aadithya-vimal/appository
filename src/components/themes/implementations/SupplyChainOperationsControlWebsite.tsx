@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Truck, Package, Anchor, AlertTriangle, CheckCircle2, TrendingUp, RefreshCw } from 'lucide-react';
 
@@ -25,6 +26,7 @@ const SHIPMENTS: LogisticsShipment[] = [
 export const SupplyChainOperationsControlWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeStatus, setActiveStatus] = useState<string>('All');
 
   const filteredShipments =
@@ -36,7 +38,7 @@ export const SupplyChainOperationsControlWebsite: React.FC<{ isStandalone?: bool
       <div id="hero">
       {/* Operations Header */}
       <header className=" bg-[#0F141B] border-b border-slate-800 px-6 py-3">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

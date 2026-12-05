@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Armchair, 
@@ -21,6 +22,7 @@ interface MidCenturyProps {
 export const EamesEraMidCenturyModernAestheticWebsite: React.FC<MidCenturyProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedFurniture, setSelectedFurniture] = useState<"lounge" | "shell" | "hang-it-all">("lounge");
 
   return (

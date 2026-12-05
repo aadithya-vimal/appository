@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Shield, Server, Activity, AlertTriangle, CheckCircle2, HeartPulse, RefreshCw } from 'lucide-react';
 
@@ -23,13 +24,14 @@ const DAEMONS: DaemonHeartbeat[] = [
 export const InfrastructureHealthSentinelWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   return (
     <div className="relative min-h-screen bg-[#06080E] text-slate-200 font-mono selection:bg-emerald-500 selection:text-black text-xs overflow-x-clip">
       <ThemeNavbar slug="monitoring" isStandalone={isStandalone} />
       <div id="hero">
       {/* Header */}
       <header className=" bg-[#0B0E17] border-b border-slate-800 px-6 py-3">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

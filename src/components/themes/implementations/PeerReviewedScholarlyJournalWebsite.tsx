@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, BookOpen, Award, FileText, CheckCircle2, Search, Download, ExternalLink } from 'lucide-react';
 
@@ -39,13 +40,14 @@ const ARTICLES: JournalArticle[] = [
 export const PeerReviewedScholarlyJournalWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   return (
     <div className="relative min-h-screen bg-[#f7f6f2] text-slate-800 font-serif selection:bg-amber-200 overflow-x-clip">
       <ThemeNavbar slug="scholarly" isStandalone={isStandalone} />
       <div id="hero">
       {/* Top Academic Journal Header */}
       <header className=" bg-white/95 backdrop-blur border-b border-slate-200 px-8 py-4 font-sans">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

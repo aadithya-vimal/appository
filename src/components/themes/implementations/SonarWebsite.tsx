@@ -75,7 +75,7 @@ export const SonarWebsite: React.FC<{ isStandalone?: boolean }> = ({
           {/* Circular PPI Plan Position Indicator (8 cols) */}
           <div className={`${isMobileView ? "w-full" : "col-span-7"} p-6 rounded-lg bg-[#05140E] border border-[#00FF88]/40 flex flex-col items-center justify-center relative min-h-[380px] overflow-hidden`}>
             {/* PPI Outer Bearing Ring */}
-            <div className="relative w-72 h-72 sm:w-80 sm:h-80 rounded-full border-2 border-[#00FF88]/60 flex items-center justify-center shadow-[0_0_30px_rgba(0,255,136,0.2)]">
+            <div className="relative w-full max-w-full sm:w-60 h-60 sm:w-80 sm:h-80 max-w-full rounded-full border-2 border-[#00FF88]/60 flex items-center justify-center shadow-[0_0_30px_rgba(0,255,136,0.2)]">
               {/* Concentric Range Rings */}
               <div className="w-3/4 h-3/4 rounded-full border border-dashed border-[#00FF88]/40 flex items-center justify-center">
                 <div className="w-1/2 h-1/2 rounded-full border border-[#00FF88]/30 flex items-center justify-center">

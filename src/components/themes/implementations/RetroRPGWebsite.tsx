@@ -147,7 +147,7 @@ export const RetroRPGWebsite: React.FC<{ isStandalone?: boolean }> = ({
               COMMAND ACTIONS
             </span>
 
-            <div className="grid grid-cols-2 gap-2 text-xs font-bold pt-1">
+            <div className={`grid gap-2 text-xs font-bold pt-1 ${isMobileView ? "grid-cols-1" : "grid-cols-2"}`}>
               <button
                 onClick={handleAttack}
                 disabled={actionAnimating || bossHp <= 0}

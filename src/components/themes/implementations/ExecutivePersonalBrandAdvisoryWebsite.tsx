@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Award, 
   BookOpen, 
@@ -23,6 +24,7 @@ interface PersonalBrandProps {
 export const ExecutivePersonalBrandAdvisoryWebsite: React.FC<PersonalBrandProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [emailInput, setEmailInput] = useState("");
   const [isSubscribed, setIsSubscribed] = useState(false);
 
@@ -67,7 +69,7 @@ export const ExecutivePersonalBrandAdvisoryWebsite: React.FC<PersonalBrandProps>
       <ThemeNavbar slug="personal-brand" isStandalone={isStandalone} />
       <div id="hero">
       {/* Top Advisory Masthead */}
-      <header className="border-b border-[#e7e5e4] bg-[#faf8f5]/90 backdrop-blur px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-[#e7e5e4] bg-[#faf8f5]/90 backdrop-blur px-6 py-4 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-full bg-[#1c1917] text-[#faf8f5] flex items-center justify-center font-bold text-xs tracking-wider">
             DR

@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Tv, 
@@ -23,6 +24,7 @@ interface PostDigitalProps {
 export const PostDigitalGlitchAnalogFusionWebsite: React.FC<PostDigitalProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [analogDegradation, setAnalogDegradation] = useState<number>(45);
   const [digitalArtifacts, setDigitalArtifacts] = useState<number>(60);
   const [activeMedia, setActiveMedia] = useState<"vhs-risograph" | "crackle-mp3" | "polaroid-ccd">("vhs-risograph");

@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Network, 
   Cpu, 
@@ -21,6 +22,7 @@ interface NodeGraphProps {
 export const VisualShaderDataflowNodeGraphWebsite: React.FC<NodeGraphProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeNode, setActiveNode] = useState(0);
 
   const nodes = [
@@ -55,7 +57,7 @@ export const VisualShaderDataflowNodeGraphWebsite: React.FC<NodeGraphProps> = ({
       <ThemeNavbar slug="node-graph" isStandalone={isStandalone} />
       <div id="hero">
       {/* Node Graph Header */}
-      <header className="border-b border-slate-800 bg-[#121620] px-6 py-3 flex items-center justify-between">
+      <header className="border-b border-slate-800 bg-[#121620] px-6 py-3 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded bg-gradient-to-tr from-indigo-500 to-cyan-400 flex items-center justify-center text-black font-black text-xs">
             ⚡
@@ -104,7 +106,7 @@ export const VisualShaderDataflowNodeGraphWebsite: React.FC<NodeGraphProps> = ({
                   <span className="text-[9px] font-mono text-slate-400">{node.id}</span>
                 </div>
 
-                <div className="grid grid-cols-2 gap-2 text-[10px]">
+                <div className={`grid gap-2 text-[10px] ${isMobileView ? "grid-cols-1" : "grid-cols-2"}`}>
                   {/* Inputs */}
                   <div className="space-y-1">
                     <span className="text-slate-500 font-bold">INPUTS:</span>

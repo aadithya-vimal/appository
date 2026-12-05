@@ -1,6 +1,7 @@
 'use client';
 
-import React from 'react';
+import React from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, BookOpen, Clock, Utensils, Wine, Sparkles, Flame } from 'lucide-react';
 
@@ -8,13 +9,14 @@ import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/The
 export const GastronomiqueCulinaryMagazineWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   return (
     <div className="relative min-h-screen bg-[#faf8f5] text-slate-800 font-serif selection:bg-orange-100 overflow-x-clip">
       <ThemeNavbar slug="food-magazine" isStandalone={isStandalone} />
       <div id="hero">
       {/* Top Masthead */}
       <header className=" bg-white/95 backdrop-blur border-b border-slate-200 px-8 py-4 font-sans">
-        <div className="max-w-4xl mx-auto flex items-center justify-between">
+        <div className="max-w-4xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

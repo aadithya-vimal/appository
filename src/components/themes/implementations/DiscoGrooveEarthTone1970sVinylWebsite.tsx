@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Disc, Radio, Flame, Sparkles, Volume2, Mic, Music, Sliders } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const DiscoGrooveEarthTone1970sVinylWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [bpm, setBpm] = useState(124);
   const [activeChannel, setActiveChannel] = useState<'funk' | 'studio54' | 'analogSynth'>('studio54');
 

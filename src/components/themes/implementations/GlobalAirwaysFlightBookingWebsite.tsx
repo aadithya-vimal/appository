@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Plane, Calendar, Users, Luggage, Clock, CheckCircle2, ChevronRight, ShieldCheck, Star } from 'lucide-react';
 
@@ -27,6 +28,7 @@ const FLIGHTS: FlightLeg[] = [
 export const GlobalAirwaysFlightBookingWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedCabin, setSelectedCabin] = useState<'First Suite' | 'Business Qsuite' | 'Premium Economy'>('Business Qsuite');
   const [selectedFlight, setSelectedFlight] = useState<FlightLeg>(FLIGHTS[0]);
 
@@ -36,7 +38,7 @@ export const GlobalAirwaysFlightBookingWebsite: React.FC<{ isStandalone?: boolea
       <div id="hero">
       {/* Top Header */}
       <header className=" bg-[#0f1624]/95 backdrop-blur border-b border-slate-800 px-8 py-4">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-5">
             <Link
               href="/"

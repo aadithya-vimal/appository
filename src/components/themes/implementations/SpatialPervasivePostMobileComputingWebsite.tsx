@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Eye, Glasses, Layers, Wifi, Radio, Cpu, Sparkles, Navigation, ShieldCheck } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SpatialPervasivePostMobileComputingWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [spatialMode, setSpatialMode] = useState<'hud' | 'haptic' | 'retinal'>('hud');
   const [occlusionLevel, setOcclusionLevel] = useState(80);
 

@@ -36,7 +36,7 @@ export const UnixWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone
 
       <div className="max-w-3xl mx-auto space-y-10">
         {/* Man page header */}
-        <header className="border-b border-[#E8E2D8]/30 pb-4 flex justify-between text-xs font-bold text-neutral-400">
+        <header className="border-b border-[#E8E2D8]/30 pb-4 flex flex-wrap gap-2 justify-between text-xs font-bold text-neutral-400">
           <span>{selectedMan.toUpperCase()}(2)</span>
           <span>System Calls Manual</span>
           <span>{selectedMan.toUpperCase()}(2)</span>

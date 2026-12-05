@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Wind, 
@@ -21,6 +22,7 @@ interface NineteenThirtiesProps {
 export const StreamlineModerneAerodynamic1930sWebsite: React.FC<NineteenThirtiesProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedStreamliner, setSelectedStreamliner] = useState<"prr-s1" | "zephyr" | "coldspot">("prr-s1");
 
   return (

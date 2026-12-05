@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   BookOpen, 
@@ -22,6 +23,7 @@ interface EuropeanEditorialProps {
 export const ContinentalEuropeanAvantGardeEditorialWebsite: React.FC<EuropeanEditorialProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeLang, setActiveLang] = useState<"EN" | "FR" | "DE">("EN");
 
   return (

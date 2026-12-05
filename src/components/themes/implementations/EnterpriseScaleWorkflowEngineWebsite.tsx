@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Layers, Workflow, CheckCircle, ShieldCheck, Zap, Database, Lock } from 'lucide-react';
 
@@ -23,6 +24,7 @@ const RULES: AutomationRule[] = [
 export const EnterpriseScaleWorkflowEngineWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [ruleList, setRuleList] = useState<AutomationRule[]>(RULES);
 
   const toggleRule = (id: string) => {
@@ -37,7 +39,7 @@ export const EnterpriseScaleWorkflowEngineWebsite: React.FC<{ isStandalone?: boo
       <div id="hero">
       {/* SaaS Header */}
       <header className=" bg-[#0D111A] border-b border-slate-800 px-6 py-4">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"
@@ -81,7 +83,7 @@ export const EnterpriseScaleWorkflowEngineWebsite: React.FC<{ isStandalone?: boo
               </p>
             </div>
 
-            <div className="bg-slate-900/90 p-5 rounded-xl border border-slate-800 space-y-2 min-w-[220px]">
+            <div className="bg-slate-900/90 p-5 rounded-xl border border-slate-800 space-y-2 w-full sm:min-w-[220px]">
               <span className="text-[10px] uppercase font-bold text-slate-500 tracking-wider">MONTHLY TRANSACTIONS</span>
               <p className="text-2xl font-bold font-mono text-cyan-400">428,914,022</p>
               <span className="text-xs text-emerald-400">99.999% Execution Success</span>

@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Activity, Zap, Play, RefreshCw, Layers, ShieldCheck, Sliders, ArrowRight } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const RealTimeStatechartReactiveDynamicUIWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [fsmState, setFsmState] = useState<'idle' | 'authenticating' | 'streaming' | 'complete'>('streaming');
 
   return (
@@ -10,7 +14,7 @@ export const RealTimeStatechartReactiveDynamicUIWebsite: React.FC<{ isStandalone
       <ThemeNavbar slug="dynamic-ui" isStandalone={isStandalone} />
       <div id="hero">
       {/* Header */}
-      <header className="border-b border-[#1E293B] bg-[#0F172A] px-6 py-4 flex justify-between items-center">
+      <header className="border-b border-[#1E293B] bg-[#0F172A] px-6 py-4 flex flex-wrap gap-2 justify-between items-center">
         <div className="flex items-center gap-3">
           <div className="w-8 h-8 rounded bg-[#38BDF8] flex items-center justify-center text-black font-black">
             <Zap className="w-5 h-5" />

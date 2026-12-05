@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Eye, 
   Sparkles, 
@@ -24,6 +25,7 @@ interface DigitalArtGalleryProps {
 export const GenerativeDigitalArtGalleryWebsite: React.FC<DigitalArtGalleryProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedExhibition, setSelectedExhibition] = useState(0);
   const [activeCategory, setActiveCategory] = useState("all");
   const [isCuratorNotesOpen, setIsCuratorNotesOpen] = useState(false);
@@ -96,7 +98,7 @@ export const GenerativeDigitalArtGalleryWebsite: React.FC<DigitalArtGalleryProps
       <ThemeNavbar slug="digital-art-gallery" isStandalone={isStandalone} />
       <div id="hero">
       {/* Gallery Masthead */}
-      <header className="border-b border-neutral-800/80 bg-[#08080a]/90 backdrop-blur px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-neutral-800/80 bg-[#08080a]/90 backdrop-blur px-6 py-4 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-4">
           <div className="h-8 w-8 rounded-full border border-neutral-700 flex items-center justify-center bg-gradient-to-tr from-purple-500 to-cyan-400">
             <Sparkles className="w-4 h-4 text-white" />

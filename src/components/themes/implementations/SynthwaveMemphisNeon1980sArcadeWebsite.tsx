@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Gamepad2, Zap, Tv, Play, Trophy, Sparkles, Flame, Sliders } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SynthwaveMemphisNeon1980sArcadeWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [highScore, setHighScore] = useState(999420);
   const [arcadeMode, setArcadeMode] = useState<'synthwave' | 'memphis' | 'vhs'>('synthwave');
 

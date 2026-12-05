@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Grid, 
@@ -22,6 +23,7 @@ interface SwissModernProps {
 export const BaselGridSwissModernHelveticaTypographyWebsite: React.FC<SwissModernProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeColumns, setActiveColumns] = useState<3 | 4 | 6>(4);
   const [showGridGuides, setShowGridGuides] = useState<boolean>(true);
 

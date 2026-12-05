@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Gauge, 
   Compass, 
@@ -21,6 +22,7 @@ interface InstrumentPanelProps {
 export const AerospaceAvionicsInstrumentPanelWebsite: React.FC<InstrumentPanelProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [airspeed, setAirspeed] = useState(280);
   const [altitude, setAltitude] = useState(36000);
   const [n1Engine1, setN1Engine1] = useState(88.4);
@@ -32,7 +34,7 @@ export const AerospaceAvionicsInstrumentPanelWebsite: React.FC<InstrumentPanelPr
       <ThemeNavbar slug="instrument-panel" isStandalone={isStandalone} />
       <div id="hero">
       {/* Flight Deck Header */}
-      <header className="border-b border-slate-800 bg-[#0d121c] px-6 py-3 flex items-center justify-between">
+      <header className="border-b border-slate-800 bg-[#0d121c] px-6 py-3 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded bg-cyan-600/20 border border-cyan-500/40 flex items-center justify-center text-cyan-400">
             <Plane className="w-5 h-5" />
@@ -97,7 +99,7 @@ export const AerospaceAvionicsInstrumentPanelWebsite: React.FC<InstrumentPanelPr
           </div>
 
           {/* Airspeed & Altitude Sliders */}
-          <div className="grid grid-cols-2 gap-4 text-xs font-mono">
+          <div className={`grid gap-4 text-xs font-mono ${isMobileView ? "grid-cols-1" : "grid-cols-2"}`}>
             <div>
               <div className="flex justify-between text-slate-400 mb-1">
                 <span>INDICATED AIRSPEED:</span>
@@ -138,7 +140,7 @@ export const AerospaceAvionicsInstrumentPanelWebsite: React.FC<InstrumentPanelPr
           </div>
 
           {/* Engine N1 Dials Simulation */}
-          <div className="grid grid-cols-2 gap-4 p-4 bg-slate-900/60 rounded-lg border border-slate-800 text-center">
+          <div className={`grid gap-4 p-4 bg-slate-900/60 rounded-lg border border-slate-800 text-center ${isMobileView ? "grid-cols-1" : "grid-cols-2"}`}>
             {/* Engine 1 */}
             <div className="space-y-2">
               <span className="text-xs text-slate-400 font-bold">ENGINE 1 (LEFT)</span>
@@ -161,7 +163,7 @@ export const AerospaceAvionicsInstrumentPanelWebsite: React.FC<InstrumentPanelPr
           </div>
 
           {/* Fuel & Hydraulic Quantities */}
-          <div className="grid grid-cols-3 gap-2 text-xs text-center font-mono">
+          <div className={`grid gap-2 text-xs text-center font-mono ${isMobileView ? "grid-cols-1" : "grid-cols-3"}`}>
             <div className="p-2.5 bg-slate-900 rounded border border-slate-800">
               <div className="text-[9px] text-slate-400">TOTAL FUEL</div>
               <div className="text-white font-bold mt-0.5">48,200 KG</div>

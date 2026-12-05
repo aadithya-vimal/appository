@@ -31,7 +31,7 @@ export const LuxuryThemeWebsite: React.FC<LuxuryThemeWebsiteProps> = ({
 
       <div className="max-w-5xl mx-auto space-y-16">
         {/* Masthead */}
-        <header className="border-b border-[#E5DFD7] pb-6 flex items-center justify-between">
+        <header className="border-b border-[#E5DFD7] pb-6 flex flex-wrap gap-2 items-center justify-between">
           <div className="text-center w-full">
             <span className="text-[10px] font-sans uppercase tracking-[0.3em] text-[#8C827A] block mb-2">
               Maison de Conception • Fondée 2026

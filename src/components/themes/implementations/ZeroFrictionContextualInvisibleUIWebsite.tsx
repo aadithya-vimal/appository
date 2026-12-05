@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { EyeOff, Sparkles, CheckCircle2, Zap, Shield, Compass, Heart } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ZeroFrictionContextualInvisibleUIWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [implicitActions, setImplicitActions] = useState([
     { action: 'Smart Home Temperature adjusted to 21°C upon arrival detection', status: 'Completed' },
     { action: 'Prepared morning espresso machine as sleep cycle ended', status: 'Completed' },
@@ -15,7 +19,7 @@ export const ZeroFrictionContextualInvisibleUIWebsite: React.FC<{ isStandalone?:
       <ThemeNavbar slug="invisible-ui" isStandalone={isStandalone} />
       <div id="hero">
       {/* Header */}
-      <header className="border-b border-[#1A1D24] bg-[#0E1015] px-6 py-4 flex justify-between items-center">
+      <header className="border-b border-[#1A1D24] bg-[#0E1015] px-6 py-4 flex flex-wrap gap-2 justify-between items-center">
         <div className="flex items-center gap-3">
           <div className="w-8 h-8 rounded-full bg-indigo-500/20 border border-indigo-500 flex items-center justify-center text-indigo-400">
             <EyeOff className="w-4 h-4" />

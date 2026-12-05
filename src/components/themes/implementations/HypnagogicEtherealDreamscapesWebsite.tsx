@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Cloud, 
@@ -33,6 +34,7 @@ interface DreamlikeProps {
 export const HypnagogicEtherealDreamscapesWebsite: React.FC<DreamlikeProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeFrequency, setActiveFrequency] = useState<"Alpha (8-12Hz)" | "Theta (4-8Hz)" | "Delta (0.5-4Hz)">("Theta (4-8Hz)");
   const [selectedDreamId, setSelectedDreamId] = useState<string>("DRM-01");
   const [lucidityLevel, setLucidityLevel] = useState<number>(78);

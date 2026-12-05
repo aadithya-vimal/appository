@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   DollarSign, 
   TrendingUp, 
@@ -25,6 +26,7 @@ interface CreatorEconomyProps {
 export const CreatorEconomyMonetizationEngineWebsite: React.FC<CreatorEconomyProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [subscribers, setSubscribers] = useState(2500);
   const [tierPrice, setTierPrice] = useState(15);
   const [activeTab, setActiveTab] = useState<"tiers" | "products" | "analytics">("tiers");
@@ -65,7 +67,7 @@ export const CreatorEconomyMonetizationEngineWebsite: React.FC<CreatorEconomyPro
       <ThemeNavbar slug="creator-economy" isStandalone={isStandalone} />
       <div id="hero">
       {/* Top Navigation */}
-      <header className="border-b border-neutral-800 bg-[#0b0c10]/90 backdrop-blur px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-neutral-800 bg-[#0b0c10]/90 backdrop-blur px-6 py-4 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-xl bg-gradient-to-tr from-rose-500 to-amber-400 flex items-center justify-center font-black text-black text-sm">
             ✦

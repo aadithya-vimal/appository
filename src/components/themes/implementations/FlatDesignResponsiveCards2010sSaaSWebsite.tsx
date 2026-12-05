@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Smartphone, LayoutGrid, CheckCircle2, TrendingUp, Layers, Users, Zap, ArrowRight } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const FlatDesignResponsiveCards2010sSaaSWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [activePlan, setActivePlan] = useState<'startup' | 'growth' | 'enterprise'>('growth');
   const [activeTab, setActiveTab] = useState<'analytics' | 'team' | 'integrations'>('analytics');
 
@@ -55,7 +59,7 @@ export const FlatDesignResponsiveCards2010sSaaSWebsite: React.FC<{ isStandalone?
             <input
               type="email"
               placeholder="Enter your work email..."
-              className="px-4 py-3 rounded-lg border border-[#DFE1E6] text-sm focus:outline-none focus:border-[#0052CC] w-72"
+              className="px-4 py-3 rounded-lg border border-[#DFE1E6] text-sm focus:outline-none focus:border-[#0052CC] w-full max-w-full sm:w-72"
             />
             <button className="px-6 py-3 bg-[#36B37E] hover:bg-[#2E9B6C] text-white font-bold text-sm rounded-lg flex items-center justify-center gap-2 shadow-sm transition-all">
               Get Started Free <ArrowRight className="w-4 h-4" />

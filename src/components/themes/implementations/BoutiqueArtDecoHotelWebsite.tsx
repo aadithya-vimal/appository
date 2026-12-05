@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Sparkles, Building, Bed, Wine, Calendar, Star, Compass } from 'lucide-react';
 
@@ -22,6 +23,7 @@ const ROOMS: HotelRoom[] = [
 export const BoutiqueArtDecoHotelWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedRoom, setSelectedRoom] = useState<HotelRoom>(ROOMS[0]);
 
   return (
@@ -42,7 +44,7 @@ export const BoutiqueArtDecoHotelWebsite: React.FC<{ isStandalone?: boolean }> =
 
       {/* Header */}
       <header className=" bg-[#121216]/95 backdrop-blur border-b border-[#363640] px-8 py-5">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-5">
             <Link
               href="/"

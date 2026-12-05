@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, HeartPulse, Activity, AlertCircle, ShieldAlert, CheckCircle2, Bed } from 'lucide-react';
 
@@ -22,13 +23,14 @@ const BEDS: TriageBed[] = [
 export const HospitalEmergencyTriageSystemWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   return (
     <div className="relative min-h-screen bg-[#070B10] text-slate-200 font-mono selection:bg-rose-500 selection:text-white text-xs overflow-x-clip">
       <ThemeNavbar slug="medical" isStandalone={isStandalone} />
       <div id="hero">
       {/* Header */}
       <header className=" bg-[#0C1118] border-b border-rose-900/40 px-6 py-3">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"
@@ -94,7 +96,7 @@ export const HospitalEmergencyTriageSystemWebsite: React.FC<{ isStandalone?: boo
                 </p>
 
                 {/* Vitals Telemetry Row */}
-                <div className="grid grid-cols-4 gap-2 pt-2 border-t border-slate-800/80 text-[11px]">
+                <div className={`grid gap-2 pt-2 border-t border-slate-800/80 text-[11px] ${isMobileView ? "grid-cols-1" : "grid-cols-4"}`}>
                   <div className="bg-[#0A0D15] p-2 rounded border border-slate-800 text-center">
                     <span className="text-slate-500 text-[9px] block">HEART RATE</span>
                     <span className="font-bold text-rose-400">{b.patientVitals.hr}</span>

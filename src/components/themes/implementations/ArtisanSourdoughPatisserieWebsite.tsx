@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Cake, Clock, Flame, Sparkles, Check, ShoppingBag, Wheat } from 'lucide-react';
 
@@ -23,13 +24,14 @@ const BAKE_MENU: BakedGood[] = [
 export const ArtisanSourdoughPatisserieWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   return (
     <div className="relative min-h-screen bg-[#faf6f0] text-slate-800 font-serif selection:bg-amber-200 overflow-x-clip">
       <ThemeNavbar slug="bakery" isStandalone={isStandalone} />
       <div id="hero">
       {/* Top Bakery Header */}
       <header className=" bg-white/95 backdrop-blur border-b border-amber-900/20 px-8 py-4 font-sans">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

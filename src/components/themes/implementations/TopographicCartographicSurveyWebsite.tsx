@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Compass, Layers, Map, Eye, Navigation, Crosshair, Sliders, Globe } from 'lucide-react';
 
@@ -8,6 +9,7 @@ import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/The
 export const TopographicCartographicSurveyWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [contourIntervalMeters, setContourIntervalMeters] = useState<number>(20);
   const [showShadedRelief, setShowShadedRelief] = useState<boolean>(true);
   const [showUtmGrid, setShowUtmGrid] = useState<boolean>(true);
@@ -18,7 +20,7 @@ export const TopographicCartographicSurveyWebsite: React.FC<{ isStandalone?: boo
       <div id="hero">
       {/* Top Header */}
       <header className=" bg-[#191e15] border-b border-lime-900/40 px-6 py-3">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
+        <div className="max-w-7xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

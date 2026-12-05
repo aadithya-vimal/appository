@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Landmark, Building2, Shield, DollarSign, ArrowRightLeft, CheckCircle2 } from 'lucide-react';
 
@@ -22,13 +23,14 @@ const BALANCES: TreasuryBalance[] = [
 export const CommercialCorporateTreasuryBankingWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   return (
     <div className="relative min-h-screen bg-[#0C1017] text-slate-200 font-sans selection:bg-blue-600 selection:text-white text-xs overflow-x-clip">
       <ThemeNavbar slug="banking-2" isStandalone={isStandalone} />
       <div id="hero">
       {/* Header */}
       <header className=" bg-[#101622] border-b border-slate-800 px-6 py-3">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Eye, Layers, Box, Sparkles, Navigation, Globe, Shield, RefreshCw } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const HolographicPhysicalOcclusionMixedRealityWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [occlusionShader, setOcclusionShader] = useState<'depth-stencil' | 'neural-radiance' | 'point-cloud'>('depth-stencil');
   const [anchoredHolograms, setAnchoredHolograms] = useState(6);
 

@@ -14,7 +14,7 @@ export const SpaceStationWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSt
       <div id="hero" className="p-4 sm:p-12">
 
       {/* Earth limb curve glow in bottom corner */}
-      <div className="absolute -bottom-40 left-1/2 -translate-x-1/2 w-[800px] h-[300px] rounded-t-full bg-gradient-to-t from-sky-600/20 to-transparent blur-2xl pointer-events-none" />
+      <div className="absolute -bottom-40 left-1/2 -translate-x-1/2 w-[800px] max-w-full h-[300px] rounded-t-full bg-gradient-to-t from-sky-600/20 to-transparent blur-2xl pointer-events-none" />
 
       <div className="relative z-10 max-w-4xl mx-auto space-y-12">
         <header className="border border-slate-700 rounded-3xl bg-[#0D1322]/80 p-8 space-y-4 shadow-2xl backdrop-blur-md">

@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Layers, RotateCw, Check, X, Sparkles, Brain, Award, BarChart2 } from 'lucide-react';
 
@@ -23,6 +24,7 @@ const DECK: Flashcard[] = [
 export const SpacedRepetitionFlashcardDeckWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [currentIndex, setCurrentIndex] = useState<number>(0);
   const [isFlipped, setIsFlipped] = useState<boolean>(false);
   const [cardsReviewed, setCardsReviewed] = useState<number>(14);
@@ -41,7 +43,7 @@ export const SpacedRepetitionFlashcardDeckWebsite: React.FC<{ isStandalone?: boo
       <div id="hero">
       {/* Header */}
       <header className=" bg-[#0f172a]/95 backdrop-blur border-b border-cyan-900/40 px-6 py-3.5">
-        <div className="max-w-4xl mx-auto flex items-center justify-between">
+        <div className="max-w-4xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"
@@ -106,7 +108,7 @@ export const SpacedRepetitionFlashcardDeckWebsite: React.FC<{ isStandalone?: boo
 
         {/* Recall Quality Grading Buttons */}
         {isFlipped ? (
-          <div className="grid grid-cols-4 gap-3 text-xs font-bold">
+          <div className={`grid gap-3 text-xs font-bold ${isMobileView ? "grid-cols-1" : "grid-cols-4"}`}>
             <button
               onClick={handleNext}
               className="py-3 rounded-xl bg-red-950/80 hover:bg-red-900 border border-red-800 text-red-300 transition-colors"

@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Dna, Activity, RefreshCw, Layers, Compass, Wind } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SelfEvolvingBiomorphicLivingInterfaceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [generationCount, setGenerationCount] = useState(148);
   const [entropyLevel, setEntropyLevel] = useState(12);
 
@@ -11,7 +15,7 @@ export const SelfEvolvingBiomorphicLivingInterfaceWebsite: React.FC<{ isStandalo
       <ThemeNavbar slug="living-interface" isStandalone={isStandalone} />
       <div id="hero">
       {/* Header */}
-      <header className="border-b border-emerald-900/40 bg-[#0E1A16] px-6 py-4 flex justify-between items-center">
+      <header className="border-b border-emerald-900/40 bg-[#0E1A16] px-6 py-4 flex flex-wrap gap-2 justify-between items-center">
         <div className="flex items-center gap-3">
           <div className="w-8 h-8 rounded-full bg-emerald-500/20 border border-emerald-400 flex items-center justify-center text-emerald-400">
             <Dna className="w-4 h-4" />

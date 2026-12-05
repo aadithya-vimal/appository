@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Bot, Cpu, Layers, LayoutGrid, Zap, ShieldAlert, Compass, Globe } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const BentoGridSpatialAI2020sInterfaceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [activeModel, setActiveModel] = useState<'geminiPro' | 'gpt4o' | 'claudeSonnet'>('geminiPro');
   const [tokensProcessed, setTokensProcessed] = useState(1450200);
 

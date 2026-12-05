@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Orbit, 
@@ -27,6 +28,7 @@ interface SpatialChaosProps {
 export const SpatialChaosHyperdimensionalGlitchWebsite: React.FC<SpatialChaosProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [chaosEntropy, setChaosEntropy] = useState<number>(64);
   const [activeDimension, setActiveDimension] = useState<"3D" | "4D" | "5D">("4D");
   const [tesseractRotation, setTesseractRotation] = useState<number>(0);

@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Sparkles, Volume2, Wind, RefreshCw } from 'lucide-react';
 
@@ -17,6 +18,7 @@ interface FloatingBubble {
 export const BubblySoapBubbleWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [bubbles, setBubbles] = useState<FloatingBubble[]>([
     { id: 1, size: 90, x: 20, y: 30, delay: 0, popped: false },
     { id: 2, size: 120, x: 70, y: 20, delay: 1, popped: false },
@@ -51,7 +53,7 @@ export const BubblySoapBubbleWebsite: React.FC<{ isStandalone?: boolean }> = ({
       <div id="hero">
       {/* Header */}
       <header className=" bg-white/50 backdrop-blur-md border-b border-white/80 px-6 py-4 shadow-xs">
-        <div className="max-w-5xl mx-auto flex items-center justify-between">
+        <div className="max-w-5xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

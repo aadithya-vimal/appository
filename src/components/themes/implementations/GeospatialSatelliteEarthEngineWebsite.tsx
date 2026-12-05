@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Globe, Layers, Satellite, Crosshair, Sliders, Database, Eye, Sparkles } from 'lucide-react';
 
@@ -22,6 +23,7 @@ const SPECTRAL_BANDS: SpectralBand[] = [
 export const GeospatialSatelliteEarthEngineWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedBand, setSelectedBand] = useState<SpectralBand>(SPECTRAL_BANDS[0]);
   const [cloudCoverMax, setCloudCoverMax] = useState<number>(10);
 
@@ -31,7 +33,7 @@ export const GeospatialSatelliteEarthEngineWebsite: React.FC<{ isStandalone?: bo
       <div id="hero">
       {/* Header */}
       <header className=" bg-[#0d1522] border-b border-emerald-900/40 px-6 py-3">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
+        <div className="max-w-7xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Building2, 
@@ -40,6 +41,7 @@ interface MonumentalProps {
 export const MonumentalBrutalistMegastructureWebsite: React.FC<MonumentalProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedStructureId, setSelectedStructureId] = useState<string>("MEGA-01");
   const [concreteClass, setConcreteClass] = useState<"C120" | "C150" | "ULTRA-UHPC">("ULTRA-UHPC");
   const [stressMultiplier, setStressMultiplier] = useState<number>(1.0);
@@ -174,7 +176,7 @@ export const MonumentalBrutalistMegastructureWebsite: React.FC<MonumentalProps> 
               </p>
             </div>
 
-            <div className="grid grid-cols-3 gap-3 border-t-2 border-[#2b2e35] pt-4 font-mono text-xs">
+            <div className={`grid gap-3 border-t-2 border-[#2b2e35] pt-4 font-mono text-xs ${isMobileView ? "grid-cols-1" : "grid-cols-3"}`}>
               <div className="bg-[#101217] p-3 border border-[#2b2e35]">
                 <span className="text-[#6e7584] block text-[10px] uppercase">SPAN</span>
                 <span className="text-sm font-black text-white">{currentMegastructure.heightOrSpan}</span>

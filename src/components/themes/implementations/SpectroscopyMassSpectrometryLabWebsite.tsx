@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, FlaskConical, Layers, Search, Sparkles, Activity, ShieldCheck } from 'lucide-react';
 
@@ -21,13 +22,14 @@ const PEAKS: SpectralPeak[] = [
 export const SpectroscopyMassSpectrometryLabWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   return (
     <div className="relative min-h-screen bg-[#06080D] text-slate-200 font-mono selection:bg-cyan-500 selection:text-black text-xs overflow-x-clip">
       <ThemeNavbar slug="laboratory" isStandalone={isStandalone} />
       <div id="hero">
       {/* Header */}
       <header className=" bg-[#0A0D15] border-b border-slate-800 px-6 py-3">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

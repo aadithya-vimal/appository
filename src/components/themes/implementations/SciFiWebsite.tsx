@@ -61,7 +61,7 @@ export const SciFiWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalon
         </div>
 
         {/* Tactical LCARS Bars */}
-        <div className="grid grid-cols-3 gap-3">
+        <div className={`grid gap-3 ${isMobileView ? "grid-cols-1" : "grid-cols-3"}`}>
           <div className="h-6 rounded-full bg-[#FF9900]" />
           <div className="h-6 rounded-full bg-[#CC6699]" />
           <div className="h-6 rounded-full bg-[#9999CC]" />

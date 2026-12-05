@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, TrendingUp, TrendingDown, DollarSign, Activity, BarChart2, Shield, RefreshCw } from 'lucide-react';
 
@@ -25,6 +26,7 @@ const TICKERS: TickerData[] = [
 export const QuantitativeAssetTerminalWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeTicker, setActiveTicker] = useState<string>('SPX.Q');
   const [algoStatus, setAlgoStatus] = useState<'Live Execution' | 'Backtesting' | 'Rebalancing'>('Live Execution');
 
@@ -36,7 +38,7 @@ export const QuantitativeAssetTerminalWebsite: React.FC<{ isStandalone?: boolean
       <div id="hero">
       {/* Terminal Top Bar */}
       <header className=" bg-[#0C0F17] border-b border-slate-800 px-6 py-3">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Bot, Cpu, Terminal, Play, Pause, RefreshCw, CheckCircle2, AlertCircle, Layers } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MultiAgentOrchestrationConsoleEngineWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [swarmState, setSwarmState] = useState<'running' | 'paused'>('running');
   const [agents, setAgents] = useState([
     { name: 'Architect-Agent', status: 'Optimal', task: 'Synthesizing microservices schema', load: '68%' },
@@ -16,7 +20,7 @@ export const MultiAgentOrchestrationConsoleEngineWebsite: React.FC<{ isStandalon
       <ThemeNavbar slug="agent-console" isStandalone={isStandalone} />
       <div id="hero">
       {/* Header */}
-      <header className="border-b border-[#2E3440] bg-[#10131A] px-6 py-4 flex justify-between items-center">
+      <header className="border-b border-[#2E3440] bg-[#10131A] px-6 py-4 flex flex-wrap gap-2 justify-between items-center">
         <div className="flex items-center gap-3">
           <div className="w-8 h-8 rounded bg-[#88C0D0] flex items-center justify-center text-[#2E3440] font-black">
             <Bot className="w-5 h-5" />

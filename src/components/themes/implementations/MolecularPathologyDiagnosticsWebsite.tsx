@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, TestTubes, Search, Filter, AlertTriangle, CheckCircle2, Clock, FileText, QrCode } from 'lucide-react';
 
@@ -26,6 +27,7 @@ const DIAGNOSTIC_REPORTS: DiagnosticAssay[] = [
 export const MolecularPathologyDiagnosticsWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [filter, setFilter] = useState<string>('All');
   const [searchTerm, setSearchTerm] = useState<string>('');
 
@@ -41,7 +43,7 @@ export const MolecularPathologyDiagnosticsWebsite: React.FC<{ isStandalone?: boo
       <div id="hero">
       {/* Header */}
       <header className=" bg-[#0c1626]/95 backdrop-blur border-b border-amber-900/30 px-6 py-3.5">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
+        <div className="max-w-7xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

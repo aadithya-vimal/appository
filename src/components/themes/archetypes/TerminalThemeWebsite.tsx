@@ -95,7 +95,7 @@ export const TerminalThemeWebsite: React.FC<TerminalThemeWebsiteProps> = ({
       {/* Floating Standalone Return Button */}
 
       {/* Top Telemetry Header */}
-      <header className=" bg-[#080C08]/95 border-b border-[#1E3A1A] px-4 sm:px-6 py-3 flex items-center justify-between text-xs backdrop-blur-sm">
+      <header className=" bg-[#080C08]/95 border-b border-[#1E3A1A] px-4 sm:px-6 py-3 flex flex-wrap gap-2 items-center justify-between text-xs backdrop-blur-sm">
         <div className="flex items-center gap-2.5">
           <Terminal className="w-4 h-4 text-[#39FF14] animate-pulse" />
           <span className="font-bold tracking-wider uppercase">{themeName} // CONSOLE</span>

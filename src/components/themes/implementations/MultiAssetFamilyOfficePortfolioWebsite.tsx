@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, PieChart, TrendingUp, Shield, Layers, Award, Landmark, Briefcase } from 'lucide-react';
 
@@ -24,13 +25,14 @@ const HOLDINGS: PortfolioHolding[] = [
 export const MultiAssetFamilyOfficePortfolioWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   return (
     <div className="relative min-h-screen bg-[#FBFBFA] text-[#1E2022] font-sans selection:bg-[#2C3E50] selection:text-white text-xs overflow-x-clip">
       <ThemeNavbar slug="portfolio" isStandalone={isStandalone} />
       <div id="hero">
       {/* Header */}
       <header className=" bg-white/95 backdrop-blur-md border-b border-[#EAEAE8] px-6 py-4">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

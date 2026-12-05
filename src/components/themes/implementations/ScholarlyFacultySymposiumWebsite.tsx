@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, BookOpen, GraduationCap, Award, Calendar, Users, FileText, Landmark, Search } from 'lucide-react';
 
@@ -23,6 +24,7 @@ const FELLOWSHIPS: AcademicFellowship[] = [
 export const ScholarlyFacultySymposiumWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeTab, setActiveTab] = useState<'Chairs' | 'Symposia' | 'Proceedings'>('Chairs');
 
   return (
@@ -36,7 +38,7 @@ export const ScholarlyFacultySymposiumWebsite: React.FC<{ isStandalone?: boolean
 
       {/* Top Academic Header */}
       <header className=" bg-[#160f0a]/95 backdrop-blur border-b border-[#3d271e] px-8 py-5">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-5">
             <Link
               href="/"

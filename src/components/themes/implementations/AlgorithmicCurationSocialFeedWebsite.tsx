@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Radio, 
   Sparkles, 
@@ -23,6 +24,7 @@ interface SocialFeedProps {
 export const AlgorithmicCurationSocialFeedWebsite: React.FC<SocialFeedProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeAlgorithm, setActiveAlgorithm] = useState<"for-you" | "tech-alpha" | "generative">("tech-alpha");
   const [likes, setLikes] = useState<{ [key: number]: number }>({ 0: 482, 1: 1290, 2: 740 });
 
@@ -74,7 +76,7 @@ export const AlgorithmicCurationSocialFeedWebsite: React.FC<SocialFeedProps> = (
       <ThemeNavbar slug="social-feed" isStandalone={isStandalone} />
       <div id="hero">
       {/* Top Header */}
-      <header className="border-b border-neutral-800 bg-[#141824] px-6 py-3 flex items-center justify-between backdrop-blur">
+      <header className="border-b border-neutral-800 bg-[#141824] px-6 py-3 flex flex-wrap gap-2 items-center justify-between backdrop-blur">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-full bg-cyan-500 text-black flex items-center justify-center font-bold">
             <Radio className="w-4 h-4" />

@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Sparkles, 
@@ -21,6 +22,7 @@ interface NineteenTwentiesProps {
 export const RoaringTwentiesArtDecoSpeakeasyWebsite: React.FC<NineteenTwentiesProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeCocktail, setActiveCocktail] = useState<"sidecar" | "french-75" | "bees-knees">("sidecar");
 
   return (

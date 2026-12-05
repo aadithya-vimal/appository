@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Folder, 
   FileText, 
@@ -24,6 +25,7 @@ interface FileManagerProps {
 export const CloudStorageDriveFileManagerWebsite: React.FC<FileManagerProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeFolder, setActiveFolder] = useState("Root");
   const [selectedFile, setSelectedFile] = useState(0);
 
@@ -39,7 +41,7 @@ export const CloudStorageDriveFileManagerWebsite: React.FC<FileManagerProps> = (
       <ThemeNavbar slug="file-manager" isStandalone={isStandalone} />
       <div id="hero">
       {/* File Manager Masthead */}
-      <header className="border-b border-slate-800 bg-[#161b22] px-6 py-3 flex items-center justify-between">
+      <header className="border-b border-slate-800 bg-[#161b22] px-6 py-3 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-lg bg-blue-600 flex items-center justify-center text-white font-bold text-sm">
             <HardDrive className="w-4 h-4" />

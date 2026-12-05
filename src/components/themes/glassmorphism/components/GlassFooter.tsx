@@ -67,11 +67,11 @@ export const GlassFooter: React.FC = () => {
         </div>
 
         {/* Subfooter */}
-        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <div className={`pt-6 flex ${isMobileView ? "flex-col" : "flex-col sm:flex-row"} items-center justify-between gap-4 text-xs text-slate-500`}>
           <div>
             © {new Date().getFullYear()} Appository. Open-source theme reference architecture.
           </div>
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
             <span className="hover:text-slate-300 cursor-pointer">Accessibility</span>
             <span>•</span>
             <span className="hover:text-slate-300 cursor-pointer">MIT License</span>

@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Scissors, 
@@ -32,6 +33,7 @@ interface AbsurdistProps {
 export const DadaistAbsurdistNonsenseEngineWebsite: React.FC<AbsurdistProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [activePoemId, setActivePoemId] = useState<string>("DADA-01");
   const [randomSalt, setRandomSalt] = useState<number>(1);
 

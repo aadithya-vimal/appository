@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, CheckCircle, Clock, Zap, Target, BookOpen, Sparkles, Moon, Sun } from 'lucide-react';
 
@@ -22,6 +23,7 @@ const FOCUS_TASKS: FocusTask[] = [
 export const FlowStateProductivityWorkspaceWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [tasks, setTasks] = useState<FocusTask[]>(FOCUS_TASKS);
   const [timerSeconds, setTimerSeconds] = useState(25 * 60);
   const [timerActive, setTimerActive] = useState(false);
@@ -44,7 +46,7 @@ export const FlowStateProductivityWorkspaceWebsite: React.FC<{ isStandalone?: bo
       <div id="hero">
       {/* Header */}
       <header className=" bg-[#141720]/90 backdrop-blur-md border-b border-slate-800 px-6 py-4">
-        <div className="max-w-4xl mx-auto flex items-center justify-between">
+        <div className="max-w-4xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

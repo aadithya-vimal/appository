@@ -36,9 +36,9 @@ export const PreviewViewport: React.FC<PreviewViewportProps> = ({ theme }) => {
 
   const stageClass =
     deviceMode === "mobile"
-      ? "max-w-[390px] h-[780px] my-3 sm:my-4 border border-gray-800 rounded-lg overflow-hidden"
+      ? "w-full max-w-[390px] h-[780px] my-3 sm:my-4 border border-gray-800 rounded-lg overflow-hidden"
       : deviceMode === "tablet"
-      ? "max-w-[768px] h-[900px] my-3 sm:my-4 border border-gray-800 rounded-lg overflow-hidden"
+      ? "w-full max-w-[768px] h-[900px] my-3 sm:my-4 border border-gray-800 rounded-lg overflow-hidden"
       : "w-full h-full";
 
   return (
@@ -120,7 +120,7 @@ export const PreviewViewport: React.FC<PreviewViewportProps> = ({ theme }) => {
       <div className="flex-1 overflow-hidden relative flex flex-col">
         <div className="flex-1 overflow-auto flex justify-center bg-[#F6F8FA] dark:bg-[#010409] relative isolate">
           {activeTab === "preview" && (
-            <div className={`overflow-y-auto overflow-x-auto relative isolate ${stageClass}`}>
+            <div className={`overflow-y-auto overflow-x-hidden relative isolate ${stageClass}`}>
               <ThemeRenderer theme={theme} isStandalone={false} viewportMode={deviceMode} />
             </div>
           )}

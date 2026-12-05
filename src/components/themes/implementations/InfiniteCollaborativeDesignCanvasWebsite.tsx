@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   MousePointer, 
   Square, 
@@ -23,6 +24,7 @@ interface CanvasProps {
 export const InfiniteCollaborativeDesignCanvasWebsite: React.FC<CanvasProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeTool, setActiveTool] = useState<"select" | "frame" | "shape" | "text">("select");
   const [zoom, setZoom] = useState(100);
 
@@ -36,7 +38,7 @@ export const InfiniteCollaborativeDesignCanvasWebsite: React.FC<CanvasProps> = (
       <ThemeNavbar slug="canvas" isStandalone={isStandalone} />
       <div id="hero">
       {/* Canvas Top Bar */}
-      <header className="border-b border-neutral-700/80 bg-[#2c2c2c] px-6 py-2.5 flex items-center justify-between ">
+      <header className="border-b border-neutral-700/80 bg-[#2c2c2c] px-6 py-2.5 flex flex-wrap gap-2 items-center justify-between ">
         <div className="flex items-center space-x-3">
           <div className="h-7 w-7 rounded bg-gradient-to-tr from-purple-500 to-rose-500 flex items-center justify-center font-bold text-xs text-white">
             ❖

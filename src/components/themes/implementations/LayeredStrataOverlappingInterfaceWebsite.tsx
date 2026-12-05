@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Layers, 
   Sparkles, 
@@ -19,6 +20,7 @@ interface OverlappingProps {
 export const LayeredStrataOverlappingInterfaceWebsite: React.FC<OverlappingProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeLayer, setActiveLayer] = useState(1);
 
   return (
@@ -26,7 +28,7 @@ export const LayeredStrataOverlappingInterfaceWebsite: React.FC<OverlappingProps
       <ThemeNavbar slug="overlapping" isStandalone={isStandalone} />
       <div id="hero">
       {/* Layered Masthead */}
-      <header className="border-b border-white/10 bg-black/80 backdrop-blur px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-white/10 bg-black/80 backdrop-blur px-6 py-4 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-lg bg-gradient-to-tr from-purple-500 to-indigo-500 flex items-center justify-center font-bold text-white">
             <Layers className="w-4 h-4" />

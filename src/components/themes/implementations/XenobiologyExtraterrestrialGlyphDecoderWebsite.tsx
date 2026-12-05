@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Radio, 
@@ -33,6 +34,7 @@ interface AlienProps {
 export const XenobiologyExtraterrestrialGlyphDecoderWebsite: React.FC<AlienProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedGlyphId, setSelectedGlyphId] = useState<string>("XENO-01");
   const [resonanceFrequency, setResonanceFrequency] = useState<number>(1420.4); // Hydrogen line MHz
   const [temporalDilation, setTemporalDilation] = useState<number>(4.2);

@@ -1,8 +1,12 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Wand2, RefreshCw, Layout, Code2, Sliders, Check } from 'lucide-react';
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const OnDemandSynthesizedGenerativeUIWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
+  const { isMobileView } = useViewport();
   const [prompt, setPrompt] = useState('Build a real-time financial portfolio heat-map with currency swap widget');
   const [componentType, setComponentType] = useState<'finance' | 'booking' | 'analytics'>('finance');
 

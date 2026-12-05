@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Terminal, LayoutGrid, Cpu, HardDrive, Network, ShieldCheck, Activity, RefreshCw } from 'lucide-react';
 
@@ -27,13 +28,14 @@ const CELLS: MetricCell[] = [
 export const DataDenseTelemetryGridWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   return (
     <div className="relative min-h-screen bg-[#040608] text-slate-300 font-mono selection:bg-emerald-500 selection:text-black text-[11px] leading-tight overflow-x-clip">
       <ThemeNavbar slug="data-dense" isStandalone={isStandalone} />
       <div id="hero">
       {/* Header */}
       <header className=" bg-[#080B10] border-b border-slate-800 px-4 py-2">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
+        <div className="max-w-7xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-3">
             <Link
               href="/"

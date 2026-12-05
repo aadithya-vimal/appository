@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Boxes, 
   Search, 
@@ -22,6 +23,7 @@ interface InventoryProps {
 export const OmniWarehouseLogisticsInventoryWebsite: React.FC<InventoryProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [searchQuery, setSearchQuery] = useState("");
   const [filterLowStock, setFilterLowStock] = useState(false);
 
@@ -43,7 +45,7 @@ export const OmniWarehouseLogisticsInventoryWebsite: React.FC<InventoryProps> = 
       <ThemeNavbar slug="inventory" isStandalone={isStandalone} />
       <div id="hero">
       {/* Inventory Header */}
-      <header className="border-b border-slate-800 bg-[#161b26] px-6 py-3 flex items-center justify-between">
+      <header className="border-b border-slate-800 bg-[#161b26] px-6 py-3 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded bg-amber-500/20 border border-amber-500/40 flex items-center justify-center text-amber-400">
             <Boxes className="w-4 h-4" />

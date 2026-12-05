@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Grid, 
@@ -21,6 +22,7 @@ interface DutchModernismProps {
 export const DeStijlTotalDesignDutchModernismWebsite: React.FC<DutchModernismProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedMovement, setSelectedMovement] = useState<"de-stijl" | "total-design" | "gridnik">("de-stijl");
 
   return (

@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Sparkles, 
   Flame, 
@@ -18,6 +19,7 @@ interface IntentionalUglyProps {
 export const IntentionalUglyGrossAestheticsWebsite: React.FC<IntentionalUglyProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [clickCount, setClickCount] = useState(0);
 
   return (

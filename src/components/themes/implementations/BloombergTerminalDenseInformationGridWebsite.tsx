@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Terminal, 
   Activity, 
@@ -20,6 +21,7 @@ interface DenseInfoProps {
 export const BloombergTerminalDenseInformationGridWebsite: React.FC<DenseInfoProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [tickerTick, setTickerTick] = useState(0);
 
   useEffect(() => {
@@ -34,7 +36,7 @@ export const BloombergTerminalDenseInformationGridWebsite: React.FC<DenseInfoPro
       <ThemeNavbar slug="dense-information" isStandalone={isStandalone} />
       <div id="hero">
       {/* Dense Terminal Top Bar */}
-      <header className="bg-[#111] border-b border-[#333] px-3 py-1.5 flex justify-between items-center text-[10px]">
+      <header className="bg-[#111] border-b border-[#333] px-3 py-1.5 flex flex-wrap gap-2 justify-between items-center text-[10px]">
         <div className="flex items-center space-x-2">
           <span className="bg-[#ff9900] text-black font-black px-1.5 py-0.5">BLOOMBERG // B-PIPE</span>
           <span className="text-[#888]">EQUITY &lt;GO&gt; | PORTFOLIO DESK 04</span>
@@ -56,6 +58,7 @@ export const BloombergTerminalDenseInformationGridWebsite: React.FC<DenseInfoPro
             <span className="text-[#ff9900]">G10 CURRENCIES</span>
           </div>
 
+          <div className="w-full overflow-x-auto">
           <table className="w-full text-left text-[10px]">
             <thead>
               <tr className="text-[#666] border-b border-[#222]">
@@ -73,6 +76,7 @@ export const BloombergTerminalDenseInformationGridWebsite: React.FC<DenseInfoPro
               <tr><td>BRENT CRUDE</td><td className="text-right text-white">78.42</td><td className="text-right text-white">78.46</td><td className="text-right text-[#ff3333]">-1.20%</td></tr>
             </tbody>
           </table>
+          </div>
         </section>
 
         {/* Center Column: Equities Order Book (5 cols) */}
@@ -82,6 +86,7 @@ export const BloombergTerminalDenseInformationGridWebsite: React.FC<DenseInfoPro
             <span className="text-[#00ff66]">NASDAQ 100</span>
           </div>
 
+          <div className="w-full overflow-x-auto">
           <table className="w-full text-left text-[10px]">
             <thead>
               <tr className="text-[#666] border-b border-[#222]">
@@ -99,6 +104,7 @@ export const BloombergTerminalDenseInformationGridWebsite: React.FC<DenseInfoPro
               <tr><td className="text-white font-bold">TSLA</td><td>Tesla Inc</td><td className="text-right text-white">$218.80</td><td className="text-right text-[#00ff66]">+4.12%</td><td className="text-right text-[#888]">64.2M</td></tr>
             </tbody>
           </table>
+          </div>
         </section>
 
         {/* Right Column: Live News Wire (3 cols) */}

@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Play, 
   ArrowRight, 
@@ -24,6 +25,7 @@ interface CreativeAgencyProps {
 export const BespokeCreativeAgencyRosterWebsite: React.FC<CreativeAgencyProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeCampaign, setActiveCampaign] = useState(0);
   const [selectedDiscipline, setSelectedDiscipline] = useState("all");
 
@@ -72,7 +74,7 @@ export const BespokeCreativeAgencyRosterWebsite: React.FC<CreativeAgencyProps> =
       <ThemeNavbar slug="creative-agency" isStandalone={isStandalone} />
       <div id="hero">
       {/* Agency Navigation */}
-      <header className="border-b border-neutral-800 bg-[#0e0e11]/90 backdrop-blur px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-neutral-800 bg-[#0e0e11]/90 backdrop-blur px-6 py-4 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-full bg-gradient-to-tr from-orange-500 to-amber-400 flex items-center justify-center font-black text-black text-sm">
             ⚡
@@ -120,7 +122,7 @@ export const BespokeCreativeAgencyRosterWebsite: React.FC<CreativeAgencyProps> =
               </p>
 
               {/* Key Impact Stats */}
-              <div className="grid grid-cols-2 gap-4 pt-4 border-t border-neutral-800">
+              <div className={`grid gap-4 pt-4 border-t border-neutral-800 ${isMobileView ? "grid-cols-1" : "grid-cols-2"}`}>
                 <div>
                   <span className="text-[10px] font-mono uppercase tracking-wider text-neutral-500">GLOBAL REACH</span>
                   <div className="text-2xl font-black text-orange-400 mt-0.5">

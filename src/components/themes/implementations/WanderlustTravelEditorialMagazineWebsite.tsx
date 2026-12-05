@@ -1,6 +1,7 @@
 'use client';
 
-import React from 'react';
+import React from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Compass, MapPin, Camera, Sun, Utensils, Calendar, Bookmark, Heart, Globe } from 'lucide-react';
 
@@ -22,13 +23,14 @@ const DESTINATIONS: DestinationGuide[] = [
 export const WanderlustTravelEditorialMagazineWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   return (
     <div className="relative min-h-screen bg-[#faf8f5] text-slate-800 font-sans selection:bg-amber-200 overflow-x-clip">
       <ThemeNavbar slug="travel-editorial" isStandalone={isStandalone} />
       <div id="hero">
       {/* Top Editorial Masthead */}
       <header className=" bg-white/95 backdrop-blur border-b border-slate-200 px-8 py-4">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-5">
             <Link
               href="/"

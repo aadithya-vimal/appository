@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   BookOpen, 
@@ -22,6 +23,7 @@ interface JapaneseEditorialProps {
 export const TokyoTypographyJapaneseEditorialMagazineWebsite: React.FC<JapaneseEditorialProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeIssue, setActiveIssue] = useState<string>("ISSUE 42 // TOKYO GRAPHIC CULTURE");
 
   return (

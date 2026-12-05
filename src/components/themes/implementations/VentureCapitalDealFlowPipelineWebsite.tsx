@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Rocket, TrendingUp, DollarSign, Filter, ChevronRight, CheckCircle2, Award } from 'lucide-react';
 
@@ -24,13 +25,14 @@ const DEALS: DealOpportunity[] = [
 export const VentureCapitalDealFlowPipelineWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   return (
     <div className="relative min-h-screen bg-[#0A0D14] text-slate-100 font-sans selection:bg-emerald-500 selection:text-black text-xs overflow-x-clip">
       <ThemeNavbar slug="investment" isStandalone={isStandalone} />
       <div id="hero">
       {/* Header */}
       <header className=" bg-[#0E131F] border-b border-slate-800 px-6 py-4">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"
@@ -74,7 +76,7 @@ export const VentureCapitalDealFlowPipelineWebsite: React.FC<{ isStandalone?: bo
               </p>
             </div>
 
-            <div className="grid grid-cols-2 gap-3 min-w-[240px] font-mono">
+            <div className={`grid gap-3 w-full sm:min-w-[240px] font-mono ${isMobileView ? "grid-cols-1" : "grid-cols-2"}`}>
               <div className="bg-[#161F30] p-4 rounded-xl border border-slate-800">
                 <span className="text-[10px] text-slate-500 block">ACTIVE PIPELINE</span>
                 <span className="text-xl font-bold text-white">48 Deals</span>

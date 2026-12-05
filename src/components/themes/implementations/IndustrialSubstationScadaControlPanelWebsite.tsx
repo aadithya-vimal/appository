@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Zap, 
   Activity, 
@@ -22,6 +23,7 @@ interface ControlPanelProps {
 export const IndustrialSubstationScadaControlPanelWebsite: React.FC<ControlPanelProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [breaker1, setBreaker1] = useState(true);
   const [breaker2, setBreaker2] = useState(true);
   const [gridFrequency, setGridFrequency] = useState(59.98);
@@ -38,7 +40,7 @@ export const IndustrialSubstationScadaControlPanelWebsite: React.FC<ControlPanel
       <ThemeNavbar slug="control-panel" isStandalone={isStandalone} />
       <div id="hero">
       {/* SCADA Top Bar */}
-      <header className="border-b-2 border-slate-700 bg-[#1c2430] px-6 py-3 flex items-center justify-between">
+      <header className="border-b-2 border-slate-700 bg-[#1c2430] px-6 py-3 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 bg-amber-500 text-black font-black flex items-center justify-center rounded">
             ⚡
@@ -135,7 +137,7 @@ export const IndustrialSubstationScadaControlPanelWebsite: React.FC<ControlPanel
                 <span className="text-xs font-bold text-cyan-400">{xfrm.id} ({xfrm.rating})</span>
                 <span className="text-[10px] text-emerald-400 font-bold">TELEMETRY OK</span>
               </div>
-              <div className="grid grid-cols-3 gap-2 text-xs text-center pt-2">
+              <div className={`grid gap-2 text-xs text-center pt-2 ${isMobileView ? "grid-cols-1" : "grid-cols-3"}`}>
                 <div className="p-2 bg-slate-900 rounded">
                   <div className="text-[9px] text-slate-400">LOAD</div>
                   <div className="text-white font-bold text-sm mt-0.5">{xfrm.load}</div>

@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Sun, 
@@ -22,6 +23,7 @@ interface MediterraneanProps {
 export const AegeanCoastMediterraneanSunlightWebsite: React.FC<MediterraneanProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeIsland, setActiveIsland] = useState<"santorini" | "hydra" | "amorgos">("santorini");
 
   return (

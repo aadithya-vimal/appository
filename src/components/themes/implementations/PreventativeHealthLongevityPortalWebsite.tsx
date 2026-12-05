@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, HeartPulse, Activity, Sparkles, Droplet, Sun, Moon, ShieldCheck } from 'lucide-react';
 
@@ -23,13 +24,14 @@ const BIOMARKERS: BiomarkerMetric[] = [
 export const PreventativeHealthLongevityPortalWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   return (
     <div className="relative min-h-screen bg-[#F8FAF9] text-slate-900 font-sans selection:bg-emerald-600 selection:text-white text-xs overflow-x-clip">
       <ThemeNavbar slug="healthcare" isStandalone={isStandalone} />
       <div id="hero">
       {/* Header */}
       <header className=" bg-white/95 backdrop-blur-md border-b border-emerald-100 px-6 py-4 shadow-xs">
-        <div className="max-w-4xl mx-auto flex items-center justify-between">
+        <div className="max-w-4xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

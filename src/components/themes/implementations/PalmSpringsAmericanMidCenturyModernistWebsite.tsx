@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from "next/link";
 import { 
   Sun, 
@@ -21,6 +22,7 @@ interface AmericanMidCenturyProps {
 export const PalmSpringsAmericanMidCenturyModernistWebsite: React.FC<AmericanMidCenturyProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedEstate, setSelectedEstate] = useState<"kaufmann" | "frey" | "twin-palms">("kaufmann");
 
   return (

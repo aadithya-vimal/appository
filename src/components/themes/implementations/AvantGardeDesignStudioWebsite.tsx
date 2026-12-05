@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   ArrowUpRight, 
   Award, 
@@ -21,6 +22,7 @@ interface DesignStudioProps {
 export const AvantGardeDesignStudioWebsite: React.FC<DesignStudioProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [activeProject, setActiveProject] = useState(0);
   const [selectedDiscipline, setSelectedDiscipline] = useState("all");
 
@@ -72,7 +74,7 @@ export const AvantGardeDesignStudioWebsite: React.FC<DesignStudioProps> = ({
       <ThemeNavbar slug="design-studio" isStandalone={isStandalone} />
       <div id="hero">
       {/* Studio Top Navigation */}
-      <header className="border-b border-neutral-300 bg-[#f8f9fa]/90 backdrop-blur px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-neutral-300 bg-[#f8f9fa]/90 backdrop-blur px-6 py-4 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-6 w-6 bg-neutral-900 text-white flex items-center justify-center font-serif text-sm font-black">
             V

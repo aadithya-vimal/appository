@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 
 import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface RawHtmlProps {
@@ -10,6 +11,7 @@ interface RawHtmlProps {
 export const RawSemanticHtmlOnlyNakedWebsite: React.FC<RawHtmlProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [formData, setFormData] = useState({ name: "", email: "", comment: "" });
   const [submitted, setSubmitted] = useState(false);
 
@@ -41,6 +43,7 @@ export const RawSemanticHtmlOnlyNakedWebsite: React.FC<RawHtmlProps> = ({
 
         <section style={{ marginTop: "2rem" }}>
           <h2>2. Tabular Data Representation</h2>
+          <div className="w-full overflow-x-auto">
           <table border={1} cellPadding={8} cellSpacing={0} style={{ width: "100%", margin: "1rem 0" }}>
             <thead>
               <tr style={{ backgroundColor: "#f0f0f0" }}>
@@ -67,6 +70,7 @@ export const RawSemanticHtmlOnlyNakedWebsite: React.FC<RawHtmlProps> = ({
               </tr>
             </tbody>
           </table>
+          </div>
         </section>
 
         <section style={{ marginTop: "2rem" }}>

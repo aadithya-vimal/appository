@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Sparkles, Scissors, ShoppingCart, Tag, Check } from 'lucide-react';
 
@@ -57,6 +58,7 @@ const STICKERS: StickerItem[] = [
 export const DieCutVinylStickerPackWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [cart, setCart] = useState<string[]>([]);
   const [activeCanvasStickers, setActiveCanvasStickers] = useState<{ id: string; emoji: string; x: number; y: number }[]>([
     { id: '1', emoji: '🐱‍🚀✨', x: 20, y: 30 },
@@ -85,7 +87,7 @@ export const DieCutVinylStickerPackWebsite: React.FC<{ isStandalone?: boolean }>
       <div id="hero">
       {/* Header */}
       <header className=" bg-white/90 backdrop-blur-md border-b-2 border-slate-300 px-6 py-4 shadow-sm">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
+        <div className="max-w-6xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

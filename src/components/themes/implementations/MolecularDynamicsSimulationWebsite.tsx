@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState } from 'react';
+import { useViewport } from "@/components/viewport/ViewportContext";
 import Link from 'next/link';
 import { ArrowLeft, Atom, Play, Pause, RotateCcw, Activity, Layers, Sliders, Database, Sparkles } from 'lucide-react';
 
@@ -24,6 +25,7 @@ const TRAJECTORIES: SimulationTrajectory[] = [
 export const MolecularDynamicsSimulationWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
+  const { isMobileView } = useViewport();
   const [selectedSim, setSelectedSim] = useState<SimulationTrajectory>(TRAJECTORIES[0]);
   const [isPlaying, setIsPlaying] = useState<boolean>(true);
   const [temperatureKelvin, setTemperatureKelvin] = useState<number>(310);
@@ -35,7 +37,7 @@ export const MolecularDynamicsSimulationWebsite: React.FC<{ isStandalone?: boole
       <div id="hero">
       {/* Header */}
       <header className=" bg-[#09111c] border-b border-emerald-900/40 px-6 py-3">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
+        <div className="max-w-7xl mx-auto flex flex-wrap gap-2 items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
               href="/"

@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect } from "react";
+import { useViewport } from "@/components/viewport/ViewportContext";
 import { 
   Table, 
   ArrowUpDown, 
@@ -21,6 +22,7 @@ interface DataGridProps {
 export const HighPerformanceVirtualDataGridWebsite: React.FC<DataGridProps> = ({
   isStandalone = true,
 }) => {
+  const { isMobileView } = useViewport();
   const [searchQuery, setSearchQuery] = useState("");
   const [rows, setRows] = useState([
     { ticker: "NVDA", name: "NVIDIA Corporation", price: 128.45, change: "+3.84%", volume: "42.8M", mktCap: "$3.15T", pe: "68.2" },
@@ -50,7 +52,7 @@ export const HighPerformanceVirtualDataGridWebsite: React.FC<DataGridProps> = ({
       <ThemeNavbar slug="data-grid-2" isStandalone={isStandalone} />
       <div id="hero">
       {/* Data Grid Header */}
-      <header className="border-b border-slate-800 bg-[#101420] px-6 py-3 flex items-center justify-between">
+      <header className="border-b border-slate-800 bg-[#101420] px-6 py-3 flex flex-wrap gap-2 items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded bg-cyan-500 text-black flex items-center justify-center font-bold text-xs">
             <Table className="w-4 h-4" />
