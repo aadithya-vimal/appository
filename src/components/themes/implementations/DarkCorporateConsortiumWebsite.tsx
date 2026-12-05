@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Shield, TrendingUp, Globe2, Building2 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const DarkCorporateConsortiumWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#080B11] text-[#EDE8DF] font-serif selection:bg-[#CA8A04] selection:text-black overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#CA8A04] text-black text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // SOVEREIGN-EQUITY
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#080B11] text-[#EDE8DF] font-serif selection:bg-[#CA8A04] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="dark-corporate" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Global institutional asset overview */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const DarkCorporateConsortiumWebsite: React.FC<{ isStandalone?: boolean }
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-800 pt-6 flex flex-wrap justify-between text-xs font-sans text-slate-500 uppercase tracking-widest font-bold">
-          <span>BOARD OF GOVERNORS GLOBAL FIDUCIARY MANDATE</span>
-          <span>DISCLOSURE CLASSIFICATION: CONFIDENTIAL INSTITUTIONAL USE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="dark-corporate" footerNote={"BOARD OF GOVERNORS GLOBAL FIDUCIARY MANDATE DISCLOSURE CLASSIFICATION: CONFIDENTIAL INSTITUTIONAL USE"} />
     </div>
   );
 };

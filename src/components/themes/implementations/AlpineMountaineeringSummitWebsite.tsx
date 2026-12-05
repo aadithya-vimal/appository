@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Mountain, Compass, ShieldAlert, Thermometer, Wind, AlertTriangle, CheckCircle, Navigation } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface AscentRoute {
   name: string;
   grade: string;
@@ -25,13 +26,15 @@ export const AlpineMountaineeringSummitWebsite: React.FC<{ isStandalone?: boolea
   const [selectedRoute, setSelectedRoute] = useState<AscentRoute>(ROUTES[0]);
 
   return (
-    <div className="min-h-screen bg-[#0d0f14] text-slate-100 font-sans selection:bg-orange-500 selection:text-black">
+    <div className="relative min-h-screen bg-[#0d0f14] text-slate-100 font-sans selection:bg-orange-500 selection:text-black overflow-x-clip">
+      <ThemeNavbar slug="adventure" isStandalone={isStandalone} />
+      <div id="hero">
       {/* High-Altitude Header */}
-      <header className="sticky top-0 z-50 bg-[#141822]/95 backdrop-blur border-b border-orange-900/40 px-6 py-3.5">
+      <header className=" bg-[#141822]/95 backdrop-blur border-b border-orange-900/40 px-6 py-3.5">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-orange-400 text-xs font-semibold border border-orange-500/20 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -131,6 +134,8 @@ export const AlpineMountaineeringSummitWebsite: React.FC<{ isStandalone?: boolea
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="adventure" />
     </div>
   );
 };

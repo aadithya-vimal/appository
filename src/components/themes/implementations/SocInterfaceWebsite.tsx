@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { ShieldAlert, AlertOctagon, Terminal, Lock, Activity } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SocInterfaceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
@@ -14,15 +15,9 @@ export const SocInterfaceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSt
   ];
 
   return (
-    <div className="relative min-h-screen w-full bg-[#07090F] text-[#DEE5F2] font-mono selection:bg-[#EF4444] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#EF4444] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-red-600 transition-all shadow-md"
-        >
-          ← APPOSITORY // SOC-SIEM
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#07090F] text-[#DEE5F2] font-mono selection:bg-[#EF4444] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="soc-interface" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-8">
         <header className="border border-red-950/60 rounded-2xl bg-[#0D101C] p-6 sm:p-8 space-y-3 shadow-xl">
@@ -97,12 +92,9 @@ export const SocInterfaceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSt
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-800 pt-4 flex flex-wrap justify-between text-xs text-slate-500 uppercase tracking-widest font-bold">
-          <span>DUTY CYBER ANALYST: TIER-2 LEAD</span>
-          <span>INCIDENT ESCALATION: PAGERDUTY P1 ENGAGED</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="soc-interface" footerNote={"DUTY CYBER ANALYST: TIER-2 LEAD INCIDENT ESCALATION: PAGERDUTY P1 ENGAGED"} />
     </div>
   );
 };

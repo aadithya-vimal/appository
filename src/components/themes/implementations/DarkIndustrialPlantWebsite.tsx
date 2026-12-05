@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Flame, ShieldAlert, Activity, Hammer, Zap } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const DarkIndustrialPlantWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0A0D12] text-[#DCE2EE] font-mono selection:bg-[#F97316] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#F97316] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // NIGHT-FOUNDRY
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0A0D12] text-[#DCE2EE] font-mono selection:bg-[#F97316] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="dark-industrial" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Heavy industrial gantry texture */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -78,12 +73,9 @@ export const DarkIndustrialPlantWebsite: React.FC<{ isStandalone?: boolean }> = 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-700 pt-6 flex flex-wrap justify-between text-xs font-mono text-slate-500 uppercase tracking-widest font-bold">
-          <span>HEAVY INDUSTRY OCCUPATIONAL SAFETY STANDARD ISO 45001</span>
-          <span>HEARING PROTECTION REQUIRED PAST THIS POINT</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="dark-industrial" footerNote={"HEAVY INDUSTRY OCCUPATIONAL SAFETY STANDARD ISO 45001 HEARING PROTECTION REQUIRED PAST THIS POINT"} />
     </div>
   );
 };

@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Check, Layers, Square, Shield, Bell, ArrowRight } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const FlatDesignWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
@@ -20,16 +21,10 @@ export const FlatDesignWebsite: React.FC<{ isStandalone?: boolean }> = ({
   const currentTheme = flatPalettes[flatTheme];
 
   return (
-    <div className="relative min-h-screen w-full bg-[#ECF0F1] text-[#2C3E50] font-sans selection:bg-[#1ABC9C] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
+    <div className="relative min-h-screen w-full bg-[#ECF0F1] text-[#2C3E50] font-sans selection:bg-[#1ABC9C] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="flat-design" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-4 py-2 bg-[#2C3E50] hover:bg-[#34495E] text-white font-bold text-xs uppercase tracking-wider rounded-sm transition-colors"
-        >
-          ← APPOSITORY // FLAT UI
-        </a>
-      )}
 
       {/* Main Flat 2D Canvas Frame */}
       <div className="max-w-5xl mx-auto space-y-8 relative z-10">
@@ -130,6 +125,8 @@ export const FlatDesignWebsite: React.FC<{ isStandalone?: boolean }> = ({
           </div>
         </section>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="flat-design" />
     </div>
   );
 };

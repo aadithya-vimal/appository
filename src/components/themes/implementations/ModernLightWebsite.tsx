@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sun, Sparkles, Compass, Shield, Check } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ModernLightWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const ModernLightWebsite: React.FC<ModernLightWebsiteProps> = ({ isStanda
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAFAFA] text-[#18181B] font-sans selection:bg-[#E4E4E7] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-black text-white text-xs font-mono font-bold uppercase tracking-wider hover:bg-neutral-800 transition-all shadow-md"
-        >
-          ← APPOSITORY // MODERN-LIGHT
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAFAFA] text-[#18181B] font-sans selection:bg-[#E4E4E7] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="modern-light" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-8">
         <header className="p-8 sm:p-12 rounded-3xl bg-white border border-[#E4E4E7] shadow-sm space-y-4">
@@ -51,6 +46,8 @@ export const ModernLightWebsite: React.FC<ModernLightWebsiteProps> = ({ isStanda
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="modern-light" />
     </div>
   );
 };

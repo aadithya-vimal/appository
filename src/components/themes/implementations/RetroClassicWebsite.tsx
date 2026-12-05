@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Disc, Radio, Volume2, Mic } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const RetroClassicWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [tapePlaying, setTapePlaying] = useState(true);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#1E110A] text-[#F3E5D8] font-mono selection:bg-[#E65100] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#E65100] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-amber-600 transition-all shadow-md"
-        >
-          ← APPOSITORY // ANALOG-RETRO
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#1E110A] text-[#F3E5D8] font-mono selection:bg-[#E65100] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="retro" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Warm horizontal tape stripe */}
       <div className="h-4 w-full bg-gradient-to-r from-[#D84315] via-[#F57C00] via-[#FFB300] to-[#689F38] mb-8 shadow-md" />
@@ -76,12 +71,9 @@ export const RetroClassicWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSt
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#3D2012] pt-4 flex flex-wrap justify-between text-xs text-[#A1887F] uppercase tracking-widest font-bold">
-          <span>FREQUENCY RESPONSE: 20 HZ — 20,000 HZ ±3DB</span>
-          <span>WOW &amp; FLUTTER: 0.04% WRMS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="retro" footerNote={"FREQUENCY RESPONSE: 20 HZ — 20,000 HZ ±3DB WOW & FLUTTER: 0.04% WRMS"} />
     </div>
   );
 };

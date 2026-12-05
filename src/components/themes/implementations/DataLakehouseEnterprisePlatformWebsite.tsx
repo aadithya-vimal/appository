@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Database, Layers, GitFork, ShieldCheck, HardDrive, Cpu, Terminal } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface DatasetTable {
   id: string;
   name: string;
@@ -29,13 +30,15 @@ export const DataLakehouseEnterprisePlatformWebsite: React.FC<{ isStandalone?: b
     selectedFormat === 'All' ? TABLES : TABLES.filter(t => t.format === selectedFormat);
 
   return (
-    <div className="min-h-screen bg-[#070A10] text-slate-200 font-mono selection:bg-blue-500 selection:text-white text-xs">
+    <div className="relative min-h-screen bg-[#070A10] text-slate-200 font-mono selection:bg-blue-500 selection:text-white text-xs overflow-x-clip">
+      <ThemeNavbar slug="data-enterprise" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-[#0B0E17] border-b border-slate-800 px-6 py-3">
+      <header className=" bg-[#0B0E17] border-b border-slate-800 px-6 py-3">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1 rounded bg-slate-800 hover:bg-slate-700 text-blue-400 font-bold border border-blue-500/20 transition-colors"
             >
               <ArrowLeft size={13} /> Back
@@ -151,9 +154,8 @@ export const DataLakehouseEnterprisePlatformWebsite: React.FC<{ isStandalone?: b
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-slate-800 py-6 px-6 text-center text-slate-500">
-        <p>HydroLake Enterprise Data Platform • Open Table Format Standard • Theme: Data Enterprise</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="data-enterprise" footerNote={"HydroLake Enterprise Data Platform • Open Table Format Standard • Theme: Data Enterprise"} />
     </div>
   );
 };

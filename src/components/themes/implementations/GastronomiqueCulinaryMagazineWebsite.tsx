@@ -3,18 +3,21 @@
 import React from 'react';
 import Link from 'next/link';
 import { ArrowLeft, BookOpen, Clock, Utensils, Wine, Sparkles, Flame } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const GastronomiqueCulinaryMagazineWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
   return (
-    <div className="min-h-screen bg-[#faf8f5] text-slate-800 font-serif selection:bg-orange-100">
+    <div className="relative min-h-screen bg-[#faf8f5] text-slate-800 font-serif selection:bg-orange-100 overflow-x-clip">
+      <ThemeNavbar slug="food-magazine" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Masthead */}
-      <header className="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200 px-8 py-4 font-sans">
+      <header className=" bg-white/95 backdrop-blur border-b border-slate-200 px-8 py-4 font-sans">
         <div className="max-w-4xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -72,6 +75,8 @@ export const GastronomiqueCulinaryMagazineWebsite: React.FC<{ isStandalone?: boo
           </p>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="food-magazine" />
     </div>
   );
 };

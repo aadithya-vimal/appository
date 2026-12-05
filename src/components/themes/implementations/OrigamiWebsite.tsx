@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Layers, ChevronRight, Sparkles, Scissors, Eye } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const OrigamiWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
@@ -28,16 +29,10 @@ export const OrigamiWebsite: React.FC<{ isStandalone?: boolean }> = ({
   ];
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F7F5EE] text-[#292524] font-sans selection:bg-[#E11D48] selection:text-white overflow-x-hidden text-left p-4 sm:p-8">
+    <div className="relative min-h-screen w-full bg-[#F7F5EE] text-[#292524] font-sans selection:bg-[#E11D48] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="paper-cut" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-8">
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#FFFDF9] border border-[#D6D3CD] hover:border-[#E11D48] text-[#E11D48] text-xs font-bold uppercase tracking-wider rounded shadow-md transition-all"
-        >
-          ← APPOSITORY // ORIGAMI ATELIER
-        </a>
-      )}
 
       {/* Main Origami Geometric Atelier Frame */}
       <div className="max-w-5xl mx-auto space-y-8 relative z-10">
@@ -174,6 +169,8 @@ export const OrigamiWebsite: React.FC<{ isStandalone?: boolean }> = ({
           </div>
         </section>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="paper-cut" />
     </div>
   );
 };

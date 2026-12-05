@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Cpu, ShieldCheck, Box, Maximize2 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const NeoModernismWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#1A1C20] text-[#E5E7EB] font-sans selection:bg-white selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-white text-black text-[10px] uppercase tracking-[0.2em] font-bold hover:bg-neutral-300 transition-all shadow-md"
-        >
-          ← APPOSITORY // UNIBODY-ALUMINUM
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#1A1C20] text-[#E5E7EB] font-sans selection:bg-white selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="neo-modernism" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border border-neutral-700 rounded-3xl bg-[#23272E] p-8 sm:p-14 space-y-6 shadow-2xl">
@@ -74,12 +69,9 @@ export const NeoModernismWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSt
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-neutral-700 pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-bold">
-          <span>SIMPLICITY IS NOT THE ABSENCE OF CLUTTER</span>
-          <span>IT IS THE INEVITABLE RESOLUTION OF ESSENCE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="neo-modernism" footerNote={"SIMPLICITY IS NOT THE ABSENCE OF CLUTTER IT IS THE INEVITABLE RESOLUTION OF ESSENCE"} />
     </div>
   );
 };

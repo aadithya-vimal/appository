@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Sparkles, Moon, Sun, Flower2, Heart, Droplet } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface RitualItem {
   id: string;
   name: string;
@@ -58,13 +59,15 @@ export const BotanicalApothecaryRitualsWebsite: React.FC<{ isStandalone?: boolea
     activeTab === 'All' ? RITUALS : RITUALS.filter(r => r.category === activeTab);
 
   return (
-    <div className="min-h-screen bg-[#FAF7F2] text-[#2D2A26] font-serif selection:bg-[#EAE0D5]">
+    <div className="relative min-h-screen bg-[#FAF7F2] text-[#2D2A26] font-serif selection:bg-[#EAE0D5] overflow-x-clip">
+      <ThemeNavbar slug="lifestyle" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-[#FAF7F2]/90 backdrop-blur-md border-b border-[#E8E2D9] px-6 py-4">
+      <header className=" bg-[#FAF7F2]/90 backdrop-blur-md border-b border-[#E8E2D9] px-6 py-4">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EFE9DF] hover:bg-[#E4DCD0] text-[#4A443E] font-sans font-medium text-xs transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -159,9 +162,8 @@ export const BotanicalApothecaryRitualsWebsite: React.FC<{ isStandalone?: boolea
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-[#E8E2D9] py-8 px-6 text-center text-xs text-[#8C827A] font-sans">
-        <p>Aura & Botanica • Mindful Living & Earth Stewardship • Theme: Lifestyle</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="lifestyle" footerNote={"Aura & Botanica • Mindful Living & Earth Stewardship • Theme: Lifestyle"} />
     </div>
   );
 };

@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { FlaskConical, Shuffle, Sparkles, RotateCw } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ModernExperimentalWebsiteProps {
   isStandalone?: boolean;
 }
@@ -20,13 +21,9 @@ export const ModernExperimentalWebsite: React.FC<ModernExperimentalWebsiteProps>
   const current = pairs[tick % pairs.length];
 
   return (
-    <div className={`relative min-h-screen w-full ${current.bg} font-sans overflow-x-hidden text-left p-4 sm:p-10 transition-colors duration-700`}>
-      {isStandalone && (
-        <a href="/" className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all shadow-md border"
-          style={{ background: current.accent, color: '#fff', borderColor: current.accent }}>
-          ← APPOSITORY // MOD-EXP
-        </a>
-      )}
+    <div className={`relative min-h-screen w-full ${current.bg} font-sans overflow-x-clip text-left transition-colors duration-700`}>
+      <ThemeNavbar slug="modern-experimental" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-8 relative z-10">
         <header className="p-8 sm:p-12 rounded-2xl border space-y-4 transition-all duration-700"
@@ -62,6 +59,8 @@ export const ModernExperimentalWebsite: React.FC<ModernExperimentalWebsiteProps>
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="modern-experimental" />
     </div>
   );
 };

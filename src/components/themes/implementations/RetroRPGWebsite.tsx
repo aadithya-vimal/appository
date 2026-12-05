@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Swords, Shield, Wand2, Sparkles, Heart, Zap, Award } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const RetroRPGWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
@@ -47,19 +48,13 @@ export const RetroRPGWebsite: React.FC<{ isStandalone?: boolean }> = ({
   };
 
   return (
-    <div className="relative min-h-screen w-full bg-[#050614] text-[#F3F4F6] font-mono selection:bg-[#3B82F6] selection:text-white overflow-x-hidden text-left p-4 sm:p-8">
+    <div className="relative min-h-screen w-full bg-[#050614] text-[#F3F4F6] font-mono selection:bg-[#3B82F6] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="16-bit-rpg" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-8">
       {/* 16-bit Scanline Filter Simulation */}
       <div className="absolute inset-0 bg-[linear-gradient(rgba(0,0,0,0)_50%,rgba(0,0,0,0.4)_50%)] bg-[size:100%_4px] pointer-events-none z-20" />
 
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#001040] border-2 border-white text-white text-xs font-bold uppercase tracking-wider rounded shadow-md transition-all"
-        >
-          ← APPOSITORY // ESCAPE RUN
-        </a>
-      )}
 
       {/* SNES Classic Dialogue & Battle Arena */}
       <div className="max-w-4xl mx-auto space-y-6 relative z-10">
@@ -187,6 +182,8 @@ export const RetroRPGWebsite: React.FC<{ isStandalone?: boolean }> = ({
           </div>
         </section>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="16-bit-rpg" />
     </div>
   );
 };

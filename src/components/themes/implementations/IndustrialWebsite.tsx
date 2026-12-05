@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Gauge, AlertOctagon, Wrench, ShieldAlert, Cpu, Power } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const IndustrialWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
@@ -25,16 +26,10 @@ export const IndustrialWebsite: React.FC<{ isStandalone?: boolean }> = ({
   };
 
   return (
-    <div className="relative min-h-screen w-full bg-[#1C2024] text-[#E0E2E5] font-mono selection:bg-[#F59E0B] selection:text-black overflow-x-hidden text-left p-4 sm:p-8">
+    <div className="relative min-h-screen w-full bg-[#1C2024] text-[#E0E2E5] font-mono selection:bg-[#F59E0B] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="industrial" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-8">
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-4 py-2 bg-[#F59E0B] text-black font-black text-xs uppercase tracking-widest border-2 border-black shadow-[4px_4px_0px_#000] hover:bg-yellow-400 transition-colors"
-        >
-          ← APPOSITORY // FACTORY HMI
-        </a>
-      )}
 
       {/* Main Heavy Machinery HMI Control Panel */}
       <div className="max-w-5xl mx-auto space-y-6 relative z-10">
@@ -170,6 +165,8 @@ export const IndustrialWebsite: React.FC<{ isStandalone?: boolean }> = ({
           </div>
         </section>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="industrial" />
     </div>
   );
 };

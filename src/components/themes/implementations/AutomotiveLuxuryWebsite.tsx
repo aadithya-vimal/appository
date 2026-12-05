@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Gauge, Wind, Zap, Compass, ChevronRight } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const AutomotiveLuxuryWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [driveMode, setDriveMode] = useState<"comfort" | "corsa" | "track">("corsa");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0A0B0E] text-[#ECEFF4] font-sans selection:bg-[#E63946] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#E63946] text-white text-[10px] font-mono uppercase tracking-[0.25em] font-bold hover:brightness-110 transition-all shadow-[0_0_20px_rgba(230,57,70,0.4)]"
-        >
-          ← APPOSITORY // HYPERCAR
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0A0B0E] text-[#ECEFF4] font-sans selection:bg-[#E63946] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="automotive-luxury" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Aerodynamic wind-tunnel lines */}
       <div className="absolute inset-0 bg-[linear-gradient(90deg,transparent_0%,rgba(230,57,70,0.03)_50%,transparent_100%)] pointer-events-none" />
@@ -97,6 +92,8 @@ export const AutomotiveLuxuryWebsite: React.FC<{ isStandalone?: boolean }> = ({ 
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="automotive-luxury" />
     </div>
   );
 };

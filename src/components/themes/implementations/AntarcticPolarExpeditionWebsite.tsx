@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Compass, Wind, Snowflake, Thermometer, ShieldAlert, Radio, BatteryCharging } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface SubglacialTelemetry {
   boreholeId: string;
   depthMeters: number;
@@ -24,13 +25,15 @@ export const AntarcticPolarExpeditionWebsite: React.FC<{ isStandalone?: boolean 
   const [selectedBorehole, setSelectedBorehole] = useState<SubglacialTelemetry>(BOREHOLES[0]);
 
   return (
-    <div className="min-h-screen bg-[#040914] text-slate-100 font-mono selection:bg-cyan-400 selection:text-black text-xs">
+    <div className="relative min-h-screen bg-[#040914] text-slate-100 font-mono selection:bg-cyan-400 selection:text-black text-xs overflow-x-clip">
+      <ThemeNavbar slug="expedition" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Polar Banner */}
-      <header className="sticky top-0 z-50 bg-[#081224] border-b border-cyan-900/40 px-6 py-3">
+      <header className=" bg-[#081224] border-b border-cyan-900/40 px-6 py-3">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1 rounded bg-slate-800 hover:bg-slate-700 text-cyan-400 font-bold border border-cyan-500/20 transition-colors"
             >
               <ArrowLeft size={13} /> Back
@@ -155,6 +158,8 @@ export const AntarcticPolarExpeditionWebsite: React.FC<{ isStandalone?: boolean 
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="expedition" />
     </div>
   );
 };

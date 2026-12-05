@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Gamepad2, Power, RotateCcw } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const RetroConsoleWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [powerOn, setPowerOn] = useState(true);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#18110B] text-[#EDE0D4] font-mono selection:bg-[#E65100] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#E65100] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // VCS-CONSOLE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#18110B] text-[#EDE0D4] font-mono selection:bg-[#E65100] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="retro-console" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Heavy woodgrain panel console frame */}
       <div className="max-w-4xl mx-auto space-y-8">
@@ -72,12 +67,9 @@ export const RetroConsoleWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSt
             [ INSERT 4KB ROM GAME CARTRIDGE HERE ]
           </div>
         </div>
-
-        <footer className="border-t border-amber-900/40 pt-4 flex flex-wrap justify-between text-xs text-[#A89078] uppercase tracking-widest font-bold">
-          <span>ATARI, INC. · 1977 ALL RIGHTS RESERVED</span>
-          <span>JOYSTICK PORT: DE-9 STANDARD PINOUT</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="retro-console" footerNote={"ATARI, INC. · 1977 ALL RIGHTS RESERVED JOYSTICK PORT: DE-9 STANDARD PINOUT"} />
     </div>
   );
 };

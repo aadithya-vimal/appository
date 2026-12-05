@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, TrendingUp, TrendingDown, DollarSign, Activity, BarChart2, Shield, RefreshCw } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface TickerData {
   symbol: string;
   name: string;
@@ -30,13 +31,15 @@ export const QuantitativeAssetTerminalWebsite: React.FC<{ isStandalone?: boolean
   const selectedData = TICKERS.find(t => t.symbol === activeTicker) || TICKERS[0];
 
   return (
-    <div className="min-h-screen bg-[#07090E] text-slate-200 font-mono selection:bg-emerald-500 selection:text-black text-xs">
+    <div className="relative min-h-screen bg-[#07090E] text-slate-200 font-mono selection:bg-emerald-500 selection:text-black text-xs overflow-x-clip">
+      <ThemeNavbar slug="financial" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Terminal Top Bar */}
-      <header className="sticky top-0 z-50 bg-[#0C0F17] border-b border-slate-800 px-6 py-3">
+      <header className=" bg-[#0C0F17] border-b border-slate-800 px-6 py-3">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1 rounded bg-slate-800 hover:bg-slate-700 text-emerald-400 font-bold border border-emerald-500/20 transition-colors"
             >
               <ArrowLeft size={13} /> Back
@@ -133,9 +136,8 @@ export const QuantitativeAssetTerminalWebsite: React.FC<{ isStandalone?: boolean
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-slate-800 py-6 px-6 text-center text-slate-500">
-        <p>AlphaQuant Capital Technology Group • Real-Time Order Routing • Theme: Financial</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="financial" footerNote={"AlphaQuant Capital Technology Group • Real-Time Order Routing • Theme: Financial"} />
     </div>
   );
 };

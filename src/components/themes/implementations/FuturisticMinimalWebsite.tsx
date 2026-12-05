@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Rocket, Cpu, Globe, Star } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface FuturisticMinimalWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,12 +13,9 @@ export const FuturisticMinimalWebsite: React.FC<FuturisticMinimalWebsiteProps> =
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#060710] text-[#E2E8F0] font-sans selection:bg-[#818CF8] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a href="/" className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#818CF8]/20 backdrop-blur border border-[#818CF8]/40 text-[#818CF8] text-xs font-mono font-bold uppercase tracking-wider hover:bg-[#818CF8] hover:text-white transition-all">
-          ← APPOSITORY // FUTURA-MIN
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#060710] text-[#E2E8F0] font-sans selection:bg-[#818CF8] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="futuristic-minimal" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute w-full h-px bg-[#818CF8]/20" style={{ top: '33%' }} />
@@ -48,6 +46,8 @@ export const FuturisticMinimalWebsite: React.FC<FuturisticMinimalWebsiteProps> =
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="futuristic-minimal" />
     </div>
   );
 };

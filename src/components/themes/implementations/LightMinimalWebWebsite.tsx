@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { CheckCircle2, Circle, ArrowRight, Sparkles, Plus } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const LightMinimalWebWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [todos, setTodos] = useState([
@@ -17,15 +18,9 @@ export const LightMinimalWebWebsite: React.FC<{ isStandalone?: boolean }> = ({ i
   };
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAFAFA] text-[#18181B] font-sans selection:bg-[#E4E4E7] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#18181B] text-white text-[10px] uppercase tracking-[0.2em] font-medium hover:bg-[#2563EB] transition-all shadow-sm"
-        >
-          ← APPOSITORY // THINGS-MINIMAL
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAFAFA] text-[#18181B] font-sans selection:bg-[#E4E4E7] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="light-minimal" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border border-[#E4E4E7] rounded-3xl bg-white p-8 sm:p-14 space-y-6 shadow-sm">
@@ -72,12 +67,9 @@ export const LightMinimalWebWebsite: React.FC<{ isStandalone?: boolean }> = ({ i
             ))}
           </div>
         </div>
-
-        <footer className="border-t border-[#E4E4E7] pt-6 flex flex-wrap justify-between text-xs text-[#A1A1AA] font-mono">
-          <span>THINGS 3 INTERACTION AESTHETICS // NATIVE MAC &amp; IOS</span>
-          <span>FRICTIONLESS KEYBOARD DRIVEN</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="light-minimal" footerNote={"THINGS 3 INTERACTION AESTHETICS // NATIVE MAC & IOS FRICTIONLESS KEYBOARD DRIVEN"} />
     </div>
   );
 };

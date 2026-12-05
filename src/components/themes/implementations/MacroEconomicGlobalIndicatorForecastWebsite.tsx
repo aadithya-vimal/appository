@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Globe, TrendingUp, TrendingDown, DollarSign, BarChart3, Layers, ShieldCheck } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface MacroIndicator {
   region: string;
   gdpGrowth: string;
@@ -24,13 +25,15 @@ export const MacroEconomicGlobalIndicatorForecastWebsite: React.FC<{ isStandalon
   isStandalone = false,
 }) => {
   return (
-    <div className="min-h-screen bg-[#0E121B] text-slate-200 font-sans selection:bg-blue-600 selection:text-white text-xs">
+    <div className="relative min-h-screen bg-[#0E121B] text-slate-200 font-sans selection:bg-blue-600 selection:text-white text-xs overflow-x-clip">
+      <ThemeNavbar slug="economic" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-[#131824] border-b border-slate-800 px-6 py-4">
+      <header className=" bg-[#131824] border-b border-slate-800 px-6 py-4">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-blue-400 font-semibold text-xs border border-blue-500/20 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -114,9 +117,8 @@ export const MacroEconomicGlobalIndicatorForecastWebsite: React.FC<{ isStandalon
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-slate-800 py-8 px-6 text-center text-xs text-slate-500">
-        <p>© 2026 Global Macroeconomic Forecast Observatory • Theme: Economic</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="economic" footerNote={"© 2026 Global Macroeconomic Forecast Observatory • Theme: Economic"} />
     </div>
   );
 };

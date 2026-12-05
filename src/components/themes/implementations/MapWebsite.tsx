@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, MapPin, Navigation, Layers } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface MapWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const MapWebsite: React.FC<MapWebsiteProps> = ({ isStandalone = false }) 
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#18202C] text-[#E2E8F0] font-mono selection:bg-[#38BDF8] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-black text-[#38BDF8] border border-[#38BDF8] text-xs font-bold uppercase tracking-wider hover:bg-[#38BDF8] hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // CARTOGRAPHY
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#18202C] text-[#E2E8F0] font-mono selection:bg-[#38BDF8] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="map" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Geodetic Grid Overlay */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#2B3B5220_1px,transparent_1px),linear-gradient(to_bottom,#2B3B5220_1px,transparent_1px)] bg-[size:32px_32px] pointer-events-none" />
@@ -57,6 +52,8 @@ export const MapWebsite: React.FC<MapWebsiteProps> = ({ isStandalone = false }) 
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="map" />
     </div>
   );
 };

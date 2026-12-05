@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Heart, Sun, Smile } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const NeoPopWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [likes, setLikes] = useState(1420);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FFE600] text-black font-sans selection:bg-[#FF007F] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#FF007F] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-black transition-all shadow-lg border-2 border-black"
-        >
-          ← APPOSITORY // NEO-POP
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FFE600] text-black font-sans selection:bg-[#FF007F] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="neo-pop" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-10">
         <header className="border-4 border-black rounded-3xl bg-[#00D4FF] p-8 sm:p-12 space-y-4 shadow-[10px_10px_0px_#000] relative overflow-hidden">
@@ -76,12 +71,9 @@ export const NeoPopWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalo
             </div>
           ))}
         </div>
-
-        <footer className="border-t-4 border-black pt-4 flex flex-wrap justify-between text-xs text-black uppercase tracking-widest font-black">
-          <span>MURAKAMI &amp; KAWS CONTEMPORARY CANON</span>
-          <span>HIGH-POLISH URETHANE ACRYLIC EMULSION</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="neo-pop" footerNote={"MURAKAMI & KAWS CONTEMPORARY CANON HIGH-POLISH URETHANE ACRYLIC EMULSION"} />
     </div>
   );
 };

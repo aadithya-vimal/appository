@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Eye, Disc, Sliders, Shield, Layers, ZoomIn } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface DensityMap {
   id: string;
   name: string;
@@ -28,12 +29,14 @@ export const CryoElectronMicroscopyAtlasWebsite: React.FC<{ isStandalone?: boole
   const [sliceIndex, setSliceIndex] = useState<number>(128);
 
   return (
-    <div className="min-h-screen bg-[#06080e] text-slate-200 font-mono selection:bg-teal-500 selection:text-black text-xs">
-      <header className="sticky top-0 z-50 bg-[#0b0e18] border-b border-teal-900/40 px-6 py-3">
+    <div className="relative min-h-screen bg-[#06080e] text-slate-200 font-mono selection:bg-teal-500 selection:text-black text-xs overflow-x-clip">
+      <ThemeNavbar slug="microscopy" isStandalone={isStandalone} />
+      <div id="hero">
+      <header className=" bg-[#0b0e18] border-b border-teal-900/40 px-6 py-3">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1 rounded bg-slate-800 hover:bg-slate-700 text-teal-400 font-bold border border-teal-500/20 transition-colors"
             >
               <ArrowLeft size={13} /> Back
@@ -156,6 +159,8 @@ export const CryoElectronMicroscopyAtlasWebsite: React.FC<{ isStandalone?: boole
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="microscopy" />
     </div>
   );
 };

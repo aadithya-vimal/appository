@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Ruler, Layers, Move, Grid } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface BlueprintWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const BlueprintWebsite: React.FC<BlueprintWebsiteProps> = ({ isStandalone
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0B3C68] text-white font-mono selection:bg-white selection:text-[#0B3C68] overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-white text-[#0B3C68] text-xs font-bold uppercase tracking-wider hover:bg-slate-200 transition-all shadow-md"
-        >
-          ← APPOSITORY // BLUEPRINT
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0B3C68] text-white font-mono selection:bg-white selection:text-[#0B3C68] overflow-x-clip text-left">
+      <ThemeNavbar slug="blueprint" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Blueprint 20px Grid Overlay */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#FFFFFF18_1px,transparent_1px),linear-gradient(to_bottom,#FFFFFF18_1px,transparent_1px)] bg-[size:20px_20px] pointer-events-none" />
@@ -58,6 +53,8 @@ export const BlueprintWebsite: React.FC<BlueprintWebsiteProps> = ({ isStandalone
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="blueprint" />
     </div>
   );
 };

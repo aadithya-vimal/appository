@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { FileCode, GitBranch, Bell, Settings, Play } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const CodeEditorWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [activeTab, setActiveTab] = useState("theme_engine.rs");
@@ -22,15 +23,9 @@ export const CodeEditorWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStan
   ];
 
   return (
-    <div className="relative min-h-screen w-full bg-[#181824] text-[#CDD6F4] font-mono selection:bg-[#585B70] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-md bg-[#CBA6F7] text-[#11111B] text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // CODE-IDE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#181824] text-[#CDD6F4] font-mono selection:bg-[#585B70] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="code-editor" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-4">
         {/* Editor Chrome Frame */}
@@ -110,6 +105,8 @@ export const CodeEditorWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStan
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="code-editor" />
     </div>
   );
 };

@@ -12,7 +12,8 @@ import {
   Sliders,
   ChevronRight
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ExplorerProps {
   isStandalone?: boolean;
 }
@@ -30,7 +31,9 @@ export const SpatialDataTopologyExplorerWebsite: React.FC<ExplorerProps> = ({
   ];
 
   return (
-    <div className={`min-h-screen bg-[#07090e] text-slate-100 font-mono select-none antialiased ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#07090e] text-slate-100 font-mono select-none antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="explorer" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Topology Explorer Header */}
       <header className="border-b border-slate-800 bg-[#0d121c] px-6 py-3 flex items-center justify-between">
         <div className="flex items-center space-x-3">
@@ -105,9 +108,8 @@ export const SpatialDataTopologyExplorerWebsite: React.FC<ExplorerProps> = ({
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-slate-800 py-6 px-6 mt-12 text-center text-xs text-slate-500">
-        <p>© 2026 VECTOR.EXPLORER TOPOLOGY LAB // HIGH-DIMENSIONAL EMBEDDING SUITE</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="explorer" footerNote={"© 2026 VECTOR.EXPLORER TOPOLOGY LAB // HIGH-DIMENSIONAL EMBEDDING SUITE"} />
     </div>
   );
 };

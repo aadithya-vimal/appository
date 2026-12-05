@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Swords, Trophy, Activity, Zap, Flame } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const EsportsWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#07080E] text-[#EDEAF8] font-mono selection:bg-[#8B5CF6] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#8B5CF6] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white hover:text-black transition-all shadow-[0_0_20px_rgba(139,92,246,0.6)]"
-        >
-          ← APPOSITORY // WORLDS-STAGE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#07080E] text-[#EDEAF8] font-mono selection:bg-[#8B5CF6] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="esports" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Arena spotlight laser beams */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -90,12 +85,9 @@ export const EsportsWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandal
             </div>
           </div>
         </div>
-
-        <footer className="border-t border-purple-900/40 pt-6 flex flex-wrap justify-between text-xs text-purple-400/50 uppercase tracking-widest font-bold">
-          <span>RIOT GAMES TOURNAMENT PROTOCOL API V4</span>
-          <span>OFFICIAL SERVER PING: 7MS LAN STAGE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="esports" footerNote={"RIOT GAMES TOURNAMENT PROTOCOL API V4 OFFICIAL SERVER PING: 7MS LAN STAGE"} />
     </div>
   );
 };

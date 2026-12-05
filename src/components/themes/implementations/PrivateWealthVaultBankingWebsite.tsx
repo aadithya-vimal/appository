@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Landmark, Shield, Lock, CreditCard, ChevronRight, CheckCircle2, Key } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface VaultAccount {
   id: string;
   accountType: string;
@@ -25,13 +26,15 @@ export const PrivateWealthVaultBankingWebsite: React.FC<{ isStandalone?: boolean
   const [vaultUnlocked, setVaultUnlocked] = useState(true);
 
   return (
-    <div className="min-h-screen bg-[#0B0D12] text-slate-200 font-serif selection:bg-amber-600 selection:text-white">
+    <div className="relative min-h-screen bg-[#0B0D12] text-slate-200 font-serif selection:bg-amber-600 selection:text-white overflow-x-clip">
+      <ThemeNavbar slug="banking" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-[#0E1118]/90 backdrop-blur-md border-b border-amber-900/30 px-6 py-4">
+      <header className=" bg-[#0E1118]/90 backdrop-blur-md border-b border-amber-900/30 px-6 py-4">
         <div className="max-w-6xl mx-auto flex items-center justify-between font-sans">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded bg-slate-800 hover:bg-slate-700 text-amber-400 font-semibold text-xs border border-amber-500/20 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -108,9 +111,8 @@ export const PrivateWealthVaultBankingWebsite: React.FC<{ isStandalone?: boolean
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-slate-800 py-8 px-6 text-center text-xs text-slate-500 font-sans">
-        <p>Banque Privée Haute-Savoie S.A. • FINMA Regulated • Theme: Banking</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="banking" footerNote={"Banque Privée Haute-Savoie S.A. • FINMA Regulated • Theme: Banking"} />
     </div>
   );
 };

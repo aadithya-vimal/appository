@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { BookOpen, Bookmark, ArrowRight, Share2 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ModernEditorialWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const ModernEditorialWebsite: React.FC<ModernEditorialWebsiteProps> = ({ 
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF8F5] text-[#1A1816] font-serif selection:bg-[#1A1816] selection:text-[#FAF8F5] overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#1A1816] text-[#FAF8F5] text-xs font-sans uppercase tracking-widest hover:bg-neutral-800 transition-all shadow-md"
-        >
-          ← APPOSITORY // EDITORIAL-MODERN
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF8F5] text-[#1A1816] font-serif selection:bg-[#1A1816] selection:text-[#FAF8F5] overflow-x-clip text-left">
+      <ThemeNavbar slug="modern-editorial" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-b border-[#D8D2C5] pb-8 space-y-4 text-center">
@@ -53,6 +48,8 @@ export const ModernEditorialWebsite: React.FC<ModernEditorialWebsiteProps> = ({ 
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="modern-editorial" />
     </div>
   );
 };

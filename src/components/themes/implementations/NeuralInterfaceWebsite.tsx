@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Brain, Activity, Zap, Radio, Sliders } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const NeuralInterfaceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [band, setBand] = useState<"gamma" | "alpha" | "theta">("gamma");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#080511] text-[#E9D5FF] font-mono selection:bg-[#A855F7] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#A855F7] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_rgba(168,85,247,0.4)]"
-        >
-          ← APPOSITORY // BCI-NEURAL
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#080511] text-[#E9D5FF] font-mono selection:bg-[#A855F7] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="neural-interface" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Synaptic wave glow */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_20%,rgba(168,85,247,0.1)_0%,transparent_60%)] pointer-events-none" />
@@ -100,12 +95,9 @@ export const NeuralInterfaceWebsite: React.FC<{ isStandalone?: boolean }> = ({ i
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-purple-900/30 pt-4 flex flex-wrap justify-between text-xs text-purple-400/50 uppercase tracking-widest font-bold">
-          <span>NEURAL ENCODING PROTOCOL: BRAINGATE V5 COMPATIBLE</span>
-          <span>SUBJECT CONSENT: BI-DIRECTIONAL ATTUNEMENT VALIDATED</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="neural-interface" footerNote={"NEURAL ENCODING PROTOCOL: BRAINGATE V5 COMPATIBLE SUBJECT CONSENT: BI-DIRECTIONAL ATTUNEMENT VALIDATED"} />
     </div>
   );
 };

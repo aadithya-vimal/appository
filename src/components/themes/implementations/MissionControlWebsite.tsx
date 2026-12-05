@@ -3,7 +3,8 @@
 import React, { useState, useEffect } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Rocket, Radio, Orbit, Activity, Shield, Flame } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface MissionControlWebsiteProps {
   isStandalone?: boolean;
 }
@@ -26,15 +27,9 @@ export const MissionControlWebsite: React.FC<MissionControlWebsiteProps> = ({ is
   };
 
   return (
-    <div className="relative min-h-screen w-full bg-[#050A10] text-[#00F0FF] font-mono selection:bg-[#00F0FF] selection:text-black overflow-x-hidden text-left p-4 sm:p-8">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-black text-[#00F0FF] border border-[#00F0FF] text-xs font-bold uppercase tracking-wider hover:bg-[#00F0FF] hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // MISSION-CONTROL
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#050A10] text-[#00F0FF] font-mono selection:bg-[#00F0FF] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="mission-control-2" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-8">
 
       <div className="max-w-5xl mx-auto space-y-6">
         <header className="p-6 rounded-xl bg-[#091522] border-2 border-[#00F0FF] shadow-[0_0_25px_rgba(0,240,255,0.2)] flex flex-wrap items-center justify-between gap-4">
@@ -80,6 +75,8 @@ export const MissionControlWebsite: React.FC<MissionControlWebsiteProps> = ({ is
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="mission-control-2" />
     </div>
   );
 };

@@ -2,16 +2,14 @@
 
 import React from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const LuxuryEditorialWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   return (
-    <div className="relative min-h-screen w-full bg-[#F5F2ED] text-[#1C1814] font-serif selection:bg-[#9A7B4F] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a href="/" className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#1C1814] text-[#F5F2ED] text-xs font-sans uppercase tracking-widest hover:bg-[#9A7B4F] transition-all">
-          ← APPOSITORY // LUXURY-ED
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F5F2ED] text-[#1C1814] font-serif selection:bg-[#9A7B4F] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="luxury-editorial" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
       <div className="max-w-4xl mx-auto space-y-10">
         <header className="text-center space-y-4 border-b border-[#D4C4A8] pb-8">
           <span className="text-[10px] font-sans uppercase tracking-[0.7em] text-[#9A7B4F]">ÉDITIONS DE LUXE · VOLUME XLVII · MCMXCVII</span>
@@ -41,6 +39,8 @@ export const LuxuryEditorialWebsite: React.FC<{ isStandalone?: boolean }> = ({ i
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="luxury-editorial" />
     </div>
   );
 };

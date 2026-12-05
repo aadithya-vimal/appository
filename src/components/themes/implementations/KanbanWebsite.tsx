@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { CheckSquare, Plus, Clock, Users, ArrowRight } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface KanbanWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const KanbanWebsite: React.FC<KanbanWebsiteProps> = ({ isStandalone = fal
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0F172A] text-[#E2E8F0] font-sans selection:bg-[#3B82F6] selection:text-white overflow-x-hidden text-left p-4 sm:p-8">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-black text-[#38BDF8] border border-slate-700 text-xs font-mono font-bold uppercase tracking-wider hover:bg-white hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // SPRINT-BOARD
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0F172A] text-[#E2E8F0] font-sans selection:bg-[#3B82F6] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="kanban" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-8">
 
       <div className="max-w-5xl mx-auto space-y-6">
         <header className="p-6 rounded-2xl bg-[#1E293B] border border-slate-700 shadow-xl flex flex-wrap items-center justify-between gap-4">
@@ -84,6 +79,8 @@ export const KanbanWebsite: React.FC<KanbanWebsiteProps> = ({ isStandalone = fal
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="kanban" />
     </div>
   );
 };

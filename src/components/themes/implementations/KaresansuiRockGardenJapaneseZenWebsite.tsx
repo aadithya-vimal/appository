@@ -13,7 +13,8 @@ import {
   Feather,
   Eye
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface JapaneseZenProps {
   isStandalone?: boolean;
 }
@@ -25,9 +26,11 @@ export const KaresansuiRockGardenJapaneseZenWebsite: React.FC<JapaneseZenProps> 
   const [selectedRockArrangement, setSelectedRockArrangement] = useState<"ryoanji" | "daitokuji" | "kenninji">("ryoanji");
 
   return (
-    <div className={`min-h-screen bg-[#ece8df] text-[#2c2824] font-serif selection:bg-[#4a423b] selection:text-[#ece8df] ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#ece8df] text-[#2c2824] font-serif selection:bg-[#4a423b] selection:text-[#ece8df] ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="japanese-zen" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Zen Header */}
-      <header className="border-b border-[#d6cfc0] bg-[#ece8df]/90 backdrop-blur px-8 py-6 sticky top-0 z-50">
+      <header className="border-b border-[#d6cfc0] bg-[#ece8df]/90 backdrop-blur px-8 py-6 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div>
             <span className="text-[10px] font-mono tracking-widest uppercase text-neutral-500 block mb-1">
@@ -115,6 +118,8 @@ export const KaresansuiRockGardenJapaneseZenWebsite: React.FC<JapaneseZenProps> 
           </aside>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="japanese-zen" />
     </div>
   );
 };

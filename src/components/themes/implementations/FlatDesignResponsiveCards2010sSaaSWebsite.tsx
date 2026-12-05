@@ -1,14 +1,17 @@
 import React, { useState } from 'react';
 import { Smartphone, LayoutGrid, CheckCircle2, TrendingUp, Layers, Users, Zap, ArrowRight } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const FlatDesignResponsiveCards2010sSaaSWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [activePlan, setActivePlan] = useState<'startup' | 'growth' | 'enterprise'>('growth');
   const [activeTab, setActiveTab] = useState<'analytics' | 'team' | 'integrations'>('analytics');
 
   return (
-    <div className={`min-h-screen bg-[#F4F5F7] text-[#172B4D] font-sans selection:bg-[#0052CC] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#F4F5F7] text-[#172B4D] font-sans selection:bg-[#0052CC] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="2010s" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Flat Clean 2010s SaaS Header */}
-      <header className="bg-white border-b border-[#DFE1E6] sticky top-0 z-30 shadow-sm">
+      <header className="bg-white border-b border-[#DFE1E6] shadow-sm">
         <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
           <div className="flex items-center gap-3">
             <div className="w-9 h-9 rounded-lg bg-[#0052CC] flex items-center justify-center text-white font-black text-lg">
@@ -132,12 +135,8 @@ export const FlatDesignResponsiveCards2010sSaaSWebsite: React.FC<{ isStandalone?
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-[#DFE1E6] bg-white py-8 text-center text-xs text-[#5E6C84]">
-        <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-3">
-          <span>&copy; 2015 FlatScale Technologies Inc. &bull; Silicon Valley, CA</span>
-          <span>Terms &bull; Privacy Policy &bull; Status &bull; API Docs</span>
-        </div>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="2010s" footerNote={"© 2015 FlatScale Technologies Inc. · Silicon Valley, CA Terms · Privacy Policy · Status · API Docs"} />
     </div>
   );
 };

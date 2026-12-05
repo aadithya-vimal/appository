@@ -1,14 +1,17 @@
 import React, { useState } from 'react';
 import { Eye, Glasses, Layers, Wifi, Radio, Cpu, Sparkles, Navigation, ShieldCheck } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SpatialPervasivePostMobileComputingWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [spatialMode, setSpatialMode] = useState<'hud' | 'haptic' | 'retinal'>('hud');
   const [occlusionLevel, setOcclusionLevel] = useState(80);
 
   return (
-    <div className={`min-h-screen bg-[#05060A] text-[#F0F4FF] font-sans selection:bg-[#00F0FF] selection:text-black ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#05060A] text-[#F0F4FF] font-sans selection:bg-[#00F0FF] selection:text-black ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="post-mobile" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Pervasive HUD Header */}
-      <header className="border-b border-[#00F0FF]/30 bg-[#05060A]/80 backdrop-blur-2xl sticky top-0 z-30">
+      <header className="border-b border-[#00F0FF]/30 bg-[#05060A]/80 backdrop-blur-2xl ">
         <div className="max-w-6xl mx-auto px-6 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
           <div className="flex items-center gap-3">
             <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[#00F0FF] to-[#7000FF] flex items-center justify-center text-black font-black shadow-[0_0_15px_#00F0FF]">
@@ -96,12 +99,8 @@ export const SpatialPervasivePostMobileComputingWebsite: React.FC<{ isStandalone
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-[#00F0FF]/20 bg-[#05060A] py-8 text-center text-xs font-mono text-slate-500">
-        <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-2">
-          <span>&copy; 2026 Pervasive Computing Consortium &bull; OpenXR 2.0 Standard</span>
-          <span className="text-[#00F0FF]">Ambient Spatial Telemetry: Latency &lt; 4ms</span>
-        </div>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="post-mobile" footerNote={"© 2026 Pervasive Computing Consortium · OpenXR 2.0 Standard Ambient Spatial Telemetry: Latency &lt; 4ms"} />
     </div>
   );
 };

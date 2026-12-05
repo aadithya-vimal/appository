@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Flame, Moon, Eye, ShieldAlert } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const DarkFantasyLoreWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#080505] text-[#D8D2CB] font-serif selection:bg-[#8B0000] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#8B0000] text-white text-[10px] font-sans uppercase tracking-[0.25em] font-black hover:bg-white hover:text-black transition-all shadow-[0_0_20px_rgba(139,0,0,0.8)]"
-        >
-          ← APPOSITORY // BERSERK-ECLIPSE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#080505] text-[#D8D2CB] font-serif selection:bg-[#8B0000] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="dark-fantasy" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Red eclipse blood moon radiance */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const DarkFantasyLoreWebsite: React.FC<{ isStandalone?: boolean }> = ({ i
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#8B0000]/40 pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-black">
-          <span>STRUGGLE, CONTEND, WRIGGLE! THAT ALONE IS THE DEFIANCE OF CASUALTY</span>
-          <span>MAY THE GOOD BLOOD GUIDE YOUR WAY</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="dark-fantasy" footerNote={"STRUGGLE, CONTEND, WRIGGLE! THAT ALONE IS THE DEFIANCE OF CASUALTY MAY THE GOOD BLOOD GUIDE YOUR WAY"} />
     </div>
   );
 };

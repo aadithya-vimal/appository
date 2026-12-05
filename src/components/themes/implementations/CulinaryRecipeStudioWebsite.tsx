@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Clock, Users, Flame, Utensils, CheckCircle2, Circle, Scale, Bookmark, Heart } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface Ingredient {
   name: string;
   baseAmount: number;
@@ -33,13 +34,15 @@ export const CulinaryRecipeStudioWebsite: React.FC<{ isStandalone?: boolean }> =
   const scaleFactor = servings / 4;
 
   return (
-    <div className="min-h-screen bg-[#faf8f5] text-slate-800 font-sans selection:bg-amber-200">
+    <div className="relative min-h-screen bg-[#faf8f5] text-slate-800 font-sans selection:bg-amber-200 overflow-x-clip">
+      <ThemeNavbar slug="recipe" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Header */}
-      <header className="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200 px-8 py-4">
+      <header className=" bg-white/95 backdrop-blur border-b border-slate-200 px-8 py-4">
         <div className="max-w-5xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -165,6 +168,8 @@ export const CulinaryRecipeStudioWebsite: React.FC<{ isStandalone?: boolean }> =
           </div>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="recipe" />
     </div>
   );
 };

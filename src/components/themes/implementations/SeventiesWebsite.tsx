@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Disc, Sparkles, Music } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SeventiesWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F5E6CC] text-[#3D2314] font-serif selection:bg-[#D35400] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#D35400] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-[#3D2314] transition-all shadow-md"
-        >
-          ← APPOSITORY // SEVENTIES
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F5E6CC] text-[#3D2314] font-serif selection:bg-[#D35400] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="70s" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Groovy 70s Rainbow Waves */}
       <div className="max-w-4xl mx-auto space-y-10">
@@ -66,12 +61,9 @@ export const SeventiesWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStand
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-[#3D2314] pt-4 flex flex-wrap justify-between text-xs text-[#7D441D] uppercase tracking-widest font-black">
-          <span>PEACE, LOVE &amp; SOUL</span>
-          <span>MASTERED AT ELECTRIC LADYLAND STUDIOS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="70s" footerNote={"PEACE, LOVE & SOUL MASTERED AT ELECTRIC LADYLAND STUDIOS"} />
     </div>
   );
 };

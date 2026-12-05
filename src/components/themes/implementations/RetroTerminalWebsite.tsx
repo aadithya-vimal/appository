@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Terminal, HardDrive, Cpu, Radio, Shield } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface RetroTerminalWebsiteProps {
   isStandalone?: boolean;
 }
@@ -36,15 +37,9 @@ export const RetroTerminalWebsite: React.FC<RetroTerminalWebsiteProps> = ({ isSt
   };
 
   return (
-    <div className="relative min-h-screen w-full bg-[#100B02] text-[#FFB000] font-mono selection:bg-[#FFB000] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-black text-[#FFB000] border border-[#FFB000] text-xs font-bold uppercase tracking-wider hover:bg-[#FFB000] hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // DEC-VT100
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#100B02] text-[#FFB000] font-mono selection:bg-[#FFB000] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="retro-terminal" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* CRT Curvature and Scanline Texture */}
       <div className="absolute inset-0 bg-[linear-gradient(rgba(255,176,0,0.03)_50%,rgba(0,0,0,0.4)_50%)] bg-[size:100%_4px] pointer-events-none z-20" />
@@ -76,6 +71,8 @@ export const RetroTerminalWebsite: React.FC<RetroTerminalWebsiteProps> = ({ isSt
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="retro-terminal" />
     </div>
   );
 };

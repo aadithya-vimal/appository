@@ -12,7 +12,8 @@ import {
   Share2, 
   ChevronRight
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface BritishEditorialProps {
   isStandalone?: boolean;
 }
@@ -23,7 +24,9 @@ export const FleetStreetFleetLondonBritishEditorialWebsite: React.FC<BritishEdit
   const [editionDate, setEditionDate] = useState<string>("FRIDAY 4 SEPTEMBER 2026");
 
   return (
-    <div className={`min-h-screen bg-[#fbf9f4] text-[#1a1715] font-serif selection:bg-[#002b49] selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#fbf9f4] text-[#1a1715] font-serif selection:bg-[#002b49] selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="british-editorial" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Royal Broadsheet Header */}
       <div className="border-b border-black text-center py-1 text-[11px] font-mono uppercase tracking-widest bg-black text-white">
         THE LONDON CHRONICLE // PRINTED AT FLEET STREET &bull; PRICE THREE SHILLINGS &bull; EST. 1785
@@ -91,6 +94,8 @@ export const FleetStreetFleetLondonBritishEditorialWebsite: React.FC<BritishEdit
           </aside>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="british-editorial" />
     </div>
   );
 };

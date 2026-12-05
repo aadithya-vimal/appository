@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, BookOpen, GraduationCap, Award, Calendar, Users, FileText, Landmark, Search } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface AcademicFellowship {
   chairName: string;
   endowmentName: string;
@@ -25,18 +26,20 @@ export const ScholarlyFacultySymposiumWebsite: React.FC<{ isStandalone?: boolean
   const [activeTab, setActiveTab] = useState<'Chairs' | 'Symposia' | 'Proceedings'>('Chairs');
 
   return (
-    <div className="min-h-screen bg-[#100c08] text-[#e8ded1] font-serif selection:bg-[#782323] selection:text-white">
+    <div className="relative min-h-screen bg-[#100c08] text-[#e8ded1] font-serif selection:bg-[#782323] selection:text-white overflow-x-clip">
+      <ThemeNavbar slug="academic-2" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Latin Motto Banner */}
       <div className="bg-[#241712] border-b border-[#3d271e] text-[#b89f88] text-[11px] px-6 py-2 tracking-widest uppercase text-center font-sans">
         Universitas Oxoniensis • Vox Clamantis In Deserto • Veritate Et Virtute • Anno Domini MDCCLXXXIV
       </div>
 
       {/* Top Academic Header */}
-      <header className="sticky top-0 z-50 bg-[#160f0a]/95 backdrop-blur border-b border-[#3d271e] px-8 py-5">
+      <header className=" bg-[#160f0a]/95 backdrop-blur border-b border-[#3d271e] px-8 py-5">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-5">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded bg-[#241712] hover:bg-[#34221a] text-[#d4af37] text-xs font-sans font-semibold border border-[#523528] transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -130,6 +133,8 @@ export const ScholarlyFacultySymposiumWebsite: React.FC<{ isStandalone?: boolean
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="academic-2" />
     </div>
   );
 };

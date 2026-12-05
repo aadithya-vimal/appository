@@ -14,7 +14,8 @@ import {
   Shuffle,
   Eye
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface PostDigitalProps {
   isStandalone?: boolean;
 }
@@ -27,9 +28,11 @@ export const PostDigitalGlitchAnalogFusionWebsite: React.FC<PostDigitalProps> = 
   const [activeMedia, setActiveMedia] = useState<"vhs-risograph" | "crackle-mp3" | "polaroid-ccd">("vhs-risograph");
 
   return (
-    <div className={`min-h-screen bg-[#121216] text-[#e0e0e8] font-mono selection:bg-amber-400 selection:text-black ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#121216] text-[#e0e0e8] font-mono selection:bg-amber-400 selection:text-black ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="post-digital" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Banner */}
-      <header className="border-b border-neutral-800 bg-[#18181f]/90 backdrop-blur px-6 py-4 sticky top-0 z-50">
+      <header className="border-b border-neutral-800 bg-[#18181f]/90 backdrop-blur px-6 py-4 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded bg-gradient-to-tr from-amber-400 via-rose-500 to-indigo-600 flex items-center justify-center text-black font-black">
@@ -145,6 +148,8 @@ export const PostDigitalGlitchAnalogFusionWebsite: React.FC<PostDigitalProps> = 
           </aside>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="post-digital" />
     </div>
   );
 };

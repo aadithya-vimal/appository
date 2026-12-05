@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Calculator, CheckCircle2, FileSpreadsheet, Plus, ArrowDownRight, Scale, ShieldCheck } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const AccountingWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
@@ -35,16 +36,10 @@ export const AccountingWebsite: React.FC<{ isStandalone?: boolean }> = ({
   };
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F4F6F8] text-[#1E293B] font-mono selection:bg-[#10B981] selection:text-black overflow-x-hidden text-left p-4 sm:p-8">
+    <div className="relative min-h-screen w-full bg-[#F4F6F8] text-[#1E293B] font-mono selection:bg-[#10B981] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="accounting" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-8">
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#0F172A] border border-[#334155] hover:border-[#10B981] text-[#10B981] text-xs font-bold rounded shadow-lg transition-all"
-        >
-          ← APPOSITORY // GENERAL LEDGER
-        </a>
-      )}
 
       {/* Main Ledger Book Frame */}
       <div className="max-w-6xl mx-auto space-y-6">
@@ -177,6 +172,8 @@ export const AccountingWebsite: React.FC<{ isStandalone?: boolean }> = ({
           </div>
         </section>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="accounting" />
     </div>
   );
 };

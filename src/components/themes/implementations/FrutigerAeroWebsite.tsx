@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { Droplet, Sun, Wind, Cloud, Sparkles, Compass, Check, ArrowRight } from "lucide-react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface FrutigerAeroWebsiteProps {
   isStandalone?: boolean;
 }
@@ -13,20 +14,14 @@ export const FrutigerAeroWebsite: React.FC<FrutigerAeroWebsiteProps> = ({ isStan
   const [aquaLevel, setAquaLevel] = useState(85);
 
   return (
-    <div className="relative min-h-screen w-full bg-gradient-to-b from-[#38BDF8] via-[#7DD3FC] to-[#86EFAC] text-[#0F172A] font-sans selection:bg-[#0284C7] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
+    <div className="relative min-h-screen w-full bg-gradient-to-b from-[#38BDF8] via-[#7DD3FC] to-[#86EFAC] text-[#0F172A] font-sans selection:bg-[#0284C7] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="frutiger-aero" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
       {/* Sun Lens Flare and Atmosphere Orbs */}
       <div className="absolute -top-20 -right-20 w-96 h-96 rounded-full bg-gradient-to-br from-yellow-100 via-yellow-200/40 to-transparent blur-2xl pointer-events-none" />
       <div className="absolute top-1/2 -left-20 w-80 h-80 rounded-full bg-gradient-to-tr from-[#38BDF8]/40 to-transparent blur-3xl pointer-events-none" />
 
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-4 py-2 bg-white/70 backdrop-blur-md text-[#0369A1] hover:bg-white text-xs font-bold rounded-full border border-white/90 shadow-[0_4px_12px_rgba(2,132,199,0.25)] transition-all flex items-center gap-1.5"
-        >
-          <span>← Appository</span>
-        </a>
-      )}
 
       {/* Main Glass Shell Desktop Window */}
       <div className="max-w-5xl mx-auto rounded-3xl bg-white/40 backdrop-blur-xl border-2 border-white/80 shadow-[0_25px_60px_rgba(2,132,199,0.2),inset_0_2px_4px_rgba(255,255,255,0.9)] p-6 sm:p-10 space-y-8 relative overflow-hidden">
@@ -131,6 +126,8 @@ export const FrutigerAeroWebsite: React.FC<FrutigerAeroWebsiteProps> = ({ isStan
           </div>
         </section>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="frutiger-aero" />
     </div>
   );
 };

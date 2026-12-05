@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Compass, Wind, Trophy } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SilkRibbonGymnasticsWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#08040F] text-[#FDF4FF] font-sans selection:bg-[#E11D48] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-[#E11D48] to-[#F59E0B] text-white text-[10px] font-mono uppercase tracking-[0.2em] font-black hover:scale-105 transition-all shadow-[0_0_20px_#E11D48]"
-        >
-          ← APPOSITORY // OLYMPIC-SILK-RIBBON
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#08040F] text-[#FDF4FF] font-sans selection:bg-[#E11D48] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="ribbon" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Undulating 3D silk ribbon flows */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const SilkRibbonGymnasticsWebsite: React.FC<{ isStandalone?: boolean }> =
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-pink-900/40 pt-6 flex flex-wrap justify-between text-xs font-mono text-pink-400/50 uppercase tracking-widest font-bold">
-          <span>INTERNATIONAL GYMNASTICS FEDERATION (FIG) CODE OF POINTS</span>
-          <span>THE RIBBON MUST REMAIN IN CONTINUOUS MOTION THROUGHOUT</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="ribbon" footerNote={"INTERNATIONAL GYMNASTICS FEDERATION (FIG) CODE OF POINTS THE RIBBON MUST REMAIN IN CONTINUOUS MOTION THROUGHOUT"} />
     </div>
   );
 };

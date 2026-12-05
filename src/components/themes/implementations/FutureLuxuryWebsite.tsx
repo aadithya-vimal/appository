@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Crown, Compass, Orbit } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const FutureLuxuryWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#08070B] text-[#F3EFEA] font-serif selection:bg-[#D4AF37] selection:text-black overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#D4AF37] text-black text-[10px] font-sans uppercase tracking-[0.25em] font-black hover:bg-white transition-all shadow-[0_0_20px_rgba(212,175,55,0.4)]"
-        >
-          ← APPOSITORY // ORBIT-LUX
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#08070B] text-[#F3EFEA] font-serif selection:bg-[#D4AF37] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="future-luxury" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Subtle starlight champagne glow */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_20%,rgba(212,175,55,0.1)_0%,transparent_60%)] pointer-events-none" />
@@ -67,12 +62,9 @@ export const FutureLuxuryWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSt
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#D4AF37]/30 pt-8 flex flex-wrap justify-between items-center text-xs font-sans text-[#D4AF37] uppercase tracking-widest">
-          <span>By Invitation &amp; Sovereign Sovereign Bailment Only</span>
-          <span>16 Sunrises &amp; Sunsets Every 24 Hours</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="future-luxury" footerNote={"By Invitation & Sovereign Sovereign Bailment Only 16 Sunrises & Sunsets Every 24 Hours"} />
     </div>
   );
 };

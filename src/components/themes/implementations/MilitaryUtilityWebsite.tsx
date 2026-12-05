@@ -3,29 +3,18 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Shield, Crosshair, Radio, MapPin, Eye } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MilitaryUtilityWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [nvgMode, setNvgMode] = useState(false);
 
   return (
     <div
-      className={`relative min-h-screen w-full font-mono overflow-x-hidden text-left p-4 sm:p-10 transition-colors duration-300 ${
-        nvgMode
-          ? "bg-[#020D04] text-[#76FF03] selection:bg-[#76FF03] selection:text-black"
-          : "bg-[#181D17] text-[#D0D9CE] selection:bg-[#8BC34A] selection:text-black"
-      }`}
+      className={`relative min-h-screen w-full font-mono overflow-x-clip text-left transition-colors duration-300 ${ nvgMode ? "bg-[#020D04] text-[#76FF03] selection:bg-[#76FF03] selection:text-black" : "bg-[#181D17] text-[#D0D9CE] selection:bg-[#8BC34A] selection:text-black" }`}
     >
-      {isStandalone && (
-        <a
-          href="/"
-          className={`fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded text-[10px] uppercase tracking-[0.2em] font-black transition-all shadow-md ${
-            nvgMode ? "bg-[#76FF03] text-black hover:bg-white" : "bg-[#8BC34A] text-black hover:bg-white"
-          }`}
-        >
-          ← APPOSITORY // TACTICAL-MIL
-        </a>
-      )}
+      <ThemeNavbar slug="military-utility" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-8">
         <header
@@ -109,12 +98,9 @@ export const MilitaryUtilityWebsite: React.FC<{ isStandalone?: boolean }> = ({ i
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-current/20 pt-4 flex flex-wrap justify-between text-xs opacity-60 uppercase tracking-widest">
-          <span>CLASSIFICATION: NATO SECRET REL TO USA, GBR, FRA</span>
-          <span>DISPOSAL: DESTRUCTION PROTOCOL AUTHORIZED</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="military-utility" footerNote={"CLASSIFICATION: NATO SECRET REL TO USA, GBR, FRA DISPOSAL: DESTRUCTION PROTOCOL AUTHORIZED"} />
     </div>
   );
 };

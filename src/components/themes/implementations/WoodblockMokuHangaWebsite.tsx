@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Layers, Sparkles, Compass } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const WoodblockMokuHangaWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F7F2E6] text-[#241E19] font-serif selection:bg-[#1E3A8A] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#1E3A8A] text-white text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-[#78350F] transition-all shadow-md"
-        >
-          ← APPOSITORY // MOKU-HANGA-UKIYOE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F7F2E6] text-[#241E19] font-serif selection:bg-[#1E3A8A] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="woodblock" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Hand-carved cherry wood grain & baren rubbings */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const WoodblockMokuHangaWebsite: React.FC<{ isStandalone?: boolean }> = (
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#DDD3BF] pt-6 flex flex-wrap justify-between text-xs font-sans text-neutral-400 uppercase tracking-widest font-bold">
-          <span>THIRTY-SIX VIEWS OF MOUNT FUJI // EDO MEISHI ZUE ARCHIVE</span>
-          <span>ECHIZEN KOZO WASHI FIBER IMPREGNATION</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="woodblock" footerNote={"THIRTY-SIX VIEWS OF MOUNT FUJI // EDO MEISHI ZUE ARCHIVE ECHIZEN KOZO WASHI FIBER IMPREGNATION"} />
     </div>
   );
 };

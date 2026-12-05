@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Eye, Compass, Zap, Music } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const BlacklightPosterRaveWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#080010] text-[#FAF5FF] font-mono selection:bg-[#FF1493] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#FF1493] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-[#7FFF00] hover:text-black transition-all shadow-[0_0_20px_#FF1493]"
-        >
-          ← APPOSITORY // VELVET-BLACKLIGHT
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#080010] text-[#FAF5FF] font-mono selection:bg-[#FF1493] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="blacklight" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Velvet flocked Day-Glo poster composition */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -73,12 +68,9 @@ export const BlacklightPosterRaveWebsite: React.FC<{ isStandalone?: boolean }> =
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-pink-950 pt-6 flex flex-wrap justify-between text-xs font-mono text-pink-400/50 uppercase tracking-widest font-bold">
-          <span>NATIONAL POSTER SERVICE ARCHIVE // SAN FRANCISCO HASHBURY</span>
-          <span>TURN ON, TUNE IN, DROP IN UNDER THE BLACKLIGHT</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="blacklight" footerNote={"NATIONAL POSTER SERVICE ARCHIVE // SAN FRANCISCO HASHBURY TURN ON, TUNE IN, DROP IN UNDER THE BLACKLIGHT"} />
     </div>
   );
 };

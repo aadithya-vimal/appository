@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Headphones, Radio, Users, Sparkles, MessageCircle, Mic, Heart } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface AudioLounge {
   id: string;
   name: string;
@@ -58,13 +59,15 @@ export const VibeCircleSpatialSocialWebsite: React.FC<{ isStandalone?: boolean }
   const selectedLounge = LOUNGES[activeLoungeIndex];
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 font-sans selection:bg-purple-500 selection:text-white">
+    <div className="relative min-h-screen bg-slate-950 text-slate-100 font-sans selection:bg-purple-500 selection:text-white overflow-x-clip">
+      <ThemeNavbar slug="social-app" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-slate-900/90 backdrop-blur-md border-b border-slate-800 px-6 py-4 shadow-lg">
+      <header className=" bg-slate-900/90 backdrop-blur-md border-b border-slate-800 px-6 py-4 shadow-lg">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold text-xs transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -178,9 +181,8 @@ export const VibeCircleSpatialSocialWebsite: React.FC<{ isStandalone?: boolean }
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-slate-800 py-8 px-6 text-center text-xs text-slate-500">
-        <p>VibeCircle Spatial Audio Social Collective • Theme: Social App</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="social-app" footerNote={"VibeCircle Spatial Audio Social Collective • Theme: Social App"} />
     </div>
   );
 };

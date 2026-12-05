@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Disc, Radio, Sparkles } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface Retro70sWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const Retro70sWebsite: React.FC<Retro70sWebsiteProps> = ({ isStandalone =
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#E8D3BA] text-[#3D2612] font-serif selection:bg-[#C85A17] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#C85A17] text-[#FAF0E6] text-xs font-sans font-bold uppercase tracking-wider hover:bg-[#3D2612] transition-all shadow-[3px_3px_0px_#3D2612]"
-        >
-          ← APPOSITORY // 70S-GROOVE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#E8D3BA] text-[#3D2612] font-serif selection:bg-[#C85A17] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="retro-70s" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-8">
         <header className="p-8 sm:p-12 rounded-[40px] bg-[#D48C46] border-4 border-[#3D2612] shadow-[8px_8px_0px_#3D2612] space-y-4">
@@ -50,6 +45,8 @@ export const Retro70sWebsite: React.FC<Retro70sWebsiteProps> = ({ isStandalone =
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="retro-70s" />
     </div>
   );
 };

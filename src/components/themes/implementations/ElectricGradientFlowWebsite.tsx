@@ -3,24 +3,19 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Zap, Sparkles, Compass, Sliders, Layers } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ElectricGradientFlowWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#030611] text-[#FAF5FF] font-sans selection:bg-[#00F0FF] selection:text-black overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-[#00F0FF] via-[#FF007F] to-[#00FF66] text-black text-[10px] font-mono uppercase tracking-[0.2em] font-black hover:scale-105 transition-all shadow-[0_0_25px_rgba(0,240,255,0.7)]"
-        >
-          ← APPOSITORY // ELECTRIC-MESH-FLOW
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#030611] text-[#FAF5FF] font-sans selection:bg-[#00F0FF] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="electric-gradient" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Floating hyper-saturated electric mesh background orbs */}
-      <div className="fixed top-10 right-10 w-96 h-96 rounded-full bg-[#00F0FF]/25 blur-[120px] pointer-events-none" />
-      <div className="fixed bottom-10 left-10 w-96 h-96 rounded-full bg-[#FF007F]/25 blur-[120px] pointer-events-none" />
+      <div className="absolute top-10 right-10 w-96 h-96 rounded-full bg-[#00F0FF]/25 blur-[120px] pointer-events-none" />
+      <div className="absolute bottom-10 left-10 w-96 h-96 rounded-full bg-[#FF007F]/25 blur-[120px] pointer-events-none" />
 
       <div className="relative z-10 max-w-4xl mx-auto space-y-16">
         <header className="border border-white/20 rounded-[36px] bg-white/[0.04] backdrop-blur-2xl p-8 sm:p-16 space-y-6 shadow-[0_20px_60px_rgba(0,0,0,0.5)] relative">
@@ -79,12 +74,9 @@ export const ElectricGradientFlowWebsite: React.FC<{ isStandalone?: boolean }> =
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-white/10 pt-6 flex flex-wrap justify-between text-xs font-mono text-slate-500 uppercase tracking-widest font-bold">
-          <span>HIGH DYNAMIC RANGE (HDR) COLOR DISPLAY CAPABLE</span>
-          <span>THE FUTURE OF CHROMATIC DIGITAL EXPRESSION</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="electric-gradient" footerNote={"HIGH DYNAMIC RANGE (HDR) COLOR DISPLAY CAPABLE THE FUTURE OF CHROMATIC DIGITAL EXPRESSION"} />
     </div>
   );
 };

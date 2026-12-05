@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Wind, Mountain as MountainIcon, Shield } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MountainWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#161D26] text-[#E8EFF6] font-mono selection:bg-[#78A1BB] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#78A1BB] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // ALPINE-PEAK
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#161D26] text-[#E8EFF6] font-mono selection:bg-[#78A1BB] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="mountain" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border border-slate-600 rounded-3xl bg-[#1F2937] p-8 sm:p-14 space-y-6 shadow-2xl">
@@ -78,12 +73,9 @@ export const MountainWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStanda
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-700 pt-6 flex flex-wrap justify-between text-xs text-slate-500 uppercase tracking-widest font-bold">
-          <span>ALPINISM CODE OF ETHICS: LEAVE NO TRACE</span>
-          <span>ALPINE RESCUE FREQUENCY: 161.300 MHZ</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="mountain" footerNote={"ALPINISM CODE OF ETHICS: LEAVE NO TRACE ALPINE RESCUE FREQUENCY: 161.300 MHZ"} />
     </div>
   );
 };

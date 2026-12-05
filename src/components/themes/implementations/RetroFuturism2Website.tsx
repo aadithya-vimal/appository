@@ -2,7 +2,8 @@
 
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface RetroFuturism2WebsiteProps {
   isStandalone?: boolean;
 }
@@ -36,15 +37,9 @@ export const RetroFuturism2Website: React.FC<RetroFuturism2WebsiteProps> = ({ is
   const [activeEra, setActiveEra] = useState("1984");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0E001A] text-[#F3E8FF] font-sans selection:bg-[#FF007F] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-[#FF007F] to-[#7928CA] text-white text-[10px] font-mono uppercase tracking-[0.2em] font-black hover:opacity-90 transition-all shadow-[0_0_20px_rgba(255,0,127,0.5)]"
-        >
-          ← APPOSITORY // SYNTH-GRID
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0E001A] text-[#F3E8FF] font-sans selection:bg-[#FF007F] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="retro-futurism-2" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(255,0,127,0.15)_0%,transparent_60%)] pointer-events-none" />
       <div className="absolute bottom-0 inset-x-0 h-40 bg-[linear-gradient(to_top,rgba(255,0,127,0.12),transparent)] pointer-events-none" />
@@ -121,12 +116,9 @@ export const RetroFuturism2Website: React.FC<RetroFuturism2WebsiteProps> = ({ is
             </div>
           </div>
         </section>
-
-        <footer className="border-t border-[#FF007F]/20 pt-4 flex flex-wrap justify-between gap-2 text-xs font-mono text-purple-400/50 uppercase tracking-widest font-bold">
-          <span>DRIVE INTO THE NIGHT</span>
-          <span>CASSETTE TAPE PLAYBACK: DOLBY STEREO</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="retro-futurism-2" footerNote={"DRIVE INTO THE NIGHT CASSETTE TAPE PLAYBACK: DOLBY STEREO"} />
     </div>
   );
 };

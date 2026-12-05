@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { BookOpen, Calendar, Printer, Share2, ZoomIn } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const NewspaperWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
@@ -12,19 +13,13 @@ export const NewspaperWebsite: React.FC<{ isStandalone?: boolean }> = ({
   const [fontSize, setFontSize] = useState<"sm" | "base" | "lg">("base");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F4EFE6] text-[#1A1815] font-serif selection:bg-[#2C2621] selection:text-[#F4EFE6] overflow-x-hidden text-left p-4 sm:p-10">
+    <div className="relative min-h-screen w-full bg-[#F4EFE6] text-[#1A1815] font-serif selection:bg-[#2C2621] selection:text-[#F4EFE6] overflow-x-clip text-left">
+      <ThemeNavbar slug="newspaper" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
       {/* Aged Paper Grain Texture */}
       <div className="absolute inset-0 bg-[radial-gradient(#E8E0D2_20%,transparent_20%)] bg-[size:4px_4px] pointer-events-none opacity-60" />
 
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-4 py-2 bg-[#1A1815] text-[#F4EFE6] font-sans font-bold text-xs uppercase tracking-widest hover:bg-black transition-colors shadow-md"
-        >
-          ← APPOSITORY // BROADSHEET
-        </a>
-      )}
 
       {/* Main Broadsheet Newspaper Sheet */}
       <div className="max-w-5xl mx-auto bg-[#F9F7F1] border-2 border-[#1A1815] p-6 sm:p-10 shadow-[0_15px_35px_rgba(0,0,0,0.15)] relative z-10 space-y-6">
@@ -106,6 +101,8 @@ export const NewspaperWebsite: React.FC<{ isStandalone?: boolean }> = ({
           </div>
         </section>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="newspaper" />
     </div>
   );
 };

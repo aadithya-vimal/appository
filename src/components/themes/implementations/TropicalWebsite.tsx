@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sun, Palmtree, Droplets, Sparkles } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const TropicalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#052E16] text-[#ECFDF5] font-sans selection:bg-[#F59E0B] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#F59E0B] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // TROPICAL-JUNGLE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#052E16] text-[#ECFDF5] font-sans selection:bg-[#F59E0B] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="tropical" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Jungle canopy radiance */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -66,12 +61,9 @@ export const TropicalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStanda
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-emerald-600/30 pt-6 flex flex-wrap justify-between text-xs font-mono text-emerald-400/60 uppercase tracking-widest font-bold">
-          <span>AMAZON &amp; BORNEO PRIMARY ECOSYSTEMS</span>
-          <span>AVERAGE TEMPERATURE: 28°C YEAR-ROUND</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="tropical" footerNote={"AMAZON & BORNEO PRIMARY ECOSYSTEMS AVERAGE TEMPERATURE: 28°C YEAR-ROUND"} />
     </div>
   );
 };

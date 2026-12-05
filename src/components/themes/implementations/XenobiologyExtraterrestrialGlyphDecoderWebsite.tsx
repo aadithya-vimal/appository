@@ -15,7 +15,8 @@ import {
   RotateCw,
   Globe2
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface AlienGlyph {
   id: string;
   sourcePlanet: string;
@@ -66,7 +67,9 @@ export const XenobiologyExtraterrestrialGlyphDecoderWebsite: React.FC<AlienProps
   const currentGlyph = glyphs.find((g) => g.id === selectedGlyphId) || glyphs[0];
 
   return (
-    <div className={`min-h-screen bg-[#030a08] text-[#7bf5ba] font-mono selection:bg-emerald-400 selection:text-black relative overflow-hidden ${isStandalone ? "" : "p-2"}`}>
+    <div className={`min-h-screen bg-[#030a08] text-[#7bf5ba] font-mono selection:bg-emerald-400 selection:text-black relative overflow-x-clip ${isStandalone ? "" : "p-2"}`}>
+      <ThemeNavbar slug="alien" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Background bioluminescent matrix */}
       <div 
         className="fixed inset-0 pointer-events-none opacity-20"
@@ -81,7 +84,7 @@ export const XenobiologyExtraterrestrialGlyphDecoderWebsite: React.FC<AlienProps
       />
 
       {/* Top Xenobiology Header */}
-      <header className="border-b border-emerald-900/60 bg-[#061410]/90 backdrop-blur px-6 py-4 sticky top-0 z-50">
+      <header className="border-b border-emerald-900/60 bg-[#061410]/90 backdrop-blur px-6 py-4 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-full bg-emerald-500 text-black flex items-center justify-center font-bold shadow-[0_0_20px_#10b981]">
@@ -216,6 +219,8 @@ export const XenobiologyExtraterrestrialGlyphDecoderWebsite: React.FC<AlienProps
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="alien" />
     </div>
   );
 };

@@ -58,7 +58,7 @@ export const GlassInteractiveConsole: React.FC = () => {
           </div>
 
           {/* Tab selector */}
-          <div className="inline-flex p-1 rounded-xl bg-white/[0.06] border border-white/10 backdrop-blur-md self-start sm:self-auto">
+          <div className="inline-flex flex-wrap max-w-full p-1 rounded-xl bg-white/[0.06] border border-white/10 backdrop-blur-md self-start sm:self-auto gap-1">
             {(
               [
                 { id: "viewport", label: "Live Surface", icon: Eye },
@@ -170,7 +170,7 @@ export const GlassInteractiveConsole: React.FC = () => {
             {/* Ambient Backlight Tint */}
             <div>
               <div className="text-xs text-slate-300 mb-2">Ambient Subsurface Light</div>
-              <div className="grid grid-cols-4 gap-2">
+              <div className={`grid gap-2 ${isMobileView ? "grid-cols-2" : "grid-cols-2 sm:grid-cols-4"}`}>
                 {(
                   [
                     { id: "cyan", color: "bg-cyan-500", label: "Cyan" },

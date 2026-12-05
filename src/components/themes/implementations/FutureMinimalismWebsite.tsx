@@ -2,20 +2,15 @@
 
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const FutureMinimalismWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#08090C] text-[#F3F4F6] font-mono selection:bg-white selection:text-black overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-white text-black text-[10px] uppercase tracking-[0.25em] font-bold hover:bg-neutral-300 transition-all shadow-md"
-        >
-          ← APPOSITORY // FUTURE-MIN
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#08090C] text-[#F3F4F6] font-mono selection:bg-white selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="future-minimalism" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       <div className="max-w-3xl mx-auto space-y-20">
         <header className="space-y-6 pt-8">
@@ -58,12 +53,9 @@ export const FutureMinimalismWebsite: React.FC<{ isStandalone?: boolean }> = ({ 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-neutral-800 pt-6 flex justify-between text-xs text-neutral-400 uppercase tracking-widest">
-          <span>DIMENSIONAL ANCHOR: LOCAL CEILING DATUM</span>
-          <span>EMISSION SPECTRUM: 5000K NATURAL</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="future-minimalism" footerNote={"DIMENSIONAL ANCHOR: LOCAL CEILING DATUM EMISSION SPECTRUM: 5000K NATURAL"} />
     </div>
   );
 };

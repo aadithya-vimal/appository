@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Moon, Sparkles, Wind, Feather } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const WhimsicalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF5F0] text-[#382E39] font-serif selection:bg-[#C3A9E8] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#C3A9E8] text-[#382E39] text-[10px] font-sans uppercase tracking-[0.2em] font-bold hover:bg-[#382E39] hover:text-white transition-all shadow-md"
-        >
-          ← APPOSITORY // WHIMSICAL
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF5F0] text-[#382E39] font-serif selection:bg-[#C3A9E8] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="whimsical" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Gentle enchanted starry cloud background */}
       <div className="max-w-3xl mx-auto space-y-12">
@@ -67,12 +62,9 @@ export const WhimsicalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStand
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#E0D0C1] pt-6 flex flex-wrap justify-between text-xs font-sans text-[#8A7196] uppercase tracking-widest">
-          <span>ILLUSTRATED BY HAND WITH WATERCOLOR &amp; SEPIA INK</span>
-          <span>ONCE UPON A TIME · ALWAYS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="whimsical" footerNote={"ILLUSTRATED BY HAND WITH WATERCOLOR & SEPIA INK ONCE UPON A TIME · ALWAYS"} />
     </div>
   );
 };

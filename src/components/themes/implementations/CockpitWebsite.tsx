@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Plane, Navigation, Activity, Radio, AlertCircle } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface CockpitWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const CockpitWebsite: React.FC<CockpitWebsiteProps> = ({ isStandalone = f
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#030710] text-[#00E5FF] font-mono selection:bg-[#00E5FF] selection:text-black overflow-x-hidden text-left p-4 sm:p-8">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-black text-[#00E5FF] border border-[#00E5FF] text-xs font-bold uppercase tracking-wider hover:bg-[#00E5FF] hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // FLIGHT-DECK
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#030710] text-[#00E5FF] font-mono selection:bg-[#00E5FF] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="aviation-instrument" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-8">
 
       <div className="max-w-5xl mx-auto space-y-6">
         <header className="p-5 rounded-xl bg-[#081220] border-2 border-[#00E5FF] shadow-[0_0_30px_rgba(0,229,255,0.25)] flex flex-wrap items-center justify-between gap-4">
@@ -65,6 +60,8 @@ export const CockpitWebsite: React.FC<CockpitWebsiteProps> = ({ isStandalone = f
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="aviation-instrument" />
     </div>
   );
 };

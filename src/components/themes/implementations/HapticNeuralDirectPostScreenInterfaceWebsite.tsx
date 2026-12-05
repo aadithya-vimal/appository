@@ -1,12 +1,15 @@
 import React, { useState } from 'react';
 import { EyeOff, Radio, Activity, Zap, Cpu, Compass, Shield } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const HapticNeuralDirectPostScreenInterfaceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [neuralBandwidth, setNeuralBandwidth] = useState(1.4);
   const [synapticFeedback, setSynapticFeedback] = useState<'tactile' | 'proprioceptive' | 'thermal'>('tactile');
 
   return (
-    <div className={`min-h-screen bg-[#050508] text-[#D1D5DB] font-mono selection:bg-[#EC4899] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#050508] text-[#D1D5DB] font-mono selection:bg-[#EC4899] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="post-screen" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
       <header className="border-b border-pink-900/30 bg-[#0B0B12] px-6 py-4 flex justify-between items-center">
         <div className="flex items-center gap-3">
@@ -62,9 +65,8 @@ export const HapticNeuralDirectPostScreenInterfaceWebsite: React.FC<{ isStandalo
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-pink-900/30 bg-[#0B0B12] py-4 text-center text-xs text-slate-600 font-mono">
-        &copy; 2026 Direct Neural BCI Consortium &bull; Zero-Screen Interaction Protocol
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="post-screen" footerNote={"© 2026 Direct Neural BCI Consortium · Zero-Screen Interaction Protocol"} />
     </div>
   );
 };

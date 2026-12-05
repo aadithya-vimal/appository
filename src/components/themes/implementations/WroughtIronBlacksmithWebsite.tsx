@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Hammer, Flame, Shield, Compass } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const WroughtIronBlacksmithWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#12100E] text-[#EDE4DA] font-serif selection:bg-[#EA580C] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#EA580C] text-white text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-white hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // YELLIN-WROUGHT-IRON
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#12100E] text-[#EDE4DA] font-serif selection:bg-[#EA580C] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="iron" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Coal forge glowing iron texture */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -69,12 +64,9 @@ export const WroughtIronBlacksmithWebsite: React.FC<{ isStandalone?: boolean }> 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#2E2824] pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-bold">
-          <span>ARCHITECTURAL ORNAMENTAL IRONWORK ARCHIVE // PHILADELPHIA</span>
-          <span>IRON IS THE MASTER METAL // IT SHAPES ALL OTHERS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="iron" footerNote={"ARCHITECTURAL ORNAMENTAL IRONWORK ARCHIVE // PHILADELPHIA IRON IS THE MASTER METAL // IT SHAPES ALL OTHERS"} />
     </div>
   );
 };

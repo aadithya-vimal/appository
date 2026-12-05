@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Sun, Eye, Music } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface Retro60sWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const Retro60sWebsite: React.FC<Retro60sWebsiteProps> = ({ isStandalone =
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#1A0B2E] text-[#FFE600] font-sans selection:bg-[#FF00AA] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#FF00AA] text-white text-xs font-black uppercase tracking-wider hover:bg-[#FFE600] hover:text-black transition-all shadow-[3px_3px_0px_#00E5FF]"
-        >
-          ← APPOSITORY // 60S-FILLMORE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#1A0B2E] text-[#FFE600] font-sans selection:bg-[#FF00AA] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="retro-60s" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Optical Psychedelic Wave Distortion */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,#FF00AA25_15%,transparent_16%),radial-gradient(circle_at_20%_80%,#00E5FF25_20%,transparent_21%)] bg-[size:64px_64px] pointer-events-none" />
@@ -53,6 +48,8 @@ export const Retro60sWebsite: React.FC<Retro60sWebsiteProps> = ({ isStandalone =
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="retro-60s" />
     </div>
   );
 };

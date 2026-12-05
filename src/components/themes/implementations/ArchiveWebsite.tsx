@@ -2,7 +2,8 @@
 
 import React from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ArchiveWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const entries = [
@@ -14,12 +15,9 @@ export const ArchiveWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandal
     { date: "2026", title: "AI-Native Design Systems", type: "Emergent" },
   ];
   return (
-    <div className="relative min-h-screen w-full bg-[#F2F0EB] text-[#1A1814] font-mono selection:bg-[#1A1814] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a href="/" className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#1A1814] text-white text-xs uppercase tracking-wider hover:bg-neutral-700 transition-all">
-          ← APPOSITORY // ARCHIVE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F2F0EB] text-[#1A1814] font-mono selection:bg-[#1A1814] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="archive" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
       <div className="max-w-4xl mx-auto space-y-8">
         <header className="border-b-2 border-[#1A1814] pb-6">
           <span className="text-[10px] text-neutral-400 uppercase tracking-[0.5em]">CHRONOLOGICAL DESIGN ARCHIVE · 1950 – 2026</span>
@@ -35,6 +33,8 @@ export const ArchiveWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandal
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="archive" />
     </div>
   );
 };

@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Shield, Flame, Compass } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const FantasyRpgWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0A0908] text-[#E7E5E4] font-serif selection:bg-[#F59E0B] selection:text-black overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#F59E0B] text-black text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-white transition-all shadow-[0_0_20px_rgba(245,158,11,0.5)]"
-        >
-          ← APPOSITORY // TARNISHED-GRACE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0A0908] text-[#E7E5E4] font-serif selection:bg-[#F59E0B] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="fantasy-rpg" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       <div className="max-w-4xl mx-auto space-y-16">
         <header className="border border-[#78350F]/60 rounded-3xl bg-[#14120E]/90 p-8 sm:p-14 space-y-6 shadow-2xl backdrop-blur-md relative">
@@ -83,12 +78,9 @@ export const FantasyRpgWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStan
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#78350F]/40 pt-6 flex flex-wrap justify-between text-xs font-sans text-neutral-500 uppercase tracking-widest font-bold">
-          <span>THE FALLEN LEAVES TELL A STORY OF HOW WE BECAME ELDEN LORD</span>
-          <span>MAY CHAOS TAKE THE WORLD</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="fantasy-rpg" footerNote={"THE FALLEN LEAVES TELL A STORY OF HOW WE BECAME ELDEN LORD MAY CHAOS TAKE THE WORLD"} />
     </div>
   );
 };

@@ -13,7 +13,8 @@ import {
   ShieldCheck,
   Zap
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ChatProps {
   isStandalone?: boolean;
 }
@@ -53,7 +54,9 @@ export const RealTimeStreamChatInterfaceWebsite: React.FC<ChatProps> = ({
   };
 
   return (
-    <div className={`min-h-screen bg-[#0e0f14] text-neutral-100 font-sans antialiased selection:bg-fuchsia-500 selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#0e0f14] text-neutral-100 font-sans antialiased selection:bg-fuchsia-500 selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="chat" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Stream Chat Header */}
       <header className="border-b border-neutral-800 bg-[#161720] px-6 py-3 flex items-center justify-between">
         <div className="flex items-center space-x-3">
@@ -129,9 +132,8 @@ export const RealTimeStreamChatInterfaceWebsite: React.FC<ChatProps> = ({
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-neutral-800 py-6 px-6 mt-12 text-center text-xs font-mono text-neutral-500">
-        <p>© 2026 STREAM.CHAT ENGINE // REAL-TIME WEBSOCKET MESH</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="chat" footerNote={"© 2026 STREAM.CHAT ENGINE // REAL-TIME WEBSOCKET MESH"} />
     </div>
   );
 };

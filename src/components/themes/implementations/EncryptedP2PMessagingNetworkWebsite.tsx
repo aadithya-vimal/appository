@@ -13,7 +13,8 @@ import {
   Phone,
   Video
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface MessagingProps {
   isStandalone?: boolean;
 }
@@ -43,7 +44,9 @@ export const EncryptedP2PMessagingNetworkWebsite: React.FC<MessagingProps> = ({
   };
 
   return (
-    <div className={`min-h-screen bg-[#0c0e14] text-slate-100 font-sans antialiased selection:bg-cyan-500 selection:text-black ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#0c0e14] text-slate-100 font-sans antialiased selection:bg-cyan-500 selection:text-black ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="messaging" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Messaging Header */}
       <header className="border-b border-slate-800 bg-[#141824] px-6 py-3 flex items-center justify-between">
         <div className="flex items-center space-x-3">
@@ -147,9 +150,8 @@ export const EncryptedP2PMessagingNetworkWebsite: React.FC<MessagingProps> = ({
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-slate-800 py-6 px-6 mt-12 text-center text-xs font-mono text-slate-500">
-        <p>© 2026 AEGIS P2P PROTOCOL // QUANTUM-RESISTANT POST-SNOWDEN ARCHITECTURE</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="messaging" footerNote={"© 2026 AEGIS P2P PROTOCOL // QUANTUM-RESISTANT POST-SNOWDEN ARCHITECTURE"} />
     </div>
   );
 };

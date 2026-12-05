@@ -13,7 +13,8 @@ import {
   RotateCw,
   Check
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface JapaneseMinimalismProps {
   isStandalone?: boolean;
 }
@@ -24,9 +25,11 @@ export const WabiSabiJapaneseMinimalismRefugeWebsite: React.FC<JapaneseMinimalis
   const [selectedChamber, setSelectedChamber] = useState<"chashitsu" | "engawa" | "tsuboniwa">("chashitsu");
 
   return (
-    <div className={`min-h-screen bg-[#f3efe6] text-[#2b2723] font-serif selection:bg-[#3d3832] selection:text-[#f3efe6] ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#f3efe6] text-[#2b2723] font-serif selection:bg-[#3d3832] selection:text-[#f3efe6] ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="japanese-minimalism-2" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Quiet Header */}
-      <header className="border-b border-[#d8d2c4] bg-[#f3efe6]/90 backdrop-blur px-8 py-6 sticky top-0 z-50">
+      <header className="border-b border-[#d8d2c4] bg-[#f3efe6]/90 backdrop-blur px-8 py-6 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div>
             <span className="text-[10px] font-mono tracking-widest uppercase text-neutral-500 block mb-1">
@@ -101,6 +104,8 @@ export const WabiSabiJapaneseMinimalismRefugeWebsite: React.FC<JapaneseMinimalis
           </aside>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="japanese-minimalism-2" />
     </div>
   );
 };

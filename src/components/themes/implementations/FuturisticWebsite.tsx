@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Sparkles, Navigation, Globe } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const FuturisticWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#050914] text-[#E0F2FE] font-sans selection:bg-[#0284C7] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-[#38BDF8] to-[#0284C7] text-black text-[10px] font-mono uppercase tracking-[0.2em] font-black hover:opacity-90 transition-all shadow-[0_0_20px_rgba(56,189,248,0.4)]"
-        >
-          ← APPOSITORY // FUTURISTIC
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#050914] text-[#E0F2FE] font-sans selection:bg-[#0284C7] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="futuristic" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Aerodynamic luminous curve lines */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_20%,rgba(56,189,248,0.12)_0%,transparent_60%)] pointer-events-none" />
@@ -68,12 +63,9 @@ export const FuturisticWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStan
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-sky-500/20 pt-6 flex flex-wrap justify-between text-xs font-mono text-sky-400/60 uppercase tracking-widest">
-          <span>CIVIC ARCHOLOGY: 2.4 MILLION POPULATION</span>
-          <span>AUTONOMOUS SYSTEM STATUS: OPTIMAL</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="futuristic" footerNote={"CIVIC ARCHOLOGY: 2.4 MILLION POPULATION AUTONOMOUS SYSTEM STATUS: OPTIMAL"} />
     </div>
   );
 };

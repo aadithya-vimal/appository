@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Radio, Compass, Sparkles, Activity, Globe, Disc, Satellite } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface PulsarTarget {
   designation: string;
   constellation: string;
@@ -25,13 +26,15 @@ export const AstrophysicsRadioTelescopeDashboardWebsite: React.FC<{ isStandalone
   const [activeArrayBand, setActiveArrayBand] = useState<'L-Band (1.4 GHz)' | 'C-Band (5.0 GHz)' | 'X-Band (8.4 GHz)'>('L-Band (1.4 GHz)');
 
   return (
-    <div className="min-h-screen bg-[#05070C] text-slate-200 font-mono selection:bg-cyan-500 selection:text-black text-xs">
+    <div className="relative min-h-screen bg-[#05070C] text-slate-200 font-mono selection:bg-cyan-500 selection:text-black text-xs overflow-x-clip">
+      <ThemeNavbar slug="scientific-dashboard" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-[#090D17] border-b border-cyan-900/40 px-6 py-3">
+      <header className=" bg-[#090D17] border-b border-cyan-900/40 px-6 py-3">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1 rounded bg-slate-800 hover:bg-slate-700 text-cyan-400 font-bold border border-cyan-500/20 transition-colors"
             >
               <ArrowLeft size={13} /> Back
@@ -122,9 +125,8 @@ export const AstrophysicsRadioTelescopeDashboardWebsite: React.FC<{ isStandalone
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-slate-800 py-6 px-6 text-center text-slate-500">
-        <p>Atacama Radio Astronomy Consortium • ESO / NAOJ / NRAO • Theme: Scientific Dashboard</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="scientific-dashboard" footerNote={"Atacama Radio Astronomy Consortium • ESO / NAOJ / NRAO • Theme: Scientific Dashboard"} />
     </div>
   );
 };

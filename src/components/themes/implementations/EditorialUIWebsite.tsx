@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { BookOpen, Bookmark, ArrowRight, Type } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface EditorialUIWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const EditorialUIWebsite: React.FC<EditorialUIWebsiteProps> = ({ isStanda
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAFAF8] text-[#111111] font-serif selection:bg-[#111111] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-black text-white text-xs font-sans uppercase tracking-widest hover:bg-neutral-800 transition-all shadow-md"
-        >
-          ← APPOSITORY // EDITORIAL-UI
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAFAF8] text-[#111111] font-serif selection:bg-[#111111] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="editorial-ui" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-b-2 border-black pb-8 space-y-4">
@@ -60,6 +55,8 @@ export const EditorialUIWebsite: React.FC<EditorialUIWebsiteProps> = ({ isStanda
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="editorial-ui" />
     </div>
   );
 };

@@ -1,12 +1,15 @@
 import React, { useState } from 'react';
 import { Disc, Radio, Flame, Sparkles, Volume2, Mic, Music, Sliders } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const DiscoGrooveEarthTone1970sVinylWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [bpm, setBpm] = useState(124);
   const [activeChannel, setActiveChannel] = useState<'funk' | 'studio54' | 'analogSynth'>('studio54');
 
   return (
-    <div className={`min-h-screen bg-[#381D0B] text-[#F3E5AB] font-sans selection:bg-[#E25822] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#381D0B] text-[#F3E5AB] font-sans selection:bg-[#E25822] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="1970s" isStandalone={isStandalone} />
+      <div id="hero">
       {/* 70s Striped Header with Warm Earth Hues */}
       <header className="border-b-8 border-[#1A0B02] bg-[#241105]">
         {/* Classic 70s Multi-stripe banner (Mustard, Orange, Rust, Brown) */}
@@ -137,12 +140,8 @@ export const DiscoGrooveEarthTone1970sVinylWebsite: React.FC<{ isStandalone?: bo
       </main>
 
       {/* Retro Footer */}
-      <footer className="border-t-4 border-[#1A0B02] bg-[#241105] py-8 text-center text-xs text-[#D4B28C]">
-        <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-3 font-mono">
-          <span>&copy; 1977 Casablanca Records &bull; Pressed on 180g Heavyweight Vinyl</span>
-          <span className="text-[#F7B32B] font-bold">Keep On Truckin&apos; &bull; All Rights Reserved</span>
-        </div>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="1970s" footerNote={"© 1977 Casablanca Records · Pressed on 180g Heavyweight Vinyl Keep On Truckin' · All Rights Reserved"} />
     </div>
   );
 };

@@ -13,7 +13,8 @@ import {
   CheckCircle2,
   AlertTriangle
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ControlPanelProps {
   isStandalone?: boolean;
 }
@@ -33,7 +34,9 @@ export const IndustrialSubstationScadaControlPanelWebsite: React.FC<ControlPanel
   ];
 
   return (
-    <div className={`min-h-screen bg-[#121820] text-slate-200 font-mono select-none antialiased ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#121820] text-slate-200 font-mono select-none antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="control-panel" isStandalone={isStandalone} />
+      <div id="hero">
       {/* SCADA Top Bar */}
       <header className="border-b-2 border-slate-700 bg-[#1c2430] px-6 py-3 flex items-center justify-between">
         <div className="flex items-center space-x-3">
@@ -152,9 +155,8 @@ export const IndustrialSubstationScadaControlPanelWebsite: React.FC<ControlPanel
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-slate-800 py-6 px-6 mt-12 text-center text-xs text-slate-500">
-        <p>© 2026 SUBSTATION AUTOMATION SUITE // HIGH VOLTAGE UTILITY CONTROL</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="control-panel" footerNote={"© 2026 SUBSTATION AUTOMATION SUITE // HIGH VOLTAGE UTILITY CONTROL"} />
     </div>
   );
 };

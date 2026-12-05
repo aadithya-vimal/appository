@@ -1,12 +1,15 @@
 import React, { useState } from 'react';
 import { Radio, Disc, Award, Shield, FileText, ChevronRight, Volume2, Calendar, MapPin, Compass } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const WarEffortBigBandNewsprint1940sWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [activeTab, setActiveTab] = useState<'frontpage' | 'morale' | 'broadcasting'>('frontpage');
   const [bondPledged, setBondPledged] = useState(18500);
 
   return (
-    <div className={`min-h-screen bg-[#F4EADB] text-[#2B231A] font-serif selection:bg-[#8A3324] selection:text-[#FAF6EE] ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#F4EADB] text-[#2B231A] font-serif selection:bg-[#8A3324] selection:text-[#FAF6EE] ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="1940s" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Masthead Header */}
       <header className="border-b-4 border-double border-[#2B231A] px-6 py-8 text-center bg-[#ECE0CD]">
         <div className="max-w-6xl mx-auto">
@@ -195,12 +198,8 @@ export const WarEffortBigBandNewsprint1940sWebsite: React.FC<{ isStandalone?: bo
       </main>
 
       {/* Footer */}
-      <footer className="border-t-4 border-double border-[#2B231A] py-6 text-center text-xs font-mono text-[#5C4D3C] bg-[#ECE0CD]">
-        <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-2">
-          <span>&copy; 1944 War Production Board &bull; Approved by Censorship Office #716</span>
-          <span className="italic">Printed on 100% Recycled Pulp &mdash; Conserve Paper For Ammunition Wrappings</span>
-        </div>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="1940s" footerNote={"© 1944 War Production Board · Approved by Censorship Office #716 Printed on 100% Recycled Pulp — Conserve Paper For Ammunition Wrappings"} />
     </div>
   );
 };

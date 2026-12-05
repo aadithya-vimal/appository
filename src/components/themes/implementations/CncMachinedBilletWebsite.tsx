@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Cpu, Compass, Sliders, Zap, Shield } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const CncMachinedBilletWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0D1117] text-[#E6EDF3] font-mono selection:bg-[#06B6D4] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#06B6D4] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_rgba(6,182,212,0.6)]"
-        >
-          ← APPOSITORY // 5-AXIS-CNC-BILLET
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0D1117] text-[#E6EDF3] font-mono selection:bg-[#06B6D4] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="machined" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Circular flycutter scallop toolpath lines */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -79,12 +74,9 @@ export const CncMachinedBilletWebsite: React.FC<{ isStandalone?: boolean }> = ({
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-800 pt-6 flex flex-wrap justify-between text-xs font-mono text-slate-500 uppercase tracking-widest font-bold">
-          <span>HAAS AUTOMATION UMC-750 5-AXIS MACHINING CENTER</span>
-          <span>PROGRAM STATUS: CYCLE COMPLETE (M30)</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="machined" footerNote={"HAAS AUTOMATION UMC-750 5-AXIS MACHINING CENTER PROGRAM STATUS: CYCLE COMPLETE (M30)"} />
     </div>
   );
 };

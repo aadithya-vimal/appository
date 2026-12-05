@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Zap, Radio, Sparkles, Flame } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const EightiesWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0B0014] text-[#FFFFFF] font-sans selection:bg-[#FF1493] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#FF1493] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white hover:text-black transition-all shadow-[0_0_20px_rgba(255,20,147,0.6)]"
-        >
-          ← APPOSITORY // MTV-80S
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0B0014] text-[#FFFFFF] font-sans selection:bg-[#FF1493] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="80s" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* 80s Geometric Neon Chaos */}
       <div className="max-w-4xl mx-auto space-y-8">
@@ -66,12 +61,9 @@ export const EightiesWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStanda
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-[#FF1493] pt-4 flex flex-wrap justify-between text-xs text-purple-400 uppercase tracking-widest font-black">
-          <span>VIDEO KILLED THE RADIO STAR</span>
-          <span>MAXIMUM 1980S NOSTALGIA</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="80s" footerNote={"VIDEO KILLED THE RADIO STAR MAXIMUM 1980S NOSTALGIA"} />
     </div>
   );
 };

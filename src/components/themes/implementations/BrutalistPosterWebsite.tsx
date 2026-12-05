@@ -2,7 +2,8 @@
 
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface BrutalistPosterWebsiteProps {
   isStandalone?: boolean;
 }
@@ -11,15 +12,9 @@ export const BrutalistPosterWebsite: React.FC<BrutalistPosterWebsiteProps> = ({ 
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#111111] text-[#FFFFFF] font-sans selection:bg-[#FFFF00] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#FFFF00] text-black text-xs font-black uppercase tracking-wider hover:bg-white transition-all shadow-[4px_4px_0px_#FFFFFF]"
-        >
-          ← APPOSITORY // POSTER
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#111111] text-[#FFFFFF] font-sans selection:bg-[#FFFF00] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="brutalist-typography" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto border-8 border-white p-6 sm:p-12 space-y-8 bg-black shadow-[16px_16px_0px_#FFFF00]">
         <div className="flex justify-between items-start text-xs font-mono font-bold tracking-widest text-[#FFFF00] border-b-4 border-white pb-4">
@@ -55,6 +50,8 @@ export const BrutalistPosterWebsite: React.FC<BrutalistPosterWebsiteProps> = ({ 
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="brutalist-typography" />
     </div>
   );
 };

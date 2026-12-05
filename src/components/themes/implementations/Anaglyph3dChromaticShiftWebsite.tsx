@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Glasses, Sparkles, Compass, Eye, Film } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const Anaglyph3dChromaticShiftWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [depthShift, setDepthShift] = useState(6);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#04060E] text-[#EDE9FE] font-mono selection:bg-[#00F0FF] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-gradient-to-r from-[#EF4444] to-[#00F0FF] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // ANAGLYPH-3D-1953
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#04060E] text-[#EDE9FE] font-mono selection:bg-[#00F0FF] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="chromatic-shift" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Red/Cyan Anaglyph 3D container */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -89,12 +84,9 @@ export const Anaglyph3dChromaticShiftWebsite: React.FC<{ isStandalone?: boolean 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-800 pt-6 flex flex-wrap justify-between text-xs font-mono text-slate-500 uppercase tracking-widest font-bold">
-          <span>PUT ON YOUR CARDBOARD 3D GLASSES NOW</span>
-          <span>INTERPUPILLARY DISTANCE (IPD) CALIBRATION: 64MM</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="chromatic-shift" footerNote={"PUT ON YOUR CARDBOARD 3D GLASSES NOW INTERPUPILLARY DISTANCE (IPD) CALIBRATION: 64MM"} />
     </div>
   );
 };

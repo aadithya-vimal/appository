@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, PieChart, BarChart2, Layers, Shuffle, Sparkles, Filter, RefreshCw } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface VisualNode {
   id: string;
   name: string;
@@ -29,13 +30,15 @@ export const InteractiveD3HierarchicalDataVisualizerWebsite: React.FC<{ isStanda
   const totalValue = nodes.reduce((a, b) => a + b.value, 0);
 
   return (
-    <div className="min-h-screen bg-[#080B11] text-slate-200 font-mono selection:bg-indigo-500 selection:text-white text-xs">
+    <div className="relative min-h-screen bg-[#080B11] text-slate-200 font-mono selection:bg-indigo-500 selection:text-white text-xs overflow-x-clip">
+      <ThemeNavbar slug="data-visualization" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-[#0C1019] border-b border-slate-800 px-6 py-3">
+      <header className=" bg-[#0C1019] border-b border-slate-800 px-6 py-3">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1 rounded bg-slate-800 hover:bg-slate-700 text-indigo-400 font-bold border border-indigo-500/20 transition-colors"
             >
               <ArrowLeft size={13} /> Back
@@ -114,9 +117,8 @@ export const InteractiveD3HierarchicalDataVisualizerWebsite: React.FC<{ isStanda
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-slate-800 py-6 px-6 text-center text-slate-500">
-        <p>Spectra Data Visualization Core • WebGL / SVG D3 Engine • Theme: Data Visualization</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="data-visualization" footerNote={"Spectra Data Visualization Core • WebGL / SVG D3 Engine • Theme: Data Visualization"} />
     </div>
   );
 };

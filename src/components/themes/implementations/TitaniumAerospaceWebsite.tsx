@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Shield, Flame, Compass, Cpu, Zap } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const TitaniumAerospaceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#141210] text-[#E7E5E4] font-mono selection:bg-[#818CF8] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-gradient-to-r from-[#F59E0B] via-[#818CF8] to-[#38BDF8] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_rgba(129,140,248,0.6)]"
-        >
-          ← APPOSITORY // GRADE-5-TI-6AL-4V
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#141210] text-[#E7E5E4] font-mono selection:bg-[#818CF8] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="titanium" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Heat-tint anodizing rainbow oxidation */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -73,12 +68,9 @@ export const TitaniumAerospaceWebsite: React.FC<{ isStandalone?: boolean }> = ({
             ))}
           </div>
         </div>
-
-        <footer className="border-t border-stone-700 pt-6 flex flex-wrap justify-between text-xs font-mono text-stone-500 uppercase tracking-widest font-bold">
-          <span>AEROSPACE MATERIAL SPECIFICATION AMS 4928 // ASTM B348</span>
-          <span>ULTRASONICALLY INSPECTED ZERO-VOID FORGING</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="titanium" footerNote={"AEROSPACE MATERIAL SPECIFICATION AMS 4928 // ASTM B348 ULTRASONICALLY INSPECTED ZERO-VOID FORGING"} />
     </div>
   );
 };

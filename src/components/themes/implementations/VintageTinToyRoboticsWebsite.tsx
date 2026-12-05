@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Cog, Disc, Award, Play, RotateCw, Wrench } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface TinToy {
   id: string;
   name: string;
@@ -65,13 +66,15 @@ export const VintageTinToyRoboticsWebsite: React.FC<{ isStandalone?: boolean }> 
   const selectedToy = toys[activeToyIndex];
 
   return (
-    <div className="min-h-screen bg-stone-900 text-stone-200 font-mono selection:bg-amber-500 selection:text-black">
+    <div className="relative min-h-screen bg-stone-900 text-stone-200 font-mono selection:bg-amber-500 selection:text-black overflow-x-clip">
+      <ThemeNavbar slug="toy" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-stone-950/90 backdrop-blur-md border-b-2 border-amber-600/40 px-6 py-4 shadow-xl">
+      <header className=" bg-stone-950/90 backdrop-blur-md border-b-2 border-amber-600/40 px-6 py-4 shadow-xl">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-stone-800 hover:bg-stone-700 text-amber-400 font-bold text-xs border border-amber-500/30 transition-colors"
             >
               <ArrowLeft size={14} /> CATALOGUE
@@ -181,9 +184,8 @@ export const VintageTinToyRoboticsWebsite: React.FC<{ isStandalone?: boolean }> 
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-stone-800 py-8 px-6 text-center text-xs text-stone-500">
-        <p>Mechanical Automata & Tinplate Preservation Society • Theme: Toy</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="toy" footerNote={"Mechanical Automata & Tinplate Preservation Society • Theme: Toy"} />
     </div>
   );
 };

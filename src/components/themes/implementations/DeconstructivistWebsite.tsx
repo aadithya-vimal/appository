@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Layers, Maximize2, Sparkles, Compass } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const DeconstructivistWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#121417] text-[#E8ECF0] font-mono selection:bg-[#F59E0B] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#F59E0B] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-md rotate-[-2deg]"
-        >
-          ← APPOSITORY // DECONSTRUCT
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#121417] text-[#E8ECF0] font-mono selection:bg-[#F59E0B] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="deconstructivist" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Fractured intersecting diagonal planes */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -68,12 +63,9 @@ export const DeconstructivistWebsite: React.FC<{ isStandalone?: boolean }> = ({ 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-700 pt-4 flex flex-wrap justify-between text-xs text-slate-500 uppercase tracking-widest font-black">
-          <span>PHILOSOPHICAL ANCHOR: JACQUES DERRIDA</span>
-          <span>STRUCTURAL ORTHODOXY: LIQUIDATED</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="deconstructivist" footerNote={"PHILOSOPHICAL ANCHOR: JACQUES DERRIDA STRUCTURAL ORTHODOXY: LIQUIDATED"} />
     </div>
   );
 };

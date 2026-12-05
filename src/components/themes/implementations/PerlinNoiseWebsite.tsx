@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Activity, Wind, Waves, RefreshCw } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface PerlinNoiseWebsiteProps {
   isStandalone?: boolean;
 }
@@ -13,15 +14,9 @@ export const PerlinNoiseWebsite: React.FC<PerlinNoiseWebsiteProps> = ({ isStanda
   const [octaves, setOctaves] = useState(4);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0A0E17] text-[#7DD3FC] font-mono selection:bg-[#38BDF8] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-black/80 backdrop-blur-md text-[#38BDF8] border border-[#38BDF8] text-xs font-bold uppercase tracking-wider hover:bg-[#38BDF8] hover:text-black transition-all shadow-[0_0_15px_rgba(56,189,248,0.4)]"
-        >
-          ← APPOSITORY // FLOW-FIELD
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0A0E17] text-[#7DD3FC] font-mono selection:bg-[#38BDF8] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="particle-field" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Procedural Vector Flow Lines Emulation */}
       <div className="absolute inset-0 bg-[radial-gradient(#38BDF820_1px,transparent_1px)] bg-[size:16px_16px] pointer-events-none" />
@@ -75,6 +70,8 @@ export const PerlinNoiseWebsite: React.FC<PerlinNoiseWebsiteProps> = ({ isStanda
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="particle-field" />
     </div>
   );
 };

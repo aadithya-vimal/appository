@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Clock, Sparkles, Compass, Shield } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const RoseGoldHorologyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#181112] text-[#FCE7E7] font-serif selection:bg-[#FB7185] selection:text-black overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#FB7185] text-black text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // 18K-5N-ROSE-GOLD
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#181112] text-[#FCE7E7] font-serif selection:bg-[#FB7185] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="rose-gold" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* 18K 5N rose gold blush reflection */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -82,12 +77,9 @@ export const RoseGoldHorologyWebsite: React.FC<{ isStandalone?: boolean }> = ({ 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#472227] pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-bold">
-          <span>PATEK PHILIPPE &amp; AUDEMARS PIGUET GENEVA HALLMARK</span>
-          <span>YOU NEVER ACTUALLY OWN A PATEK PHILIPPE. YOU MERELY LOOK AFTER IT</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="rose-gold" footerNote={"PATEK PHILIPPE & AUDEMARS PIGUET GENEVA HALLMARK YOU NEVER ACTUALLY OWN A PATEK PHILIPPE. YOU MERELY LOOK AFTER IT"} />
     </div>
   );
 };

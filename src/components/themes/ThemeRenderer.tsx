@@ -5,6 +5,7 @@ import { CanonicalTheme } from "@/types/theme";
 import { getThemeComponent } from "./registry";
 import { ViewportProvider, ViewportMode } from "@/components/viewport/ViewportContext";
 import { ThemeSpecInspector } from "@/components/warehouse/ThemeSpecInspector";
+import { ThemeActionProvider } from "./shared/ThemeEcosystemSections";
 
 export interface ThemeRendererProps {
   theme: CanonicalTheme;
@@ -21,11 +22,13 @@ export const ThemeRenderer: React.FC<ThemeRendererProps> = ({
 
   return (
     <ViewportProvider viewportMode={viewportMode}>
-      {Component ? (
-        <Component isStandalone={isStandalone} />
-      ) : (
-        <ThemeSpecInspector theme={theme} isStandalone={isStandalone} />
-      )}
+      <ThemeActionProvider slug={theme.slug}>
+        {Component ? (
+          <Component isStandalone={isStandalone} />
+        ) : (
+          <ThemeSpecInspector theme={theme} isStandalone={isStandalone} />
+        )}
+      </ThemeActionProvider>
     </ViewportProvider>
   );
 };

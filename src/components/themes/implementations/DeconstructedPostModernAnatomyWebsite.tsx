@@ -17,7 +17,8 @@ import {
   Move,
   CornerDownRight
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ExplodedFragment {
   id: string;
   title: string;
@@ -84,7 +85,9 @@ export const DeconstructedPostModernAnatomyWebsite: React.FC<DeconstructedProps>
   ];
 
   return (
-    <div className={`min-h-screen bg-[#f3efe6] text-[#1c1a17] font-serif selection:bg-rose-500 selection:text-white relative overflow-x-hidden ${isStandalone ? "" : "p-2"}`}>
+    <div className={`min-h-screen bg-[#f3efe6] text-[#1c1a17] font-serif selection:bg-rose-500 selection:text-white relative overflow-x-clip ${isStandalone ? "" : "p-2"}`}>
+      <ThemeNavbar slug="deconstructed" isStandalone={isStandalone} />
+      <div id="hero">
       <header className="border-b-2 border-black bg-[#f3efe6]/90 backdrop-blur px-6 py-4">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-baseline gap-2">
@@ -161,6 +164,8 @@ export const DeconstructedPostModernAnatomyWebsite: React.FC<DeconstructedProps>
           })}
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="deconstructed" />
     </div>
   );
 };

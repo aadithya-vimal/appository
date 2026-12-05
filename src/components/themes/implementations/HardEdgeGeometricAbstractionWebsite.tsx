@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Sparkles, Shapes, Square } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const HardEdgeGeometricAbstractionWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#111111] font-sans selection:bg-[#1D4ED8] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#111111] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-[#1D4ED8] transition-all shadow-md"
-        >
-          ← APPOSITORY // ELLSWORTH-HARD-EDGE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#111111] font-sans selection:bg-[#1D4ED8] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="geometric-abstract" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Hard-edge flat unmodulated color planes */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -73,12 +68,9 @@ export const HardEdgeGeometricAbstractionWebsite: React.FC<{ isStandalone?: bool
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-black pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-black">
-          <span>WHITNEY MUSEUM OF AMERICAN ART PERMANENT COLLECTION</span>
-          <span>WHAT YOU SEE IS WHAT YOU SEE // FRANK STELLA</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="geometric-abstract" footerNote={"WHITNEY MUSEUM OF AMERICAN ART PERMANENT COLLECTION WHAT YOU SEE IS WHAT YOU SEE // FRANK STELLA"} />
     </div>
   );
 };

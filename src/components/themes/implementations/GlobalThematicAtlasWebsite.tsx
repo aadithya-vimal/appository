@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Globe, Map, Layers, Compass, Sliders, Eye, Sparkles, Navigation } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface AtlasLayer {
   id: string;
   name: string;
@@ -25,13 +26,15 @@ export const GlobalThematicAtlasWebsite: React.FC<{ isStandalone?: boolean }> = 
   const [projection, setProjection] = useState<string>('Winkel Tripel');
 
   return (
-    <div className="min-h-screen bg-[#080f1e] text-slate-200 font-sans selection:bg-cyan-500 selection:text-black">
+    <div className="relative min-h-screen bg-[#080f1e] text-slate-200 font-sans selection:bg-cyan-500 selection:text-black overflow-x-clip">
+      <ThemeNavbar slug="atlas" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Header */}
-      <header className="sticky top-0 z-50 bg-[#0d1830]/95 backdrop-blur border-b border-cyan-900/40 px-6 py-3.5">
+      <header className=" bg-[#0d1830]/95 backdrop-blur border-b border-cyan-900/40 px-6 py-3.5">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-cyan-400 text-xs font-semibold border border-cyan-500/20 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -156,6 +159,8 @@ export const GlobalThematicAtlasWebsite: React.FC<{ isStandalone?: boolean }> = 
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="atlas" />
     </div>
   );
 };

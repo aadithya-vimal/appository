@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Tent, Compass, Scale, ShieldCheck, Droplet, Sun, Flame, Trees } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface GearItem {
   name: string;
   category: string;
@@ -28,13 +29,15 @@ export const BackcountryWildernessOutfitterWebsite: React.FC<{ isStandalone?: bo
   const totalBaseWeightLbs = (totalBaseWeightGrams / 453.592).toFixed(2);
 
   return (
-    <div className="min-h-screen bg-[#0b100c] text-slate-200 font-sans selection:bg-emerald-500 selection:text-black text-xs">
+    <div className="relative min-h-screen bg-[#0b100c] text-slate-200 font-sans selection:bg-emerald-500 selection:text-black text-xs overflow-x-clip">
+      <ThemeNavbar slug="outdoor" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Header */}
-      <header className="sticky top-0 z-50 bg-[#121914] border-b border-emerald-900/40 px-6 py-3.5">
+      <header className=" bg-[#121914] border-b border-emerald-900/40 px-6 py-3.5">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-emerald-400 font-semibold border border-emerald-500/20 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -115,6 +118,8 @@ export const BackcountryWildernessOutfitterWebsite: React.FC<{ isStandalone?: bo
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="outdoor" />
     </div>
   );
 };

@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Gem, Crown, ArrowRight } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ModernLuxuryWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,12 +13,9 @@ export const ModernLuxuryWebsite: React.FC<ModernLuxuryWebsiteProps> = ({ isStan
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F7F4EF] text-[#1E1A16] font-sans selection:bg-[#B8956A] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a href="/" className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#1E1A16] text-[#F7F4EF] text-xs font-sans uppercase tracking-widest hover:bg-black transition-all shadow-md">
-          ← APPOSITORY // MODERN-LUXURY
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F7F4EF] text-[#1E1A16] font-sans selection:bg-[#B8956A] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="modern-luxury" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-b border-[#DDD4C5] pb-10 space-y-4">
@@ -44,6 +42,8 @@ export const ModernLuxuryWebsite: React.FC<ModernLuxuryWebsiteProps> = ({ isStan
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="modern-luxury" />
     </div>
   );
 };

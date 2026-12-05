@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Moon, Sparkles, Shield } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ClassicFantasyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F4EDE1] text-[#2C241D] font-serif selection:bg-[#2D5A30] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#2D5A30] text-white text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-[#C99700] hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // RIVENDELL-LORE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F4EDE1] text-[#2C241D] font-serif selection:bg-[#2D5A30] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="fantasy" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       <div className="max-w-4xl mx-auto space-y-16">
         <header className="border-b-2 border-[#C99700] pb-10 space-y-6">
@@ -65,12 +60,9 @@ export const ClassicFantasyWebsite: React.FC<{ isStandalone?: boolean }> = ({ is
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#DDD3C2] pt-6 flex flex-wrap justify-between text-xs font-sans text-neutral-500 uppercase tracking-widest font-bold">
-          <span>THE ROAD GOES EVER ON AND ON // OUT FROM THE DOOR WHERE IT BEGAN</span>
-          <span>NOT ALL THOSE WHO WANDER ARE LOST</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="fantasy" footerNote={"THE ROAD GOES EVER ON AND ON // OUT FROM THE DOOR WHERE IT BEGAN NOT ALL THOSE WHO WANDER ARE LOST"} />
     </div>
   );
 };

@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Layers, Printer, RefreshCw, Sparkles } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface RisographWebsiteProps {
   isStandalone?: boolean;
 }
@@ -14,15 +15,9 @@ export const RisographWebsite: React.FC<RisographWebsiteProps> = ({ isStandalone
   const [shiftY, setShiftY] = useState(2);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF5EB] text-[#222222] font-sans selection:bg-[#FF3366] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#FF3366] text-white text-xs font-black uppercase tracking-wider hover:bg-[#0033FF] transition-all shadow-md"
-        >
-          ← APPOSITORY // RISO-PRINT
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF5EB] text-[#222222] font-sans selection:bg-[#FF3366] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="risograph" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Soy-Ink Halftone Dot Screen Emulation */}
       <div className="absolute inset-0 bg-[radial-gradient(#FF3366_18%,transparent_18%)] bg-[size:12px_12px] opacity-15 pointer-events-none" />
@@ -87,6 +82,8 @@ export const RisographWebsite: React.FC<RisographWebsiteProps> = ({ isStandalone
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="risograph" />
     </div>
   );
 };

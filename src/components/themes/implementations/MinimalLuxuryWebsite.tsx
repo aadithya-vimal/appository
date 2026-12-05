@@ -2,19 +2,14 @@
 
 import React from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MinimalLuxuryWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   return (
-    <div className="relative min-h-screen w-full bg-[#FBFBF9] text-[#191919] font-sans selection:bg-[#191919] selection:text-[#FBFBF9] overflow-x-hidden text-left p-4 sm:p-16">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#191919] text-[#FBFBF9] text-[10px] uppercase tracking-[0.25em] hover:bg-neutral-700 transition-all shadow-sm"
-        >
-          ← APPOSITORY // MIN-LUX
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FBFBF9] text-[#191919] font-sans selection:bg-[#191919] selection:text-[#FBFBF9] overflow-x-clip text-left">
+      <ThemeNavbar slug="minimal-luxury" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-16">
 
       <div className="max-w-3xl mx-auto space-y-20">
         <header className="space-y-6 pt-6">
@@ -64,6 +59,8 @@ export const MinimalLuxuryWebsite: React.FC<{ isStandalone?: boolean }> = ({ isS
           <span>DISPONIBLE SUR DEMANDE</span>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="minimal-luxury" />
     </div>
   );
 };

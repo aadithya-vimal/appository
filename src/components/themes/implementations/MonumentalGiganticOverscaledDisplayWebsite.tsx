@@ -8,7 +8,8 @@ import {
   ArrowRight, 
   ShieldCheck 
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface OverscaledProps {
   isStandalone?: boolean;
 }
@@ -19,7 +20,9 @@ export const MonumentalGiganticOverscaledDisplayWebsite: React.FC<OverscaledProp
   const [megapower, setMegapower] = useState(true);
 
   return (
-    <div className={`min-h-screen bg-black text-white font-sans antialiased selection:bg-white selection:text-black ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-black text-white font-sans antialiased selection:bg-white selection:text-black ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="overscaled" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Overscaled Masthead */}
       <header className="border-b-4 border-white p-6 sm:p-10 flex justify-between items-center">
         <h1 className="text-3xl sm:text-6xl font-black uppercase tracking-tighter">
@@ -63,9 +66,8 @@ export const MonumentalGiganticOverscaledDisplayWebsite: React.FC<OverscaledProp
       </main>
 
       {/* Footer */}
-      <footer className="border-t-4 border-white p-8 sm:p-12 text-center text-xs font-mono text-neutral-500">
-        <p>© 2026 GIGANTIC SCALE RESEARCH // ARCHITECTURAL HIGH-IMPACT PROJECTIONS</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="overscaled" footerNote={"© 2026 GIGANTIC SCALE RESEARCH // ARCHITECTURAL HIGH-IMPACT PROJECTIONS"} />
     </div>
   );
 };

@@ -1,7 +1,8 @@
 "use client";
 
 import React, { useState } from "react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface RawHtmlProps {
   isStandalone?: boolean;
 }
@@ -13,7 +14,9 @@ export const RawSemanticHtmlOnlyNakedWebsite: React.FC<RawHtmlProps> = ({
   const [submitted, setSubmitted] = useState(false);
 
   return (
-    <div className={`min-h-screen bg-white text-black font-serif antialiased p-6 sm:p-12 ${isStandalone ? "" : ""}`}>
+    <div className={`relative min-h-screen bg-white text-black font-serif antialiased ${isStandalone ? "" : ""} overflow-x-clip`}>
+      <ThemeNavbar slug="raw-html" isStandalone={isStandalone} />
+      <div id="hero" className="p-6 sm:p-12">
       {/* Raw HTML Hierarchy */}
       <header>
         <h1 style={{ fontSize: "2rem", fontWeight: "bold", marginBottom: "0.5rem" }}>
@@ -112,10 +115,8 @@ export const RawSemanticHtmlOnlyNakedWebsite: React.FC<RawHtmlProps> = ({
           )}
         </section>
       </main>
-
-      <footer style={{ marginTop: "3rem", borderTop: "1px solid #ccc", paddingTop: "1rem" }}>
-        <p><small>© 2026 World Wide Web Consortium (W3C) Semantic Standard Demonstration</small></p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="raw-html" footerNote={"© 2026 World Wide Web Consortium (W3C) Semantic Standard Demonstration"} />
     </div>
   );
 };

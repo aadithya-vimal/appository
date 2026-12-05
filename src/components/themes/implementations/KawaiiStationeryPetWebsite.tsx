@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Heart, Sparkles, Star, ShoppingBag, Gift, Wand2, RefreshCw } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface KawaiiItem {
   id: string;
   name: string;
@@ -66,13 +67,15 @@ export const KawaiiStationeryPetWebsite: React.FC<{ isStandalone?: boolean }> = 
   const [petPats, setPetPats] = useState(18);
 
   return (
-    <div className="min-h-screen bg-pink-50/60 text-slate-800 font-sans selection:bg-pink-200">
+    <div className="relative min-h-screen bg-pink-50/60 text-slate-800 font-sans selection:bg-pink-200 overflow-x-clip">
+      <ThemeNavbar slug="cute" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Kawaii Cute Header */}
-      <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b-2 border-pink-200 px-6 py-3 shadow-xs">
+      <header className=" bg-white/90 backdrop-blur-md border-b-2 border-pink-200 px-6 py-3 shadow-xs">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-3">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-pink-100 hover:bg-pink-200 text-pink-700 font-bold text-xs transition-colors"
             >
               <ArrowLeft size={14} /> Themes
@@ -193,12 +196,8 @@ export const KawaiiStationeryPetWebsite: React.FC<{ isStandalone?: boolean }> = 
       </main>
 
       {/* Sweet Footer */}
-      <footer className="mt-16 bg-pink-100/80 border-t border-pink-200 py-8 px-6 text-center text-xs text-pink-700">
-        <p className="flex items-center justify-center gap-1.5">
-          <span>💖</span> Made with love & sweetness for all pastel dreamers.
-        </p>
-        <p className="text-[11px] text-pink-400 mt-1">Mimi & Poko Kawaii Lab • Theme: Cute</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="cute" footerNote={"💖 Made with love & sweetness for all pastel dreamers. Mimi & Poko Kawaii Lab • Theme: Cute"} />
     </div>
   );
 };

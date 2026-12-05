@@ -18,7 +18,8 @@ import {
   Camera,
   Layers
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface SceneCue {
   id: string;
   timecode: string;
@@ -79,9 +80,11 @@ export const CinematicWidescreenFilmExperienceWebsite: React.FC<CinematicProps> 
   const currentCue = sceneCues.find((c) => c.id === selectedCueId) || sceneCues[0];
 
   return (
-    <div className={`min-h-screen bg-[#050507] text-[#e3e3e8] font-sans selection:bg-amber-500 selection:text-black ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#050507] text-[#e3e3e8] font-sans selection:bg-amber-500 selection:text-black ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="cinematic" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Production Slate Header */}
-      <header className="border-b border-[#1c1c24] bg-[#09090f]/90 backdrop-blur px-6 py-4 sticky top-0 z-50">
+      <header className="border-b border-[#1c1c24] bg-[#09090f]/90 backdrop-blur px-6 py-4 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded bg-gradient-to-tr from-amber-500 to-rose-600 flex items-center justify-center text-black font-black font-mono shadow-[0_0_15px_rgba(245,158,11,0.4)]">
@@ -249,6 +252,8 @@ export const CinematicWidescreenFilmExperienceWebsite: React.FC<CinematicProps> 
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="cinematic" />
     </div>
   );
 };

@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Grid, Compass, Zap, Move } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const DigitalGridWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#03040B] text-[#E0F7FA] font-mono selection:bg-[#00F0FF] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#00F0FF] text-black text-[10px] uppercase tracking-[0.25em] font-black hover:bg-white transition-all shadow-[0_0_20px_rgba(0,240,255,0.5)]"
-        >
-          ← APPOSITORY // CYBER-GRID
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#03040B] text-[#E0F7FA] font-mono selection:bg-[#00F0FF] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="digital-grid" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Tron style perspective grid */}
       <div
@@ -72,12 +67,9 @@ export const DigitalGridWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSta
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#00F0FF]/20 pt-4 flex flex-wrap justify-between text-xs text-[#00F0FF]/60 uppercase tracking-widest font-bold">
-          <span>ORIGIN COORD: (0, 0, 0)</span>
-          <span>GRID ENGINE: APPOSITORY SYNTHESIS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="digital-grid" footerNote={"ORIGIN COORD: (0, 0, 0) GRID ENGINE: APPOSITORY SYNTHESIS"} />
     </div>
   );
 };

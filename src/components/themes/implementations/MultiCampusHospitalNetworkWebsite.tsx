@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Building2, Activity, HeartPulse, Clock, Phone, MapPin, UserPlus, Calendar, ShieldCheck, Stethoscope } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface CampusWard {
   campusName: string;
   location: string;
@@ -26,7 +27,9 @@ export const MultiCampusHospitalNetworkWebsite: React.FC<{ isStandalone?: boolea
   const [activeCampus, setActiveCampus] = useState<CampusWard>(HOSPITAL_CAMPUSES[0]);
 
   return (
-    <div className="min-h-screen bg-[#f8fafc] text-slate-800 font-sans selection:bg-blue-600 selection:text-white">
+    <div className="relative min-h-screen bg-[#f8fafc] text-slate-800 font-sans selection:bg-blue-600 selection:text-white overflow-x-clip">
+      <ThemeNavbar slug="hospital" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Banner */}
       <div className="bg-blue-900 text-white px-6 py-2 text-xs flex items-center justify-between">
         <div className="flex items-center gap-4">
@@ -44,11 +47,11 @@ export const MultiCampusHospitalNetworkWebsite: React.FC<{ isStandalone?: boolea
       </div>
 
       {/* Navigation Header */}
-      <header className="sticky top-0 z-50 bg-white border-b border-slate-200 shadow-sm px-6 py-4">
+      <header className=" bg-white border-b border-slate-200 shadow-sm px-6 py-4">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-blue-700 text-xs font-semibold transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -171,6 +174,8 @@ export const MultiCampusHospitalNetworkWebsite: React.FC<{ isStandalone?: boolea
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="hospital" />
     </div>
   );
 };

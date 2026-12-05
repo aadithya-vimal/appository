@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Zap, Shield, Flame, Award } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ComicBookWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FFF9E6] text-black font-sans selection:bg-[#E60000] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#E60000] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-black transition-all shadow-[3px_3px_0px_#000] border-2 border-black rotate-[-2deg]"
-        >
-          ← APPOSITORY // COMIC-PULP
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FFF9E6] text-black font-sans selection:bg-[#E60000] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="comic-book" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Ben-Day Dots Simulation */}
       <div className="max-w-4xl mx-auto space-y-8">
@@ -81,12 +76,9 @@ export const ComicBookWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStand
             </p>
           </div>
         </div>
-
-        <footer className="border-t-4 border-black pt-4 flex flex-wrap justify-between text-xs text-black uppercase tracking-widest font-black">
-          <span>PRINTED ON 100% WOOD PULP PAPER</span>
-          <span>CONTINUED ON PAGE 24...</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="comic-book" footerNote={"PRINTED ON 100% WOOD PULP PAPER CONTINUED ON PAGE 24..."} />
     </div>
   );
 };

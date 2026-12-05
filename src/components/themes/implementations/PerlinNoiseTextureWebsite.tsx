@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Compass, Sliders, Layers, Code } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const PerlinNoiseTextureWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0A0D14] text-[#E2E8F0] font-mono selection:bg-[#06B6D4] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#06B6D4] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_#06B6D4]"
-        >
-          ← APPOSITORY // PERLIN-NOISE-1985
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0A0D14] text-[#E2E8F0] font-mono selection:bg-[#06B6D4] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="noise" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Procedural Perlin noise texture container */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -79,12 +74,9 @@ export const PerlinNoiseTextureWebsite: React.FC<{ isStandalone?: boolean }> = (
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-800 pt-6 flex flex-wrap justify-between text-xs font-mono text-slate-500 uppercase tracking-widest font-bold">
-          <span>ORIGINALLY INVENTED FOR THE 1982 FILM TRON // DISNEY ANIMATION</span>
-          <span>THE MATHEMATICS OF NATURAL TEXTURE COMPLEXITY</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="noise" footerNote={"ORIGINALLY INVENTED FOR THE 1982 FILM TRON // DISNEY ANIMATION THE MATHEMATICS OF NATURAL TEXTURE COMPLEXITY"} />
     </div>
   );
 };

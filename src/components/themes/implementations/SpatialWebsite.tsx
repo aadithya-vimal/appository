@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Volume2, Radio, Sliders, Headphones } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SpatialWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0A0C0F] text-[#DCE4EE] font-mono selection:bg-[#00F0FF] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#00F0FF] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_rgba(0,240,255,0.5)]"
-        >
-          ← APPOSITORY // SPATIAL-AUDIO
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0A0C0F] text-[#DCE4EE] font-mono selection:bg-[#00F0FF] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="spatial" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border border-cyan-900/40 rounded-3xl bg-[#11141A] p-8 sm:p-14 space-y-6 shadow-2xl backdrop-blur-md">
@@ -74,12 +69,9 @@ export const SpatialWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandal
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-cyan-900/30 pt-6 flex flex-wrap justify-between text-xs text-cyan-400/50 uppercase tracking-widest font-bold">
-          <span>SPATIAL AUDIO FORMAT: 7.1.4 DOLBY ATMOS &amp; AMBISONIC B-FORMAT</span>
-          <span>CALIBRATED WITH DUMMY HEAD MICROPHONE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="spatial" footerNote={"SPATIAL AUDIO FORMAT: 7.1.4 DOLBY ATMOS & AMBISONIC B-FORMAT CALIBRATED WITH DUMMY HEAD MICROPHONE"} />
     </div>
   );
 };

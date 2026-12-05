@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Plus, Menu, Search, MoreVertical, FileText, Folder, Star, Share2, Check } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MaterialDesignWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
@@ -13,19 +14,13 @@ export const MaterialDesignWebsite: React.FC<{ isStandalone?: boolean }> = ({
   const [activeTab, setActiveTab] = useState<string>("documents");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#ECEFF1] text-[#263238] font-sans selection:bg-[#E91E63] selection:text-white overflow-x-hidden text-left pb-16">
+    <div className="relative min-h-screen w-full bg-[#ECEFF1] text-[#263238] font-sans selection:bg-[#E91E63] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="material-design" isStandalone={isStandalone} />
+      <div id="hero" className="pb-16">
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-20 left-4 z-50 px-4 py-2 bg-white text-[#3F51B5] font-bold text-xs uppercase tracking-wider rounded shadow-[0_3px_6px_rgba(0,0,0,0.16),0_3px_6px_rgba(0,0,0,0.23)] hover:shadow-lg transition-shadow"
-        >
-          ← APPOSITORY // MATERIAL
-        </a>
-      )}
 
       {/* Material Primary App Bar (4dp elevation) */}
-      <header className="sticky top-0 z-30 bg-[#3F51B5] text-white shadow-[0_4px_5px_0_rgba(0,0,0,0.14),0_1px_10px_0_rgba(0,0,0,0.12),0_2px_4px_-1px_rgba(0,0,0,0.2)]">
+      <header className=" bg-[#3F51B5] text-white shadow-[0_4px_5px_0_rgba(0,0,0,0.14),0_1px_10px_0_rgba(0,0,0,0.12),0_2px_4px_-1px_rgba(0,0,0,0.2)]">
         <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
           <div className="flex items-center gap-4">
             <button className="p-2 rounded-full hover:bg-white/10 transition-colors">
@@ -155,16 +150,18 @@ export const MaterialDesignWebsite: React.FC<{ isStandalone?: boolean }> = ({
       </main>
 
       {/* Floating Action Button (FAB - 6dp elevation resting, 12dp pressed) */}
-      <div className="fixed bottom-6 right-6 z-40">
+      <div className="sticky bottom-6 z-30 flex justify-end px-6 pointer-events-none">
         <button
           onClick={() => setFabOpen(!fabOpen)}
-          className={`w-14 h-14 rounded-full bg-[#FF4081] hover:bg-[#E91E63] text-white flex items-center justify-center shadow-[0_3px_5px_-1px_rgba(0,0,0,0.2),0_6px_10px_0_rgba(0,0,0,0.14),0_1px_18px_0_rgba(0,0,0,0.12)] hover:shadow-[0_7px_8px_-4px_rgba(0,0,0,0.2),0_12px_17px_2px_rgba(0,0,0,0.14),0_5px_22px_4px_rgba(0,0,0,0.12)] transition-all ${
+          className={`pointer-events-auto w-14 h-14 rounded-full bg-[#FF4081] hover:bg-[#E91E63] text-white flex items-center justify-center shadow-[0_3px_5px_-1px_rgba(0,0,0,0.2),0_6px_10px_0_rgba(0,0,0,0.14),0_1px_18px_0_rgba(0,0,0,0.12)] hover:shadow-[0_7px_8px_-4px_rgba(0,0,0,0.2),0_12px_17px_2px_rgba(0,0,0,0.14),0_5px_22px_4px_rgba(0,0,0,0.12)] transition-all ${
             fabOpen ? "rotate-45" : ""
           }`}
         >
           <Plus className="w-6 h-6" />
         </button>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="material-design" />
     </div>
   );
 };

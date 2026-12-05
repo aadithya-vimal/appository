@@ -3,19 +3,14 @@
 import React from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { AlertTriangle, Flame, ShieldAlert, Cpu } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const IndustrialBrutalismWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   return (
-    <div className="relative min-h-screen w-full bg-[#1A1A1A] text-[#D8D5D0] font-mono selection:bg-[#E53935] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#FFEB3B] text-black text-xs font-black uppercase tracking-wider hover:bg-white transition-all shadow-md border-2 border-black"
-        >
-          ← APPOSITORY // IND-BRUTAL
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#1A1A1A] text-[#D8D5D0] font-mono selection:bg-[#E53935] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="industrial-brutalism" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Hazard stripes top border */}
       <div className="h-4 w-full bg-[repeating-linear-gradient(45deg,#000,#000_15px,#FFEB3B_15px,#FFEB3B_30px)] mb-8" />
@@ -78,6 +73,8 @@ export const IndustrialBrutalismWebsite: React.FC<{ isStandalone?: boolean }> = 
           <span>WARNING: HARD HATS &amp; STEEL TOE REQUIRED</span>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="industrial-brutalism" />
     </div>
   );
 };

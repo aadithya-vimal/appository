@@ -14,7 +14,8 @@ import {
   Lock,
   Layers
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface OnlineArchiveProps {
   isStandalone?: boolean;
 }
@@ -71,7 +72,9 @@ export const SovereignMediaOnlineArchiveWebsite: React.FC<OnlineArchiveProps> = 
   );
 
   return (
-    <div className={`min-h-screen bg-[#0e1117] text-neutral-200 font-mono antialiased ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#0e1117] text-neutral-200 font-mono antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="online-archive" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Header */}
       <header className="border-b border-neutral-800 bg-[#161b22] px-6 py-4 flex items-center justify-between">
         <div className="flex items-center space-x-3">
@@ -189,9 +192,8 @@ export const SovereignMediaOnlineArchiveWebsite: React.FC<OnlineArchiveProps> = 
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-neutral-800 py-8 px-6 mt-16 text-center text-xs text-neutral-500">
-        <p>© 2026 SOVEREIGN MEDIA ARCHIVE // ZERO-KNOWLEDGE DISTRIBUTED PERSISTENCE</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="online-archive" footerNote={"© 2026 SOVEREIGN MEDIA ARCHIVE // ZERO-KNOWLEDGE DISTRIBUTED PERSISTENCE"} />
     </div>
   );
 };

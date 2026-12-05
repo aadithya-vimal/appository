@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Droplet, Sun, Wind, Compass } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ZenWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const ZenWebsite: React.FC<ZenWebsiteProps> = ({ isStandalone = false }) 
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#EDE8DF] text-[#332E27] font-serif selection:bg-[#8F8778] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#332E27] text-[#EDE8DF] text-xs font-sans uppercase tracking-widest hover:bg-black transition-all shadow-md"
-        >
-          ← APPOSITORY // KARESANSUI
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#EDE8DF] text-[#332E27] font-serif selection:bg-[#8F8778] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="zen" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Raked Gravel Ripple Pattern */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_40%,transparent_30%,#D5CFC3_31%,transparent_32%)] bg-[size:60px_60px] opacity-40 pointer-events-none" />
@@ -56,6 +51,8 @@ export const ZenWebsite: React.FC<ZenWebsiteProps> = ({ isStandalone = false }) 
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="zen" />
     </div>
   );
 };

@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Droplets, Wind, Sparkles, Moon } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SpaWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#12161A] text-[#EDEFEF] font-serif selection:bg-[#5BC0BE] selection:text-black overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#5BC0BE] text-black text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // THERMAL-SPA
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#12161A] text-[#EDEFEF] font-serif selection:bg-[#5BC0BE] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="spa" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Steaming hot spring mist radiance */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const SpaWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-700/60 pt-6 flex flex-wrap justify-between text-xs font-sans text-neutral-400 uppercase tracking-widest font-bold">
-          <span>HIGH MINERAL CONTENT: SILICA, SULFUR, MAGNESIUM</span>
-          <span>SILENCE REQUESTED THROUGHOUT THE BATHS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="spa" footerNote={"HIGH MINERAL CONTENT: SILICA, SULFUR, MAGNESIUM SILENCE REQUESTED THROUGHOUT THE BATHS"} />
     </div>
   );
 };

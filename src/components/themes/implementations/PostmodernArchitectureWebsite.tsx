@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Columns, Sparkles, Building, Box } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const PostmodernArchitectureWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FFF5EB] text-[#222222] font-serif selection:bg-[#E07A5F] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#E07A5F] text-white text-[10px] font-sans uppercase tracking-[0.2em] font-bold hover:bg-[#3D405B] transition-all shadow-md"
-        >
-          ← APPOSITORY // POSTMODERN-ARCH
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FFF5EB] text-[#222222] font-serif selection:bg-[#E07A5F] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="postmodern-architecture" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-4 border-[#3D405B] rounded-3xl bg-[#81B29A] p-8 sm:p-14 space-y-6 shadow-[10px_10px_0px_#E07A5F] relative">
@@ -65,12 +60,9 @@ export const PostmodernArchitectureWebsite: React.FC<{ isStandalone?: boolean }>
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-[#3D405B] pt-6 flex flex-wrap justify-between text-xs font-sans text-[#3D405B] uppercase tracking-widest font-black">
-          <span>THE DEATH OF MODERN ARCHITECTURE // PRUITT-IGOE 1972</span>
-          <span>LONG LIVE HISTORICAL WIT &amp; IRONY</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="postmodern-architecture" footerNote={"THE DEATH OF MODERN ARCHITECTURE // PRUITT-IGOE 1972 LONG LIVE HISTORICAL WIT & IRONY"} />
     </div>
   );
 };

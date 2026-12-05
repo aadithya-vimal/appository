@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sun, Wind, Droplets, Leaf, Activity } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const BiophilicWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F4F7F5] text-[#1B3022] font-sans selection:bg-[#2D6A4F] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#2D6A4F] text-white text-[10px] uppercase tracking-[0.2em] font-bold hover:bg-[#1B4332] transition-all shadow-md"
-        >
-          ← APPOSITORY // BIOPHILIC-ARCH
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F4F7F5] text-[#1B3022] font-sans selection:bg-[#2D6A4F] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="biophilic" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border border-[#C8D6CD] rounded-3xl bg-white p-8 sm:p-14 space-y-4 shadow-sm">
@@ -74,12 +69,9 @@ export const BiophilicWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStand
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#D8E2DC] pt-4 flex flex-wrap justify-between text-xs text-[#52796F] uppercase tracking-widest font-bold">
-          <span>TERRAPIN BRIGHT GREEN // 14 PATTERNS CANON</span>
-          <span>HEALING BUILT ENVIRONMENTS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="biophilic" footerNote={"TERRAPIN BRIGHT GREEN // 14 PATTERNS CANON HEALING BUILT ENVIRONMENTS"} />
     </div>
   );
 };

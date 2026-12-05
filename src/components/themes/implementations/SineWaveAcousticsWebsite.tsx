@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Activity, Sparkles, Compass, Volume2, Sliders } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SineWaveAcousticsWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [freq, setFreq] = useState(440);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#02050A] text-[#DCFCE7] font-mono selection:bg-[#22C55E] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#22C55E] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_#22C55E]"
-        >
-          ← APPOSITORY // SINE-OSCILLOSCOPE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#02050A] text-[#DCFCE7] font-mono selection:bg-[#22C55E] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="wave" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Cathode-ray oscilloscope graticule container */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -91,12 +86,9 @@ export const SineWaveAcousticsWebsite: React.FC<{ isStandalone?: boolean }> = ({
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-emerald-950 pt-6 flex flex-wrap justify-between text-xs font-mono text-emerald-500/50 uppercase tracking-widest font-bold">
-          <span>FOURIER TRANSFORM ACOUSTIC DECOMPOSITION THEOREM</span>
-          <span>ALL COMPLEX SOUNDS ARE THE SUM OF SINE WAVES</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="wave" footerNote={"FOURIER TRANSFORM ACOUSTIC DECOMPOSITION THEOREM ALL COMPLEX SOUNDS ARE THE SUM OF SINE WAVES"} />
     </div>
   );
 };

@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { ArrowUpRight, Sparkles, Diamond, Check, X } from "lucide-react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface LuxuryThemeWebsiteProps {
   themeName?: string;
   isStandalone?: boolean;
@@ -23,16 +24,10 @@ export const LuxuryThemeWebsite: React.FC<LuxuryThemeWebsiteProps> = ({
   ];
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF8F5] text-[#1C1A17] font-serif selection:bg-[#D4AF37] selection:text-white overflow-x-hidden text-left p-6 sm:p-14">
+    <div className="relative min-h-screen w-full bg-[#FAF8F5] text-[#1C1A17] font-serif selection:bg-[#D4AF37] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="luxury" isStandalone={isStandalone} />
+      <div id="hero" className="p-6 sm:p-14">
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-6 left-6 z-50 px-4 py-2 bg-white/80 backdrop-blur-md border border-[#DCD6CD] hover:border-[#1C1A17] text-[#1C1A17] text-xs font-sans uppercase tracking-widest transition-all"
-        >
-          ← Appository
-        </a>
-      )}
 
       <div className="max-w-5xl mx-auto space-y-16">
         {/* Masthead */}
@@ -94,6 +89,8 @@ export const LuxuryThemeWebsite: React.FC<LuxuryThemeWebsiteProps> = ({
       </div>
 
       {/* Atelier Consultation Modal */}
+      </div>
+      <ThemeEcosystemSuite slug="luxury" />
       {modalOpen && (
         <div className="fixed inset-0 z-50 bg-black/40 backdrop-blur-sm flex items-center justify-center p-4">
           <div className="bg-[#FAF8F5] p-8 max-w-md w-full border border-[#DCD6CD] shadow-2xl relative space-y-4">

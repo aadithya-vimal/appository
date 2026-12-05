@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Coffee, Droplet, Flame, MapPin, Sparkles, Sliders, Scale } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface SingleOriginBean {
   origin: string;
   region: string;
@@ -28,13 +29,15 @@ export const ArtisanalSpecialtyCoffeeRoastersWebsite: React.FC<{ isStandalone?: 
   const coffeeDoseGrams = (waterGrams / ratio).toFixed(1);
 
   return (
-    <div className="min-h-screen bg-[#120e0a] text-[#f0e6dc] font-sans selection:bg-amber-600 selection:text-white">
+    <div className="relative min-h-screen bg-[#120e0a] text-[#f0e6dc] font-sans selection:bg-amber-600 selection:text-white overflow-x-clip">
+      <ThemeNavbar slug="cafe" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Header */}
-      <header className="sticky top-0 z-50 bg-[#1a140f]/95 backdrop-blur border-b border-amber-900/30 px-6 py-3.5">
+      <header className=" bg-[#1a140f]/95 backdrop-blur border-b border-amber-900/30 px-6 py-3.5">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-[#271e16] hover:bg-[#362a20] text-amber-400 text-xs font-semibold border border-amber-600/30 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -134,6 +137,8 @@ export const ArtisanalSpecialtyCoffeeRoastersWebsite: React.FC<{ isStandalone?: 
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="cafe" />
     </div>
   );
 };

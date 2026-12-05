@@ -1,12 +1,15 @@
 import React, { useState } from 'react';
 import { Sun, Moon, Wind, BellOff, VolumeX, EyeOff, ShieldCheck, Thermometer, Sparkles } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ZeroInterferenceAmbientCalmComputingWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [calmLevel, setCalmLevel] = useState<'deep' | 'subtle' | 'standby'>('deep');
   const [temperature, setTemperature] = useState(21.5);
 
   return (
-    <div className={`min-h-screen bg-[#111315] text-[#D1D5DB] font-sans selection:bg-[#4B5563] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#111315] text-[#D1D5DB] font-sans selection:bg-[#4B5563] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="ambient-computing" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Calm Header */}
       <header className="border-b border-[#1F2428] px-8 py-6 flex justify-between items-center bg-[#15181B]">
         <div className="flex items-center gap-3">
@@ -85,9 +88,8 @@ export const ZeroInterferenceAmbientCalmComputingWebsite: React.FC<{ isStandalon
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-[#1F2428] bg-[#15181B] py-6 text-center text-xs text-slate-600 font-mono">
-        &copy; 2026 Xerox PARC &bull; Calm Computing Architectural Foundation
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="ambient-computing" footerNote={"© 2026 Xerox PARC · Calm Computing Architectural Foundation"} />
     </div>
   );
 };

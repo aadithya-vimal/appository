@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Zap, ArrowRight, TrendingUp, Shield } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ModernGradientWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const ModernGradientWebsite: React.FC<ModernGradientWebsiteProps> = ({ is
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#06070E] text-white font-sans selection:bg-[#7C3AED] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-[#7C3AED] to-[#2563EB] text-white text-xs font-bold uppercase tracking-wider hover:opacity-90 transition-all shadow-lg"
-        >
-          ← APPOSITORY // GRADIENT-NOW
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#06070E] text-white font-sans selection:bg-[#7C3AED] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="modern-gradient" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Ambient gradient orbs */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -57,6 +52,8 @@ export const ModernGradientWebsite: React.FC<ModernGradientWebsiteProps> = ({ is
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="modern-gradient" />
     </div>
   );
 };

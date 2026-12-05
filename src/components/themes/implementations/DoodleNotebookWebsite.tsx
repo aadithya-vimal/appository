@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Edit3, Sparkles, Box, Compass } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const DoodleNotebookWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAFBFF] text-[#1E3A8A] font-mono selection:bg-[#DBEAFE] selection:text-[#1E3A8A] overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#1D4ED8] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-black transition-all shadow-md rotate-[-2deg]"
-        >
-          ← APPOSITORY // BIC-BLUE-MARGINS
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAFBFF] text-[#1E3A8A] font-mono selection:bg-[#DBEAFE] selection:text-[#1E3A8A] overflow-x-clip text-left">
+      <ThemeNavbar slug="doodle" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Ruled notebook paper with red margin line */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -61,12 +56,9 @@ export const DoodleNotebookWebsite: React.FC<{ isStandalone?: boolean }> = ({ is
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#BFDBFE] pt-6 flex flex-wrap justify-between text-xs text-[#60A5FA] uppercase tracking-widest font-bold">
-          <span>SPONTANEOUS MIND-WANDERING IS THE CRADLE OF INVENTION</span>
-          <span>BELL RINGS IN 5 MINUTES</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="doodle" footerNote={"SPONTANEOUS MIND-WANDERING IS THE CRADLE OF INVENTION BELL RINGS IN 5 MINUTES"} />
     </div>
   );
 };

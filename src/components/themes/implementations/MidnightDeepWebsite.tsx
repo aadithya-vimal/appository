@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Moon, Sparkles, Compass, Clock } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MidnightDeepWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#050711] text-[#E0E7FF] font-serif selection:bg-[#312E81] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#312E81] text-white text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-indigo-500 transition-all shadow-md"
-        >
-          ← APPOSITORY // 00:00-MIDNIGHT
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#050711] text-[#E0E7FF] font-serif selection:bg-[#312E81] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="midnight" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Deep twilight star constellation gradient */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const MidnightDeepWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSt
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-indigo-900/40 pt-6 flex flex-wrap justify-between text-xs font-sans text-indigo-400/60 uppercase tracking-widest font-bold">
-          <span>THE UNIVERSE BELONGS TO THOSE WHO STAY AWAKE TO HEAR IT</span>
-          <span>SILENCE MEASURED AT 18 DECIBELS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="midnight" footerNote={"THE UNIVERSE BELONGS TO THOSE WHO STAY AWAKE TO HEAR IT SILENCE MEASURED AT 18 DECIBELS"} />
     </div>
   );
 };

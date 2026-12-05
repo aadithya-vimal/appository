@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Code2, Sparkles, Compass, Sliders, Play } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const GenerativeCanvasFlowWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [particles, setParticles] = useState(10000);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#070A10] text-[#EDE9FE] font-mono selection:bg-[#10B981] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#10B981] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_#10B981]"
-        >
-          ← APPOSITORY // P5JS-PERLIN-FLOW
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#070A10] text-[#EDE9FE] font-mono selection:bg-[#10B981] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="generative-art" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Generative flow field canvas */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -91,12 +86,9 @@ export const GenerativeCanvasFlowWebsite: React.FC<{ isStandalone?: boolean }> =
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-emerald-950 pt-6 flex flex-wrap justify-between text-xs font-mono text-emerald-500/50 uppercase tracking-widest font-bold">
-          <span>ALGORITHMIC ART IS NOT CREATED // IT IS GROWN FROM RULES</span>
-          <span>WRITTEN IN JAVASCRIPT / P5.JS ENGINE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="generative-art" footerNote={"ALGORITHMIC ART IS NOT CREATED // IT IS GROWN FROM RULES WRITTEN IN JAVASCRIPT / P5.JS ENGINE"} />
     </div>
   );
 };

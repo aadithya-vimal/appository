@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { Terminal, ShieldAlert, Cpu, Radio, Zap, AlertTriangle, Crosshair, Wifi } from "lucide-react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface CyberpunkWebsiteProps {
   isStandalone?: boolean;
 }
@@ -14,19 +15,13 @@ export const CyberpunkWebsite: React.FC<CyberpunkWebsiteProps> = ({ isStandalone
   const [targetNode, setTargetNode] = useState("0x7F_KOWLOON_DECK");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#050508] text-[#00F0FF] font-mono selection:bg-[#FF0055] selection:text-black overflow-x-hidden text-left p-4 sm:p-8">
+    <div className="relative min-h-screen w-full bg-[#050508] text-[#00F0FF] font-mono selection:bg-[#FF0055] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="cyberpunk" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-8">
       {/* Scanline CRT Interference Lines */}
       <div className="absolute inset-0 bg-[linear-gradient(rgba(0,240,255,0.02)_50%,rgba(0,0,0,0.6)_50%)] bg-[size:100%_4px] pointer-events-none z-10" />
 
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-4 py-1.5 bg-[#0D0D14] border border-[#FF0055] hover:bg-[#FF0055] hover:text-black text-[#FF0055] text-xs font-bold uppercase tracking-widest transition-all shadow-[0_0_15px_rgba(255,0,85,0.4)]"
-        >
-          ← APPOSITORY // TERMINATE
-        </a>
-      )}
 
       {/* Main Cyberdeck Frame */}
       <div className="max-w-6xl mx-auto space-y-8 relative z-20">
@@ -155,6 +150,8 @@ export const CyberpunkWebsite: React.FC<CyberpunkWebsiteProps> = ({ isStandalone
           </div>
         </section>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="cyberpunk" />
     </div>
   );
 };

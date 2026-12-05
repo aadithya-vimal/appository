@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sun, Sparkles, Sliders, Camera } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SoftLightDiffusionWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F8F8FA] text-[#2D313A] font-sans selection:bg-[#E2E4EC] selection:text-[#2D313A] overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#2D313A] text-white text-[10px] uppercase tracking-[0.2em] font-medium hover:bg-[#4E5463] transition-all shadow-sm"
-        >
-          ← APPOSITORY // SILK-DIFFUSION
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F8F8FA] text-[#2D313A] font-sans selection:bg-[#E2E4EC] selection:text-[#2D313A] overflow-x-clip text-left">
+      <ThemeNavbar slug="soft-light" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Feathered softbox gradient radiance */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const SoftLightDiffusionWebsite: React.FC<{ isStandalone?: boolean }> = (
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#E2E4EB] pt-6 flex flex-wrap justify-between text-xs font-mono text-[#8E95A5] uppercase tracking-widest font-bold">
-          <span>PROFOTO HMI CONTINUOUS DAYLIGHT BALANCED EMISSION</span>
-          <span>SHADOW TRANSITION CURVE: EXPONENTIAL SMOOTHING</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="soft-light" footerNote={"PROFOTO HMI CONTINUOUS DAYLIGHT BALANCED EMISSION SHADOW TRANSITION CURVE: EXPONENTIAL SMOOTHING"} />
     </div>
   );
 };

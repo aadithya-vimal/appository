@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Droplets, Compass, Zap } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const LiquidChromeTypographyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#05050A] text-[#EDEAF5] font-mono selection:bg-[#C084FC] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-[#22D3EE] to-[#C084FC] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_25px_rgba(192,132,252,0.8)]"
-        >
-          ← APPOSITORY // MOLTEN-MERCURY
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#05050A] text-[#EDEAF5] font-mono selection:bg-[#C084FC] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="liquid-chrome" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Undulating liquid chrome ripples */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -79,12 +74,9 @@ export const LiquidChromeTypographyWebsite: React.FC<{ isStandalone?: boolean }>
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-purple-900/50 pt-6 flex flex-wrap justify-between text-xs text-purple-400/50 uppercase tracking-widest font-bold">
-          <span>Y2K CYBERPUNK CHROME REVIVAL // CINEMA 4D OCTANE RENDER</span>
-          <span>ROUGHNESS: 0.00 // METALLIC: 1.00</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="liquid-chrome" footerNote={"Y2K CYBERPUNK CHROME REVIVAL // CINEMA 4D OCTANE RENDER ROUGHNESS: 0.00 // METALLIC: 1.00"} />
     </div>
   );
 };

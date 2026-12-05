@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Wine, Sparkles, Flame, Key, Lock, Eye, Compass } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface CraftCocktail {
   name: string;
   abv: string;
@@ -25,13 +26,15 @@ export const SpeakeasyMixologyCocktailLoungeWebsite: React.FC<{ isStandalone?: b
   const [selectedDrink, setSelectedDrink] = useState<CraftCocktail>(COCKTAILS[0]);
 
   return (
-    <div className="min-h-screen bg-[#0a0709] text-[#f2e6eb] font-serif selection:bg-[#991b1b] selection:text-white">
+    <div className="relative min-h-screen bg-[#0a0709] text-[#f2e6eb] font-serif selection:bg-[#991b1b] selection:text-white overflow-x-clip">
+      <ThemeNavbar slug="bar-lounge" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Header */}
-      <header className="sticky top-0 z-50 bg-[#140e12]/95 backdrop-blur border-b border-[#3b1c2b] px-8 py-4 font-sans">
+      <header className=" bg-[#140e12]/95 backdrop-blur border-b border-[#3b1c2b] px-8 py-4 font-sans">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded bg-[#24131c] hover:bg-[#331c28] text-rose-400 text-xs font-semibold border border-[#4d253b] transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -113,6 +116,8 @@ export const SpeakeasyMixologyCocktailLoungeWebsite: React.FC<{ isStandalone?: b
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="bar-lounge" />
     </div>
   );
 };

@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Terminal, GitBranch, Cpu, Activity, Play, CheckCircle2, Copy, Check } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface PipelineJob {
   id: string;
   name: string;
@@ -32,13 +33,15 @@ export const HyperScaleDevOpsPlatformWebsite: React.FC<{ isStandalone?: boolean 
   };
 
   return (
-    <div className="min-h-screen bg-[#0A0D14] text-slate-200 font-mono selection:bg-indigo-500 selection:text-white text-xs">
+    <div className="relative min-h-screen bg-[#0A0D14] text-slate-200 font-mono selection:bg-indigo-500 selection:text-white text-xs overflow-x-clip">
+      <ThemeNavbar slug="b2b-saas" isStandalone={isStandalone} />
+      <div id="hero">
       {/* SaaS App Header */}
-      <header className="sticky top-0 z-50 bg-[#0E121C] border-b border-slate-800 px-6 py-3">
+      <header className=" bg-[#0E121C] border-b border-slate-800 px-6 py-3">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1 rounded bg-slate-800 hover:bg-slate-700 text-indigo-400 font-bold border border-indigo-500/20 transition-colors"
             >
               <ArrowLeft size={13} /> Back
@@ -139,9 +142,8 @@ export const HyperScaleDevOpsPlatformWebsite: React.FC<{ isStandalone?: boolean 
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-slate-800 py-6 px-6 text-center text-slate-500">
-        <p>HyperScale DevOps Cloud • High-Concurrence B2B Automation Engine • Theme: B2B SaaS</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="b2b-saas" footerNote={"HyperScale DevOps Cloud • High-Concurrence B2B Automation Engine • Theme: B2B SaaS"} />
     </div>
   );
 };

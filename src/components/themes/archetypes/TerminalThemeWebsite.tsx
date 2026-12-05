@@ -3,7 +3,8 @@
 import React, { useState, useRef, useEffect } from "react";
 import { Terminal, Shield, Cpu, Activity, ArrowUpRight, Copy, Check, Play, CornerDownLeft, RefreshCw } from "lucide-react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface TerminalThemeWebsiteProps {
   themeName?: string;
   isStandalone?: boolean;
@@ -85,22 +86,16 @@ export const TerminalThemeWebsite: React.FC<TerminalThemeWebsiteProps> = ({
   }, [history]);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#080C08] text-[#39FF14] font-mono selection:bg-[#39FF14] selection:text-black overflow-x-hidden text-left">
+    <div className="relative min-h-screen w-full bg-[#080C08] text-[#39FF14] font-mono selection:bg-[#39FF14] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="terminal" isStandalone={isStandalone} />
+      <div id="hero">
       {/* CRT Scanline Simulation Overlay */}
       <div className="absolute inset-0 bg-[linear-gradient(rgba(18,30,18,0)_50%,rgba(0,0,0,0.4)_50%)] bg-[size:100%_4px] pointer-events-none z-20 opacity-60" />
 
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#0D150D] border border-[#1E3A1A] hover:border-[#39FF14] text-[#39FF14] text-xs font-mono rounded shadow-lg transition-all hover:scale-105 flex items-center gap-1.5"
-        >
-          <span>← APPOSITORY</span>
-        </a>
-      )}
 
       {/* Top Telemetry Header */}
-      <header className="sticky top-0 z-30 bg-[#080C08]/95 border-b border-[#1E3A1A] px-4 sm:px-6 py-3 flex items-center justify-between text-xs backdrop-blur-sm">
+      <header className=" bg-[#080C08]/95 border-b border-[#1E3A1A] px-4 sm:px-6 py-3 flex items-center justify-between text-xs backdrop-blur-sm">
         <div className="flex items-center gap-2.5">
           <Terminal className="w-4 h-4 text-[#39FF14] animate-pulse" />
           <span className="font-bold tracking-wider uppercase">{themeName} // CONSOLE</span>
@@ -183,6 +178,8 @@ export const TerminalThemeWebsite: React.FC<TerminalThemeWebsiteProps> = ({
           </div>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="terminal" />
     </div>
   );
 };

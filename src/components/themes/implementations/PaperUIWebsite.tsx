@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { CheckSquare, Square, Pin, Edit3 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface PaperUIWebsiteProps {
   isStandalone?: boolean;
 }
@@ -17,15 +18,9 @@ export const PaperUIWebsite: React.FC<PaperUIWebsiteProps> = ({ isStandalone = f
   ]);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#E5DFD3] text-[#1E293B] font-mono selection:bg-[#FDE047] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#FEF08A] text-black text-xs font-bold uppercase tracking-wider hover:bg-yellow-300 transition-all shadow-md border border-black"
-        >
-          ← APPOSITORY // NOTEBOOK
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#E5DFD3] text-[#1E293B] font-mono selection:bg-[#FDE047] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="paper-ui" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-3xl mx-auto space-y-6">
         {/* Ruled Notebook Paper Sheet */}
@@ -66,6 +61,8 @@ export const PaperUIWebsite: React.FC<PaperUIWebsiteProps> = ({ isStandalone = f
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="paper-ui" />
     </div>
   );
 };

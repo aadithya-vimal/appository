@@ -9,7 +9,8 @@ import {
   RotateCcw,
   Zap
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface IntentionalUglyProps {
   isStandalone?: boolean;
 }
@@ -20,10 +21,12 @@ export const IntentionalUglyGrossAestheticsWebsite: React.FC<IntentionalUglyProp
   const [clickCount, setClickCount] = useState(0);
 
   return (
-    <div className={`min-h-screen bg-[#00ff00] text-[#ff00ff] font-serif select-none antialiased ${isStandalone ? "" : "p-2"}`} style={{
+    <div className={`relative min-h-screen bg-[#00ff00] text-[#ff00ff] font-serif select-none antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`} style={{
       backgroundImage: "radial-gradient(#ff0000 2px, transparent 2px)",
       backgroundSize: "16px 16px"
     }}>
+      <ThemeNavbar slug="intentional-ugly" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Ugly Banner */}
       <header className="border-8 border-dashed border-red-600 bg-yellow-400 p-4 text-center shadow-[10px_10px_0px_#0000ff]">
         <h1 className="text-2xl sm:text-4xl font-black uppercase text-blue-800 tracking-widest drop-shadow-[3px_3px_0px_#ff0000]">
@@ -58,9 +61,8 @@ export const IntentionalUglyGrossAestheticsWebsite: React.FC<IntentionalUglyProp
       </main>
 
       {/* Footer */}
-      <footer className="border-t-8 border-black bg-blue-700 text-yellow-300 py-6 text-center text-xs font-black font-mono">
-        <p>BEST VIEWED IN NETSCAPE NAVIGATOR ON A CRT MONITOR WITH AUDIO ON MAX // 2026</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="intentional-ugly" footerNote={"BEST VIEWED IN NETSCAPE NAVIGATOR ON A CRT MONITOR WITH AUDIO ON MAX // 2026"} />
     </div>
   );
 };

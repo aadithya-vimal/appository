@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Type, Sparkles, Compass, Scissors } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const BrokenDeconstructedTypographyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF5E6] text-[#141416] font-sans selection:bg-[#DC2626] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#141416] text-[#FAF5E6] text-[10px] uppercase tracking-[0.25em] font-black hover:bg-[#DC2626] transition-all shadow-md rotate-[-3deg]"
-        >
-          ← APPOSITORY // DAVID-CARSON-RAYGUN
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF5E6] text-[#141416] font-sans selection:bg-[#DC2626] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="broken-typography" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Deconstructed grunge editorial layout */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -63,12 +58,9 @@ export const BrokenDeconstructedTypographyWebsite: React.FC<{ isStandalone?: boo
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-[#141416] pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-bold">
-          <span>THE END OF PRINT // MARSHALL MCLUHAN THE MEDIUM IS THE MESSAGE</span>
-          <span>PRINTED ON HEAVY UNCOATED MATTE NEWSPRINT</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="broken-typography" footerNote={"THE END OF PRINT // MARSHALL MCLUHAN THE MEDIUM IS THE MESSAGE PRINTED ON HEAVY UNCOATED MATTE NEWSPRINT"} />
     </div>
   );
 };

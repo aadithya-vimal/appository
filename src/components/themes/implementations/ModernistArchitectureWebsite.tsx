@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Box, Layers, Maximize2 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ModernistArchitectureWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F4F4F4] text-[#111111] font-sans selection:bg-[#1B365D] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#1B365D] text-white text-[10px] font-mono uppercase tracking-[0.2em] font-bold hover:bg-black transition-all shadow-md"
-        >
-          ← APPOSITORY // CORBUSIER-MODERN
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F4F4F4] text-[#111111] font-sans selection:bg-[#1B365D] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="modernist-architecture" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-2 border-black bg-white p-8 sm:p-14 space-y-4 shadow-sm">
@@ -65,12 +60,9 @@ export const ModernistArchitectureWebsite: React.FC<{ isStandalone?: boolean }> 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-black pt-4 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-bold">
-          <span>THE HOUSE AS A MACHINE FOR LIVING IN</span>
-          <span>MODULOR PROPORTIONAL SCALE // 1.83 METERS HUMAN STANDARD</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="modernist-architecture" footerNote={"THE HOUSE AS A MACHINE FOR LIVING IN MODULOR PROPORTIONAL SCALE // 1.83 METERS HUMAN STANDARD"} />
     </div>
   );
 };

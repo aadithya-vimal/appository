@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Flame, Sparkles, Moon, Compass } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ShadowSilhouettesWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#08090C] text-[#E0DACE] font-serif selection:bg-[#D4AF37] selection:text-black overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#D4AF37] text-black text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // TANIZAKI-SHADOWS
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#08090C] text-[#E0DACE] font-serif selection:bg-[#D4AF37] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="shadow" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Tokonoma alcove deep shadow graduation */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const ShadowSilhouettesWebsite: React.FC<{ isStandalone?: boolean }> = ({
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#3A3222] pt-6 flex flex-wrap justify-between text-xs font-sans text-neutral-500 uppercase tracking-widest font-bold">
-          <span>THE ESSENCE OF JAPANESE AESTHETICS LIES IN THE MASTERY OF SHADOW</span>
-          <span>CANDLELIGHT LUMINANCE: 1.0 LUX</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="shadow" footerNote={"THE ESSENCE OF JAPANESE AESTHETICS LIES IN THE MASTERY OF SHADOW CANDLELIGHT LUMINANCE: 1.0 LUX"} />
     </div>
   );
 };

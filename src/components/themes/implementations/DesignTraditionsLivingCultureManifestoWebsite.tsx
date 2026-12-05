@@ -13,7 +13,8 @@ import {
   Feather,
   RotateCw
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface DesignTradition {
   id: string;
   traditionName: string;
@@ -66,9 +67,11 @@ export const DesignTraditionsLivingCultureManifestoWebsite: React.FC<DesignTradi
   const currentTradition = traditions.find((t) => t.id === activeTraditionId) || traditions[0];
 
   return (
-    <div className={`min-h-screen bg-[#f5f2eb] text-[#1b1917] font-serif selection:bg-amber-800 selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#f5f2eb] text-[#1b1917] font-serif selection:bg-amber-800 selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="design-traditions" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Manifesto Header */}
-      <header className="border-b-2 border-[#1b1917] bg-[#f5f2eb] px-6 py-6 sticky top-0 z-50">
+      <header className="border-b-2 border-[#1b1917] bg-[#f5f2eb] px-6 py-6 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div>
             <span className="text-[10px] font-mono uppercase tracking-widest text-neutral-500 block mb-1">
@@ -152,6 +155,8 @@ export const DesignTraditionsLivingCultureManifestoWebsite: React.FC<DesignTradi
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="design-traditions" />
     </div>
   );
 };

@@ -16,7 +16,8 @@ import {
   Maximize2,
   Cpu
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface CreativeCodingProps {
   isStandalone?: boolean;
 }
@@ -89,7 +90,9 @@ class LorenzAttractor {
   };
 
   return (
-    <div className={`min-h-screen bg-[#0d1117] text-neutral-200 font-mono antialiased ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#0d1117] text-neutral-200 font-mono antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="creative-coding" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Navbar */}
       <header className="border-b border-neutral-800 bg-[#161b22] px-6 py-3 flex items-center justify-between">
         <div className="flex items-center space-x-3">
@@ -288,9 +291,8 @@ class LorenzAttractor {
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-neutral-800 py-6 px-6 mt-12 text-center text-xs text-neutral-500">
-        <p>© 2026 ALGO.CANVAS CREATIVE COMPUTING LAB // OPEN SOURCE GENERATIVE ENGINE</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="creative-coding" footerNote={"© 2026 ALGO.CANVAS CREATIVE COMPUTING LAB // OPEN SOURCE GENERATIVE ENGINE"} />
     </div>
   );
 };

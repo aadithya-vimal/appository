@@ -13,7 +13,8 @@ import {
   Flame,
   ThumbsUp
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface WhiteboardProps {
   isStandalone?: boolean;
 }
@@ -42,9 +43,11 @@ export const RealtimeTeamSpatialWhiteboardWebsite: React.FC<WhiteboardProps> = (
   };
 
   return (
-    <div className={`min-h-screen bg-[#fafafa] text-neutral-900 font-sans antialiased selection:bg-amber-400 selection:text-black ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#fafafa] text-neutral-900 font-sans antialiased selection:bg-amber-400 selection:text-black ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="whiteboard" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Whiteboard Header */}
-      <header className="border-b border-neutral-300 bg-white/90 backdrop-blur px-6 py-3 flex items-center justify-between sticky top-0 z-50">
+      <header className="border-b border-neutral-300 bg-white/90 backdrop-blur px-6 py-3 flex items-center justify-between ">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-lg bg-amber-400 text-black flex items-center justify-center font-bold">
             <StickyNote className="w-4 h-4" />
@@ -103,9 +106,8 @@ export const RealtimeTeamSpatialWhiteboardWebsite: React.FC<WhiteboardProps> = (
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-neutral-200 py-6 px-6 mt-12 text-center text-xs font-mono text-neutral-500">
-        <p>© 2026 MURAL.SPACE WHITEBOARD ENGINE // REALTIME MULTI-USER CRDT SYNC</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="whiteboard" footerNote={"© 2026 MURAL.SPACE WHITEBOARD ENGINE // REALTIME MULTI-USER CRDT SYNC"} />
     </div>
   );
 };

@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Eye, Shield, Sparkles, MapPin } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const StreetArtWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#EAE6DF] text-[#1A1A1A] font-sans selection:bg-[#D62828] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#D62828] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-black transition-all shadow-md"
-        >
-          ← APPOSITORY // STENCIL-ART
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#EAE6DF] text-[#1A1A1A] font-sans selection:bg-[#D62828] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="street-art" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Urban stencil wall */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -66,12 +61,9 @@ export const StreetArtWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStand
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-black pt-4 flex flex-wrap justify-between text-xs font-mono text-neutral-600 uppercase tracking-widest font-black">
-          <span>THE STREET IS THE GALLERY</span>
-          <span>SUBVERT THE ADVERTISING LANDSCAPE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="street-art" footerNote={"THE STREET IS THE GALLERY SUBVERT THE ADVERTISING LANDSCAPE"} />
     </div>
   );
 };

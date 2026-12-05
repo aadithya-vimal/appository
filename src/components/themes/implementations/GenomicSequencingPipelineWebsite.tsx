@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Dna, Activity, FileSpreadsheet, Server, BarChart3, CheckCircle, Database } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface SequencingRun {
   runId: string;
   instrument: string;
@@ -26,12 +27,14 @@ export const GenomicSequencingPipelineWebsite: React.FC<{ isStandalone?: boolean
   const [selectedRun, setSelectedRun] = useState<SequencingRun>(NGS_RUNS[0]);
 
   return (
-    <div className="min-h-screen bg-[#070913] text-slate-200 font-sans selection:bg-indigo-500 selection:text-white">
-      <header className="sticky top-0 z-50 bg-[#0d1020]/95 backdrop-blur border-b border-indigo-900/40 px-6 py-3.5">
+    <div className="relative min-h-screen bg-[#070913] text-slate-200 font-sans selection:bg-indigo-500 selection:text-white overflow-x-clip">
+      <ThemeNavbar slug="genomics" isStandalone={isStandalone} />
+      <div id="hero">
+      <header className=" bg-[#0d1020]/95 backdrop-blur border-b border-indigo-900/40 px-6 py-3.5">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-indigo-950/80 hover:bg-indigo-900 text-indigo-300 text-xs font-semibold border border-indigo-600/30 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -155,6 +158,8 @@ export const GenomicSequencingPipelineWebsite: React.FC<{ isStandalone?: boolean
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="genomics" />
     </div>
   );
 };

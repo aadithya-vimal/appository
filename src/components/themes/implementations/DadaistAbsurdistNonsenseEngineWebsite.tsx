@@ -14,7 +14,8 @@ import {
   Flame,
   AlertCircle
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface DadaPoem {
   id: string;
   title: string;
@@ -79,9 +80,11 @@ export const DadaistAbsurdistNonsenseEngineWebsite: React.FC<AbsurdistProps> = (
   const currentPoem = poems.find((p) => p.id === activePoemId) || poems[0];
 
   return (
-    <div className={`min-h-screen bg-[#ffee32] text-[#202020] font-sans selection:bg-black selection:text-[#ffee32] ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#ffee32] text-[#202020] font-sans selection:bg-black selection:text-[#ffee32] ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="absurdist" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Dadaist Top Tape */}
-      <header className="border-b-4 border-black bg-black text-white px-6 py-4 sticky top-0 z-50">
+      <header className="border-b-4 border-black bg-black text-white px-6 py-4 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 bg-rose-600 text-white font-black flex items-center justify-center transform -rotate-6">
@@ -169,6 +172,8 @@ export const DadaistAbsurdistNonsenseEngineWebsite: React.FC<AbsurdistProps> = (
           </aside>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="absurdist" />
     </div>
   );
 };

@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Target, Calendar, CheckSquare, Layers, Clock, Users, Sparkles } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface RoadmapEpic {
   id: string;
   epicName: string;
@@ -28,13 +29,15 @@ export const AgileSprintRoadmapMatrixWebsite: React.FC<{ isStandalone?: boolean 
     selectedQuarter === 'All' ? EPICS : EPICS.filter(e => e.quarter === selectedQuarter);
 
   return (
-    <div className="min-h-screen bg-[#0C1017] text-slate-200 font-sans selection:bg-blue-600 selection:text-white text-xs">
+    <div className="relative min-h-screen bg-[#0C1017] text-slate-200 font-sans selection:bg-blue-600 selection:text-white text-xs overflow-x-clip">
+      <ThemeNavbar slug="project-management" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-[#111722] border-b border-slate-800 px-6 py-4">
+      <header className=" bg-[#111722] border-b border-slate-800 px-6 py-4">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-blue-400 font-semibold text-xs border border-blue-500/20 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -109,9 +112,8 @@ export const AgileSprintRoadmapMatrixWebsite: React.FC<{ isStandalone?: boolean 
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-slate-800 py-6 px-6 text-center text-slate-500">
-        <p>Agile Sprint Matrix & Product Delivery Platform • Theme: Project Management</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="project-management" footerNote={"Agile Sprint Matrix & Product Delivery Platform • Theme: Project Management"} />
     </div>
   );
 };

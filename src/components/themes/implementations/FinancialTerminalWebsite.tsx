@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { TrendingUp, DollarSign, Activity, BarChart3, LineChart } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface FinancialTerminalWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const FinancialTerminalWebsite: React.FC<FinancialTerminalWebsiteProps> =
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#000000] text-[#FF9900] font-mono selection:bg-[#FF9900] selection:text-black overflow-x-hidden text-left p-4 sm:p-8">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-black text-[#FF9900] border border-[#FF9900] text-xs font-bold uppercase tracking-wider hover:bg-neutral-900 transition-all shadow-md"
-        >
-          ← APPOSITORY // BLOOMBERG-FEED
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#000000] text-[#FF9900] font-mono selection:bg-[#FF9900] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="financial-terminal" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-8">
 
       <div className="max-w-5xl mx-auto space-y-6">
         <header className="p-6 bg-[#0E0E0E] border-2 border-[#FF9900] space-y-2 shadow-2xl">
@@ -52,6 +47,8 @@ export const FinancialTerminalWebsite: React.FC<FinancialTerminalWebsiteProps> =
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="financial-terminal" />
     </div>
   );
 };

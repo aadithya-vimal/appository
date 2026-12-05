@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Zap, Sparkles, Compass, Radio } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SynthwaveNeonGridWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#090014] text-[#F3E8FF] font-mono selection:bg-[#FF007F] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#FF007F] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-[#00F0FF] hover:text-black transition-all shadow-[0_0_20px_#FF007F]"
-        >
-          ← APPOSITORY // SYNTHWAVE-OUTRUN
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#090014] text-[#F3E8FF] font-mono selection:bg-[#FF007F] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="neon-grid" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Receding wireframe neon grid */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -79,12 +74,9 @@ export const SynthwaveNeonGridWebsite: React.FC<{ isStandalone?: boolean }> = ({
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-pink-900/50 pt-6 flex flex-wrap justify-between text-xs text-pink-400/60 uppercase tracking-widest font-bold">
-          <span>RADICAL 1980S RETROFUTURISM // INSERT COIN TO CONTINUE</span>
-          <span>THE NIGHT NEVER ENDS ON THE CYBER HIGHWAY</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="neon-grid" footerNote={"RADICAL 1980S RETROFUTURISM // INSERT COIN TO CONTINUE THE NIGHT NEVER ENDS ON THE CYBER HIGHWAY"} />
     </div>
   );
 };

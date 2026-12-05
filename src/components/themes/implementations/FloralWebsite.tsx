@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Flower2, Sparkles, Heart, Sun } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const FloralWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF5F2] text-[#3D292B] font-serif selection:bg-[#E898A5] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#D47A88] text-white text-[10px] font-sans uppercase tracking-[0.2em] font-bold hover:bg-[#3D292B] transition-all shadow-md"
-        >
-          ← APPOSITORY // ATELIER-FLORAL
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF5F2] text-[#3D292B] font-serif selection:bg-[#E898A5] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="floral" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border border-[#E8D7D3] rounded-3xl bg-white/80 p-8 sm:p-14 space-y-6 text-center shadow-sm backdrop-blur-sm">
@@ -66,12 +61,9 @@ export const FloralWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalo
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#E8D7D3] pt-6 flex flex-wrap justify-between text-xs font-sans text-[#A86470] uppercase tracking-widest">
-          <span>FRESH MORNING MARKET HARVEST</span>
-          <span>WRAPPED IN LINEN &amp; WATERPROOF WAXED KRAFT</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="floral" footerNote={"FRESH MORNING MARKET HARVEST WRAPPED IN LINEN & WATERPROOF WAXED KRAFT"} />
     </div>
   );
 };

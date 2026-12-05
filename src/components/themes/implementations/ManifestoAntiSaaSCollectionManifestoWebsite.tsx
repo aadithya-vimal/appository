@@ -11,7 +11,8 @@ import {
   ArrowUpRight,
   RotateCcw
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface AntiSaaSManifestoProps {
   isStandalone?: boolean;
 }
@@ -40,7 +41,9 @@ export const ManifestoAntiSaaSCollectionManifestoWebsite: React.FC<AntiSaaSManif
   ];
 
   return (
-    <div className={`min-h-screen bg-[#fff01f] text-black font-mono selection:bg-black selection:text-[#fff01f] antialiased ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#fff01f] text-black font-mono selection:bg-black selection:text-[#fff01f] antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="these-should-exist-specifically-so-the-library-doesn-t-become-another-collection-of-interchangeable-saas-designs" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Manifesto Masthead */}
       <header className="border-b-4 border-black bg-black text-[#fff01f] p-4 flex items-center justify-between">
         <div className="flex items-center space-x-3">
@@ -97,9 +100,8 @@ export const ManifestoAntiSaaSCollectionManifestoWebsite: React.FC<AntiSaaSManif
       </main>
 
       {/* Footer */}
-      <footer className="border-t-4 border-black bg-black text-[#fff01f] py-8 px-6 mt-16 text-center text-xs font-black">
-        <p>© 2026 THE ANTI-SAAS MANIFESTO // POWERED BY 716 AUTHENTIC THEMES</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="these-should-exist-specifically-so-the-library-doesn-t-become-another-collection-of-interchangeable-saas-designs" footerNote={"© 2026 THE ANTI-SAAS MANIFESTO // POWERED BY 716 AUTHENTIC THEMES"} />
     </div>
   );
 };

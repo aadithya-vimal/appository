@@ -14,7 +14,8 @@ import {
   Layers,
   Search
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface MonitoringSystemProps {
   isStandalone?: boolean;
 }
@@ -76,7 +77,9 @@ export const SyntheticInfrastructureMonitoringSystemWebsite: React.FC<Monitoring
   };
 
   return (
-    <div className={`min-h-screen bg-[#0a0d14] text-slate-100 font-mono select-none antialiased ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#0a0d14] text-slate-100 font-mono select-none antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="monitoring-system" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Header */}
       <header className="border-b border-slate-800 bg-[#0f1420] px-6 py-3 flex items-center justify-between">
         <div className="flex items-center space-x-3">
@@ -215,9 +218,8 @@ export const SyntheticInfrastructureMonitoringSystemWebsite: React.FC<Monitoring
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-slate-800 py-6 px-6 mt-12 text-center text-xs text-slate-500">
-        <p>© 2026 VORTEX SYNTHETIC MONITORING // SLA COMPLIANCE SYSTEM</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="monitoring-system" footerNote={"© 2026 VORTEX SYNTHETIC MONITORING // SLA COMPLIANCE SYSTEM"} />
     </div>
   );
 };

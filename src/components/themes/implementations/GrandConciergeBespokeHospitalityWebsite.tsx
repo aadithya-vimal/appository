@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Sparkles, Key, Bell, Utensils, Wine, Clock, HeartHandshake, PhoneCall } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ConciergeService {
   title: string;
   category: string;
@@ -21,7 +22,9 @@ export const GrandConciergeBespokeHospitalityWebsite: React.FC<{ isStandalone?: 
   isStandalone = false,
 }) => {
   return (
-    <div className="min-h-screen bg-[#0e0d0c] text-[#f2ede4] font-serif selection:bg-[#c5a059] selection:text-black">
+    <div className="relative min-h-screen bg-[#0e0d0c] text-[#f2ede4] font-serif selection:bg-[#c5a059] selection:text-black overflow-x-clip">
+      <ThemeNavbar slug="hospitality" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Gold Banner */}
       <div className="bg-[#1a1714] border-b border-[#2e2924] text-[#c5a059] text-[11px] px-8 py-2.5 flex items-center justify-between font-sans tracking-widest uppercase">
         <div className="flex items-center gap-4">
@@ -35,11 +38,11 @@ export const GrandConciergeBespokeHospitalityWebsite: React.FC<{ isStandalone?: 
       </div>
 
       {/* Main Luxury Header */}
-      <header className="sticky top-0 z-50 bg-[#141210]/95 backdrop-blur border-b border-[#2e2924] px-8 py-5">
+      <header className=" bg-[#141210]/95 backdrop-blur border-b border-[#2e2924] px-8 py-5">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-5">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded bg-[#241f1a] hover:bg-[#332c25] text-[#c5a059] text-xs font-sans font-semibold border border-[#42392f] transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -110,6 +113,8 @@ export const GrandConciergeBespokeHospitalityWebsite: React.FC<{ isStandalone?: 
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="hospitality" />
     </div>
   );
 };

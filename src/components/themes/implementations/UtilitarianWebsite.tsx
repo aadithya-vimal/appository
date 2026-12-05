@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { CheckSquare, Sliders, Battery, Radio } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const UtilitarianWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [toggleState, setToggleState] = useState(true);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#E5E7E8] text-[#1D2124] font-mono selection:bg-[#1D2124] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#1D2124] text-white text-[10px] uppercase tracking-[0.2em] font-bold hover:bg-neutral-600 transition-all shadow-sm"
-        >
-          ← APPOSITORY // UTILITARIAN
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#E5E7E8] text-[#1D2124] font-mono selection:bg-[#1D2124] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="utilitarian" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-2 border-[#1D2124] p-8 bg-[#F0F2F3] space-y-4">
@@ -78,12 +73,9 @@ export const UtilitarianWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSta
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-[#1D2124] pt-4 flex flex-wrap justify-between text-xs text-neutral-500 uppercase tracking-widest">
-          <span>DIN EN ISO 9001:2015 CERTIFIED</span>
-          <span>DOCUMENTATION REVISION: C.04</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="utilitarian" footerNote={"DIN EN ISO 9001:2015 CERTIFIED DOCUMENTATION REVISION: C.04"} />
     </div>
   );
 };

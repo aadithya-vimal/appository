@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Disc, Radio, Flame, Sparkles } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const GrungeDesignWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#1C1A17] text-[#D8D2C6] font-mono selection:bg-[#B36B39] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#B36B39] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white hover:text-black transition-all shadow-md rotate-[-2deg]"
-        >
-          ← APPOSITORY // CARSON-RAY-GUN
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#1C1A17] text-[#D8D2C6] font-mono selection:bg-[#B36B39] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="grunge-design" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Scratched vinyl and distressed paper texture */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -68,12 +63,9 @@ export const GrungeDesignWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSt
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-[#3D352E] pt-6 flex flex-wrap justify-between text-xs text-neutral-500 uppercase tracking-widest font-black">
-          <span>THE END OF PRINT // LEWIS BLACKWELL &amp; DAVID CARSON</span>
-          <span>INTUITIVE VISUAL COMMUNICATION</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="grunge-design" footerNote={"THE END OF PRINT // LEWIS BLACKWELL & DAVID CARSON INTUITIVE VISUAL COMMUNICATION"} />
     </div>
   );
 };

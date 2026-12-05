@@ -15,7 +15,8 @@ import {
   Sparkles,
   Send,
 } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface NeighborStory {
   id: string;
   name: string;
@@ -98,13 +99,15 @@ export const FriendlyWelcomingCommunityWebsite: React.FC<{ isStandalone?: boolea
   };
 
   return (
-    <div className="min-h-screen bg-amber-50/70 text-amber-950 font-sans selection:bg-rose-200 selection:text-rose-900">
+    <div className="relative min-h-screen bg-amber-50/70 text-amber-950 font-sans selection:bg-rose-200 selection:text-rose-900 overflow-x-clip">
+      <ThemeNavbar slug="friendly" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Friendly Top Navigation */}
-      <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-amber-200/80 px-6 py-4 shadow-sm">
+      <header className=" bg-white/90 backdrop-blur-md border-b border-amber-200/80 px-6 py-4 shadow-sm">
         <div className="max-w-5xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-100 hover:bg-amber-200 text-amber-900 font-bold text-xs transition-colors"
             >
               <ArrowLeft size={14} /> Themes
@@ -260,14 +263,8 @@ export const FriendlyWelcomingCommunityWebsite: React.FC<{ isStandalone?: boolea
       </main>
 
       {/* Warm Footer */}
-      <footer className="mt-16 bg-amber-100/60 border-t border-amber-200 py-8 px-6 text-center text-xs text-amber-800">
-        <div className="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="flex items-center gap-2">
-            <span>🌻</span> Built with warmth, hospitality & kindness for all humans.
-          </p>
-          <p className="text-amber-600">SunnySide Common • Theme: Friendly</p>
-        </div>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="friendly" footerNote={"🌻 Built with warmth, hospitality & kindness for all humans. SunnySide Common • Theme: Friendly"} />
     </div>
   );
 }

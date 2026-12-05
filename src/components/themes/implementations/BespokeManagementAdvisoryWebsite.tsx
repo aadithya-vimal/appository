@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Briefcase, ChevronRight, BarChart, Target, CheckCircle2, TrendingUp, Layers } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface CaseStudy {
   id: string;
   clientSector: string;
@@ -44,13 +45,15 @@ export const BespokeManagementAdvisoryWebsite: React.FC<{ isStandalone?: boolean
   const activeCase = CASE_STUDIES[selectedCaseIndex];
 
   return (
-    <div className="min-h-screen bg-[#F8F9FA] text-[#1A1A1A] font-sans selection:bg-[#002B49] selection:text-white">
+    <div className="relative min-h-screen bg-[#F8F9FA] text-[#1A1A1A] font-sans selection:bg-[#002B49] selection:text-white overflow-x-clip">
+      <ThemeNavbar slug="consulting" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-[#E0E0E0] px-6 py-4">
+      <header className=" bg-white/95 backdrop-blur-md border-b border-[#E0E0E0] px-6 py-4">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded bg-[#ECEFF1] hover:bg-[#CFD8DC] text-[#37474F] font-semibold text-xs transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -126,9 +129,8 @@ export const BespokeManagementAdvisoryWebsite: React.FC<{ isStandalone?: boolean
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-[#E0E0E0] bg-white py-8 px-6 text-center text-xs text-[#546E7A]">
-        <p>© 2026 Montague & Associates Strategy Group • Theme: Consulting</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="consulting" footerNote={"© 2026 Montague & Associates Strategy Group • Theme: Consulting"} />
     </div>
   );
 };

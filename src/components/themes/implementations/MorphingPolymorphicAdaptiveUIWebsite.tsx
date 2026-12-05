@@ -1,11 +1,14 @@
 import React, { useState } from 'react';
 import { Layers, Layout, Smartphone, Monitor, Tablet, Sparkles, Sliders, Box } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MorphingPolymorphicAdaptiveUIWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [deviceTarget, setDeviceTarget] = useState<'watch' | 'foldable' | 'ultrawide'>('foldable');
 
   return (
-    <div className={`min-h-screen bg-[#0E0B16] text-[#E0DDF0] font-sans selection:bg-[#9D4EDD] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#0E0B16] text-[#E0DDF0] font-sans selection:bg-[#9D4EDD] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="adaptive-ui" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
       <header className="border-b border-purple-900/40 bg-[#161224] px-6 py-4 flex justify-between items-center">
         <div className="flex items-center gap-3">
@@ -47,9 +50,8 @@ export const MorphingPolymorphicAdaptiveUIWebsite: React.FC<{ isStandalone?: boo
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-purple-900/40 bg-[#161224] py-4 text-center text-xs text-slate-500 font-mono">
-        &copy; 2026 Adaptive Polymorphic UI Architecture &bull; Dynamic Container Queries Level 3
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="adaptive-ui" footerNote={"© 2026 Adaptive Polymorphic UI Architecture · Dynamic Container Queries Level 3"} />
     </div>
   );
 };

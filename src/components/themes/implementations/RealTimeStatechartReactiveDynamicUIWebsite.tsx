@@ -1,11 +1,14 @@
 import React, { useState } from 'react';
 import { Activity, Zap, Play, RefreshCw, Layers, ShieldCheck, Sliders, ArrowRight } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const RealTimeStatechartReactiveDynamicUIWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [fsmState, setFsmState] = useState<'idle' | 'authenticating' | 'streaming' | 'complete'>('streaming');
 
   return (
-    <div className={`min-h-screen bg-[#0A0D14] text-[#E2E8F0] font-mono selection:bg-[#38BDF8] selection:text-black ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#0A0D14] text-[#E2E8F0] font-mono selection:bg-[#38BDF8] selection:text-black ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="dynamic-ui" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
       <header className="border-b border-[#1E293B] bg-[#0F172A] px-6 py-4 flex justify-between items-center">
         <div className="flex items-center gap-3">
@@ -47,9 +50,8 @@ export const RealTimeStatechartReactiveDynamicUIWebsite: React.FC<{ isStandalone
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-[#1E293B] bg-[#0F172A] py-4 text-center text-xs text-slate-500 font-mono">
-        &copy; 2026 Reactive Statechart Engine &bull; Formally Verified Transitions
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="dynamic-ui" footerNote={"© 2026 Reactive Statechart Engine · Formally Verified Transitions"} />
     </div>
   );
 };

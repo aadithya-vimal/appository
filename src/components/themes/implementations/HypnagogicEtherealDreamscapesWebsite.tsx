@@ -15,7 +15,8 @@ import {
   RotateCw,
   Wind
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface DreamLog {
   id: string;
   stage: "REM Sleep" | "Hypnagogia" | "Lucid Phase";
@@ -66,13 +67,15 @@ export const HypnagogicEtherealDreamscapesWebsite: React.FC<DreamlikeProps> = ({
   const currentDream = dreamLogs.find((d) => d.id === selectedDreamId) || dreamLogs[0];
 
   return (
-    <div className={`min-h-screen bg-[#110d21] text-[#e8e2fa] font-sans selection:bg-purple-400 selection:text-black relative overflow-hidden ${isStandalone ? "" : "p-2"}`}>
+    <div className={`min-h-screen bg-[#110d21] text-[#e8e2fa] font-sans selection:bg-purple-400 selection:text-black relative overflow-x-clip ${isStandalone ? "" : "p-2"}`}>
+      <ThemeNavbar slug="dreamlike" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Background Soft Pastel Aurora Glow */}
       <div className="fixed -top-40 -left-40 w-96 h-96 bg-purple-600/30 rounded-full blur-[120px] pointer-events-none" />
       <div className="fixed -bottom-40 -right-40 w-96 h-96 bg-pink-500/20 rounded-full blur-[120px] pointer-events-none" />
 
       {/* Dreamscape Header */}
-      <header className="border-b border-purple-900/40 bg-[#16112c]/80 backdrop-blur px-6 py-4 sticky top-0 z-50">
+      <header className="border-b border-purple-900/40 bg-[#16112c]/80 backdrop-blur px-6 py-4 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-full bg-gradient-to-tr from-purple-400 to-pink-300 flex items-center justify-center text-[#110d21] shadow-[0_0_15px_#c084fc]">
@@ -212,6 +215,8 @@ export const HypnagogicEtherealDreamscapesWebsite: React.FC<DreamlikeProps> = ({
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="dreamlike" />
     </div>
   );
 };

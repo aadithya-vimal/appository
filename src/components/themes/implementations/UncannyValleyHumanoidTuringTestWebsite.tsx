@@ -15,7 +15,8 @@ import {
   Sparkles,
   ChevronRight
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface AndroidModel {
   id: string;
   designation: string;
@@ -70,9 +71,11 @@ export const UncannyValleyHumanoidTuringTestWebsite: React.FC<UncannyProps> = ({
   const currentModel = models.find((m) => m.id === selectedModelId) || models[0];
 
   return (
-    <div className={`min-h-screen bg-[#080a0e] text-[#d1d7e0] font-mono selection:bg-rose-600 selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#080a0e] text-[#d1d7e0] font-mono selection:bg-rose-600 selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="uncanny" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Android Lab Banner */}
-      <header className="border-b border-[#1c2331] bg-[#0c1017]/90 backdrop-blur px-6 py-4 sticky top-0 z-50">
+      <header className="border-b border-[#1c2331] bg-[#0c1017]/90 backdrop-blur px-6 py-4 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-lg bg-rose-600 flex items-center justify-center text-white shadow-[0_0_15px_#e11d48]">
@@ -225,6 +228,8 @@ export const UncannyValleyHumanoidTuringTestWebsite: React.FC<UncannyProps> = ({
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="uncanny" />
     </div>
   );
 };

@@ -3,7 +3,8 @@
 import React, { useState, useEffect } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { HeartPulse, Activity, Thermometer, ShieldAlert, Check } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ClinicalDashboardWebsiteProps {
   isStandalone?: boolean;
 }
@@ -20,15 +21,9 @@ export const ClinicalDashboardWebsite: React.FC<ClinicalDashboardWebsiteProps> =
   }, []);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#050C16] text-[#E0F2FE] font-mono selection:bg-[#00E5FF] selection:text-black overflow-x-hidden text-left p-4 sm:p-8">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-black text-[#00E5FF] border border-[#00E5FF] text-xs font-bold uppercase tracking-wider hover:bg-[#00E5FF] hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // ICU-TELEMETRY
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#050C16] text-[#E0F2FE] font-mono selection:bg-[#00E5FF] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="clinical-dashboard" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-8">
 
       <div className="max-w-4xl mx-auto space-y-6">
         <header className="p-6 rounded-2xl bg-[#09182B] border-2 border-[#0284C7] space-y-2 shadow-2xl">
@@ -71,6 +66,8 @@ export const ClinicalDashboardWebsite: React.FC<ClinicalDashboardWebsiteProps> =
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="clinical-dashboard" />
     </div>
   );
 };

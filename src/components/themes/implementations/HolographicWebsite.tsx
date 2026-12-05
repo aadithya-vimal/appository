@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Eye, Layers, Compass } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const HolographicWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#040C14] text-[#E0F9FF] font-mono selection:bg-[#00FFCC] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-[#00FFCC] via-[#38BDF8] to-[#FF00AA] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:opacity-90 transition-all shadow-[0_0_20px_rgba(0,255,204,0.5)]"
-        >
-          ← APPOSITORY // HOLOGRAPHIC
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#040C14] text-[#E0F9FF] font-mono selection:bg-[#00FFCC] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="holographic" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Iridescent diffraction shimmer */}
       <div className="absolute inset-0 bg-[linear-gradient(135deg,rgba(0,255,204,0.06)_0%,rgba(255,0,170,0.06)_50%,rgba(56,189,248,0.06)_100%)] pointer-events-none" />
@@ -66,12 +61,9 @@ export const HolographicWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSta
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#00FFCC]/20 pt-4 flex flex-wrap justify-between text-xs text-[#00FFCC]/50 uppercase tracking-widest font-bold">
-          <span>OPTICAL EMULSION: SILVER HALIDE ULTRA-FINE GRAIN</span>
-          <span>DIFFRACTION EFFICIENCY: 88.4%</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="holographic" footerNote={"OPTICAL EMULSION: SILVER HALIDE ULTRA-FINE GRAIN DIFFRACTION EFFICIENCY: 88.4%"} />
     </div>
   );
 };

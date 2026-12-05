@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Sparkles, Cpu, Sliders, Volume2, Power, RotateCw, Lightbulb } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface Gizmo {
   id: string;
   name: string;
@@ -57,13 +58,15 @@ export const PlayfulGadgetInventionLabWebsite: React.FC<{ isStandalone?: boolean
   };
 
   return (
-    <div className="min-h-screen bg-violet-50 text-slate-900 font-sans selection:bg-violet-300">
+    <div className="relative min-h-screen bg-violet-50 text-slate-900 font-sans selection:bg-violet-300 overflow-x-clip">
+      <ThemeNavbar slug="fun-tech" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b-4 border-violet-300 px-6 py-4 shadow-sm">
+      <header className=" bg-white/90 backdrop-blur-md border-b-4 border-violet-300 px-6 py-4 shadow-sm">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-violet-200 hover:bg-violet-300 text-violet-950 font-black text-xs border-2 border-violet-400 transition-all shadow-[0_3px_0_#7c3aed]"
             >
               <ArrowLeft size={14} /> Back
@@ -154,9 +157,8 @@ export const PlayfulGadgetInventionLabWebsite: React.FC<{ isStandalone?: boolean
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 bg-slate-900 text-violet-200 py-8 px-6 text-center text-xs font-bold border-t-4 border-violet-400">
-        <p>GizmoLab 9000 • Hardware for Human Smiles • Theme: Fun Tech</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="fun-tech" footerNote={"GizmoLab 9000 • Hardware for Human Smiles • Theme: Fun Tech"} />
     </div>
   );
 };

@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Diamond, Sparkles, ArrowRight } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface QuietLuxuryWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const QuietLuxuryWebsite: React.FC<QuietLuxuryWebsiteProps> = ({ isStanda
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF8F5] text-[#292524] font-serif selection:bg-[#D4AF37] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-black/80 backdrop-blur-md text-white font-sans text-xs uppercase tracking-widest hover:bg-black transition-all shadow-md"
-        >
-          ← APPOSITORY // ATELIER
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF8F5] text-[#292524] font-serif selection:bg-[#D4AF37] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="quiet-luxury" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-b border-[#E7E2DA] pb-8 space-y-4">
@@ -53,6 +48,8 @@ export const QuietLuxuryWebsite: React.FC<QuietLuxuryWebsiteProps> = ({ isStanda
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="quiet-luxury" />
     </div>
   );
 };

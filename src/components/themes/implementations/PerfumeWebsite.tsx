@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Sparkles, Droplet, Clock } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const PerfumeWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#141210] text-[#EAE4DC] font-serif selection:bg-[#D4A373] selection:text-black overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#D4A373] text-black text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // HAUTE-PARFUMERIE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#141210] text-[#EAE4DC] font-serif selection:bg-[#D4A373] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="perfume" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Amber glowing flacon glass */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -69,12 +64,9 @@ export const PerfumeWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandal
             ))}
           </div>
         </div>
-
-        <footer className="border-t border-[#3D352E] pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-bold">
-          <span>HAND-FILLED &amp; LABELED AT 18 RUE DE SÉVIGNÉ PARIS</span>
-          <span>MACERATION TIME: 90 DAYS IN STAINLESS STEEL VATS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="perfume" footerNote={"HAND-FILLED & LABELED AT 18 RUE DE SÉVIGNÉ PARIS MACERATION TIME: 90 DAYS IN STAINLESS STEEL VATS"} />
     </div>
   );
 };

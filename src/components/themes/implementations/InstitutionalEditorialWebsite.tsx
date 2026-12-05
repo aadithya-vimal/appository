@@ -2,16 +2,14 @@
 
 import React from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const InstitutionalEditorialWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   return (
-    <div className="relative min-h-screen w-full bg-[#F4F4F0] text-[#111118] font-sans selection:bg-[#003082] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a href="/" className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#003082] text-white text-xs font-mono uppercase tracking-wider hover:bg-[#001A4A] transition-all">
-          ← APPOSITORY // INSTITUTIONAL
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F4F4F0] text-[#111118] font-sans selection:bg-[#003082] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="institutional-editorial" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
       <div className="max-w-4xl mx-auto space-y-10">
         <header className="border-b-4 border-[#003082] pb-8 flex flex-wrap gap-6 justify-between items-start">
           <div className="space-y-2">
@@ -39,6 +37,8 @@ export const InstitutionalEditorialWebsite: React.FC<{ isStandalone?: boolean }>
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="institutional-editorial" />
     </div>
   );
 };

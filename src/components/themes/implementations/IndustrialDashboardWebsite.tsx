@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Activity, BarChart2, TrendingUp, AlertTriangle, Cpu } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const IndustrialDashboardWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0B0F19] text-[#E2E8F0] font-sans selection:bg-[#38BDF8] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#38BDF8] text-black text-[10px] font-mono uppercase tracking-[0.2em] font-bold hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // IIOT-DASH
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0B0F19] text-[#E2E8F0] font-sans selection:bg-[#38BDF8] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="industrial-dashboard" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-8">
         <header className="border border-slate-800 rounded-2xl bg-[#111827] p-6 sm:p-8 space-y-3">
@@ -95,6 +90,8 @@ export const IndustrialDashboardWebsite: React.FC<{ isStandalone?: boolean }> = 
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="industrial-dashboard" />
     </div>
   );
 };

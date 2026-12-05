@@ -13,7 +13,8 @@ import {
   ChevronRight,
   ShieldCheck
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface WikiProps {
   isStandalone?: boolean;
 }
@@ -31,9 +32,11 @@ export const CollaborativeEncyclopedicKnowledgeWikiWebsite: React.FC<WikiProps> 
   ];
 
   return (
-    <div className={`min-h-screen bg-[#fcfcfd] text-neutral-900 font-sans antialiased selection:bg-blue-600 selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#fcfcfd] text-neutral-900 font-sans antialiased selection:bg-blue-600 selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="wiki" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Wiki Header */}
-      <header className="border-b border-neutral-200 bg-white/90 backdrop-blur sticky top-0 z-50 px-6 py-3 flex items-center justify-between">
+      <header className="border-b border-neutral-200 bg-white/90 backdrop-blur px-6 py-3 flex items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded bg-blue-600 flex items-center justify-center text-white font-serif font-black text-base">
             W
@@ -118,9 +121,8 @@ export const CollaborativeEncyclopedicKnowledgeWikiWebsite: React.FC<WikiProps> 
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-neutral-200 py-6 px-6 mt-12 text-center text-xs font-mono text-neutral-500">
-        <p>© 2026 WIKIPLANCK FOUNDATION // CREATIVE COMMONS ATTRIBUTION-SHAREALIKE 4.0 INTERNATIONAL</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="wiki" footerNote={"© 2026 WIKIPLANCK FOUNDATION // CREATIVE COMMONS ATTRIBUTION-SHAREALIKE 4.0 INTERNATIONAL"} />
     </div>
   );
 };

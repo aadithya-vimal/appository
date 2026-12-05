@@ -1,12 +1,15 @@
 import React, { useState } from 'react';
 import { Globe, Disc, Flame, Terminal, FileCode, Sparkles, AlertTriangle, Monitor } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const GrungeGeocitiesCDRom1990sWebWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [visitorCount, setVisitorCount] = useState(133742);
   const [activeTab, setActiveTab] = useState<'guestbook' | 'webring' | 'cdrom'>('guestbook');
 
   return (
-    <div className={`min-h-screen bg-[#000080] text-[#FFFF00] font-mono selection:bg-[#00FF00] selection:text-black ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#000080] text-[#FFFF00] font-mono selection:bg-[#00FF00] selection:text-black ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="1990s" isStandalone={isStandalone} />
+      <div id="hero">
       {/* 90s Marquee simulation */}
       <div className="bg-[#C0C0C0] text-black border-b-2 border-white px-4 py-1 text-xs font-bold flex justify-between items-center shadow-inner">
         <span className="flex items-center gap-2">
@@ -128,9 +131,8 @@ export const GrungeGeocitiesCDRom1990sWebWebsite: React.FC<{ isStandalone?: bool
       </main>
 
       {/* 90s Footer */}
-      <footer className="border-t-2 border-white bg-[#C0C0C0] text-black py-4 text-center text-xs font-sans">
-        <p className="font-bold">&copy; 1998 CyberRealm Studios &bull; Created with Microsoft FrontPage 98</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="1990s" footerNote={"© 1998 CyberRealm Studios · Created with Microsoft FrontPage 98"} />
     </div>
   );
 };

@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Scissors, Layers, Bookmark } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const CollageWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#EFE9DC] text-[#1E1B18] font-serif selection:bg-[#C83232] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#C83232] text-white text-[10px] font-mono uppercase tracking-[0.2em] font-black hover:bg-black transition-all shadow-md rotate-[-3deg]"
-        >
-          ← APPOSITORY // DADA-MERZ
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#EFE9DC] text-[#1E1B18] font-serif selection:bg-[#C83232] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="collage" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         {/* Layered collage paper cards */}
@@ -71,12 +66,9 @@ export const CollageWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandal
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-black pt-4 flex flex-wrap justify-between text-xs font-mono text-neutral-600 uppercase tracking-widest font-bold">
-          <span>MATERIAL: CUT PAPER, INK &amp; CELLULOSE PASTE</span>
-          <span>DADA DOES NOT MEAN ANYTHING</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="collage" footerNote={"MATERIAL: CUT PAPER, INK & CELLULOSE PASTE DADA DOES NOT MEAN ANYTHING"} />
     </div>
   );
 };

@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { ArrowRight, ChevronLeft, ChevronRight, Sparkles, Diamond } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const HighFashionWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
@@ -20,16 +21,10 @@ export const HighFashionWebsite: React.FC<{ isStandalone?: boolean }> = ({
   const active = looks[currentLook - 1];
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0D0D0D] text-[#F5F5F5] font-serif selection:bg-[#D4AF37] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
+    <div className="relative min-h-screen w-full bg-[#0D0D0D] text-[#F5F5F5] font-serif selection:bg-[#D4AF37] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="high-fashion" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-5 py-2 border border-[#D4AF37]/50 bg-black text-[#D4AF37] font-sans text-xs uppercase tracking-[0.25em] hover:bg-[#D4AF37] hover:text-black transition-colors"
-        >
-          ← APPOSITORY // ATELIER
-        </a>
-      )}
 
       {/* Main Haute Couture Showcase Container */}
       <div className="max-w-5xl mx-auto space-y-12 relative z-10">
@@ -142,6 +137,8 @@ export const HighFashionWebsite: React.FC<{ isStandalone?: boolean }> = ({
           </div>
         </section>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="high-fashion" />
     </div>
   );
 };

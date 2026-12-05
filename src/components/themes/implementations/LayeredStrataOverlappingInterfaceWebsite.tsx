@@ -10,7 +10,8 @@ import {
   ChevronRight,
   Eye
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface OverlappingProps {
   isStandalone?: boolean;
 }
@@ -21,9 +22,11 @@ export const LayeredStrataOverlappingInterfaceWebsite: React.FC<OverlappingProps
   const [activeLayer, setActiveLayer] = useState(1);
 
   return (
-    <div className={`min-h-screen bg-[#07090e] text-slate-100 font-sans antialiased selection:bg-purple-500 selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#07090e] text-slate-100 font-sans antialiased selection:bg-purple-500 selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="overlapping" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Layered Masthead */}
-      <header className="border-b border-white/10 bg-black/80 backdrop-blur sticky top-0 z-50 px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-white/10 bg-black/80 backdrop-blur px-6 py-4 flex items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-lg bg-gradient-to-tr from-purple-500 to-indigo-500 flex items-center justify-center font-bold text-white">
             <Layers className="w-4 h-4" />
@@ -87,9 +90,8 @@ export const LayeredStrataOverlappingInterfaceWebsite: React.FC<OverlappingProps
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-white/10 py-6 px-6 mt-12 text-center text-xs font-mono text-slate-500">
-        <p>© 2026 STRATA OVERLAPPING INTERFACE ENGINE // DEPTH BUFFER OPTICAL STACK</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="overlapping" footerNote={"© 2026 STRATA OVERLAPPING INTERFACE ENGINE // DEPTH BUFFER OPTICAL STACK"} />
     </div>
   );
 };

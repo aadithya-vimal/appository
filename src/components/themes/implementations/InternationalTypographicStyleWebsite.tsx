@@ -2,16 +2,14 @@
 
 import React from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const InternationalTypographicStyleWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   return (
-    <div className="relative min-h-screen w-full bg-[#F2F2F0] text-[#111] font-sans selection:bg-[#D00] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a href="/" className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#D00] text-white text-xs font-bold uppercase tracking-widest hover:bg-black transition-all">
-          ← APPOSITORY // ITS-STYLE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F2F2F0] text-[#111] font-sans selection:bg-[#D00] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="international-typographic-style" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
       <div className="max-w-4xl mx-auto">
         <div className={`grid gap-0 border-2 border-black ${isMobileView ? 'grid-cols-1' : 'grid-cols-[2fr_1fr]'}`}>
           <div className="p-8 sm:p-12 border-r-2 border-black space-y-6">
@@ -30,6 +28,8 @@ export const InternationalTypographicStyleWebsite: React.FC<{ isStandalone?: boo
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="international-typographic-style" />
     </div>
   );
 };

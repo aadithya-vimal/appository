@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Sun, Compass, Wind } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface OrganicUIWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const OrganicUIWebsite: React.FC<OrganicUIWebsiteProps> = ({ isStandalone
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F3EFEA] text-[#3D352E] font-sans selection:bg-[#9FA8A3] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#756A5E] text-[#F3EFEA] text-xs uppercase tracking-widest hover:bg-[#3D352E] transition-all shadow-md"
-        >
-          ← APPOSITORY // BIOMORPHIC
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F3EFEA] text-[#3D352E] font-sans selection:bg-[#9FA8A3] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="organic-ui" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="p-8 sm:p-12 rounded-[50px] bg-[#E7E0D8] border border-[#D5CCC2] shadow-sm space-y-4 text-center">
@@ -53,6 +48,8 @@ export const OrganicUIWebsite: React.FC<OrganicUIWebsiteProps> = ({ isStandalone
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="organic-ui" />
     </div>
   );
 };

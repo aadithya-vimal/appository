@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Heart, Sun } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SoftOrganicWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF7F2] text-[#332A24] font-sans selection:bg-[#E5D2C2] selection:text-[#332A24] overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#E5D2C2] text-[#332A24] text-[10px] uppercase tracking-[0.2em] font-bold hover:bg-[#332A24] hover:text-white transition-all shadow-sm"
-        >
-          ← APPOSITORY // BOUCLÉ-CURVE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF7F2] text-[#332A24] font-sans selection:bg-[#E5D2C2] selection:text-[#332A24] overflow-x-clip text-left">
+      <ThemeNavbar slug="soft-organic" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Pillowy rounded organic blob layout */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -66,12 +61,9 @@ export const SoftOrganicWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSta
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#EADBCE] pt-6 flex flex-wrap justify-between text-xs text-[#A88C78] uppercase tracking-widest">
-          <span>NO SHARP CORNERS · PURE TACTILE COMFORT</span>
-          <span>OEKO-TEX CERTIFIED NATURAL TEXTILES</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="soft-organic" footerNote={"NO SHARP CORNERS · PURE TACTILE COMFORT OEKO-TEX CERTIFIED NATURAL TEXTILES"} />
     </div>
   );
 };

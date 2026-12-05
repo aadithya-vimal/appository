@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Layers, FileText, Scissors, Bookmark } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface PaperWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const PaperWebsite: React.FC<PaperWebsiteProps> = ({ isStandalone = false
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#EAE5D9] text-[#2D2A26] font-serif selection:bg-[#C2B8A3] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#FAF8F5] text-[#2D2A26] text-xs font-sans font-bold uppercase tracking-wider hover:bg-white transition-all shadow-[2px_2px_5px_rgba(0,0,0,0.15)]"
-        >
-          ← APPOSITORY // PAPER-SHEET
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#EAE5D9] text-[#2D2A26] font-serif selection:bg-[#C2B8A3] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="paper" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Fiber Grain Texture Emulation */}
       <div className="absolute inset-0 bg-[radial-gradient(#C2B8A3_15%,transparent_16%)] bg-[size:24px_24px] opacity-25 pointer-events-none" />
@@ -54,6 +49,8 @@ export const PaperWebsite: React.FC<PaperWebsiteProps> = ({ isStandalone = false
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="paper" />
     </div>
   );
 };

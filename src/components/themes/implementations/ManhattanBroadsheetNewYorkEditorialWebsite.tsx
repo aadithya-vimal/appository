@@ -12,7 +12,8 @@ import {
   Share2, 
   ChevronRight
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface NewYorkEditorialProps {
   isStandalone?: boolean;
 }
@@ -23,7 +24,9 @@ export const ManhattanBroadsheetNewYorkEditorialWebsite: React.FC<NewYorkEditori
   const [activeSection, setActiveSection] = useState<string>("THE TALK OF THE TOWN");
 
   return (
-    <div className={`min-h-screen bg-[#fcfaf5] text-[#161412] font-serif selection:bg-[#ffbe0b] selection:text-black ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#fcfaf5] text-[#161412] font-serif selection:bg-[#ffbe0b] selection:text-black ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="new-york-editorial" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Manhattan Bar */}
       <div className="bg-black text-white px-6 py-1.5 text-xs font-mono tracking-widest uppercase flex justify-between">
         <span>NEW YORK REVIEW // CULTURAL &amp; POLITICAL CRITICISM</span>
@@ -89,6 +92,8 @@ export const ManhattanBroadsheetNewYorkEditorialWebsite: React.FC<NewYorkEditori
           </aside>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="new-york-editorial" />
     </div>
   );
 };

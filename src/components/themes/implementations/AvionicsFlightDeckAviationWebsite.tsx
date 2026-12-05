@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Compass, Gauge, Radio, Shield, Zap, AlertTriangle, ChevronUp } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const AvionicsFlightDeckAviationWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
@@ -12,13 +13,15 @@ export const AvionicsFlightDeckAviationWebsite: React.FC<{ isStandalone?: boolea
   const [iasKnots, setIasKnots] = useState<number>(320);
 
   return (
-    <div className="min-h-screen bg-[#05070a] text-[#00ffcc] font-mono selection:bg-[#00ffcc] selection:text-black text-xs">
+    <div className="relative min-h-screen bg-[#05070a] text-[#00ffcc] font-mono selection:bg-[#00ffcc] selection:text-black text-xs overflow-x-clip">
+      <ThemeNavbar slug="aviation" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Flight Deck Header */}
-      <header className="sticky top-0 z-50 bg-[#080d14] border-b border-[#00ffcc]/30 px-6 py-3">
+      <header className=" bg-[#080d14] border-b border-[#00ffcc]/30 px-6 py-3">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1 rounded bg-slate-800 hover:bg-slate-700 text-[#00ffcc] font-bold border border-[#00ffcc]/20 transition-colors"
             >
               <ArrowLeft size={13} /> Back
@@ -124,6 +127,8 @@ export const AvionicsFlightDeckAviationWebsite: React.FC<{ isStandalone?: boolea
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="aviation" />
     </div>
   );
 };

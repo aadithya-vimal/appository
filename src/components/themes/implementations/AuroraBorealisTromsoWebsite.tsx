@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Sparkles, Moon, Sun, Wind } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const AuroraBorealisTromsoWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#02050E] text-[#ECFDF5] font-sans selection:bg-[#4ADE80] selection:text-black overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-[#4ADE80] to-[#C084FC] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_#4ADE80]"
-        >
-          ← APPOSITORY // TROMSØ-KP8-AURORA
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#02050E] text-[#ECFDF5] font-sans selection:bg-[#4ADE80] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="aurora" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Undulating auroral curtains */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const AuroraBorealisTromsoWebsite: React.FC<{ isStandalone?: boolean }> =
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-emerald-900/40 pt-6 flex flex-wrap justify-between text-xs font-mono text-emerald-400/50 uppercase tracking-widest font-bold">
-          <span>MAGNETOSPHERIC IONIZATION TELEMETRY // NOAA SPACE WEATHER PREDICTION</span>
-          <span>THE DANCE OF SOLAR WINDS UPON THE POLES</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="aurora" footerNote={"MAGNETOSPHERIC IONIZATION TELEMETRY // NOAA SPACE WEATHER PREDICTION THE DANCE OF SOLAR WINDS UPON THE POLES"} />
     </div>
   );
 };

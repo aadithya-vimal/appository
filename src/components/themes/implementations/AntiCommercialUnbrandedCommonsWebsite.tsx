@@ -13,7 +13,8 @@ import {
   Compass,
   Sparkles
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface CommonsDossier {
   id: string;
   title: string;
@@ -62,9 +63,11 @@ export const AntiCommercialUnbrandedCommonsWebsite: React.FC<AntiCommercialProps
   const currentDossier = dossiers.find((d) => d.id === selectedDossierId) || dossiers[0];
 
   return (
-    <div className={`min-h-screen bg-[#fcfbfa] text-[#1c1a17] font-serif selection:bg-emerald-700 selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#fcfbfa] text-[#1c1a17] font-serif selection:bg-emerald-700 selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="anti-commercial" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Public Utility Header */}
-      <header className="border-b-2 border-[#1c1a17] bg-[#fcfbfa] px-6 py-4 sticky top-0 z-50">
+      <header className="border-b-2 border-[#1c1a17] bg-[#fcfbfa] px-6 py-4 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-full bg-emerald-800 text-white flex items-center justify-center font-bold">
@@ -162,6 +165,8 @@ export const AntiCommercialUnbrandedCommonsWebsite: React.FC<AntiCommercialProps
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="anti-commercial" />
     </div>
   );
 };

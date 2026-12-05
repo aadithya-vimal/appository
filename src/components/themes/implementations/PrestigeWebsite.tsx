@@ -3,19 +3,14 @@
 import React from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Award, BookMarked, Landmark, Scroll } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const PrestigeWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   return (
-    <div className="relative min-h-screen w-full bg-[#0E0B14] text-[#EFEAF6] font-serif selection:bg-[#B388FF] selection:text-black overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#E5A93C] text-black text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:brightness-110 transition-all shadow-md"
-        >
-          ← APPOSITORY // PRESTIGE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0E0B14] text-[#EFEAF6] font-serif selection:bg-[#B388FF] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="prestige" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       <div className="max-w-4xl mx-auto space-y-16">
         <header className="text-center space-y-4 border-b border-purple-900/40 pb-12">
@@ -70,6 +65,8 @@ export const PrestigeWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStanda
           <span>Charter Signed: King George III</span>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="prestige" />
     </div>
   );
 };

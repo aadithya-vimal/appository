@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Wrench, Compass, Cpu, Layers } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const EngineeringWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [selectedPart, setSelectedPart] = useState("pinion");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#07111E] text-[#D8E6F5] font-mono selection:bg-[#0070F3] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#0070F3] text-white text-[10px] uppercase tracking-[0.2em] font-bold hover:bg-blue-600 transition-all shadow-md"
-        >
-          ← APPOSITORY // ENGINEERING
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#07111E] text-[#D8E6F5] font-mono selection:bg-[#0070F3] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="engineering" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Engineering CAD grid overlay */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#0070F312_1px,transparent_1px),linear-gradient(to_bottom,#0070F312_1px,transparent_1px)] bg-[size:32px_32px] pointer-events-none" />
@@ -85,6 +80,8 @@ export const EngineeringWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSta
           <span>FACTOR OF SAFETY: N = 2.45 PEAK LOAD</span>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="engineering" />
     </div>
   );
 };

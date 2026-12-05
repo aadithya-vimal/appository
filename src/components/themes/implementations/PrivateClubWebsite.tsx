@@ -3,19 +3,14 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Key, Shield, Clock, BookOpen } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const PrivateClubWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   return (
-    <div className="relative min-h-screen w-full bg-[#121A15] text-[#E8EFEA] font-serif selection:bg-[#C2A368] selection:text-black overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#C2A368] text-black text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:brightness-110 transition-all shadow-md"
-        >
-          ← APPOSITORY // MEMBERS-CLUB
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#121A15] text-[#E8EFEA] font-serif selection:bg-[#C2A368] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="private-club" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       <div className="max-w-4xl mx-auto space-y-16">
         <header className="border-b border-[#2C3B32] pb-10 space-y-4 text-center">
@@ -66,6 +61,8 @@ export const PrivateClubWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSta
           <span>Telephone: +44 (0)20 7930 4812</span>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="private-club" />
     </div>
   );
 };

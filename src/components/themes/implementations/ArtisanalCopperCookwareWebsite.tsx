@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Flame, Sparkles, Hammer, Compass } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ArtisanalCopperCookwareWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#18110B] text-[#F3E8DF] font-serif selection:bg-[#EA580C] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#EA580C] text-white text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-white hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // MAUVIEL-COPPER-1830
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#18110B] text-[#F3E8DF] font-serif selection:bg-[#EA580C] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="copper" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Hand-hammered solid copper patina */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -84,12 +79,9 @@ export const ArtisanalCopperCookwareWebsite: React.FC<{ isStandalone?: boolean }
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#3D2517] pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-bold">
-          <span>THE TIMELESS INSTRUMENT OF FRENCH GASTRONOMY // PAUL BOCUSE ATELIER</span>
-          <span>RE-TINNING SERVICE GUARANTEED FOR LIFE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="copper" footerNote={"THE TIMELESS INSTRUMENT OF FRENCH GASTRONOMY // PAUL BOCUSE ATELIER RE-TINNING SERVICE GUARANTEED FOR LIFE"} />
     </div>
   );
 };

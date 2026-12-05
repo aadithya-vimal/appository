@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Box, Sparkles, Shield, RotateCw } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const InventoryUiWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [selectedItem, setSelectedItem] = useState("PUMP SHOTGUN W-870");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0E1116] text-[#E2E8F0] font-mono selection:bg-[#22C55E] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#22C55E] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_rgba(34,197,94,0.6)]"
-        >
-          ← APPOSITORY // ATTACHÉ-CASE-GRID
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0E1116] text-[#E2E8F0] font-mono selection:bg-[#22C55E] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="inventory-ui" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-2 border-slate-700 rounded-2xl bg-[#151A22] p-8 sm:p-14 space-y-6 shadow-2xl">
@@ -80,12 +75,9 @@ export const InventoryUiWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSta
             ))}
           </div>
         </div>
-
-        <footer className="border-t border-slate-700 pt-6 flex flex-wrap justify-between text-xs text-slate-500 uppercase tracking-widest font-bold">
-          <span>PRESS [R] KEY TO ROTATE ITEM 90 DEGREES</span>
-          <span>MERCHANT UPGRADE: XXL CASE AVAILABLE AT CHAPTER 4</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="inventory-ui" footerNote={"PRESS [R] KEY TO ROTATE ITEM 90 DEGREES MERCHANT UPGRADE: XXL CASE AVAILABLE AT CHAPTER 4"} />
     </div>
   );
 };

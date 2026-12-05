@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { MapPin, Navigation, Compass, Bus, Train, Bike } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const UrbanPlanningWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F1F5F9] text-[#0F172A] font-mono selection:bg-[#0284C7] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#0284C7] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-slate-900 transition-all shadow-md"
-        >
-          ← APPOSITORY // URBAN-MASTERPLAN
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F1F5F9] text-[#0F172A] font-mono selection:bg-[#0284C7] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="urban-planning" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-2 border-slate-300 rounded-3xl bg-white p-8 sm:p-14 space-y-4 shadow-sm">
@@ -74,12 +69,9 @@ export const UrbanPlanningWebsite: React.FC<{ isStandalone?: boolean }> = ({ isS
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-300 pt-6 flex flex-wrap justify-between text-xs text-slate-500 uppercase tracking-widest font-bold">
-          <span>DEPARTMENT OF CITY PLANNING GIS REPOSITORY</span>
-          <span>COMPACT · INCLUSIVE · RESILIENT URBAN FORM</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="urban-planning" footerNote={"DEPARTMENT OF CITY PLANNING GIS REPOSITORY COMPACT · INCLUSIVE · RESILIENT URBAN FORM"} />
     </div>
   );
 };

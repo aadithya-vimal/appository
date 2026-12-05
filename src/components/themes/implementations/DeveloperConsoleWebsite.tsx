@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Key, Webhook, Activity, Copy, Check } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const DeveloperConsoleWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [copied, setCopied] = useState(false);
@@ -14,15 +15,9 @@ export const DeveloperConsoleWebsite: React.FC<{ isStandalone?: boolean }> = ({ 
   };
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0A0C14] text-[#E2E8F0] font-sans selection:bg-[#8B5CF6] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#8B5CF6] text-white text-[10px] font-mono uppercase tracking-[0.2em] font-bold hover:bg-violet-600 transition-all shadow-md"
-        >
-          ← APPOSITORY // DEV-CONSOLE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0A0C14] text-[#E2E8F0] font-sans selection:bg-[#8B5CF6] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="developer-console" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-8">
         <header className="border border-violet-900/30 rounded-2xl bg-[#0E1222] p-6 sm:p-8 space-y-4 shadow-xl">
@@ -100,6 +95,8 @@ export const DeveloperConsoleWebsite: React.FC<{ isStandalone?: boolean }> = ({ 
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="developer-console" />
     </div>
   );
 };

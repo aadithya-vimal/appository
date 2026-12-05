@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Monitor, HardDrive, Folder, X, Minus, Square } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface WindowsClassicWebsiteProps {
   isStandalone?: boolean;
 }
@@ -13,15 +14,9 @@ export const WindowsClassicWebsite: React.FC<WindowsClassicWebsiteProps> = ({ is
   const [activeItem, setActiveItem] = useState("C:\\");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#008080] text-black font-sans selection:bg-[#000080] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3 py-1 bg-[#C0C0C0] border-t-2 border-l-2 border-white border-b-2 border-r-2 border-black text-black font-bold text-xs hover:bg-[#D4D0C8] shadow-sm"
-        >
-          [ &lt;-- APPOSITORY // WIN95 ]
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#008080] text-black font-sans selection:bg-[#000080] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="windows-classic" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-3xl mx-auto space-y-4">
         {/* Windows 95 Window Frame */}
@@ -77,6 +72,8 @@ export const WindowsClassicWebsite: React.FC<WindowsClassicWebsiteProps> = ({ is
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="windows-classic" />
     </div>
   );
 };

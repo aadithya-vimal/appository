@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Compass, Layers, Map, Eye, Navigation, Crosshair, Sliders, Globe } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const TopographicCartographicSurveyWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
@@ -12,13 +13,15 @@ export const TopographicCartographicSurveyWebsite: React.FC<{ isStandalone?: boo
   const [showUtmGrid, setShowUtmGrid] = useState<boolean>(true);
 
   return (
-    <div className="min-h-screen bg-[#11140e] text-[#d6e0cc] font-mono selection:bg-lime-500 selection:text-black text-xs">
+    <div className="relative min-h-screen bg-[#11140e] text-[#d6e0cc] font-mono selection:bg-lime-500 selection:text-black text-xs overflow-x-clip">
+      <ThemeNavbar slug="cartographic" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Header */}
-      <header className="sticky top-0 z-50 bg-[#191e15] border-b border-lime-900/40 px-6 py-3">
+      <header className=" bg-[#191e15] border-b border-lime-900/40 px-6 py-3">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1 rounded bg-slate-800 hover:bg-slate-700 text-lime-400 font-bold border border-lime-500/20 transition-colors"
             >
               <ArrowLeft size={13} /> Back
@@ -165,6 +168,8 @@ export const TopographicCartographicSurveyWebsite: React.FC<{ isStandalone?: boo
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="cartographic" />
     </div>
   );
 };

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { EyeOff, Sparkles, CheckCircle2, Zap, Shield, Compass, Heart } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ZeroFrictionContextualInvisibleUIWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [implicitActions, setImplicitActions] = useState([
     { action: 'Smart Home Temperature adjusted to 21°C upon arrival detection', status: 'Completed' },
@@ -10,7 +11,9 @@ export const ZeroFrictionContextualInvisibleUIWebsite: React.FC<{ isStandalone?:
   ]);
 
   return (
-    <div className={`min-h-screen bg-[#08090C] text-[#E5E7EB] font-sans selection:bg-[#6366F1] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#08090C] text-[#E5E7EB] font-sans selection:bg-[#6366F1] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="invisible-ui" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
       <header className="border-b border-[#1A1D24] bg-[#0E1015] px-6 py-4 flex justify-between items-center">
         <div className="flex items-center gap-3">
@@ -57,9 +60,8 @@ export const ZeroFrictionContextualInvisibleUIWebsite: React.FC<{ isStandalone?:
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-[#1A1D24] bg-[#0E1015] py-4 text-center text-xs text-slate-600 font-mono">
-        &copy; 2026 Invisible Computing Principles &bull; Golden Krishna Philosophy
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="invisible-ui" footerNote={"© 2026 Invisible Computing Principles · Golden Krishna Philosophy"} />
     </div>
   );
 };

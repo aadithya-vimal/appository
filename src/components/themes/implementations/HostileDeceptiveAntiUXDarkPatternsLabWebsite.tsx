@@ -10,7 +10,8 @@ import {
   Sparkles,
   RotateCcw
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface AntiUxProps {
   isStandalone?: boolean;
 }
@@ -22,7 +23,9 @@ export const HostileDeceptiveAntiUXDarkPatternsLabWebsite: React.FC<AntiUxProps>
   const [optOutChecked, setOptOutChecked] = useState(false);
 
   return (
-    <div className={`min-h-screen bg-[#1a1820] text-slate-200 font-sans select-none antialiased ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#1a1820] text-slate-200 font-sans select-none antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="anti-ux" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Anti-UX Masthead */}
       <header className="border-b border-purple-900/60 bg-[#251f30] px-6 py-3 flex items-center justify-between">
         <div className="flex items-center space-x-3">
@@ -100,9 +103,8 @@ export const HostileDeceptiveAntiUXDarkPatternsLabWebsite: React.FC<AntiUxProps>
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-purple-900/40 py-6 px-6 mt-12 text-center text-xs font-mono text-slate-500">
-        <p>© 2026 DARK PATTERNS LAB // ACM SIGCHI RESEARCH ON COGNITIVE EXPLOITATION</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="anti-ux" footerNote={"© 2026 DARK PATTERNS LAB // ACM SIGCHI RESEARCH ON COGNITIVE EXPLOITATION"} />
     </div>
   );
 };

@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Crown, Sparkles, Compass, Shield } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ArtDecoWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0D0D11] text-[#F8F5EE] font-serif selection:bg-[#D4AF37] selection:text-black overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#D4AF37] text-black text-[10px] font-sans uppercase tracking-[0.25em] font-black hover:bg-white transition-all shadow-[0_0_20px_rgba(212,175,55,0.6)] border border-black"
-        >
-          ← APPOSITORY // ART-DECO-1925
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0D0D11] text-[#F8F5EE] font-serif selection:bg-[#D4AF37] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="art-deco" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Sunburst fan geometry */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -70,12 +65,9 @@ export const ArtDecoWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandal
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#D4AF37]/40 pt-6 flex flex-wrap justify-between text-xs font-sans text-[#D4AF37]/70 uppercase tracking-widest font-bold">
-          <span>THE TRIUMPH OF MACHINE-AGE STREAMLINING</span>
-          <span>SPEED, LUXURY &amp; MONUMENTALITY</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="art-deco" footerNote={"THE TRIUMPH OF MACHINE-AGE STREAMLINING SPEED, LUXURY & MONUMENTALITY"} />
     </div>
   );
 };

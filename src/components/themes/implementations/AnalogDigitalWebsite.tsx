@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Clock, Watch, Zap } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const AnalogDigitalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#121418] text-[#E0E6ED] font-mono selection:bg-[#E11D48] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#E11D48] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-red-600 transition-all shadow-md"
-        >
-          ← APPOSITORY // ANA-DIGI
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#121418] text-[#E0E6ED] font-mono selection:bg-[#E11D48] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="analog-digital" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-3xl mx-auto space-y-8">
         {/* Watch Bezel Frame */}
@@ -72,12 +67,9 @@ export const AnalogDigitalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isS
             </div>
           </div>
         </div>
-
-        <footer className="border-t border-slate-800 pt-4 flex justify-between text-xs text-slate-500 uppercase tracking-widest font-bold">
-          <span>WATER RESISTANT: 200 METERS</span>
-          <span>BATTERY LIFE: 3 YEARS SILVER-OXIDE SR927W</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="analog-digital" footerNote={"WATER RESISTANT: 200 METERS BATTERY LIFE: 3 YEARS SILVER-OXIDE SR927W"} />
     </div>
   );
 };

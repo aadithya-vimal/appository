@@ -1,12 +1,15 @@
 import React, { useState } from 'react';
 import { Heart, Activity, Sun, Shield, Compass, Sparkles, Sliders, Thermometer } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const BiometricSituationalContextualUIWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [heartRate, setHeartRate] = useState(72);
   const [contextEnvironment, setContextEnvironment] = useState<'focused-work' | 'intense-workout' | 'evening-rest'>('focused-work');
 
   return (
-    <div className={`min-h-screen bg-[#090D16] text-[#E2E8F0] font-sans selection:bg-[#10B981] selection:text-black ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#090D16] text-[#E2E8F0] font-sans selection:bg-[#10B981] selection:text-black ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="contextual-ui" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
       <header className="border-b border-emerald-900/30 bg-[#0F172A]/80 backdrop-blur-xl px-6 py-4 flex justify-between items-center">
         <div className="flex items-center gap-3">
@@ -59,9 +62,8 @@ export const BiometricSituationalContextualUIWebsite: React.FC<{ isStandalone?: 
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-emerald-900/30 bg-[#0F172A] py-4 text-center text-xs text-slate-500 font-mono">
-        &copy; 2026 Contextual Computing Laboratories &bull; Autonomic Interface Standard
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="contextual-ui" footerNote={"© 2026 Contextual Computing Laboratories · Autonomic Interface Standard"} />
     </div>
   );
 };

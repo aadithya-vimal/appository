@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Grid, Sparkles, Tv, Sliders } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MatrixLedDisplayWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [brightness, setBrightness] = useState(85);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#050505] text-[#F3F4F6] font-mono selection:bg-[#EF4444] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#EF4444] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white hover:text-black transition-all shadow-[0_0_20px_#EF4444]"
-        >
-          ← APPOSITORY // SMD-RGB-JUMBOTRON
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#050505] text-[#F3F4F6] font-mono selection:bg-[#EF4444] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="led" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* LED matrix dot grid container */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -88,12 +83,9 @@ export const MatrixLedDisplayWebsite: React.FC<{ isStandalone?: boolean }> = ({ 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-neutral-800 pt-6 flex flex-wrap justify-between text-xs text-neutral-500 uppercase tracking-widest font-bold">
-          <span>BROADCAST VIDEO TILE SPECIFICATION SMPTE 2084 HDR</span>
-          <span>PIXEL REFRESH RATE: 3,840 HZ // ZERO MOTION BLUR</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="led" footerNote={"BROADCAST VIDEO TILE SPECIFICATION SMPTE 2084 HDR PIXEL REFRESH RATE: 3,840 HZ // ZERO MOTION BLUR"} />
     </div>
   );
 };

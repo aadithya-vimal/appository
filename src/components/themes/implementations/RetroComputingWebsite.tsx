@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Terminal, Cpu, Play } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const RetroComputingWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#6C8EF8] text-[#A8C0F8] font-mono selection:bg-[#3B5DC9] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#3B5DC9] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white hover:text-black transition-all shadow-md border-2 border-white"
-        >
-          ← APPOSITORY // C64-BASIC
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#6C8EF8] text-[#A8C0F8] font-mono selection:bg-[#3B5DC9] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="retro-computing" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-3xl mx-auto space-y-6">
         {/* C64 Inner Screen Canvas */}
@@ -71,12 +66,9 @@ export const RetroComputingWebsite: React.FC<{ isStandalone?: boolean }> = ({ is
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-white pt-4 flex flex-wrap justify-between text-xs text-white uppercase tracking-widest font-black">
-          <span>COMMODORE BUSINESS MACHINES // 1982</span>
-          <span>PRESS PLAY ON TAPE TO LOAD PROGRAM</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="retro-computing" footerNote={"COMMODORE BUSINESS MACHINES // 1982 PRESS PLAY ON TAPE TO LOAD PROGRAM"} />
     </div>
   );
 };

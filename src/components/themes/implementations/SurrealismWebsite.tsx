@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Eye, Moon, Compass, Sparkles } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SurrealismWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0D1A30] text-[#E8F1F5] font-serif selection:bg-[#E59866] selection:text-black overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#E59866] text-black text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // SURREALIST-DREAM
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0D1A30] text-[#E8F1F5] font-serif selection:bg-[#E59866] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="surrealism" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Dream twilight horizon */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const SurrealismWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStan
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#34495E] pt-6 flex flex-wrap justify-between text-xs font-sans text-neutral-400 uppercase tracking-widest font-bold">
-          <span>THE RESOLUTION OF DREAM AND REALITY INTO SURREALITY</span>
-          <span>BEYOND THE REIGN OF WAKING LOGIC</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="surrealism" footerNote={"THE RESOLUTION OF DREAM AND REALITY INTO SURREALITY BEYOND THE REIGN OF WAKING LOGIC"} />
     </div>
   );
 };

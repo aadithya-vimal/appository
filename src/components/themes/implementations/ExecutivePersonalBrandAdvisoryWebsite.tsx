@@ -14,7 +14,8 @@ import {
   Globe2,
   CheckCircle
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface PersonalBrandProps {
   isStandalone?: boolean;
 }
@@ -62,9 +63,11 @@ export const ExecutivePersonalBrandAdvisoryWebsite: React.FC<PersonalBrandProps>
   };
 
   return (
-    <div className={`min-h-screen bg-[#faf8f5] text-[#1c1917] font-serif antialiased ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#faf8f5] text-[#1c1917] font-serif antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="personal-brand" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Advisory Masthead */}
-      <header className="border-b border-[#e7e5e4] bg-[#faf8f5]/90 backdrop-blur sticky top-0 z-50 px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-[#e7e5e4] bg-[#faf8f5]/90 backdrop-blur px-6 py-4 flex items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-full bg-[#1c1917] text-[#faf8f5] flex items-center justify-center font-bold text-xs tracking-wider">
             DR
@@ -220,9 +223,8 @@ export const ExecutivePersonalBrandAdvisoryWebsite: React.FC<PersonalBrandProps>
       </section>
 
       {/* Footer */}
-      <footer className="border-t border-[#e7e5e4] py-10 px-6 text-center text-xs font-sans text-[#78716c]">
-        <p>© 2026 DR. DIANA RADCLIFFE ADVISORY LLC // LONDON • NEW YORK • GENEVA</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="personal-brand" footerNote={"© 2026 DR. DIANA RADCLIFFE ADVISORY LLC // LONDON • NEW YORK • GENEVA"} />
     </div>
   );
 };

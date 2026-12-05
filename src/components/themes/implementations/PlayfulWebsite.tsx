@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Smile, Sparkles, Heart, Sun, Volume2 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const PlayfulWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [bounces, setBounces] = useState(0);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FFFBEA] text-[#2F3542] font-sans selection:bg-[#FF4757] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-4 py-2 rounded-full bg-[#FF4757] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-black transition-all shadow-lg active:scale-90"
-        >
-          ← APPOSITORY // PLAYFUL-TOY
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FFFBEA] text-[#2F3542] font-sans selection:bg-[#FF4757] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="playful" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-4 border-[#2F3542] rounded-[40px] bg-[#FFD100] p-8 sm:p-14 space-y-6 shadow-[10px_10px_0px_#FF4757] relative">
@@ -61,12 +56,9 @@ export const PlayfulWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandal
             </div>
           ))}
         </div>
-
-        <footer className="border-t-4 border-[#2F3542] pt-4 flex flex-wrap justify-between text-xs text-[#2F3542] uppercase tracking-widest font-black">
-          <span>SAFE FOR AGES 3 TO 99</span>
-          <span>100% IMAGINATION CERTIFIED</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="playful" footerNote={"SAFE FOR AGES 3 TO 99 100% IMAGINATION CERTIFIED"} />
     </div>
   );
 };

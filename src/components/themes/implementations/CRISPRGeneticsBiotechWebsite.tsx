@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Dna, Activity, ShieldCheck, Zap, Layers, ChevronRight, CheckCircle2, Sparkles } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface GuideRNA {
   geneTarget: string;
   protospacer: string;
@@ -28,12 +29,14 @@ export const CRISPRGeneticsBiotechWebsite: React.FC<{ isStandalone?: boolean }> 
   const [activeNucleotide, setActiveNucleotide] = useState<number | null>(null);
 
   return (
-    <div className="min-h-screen bg-[#040d12] text-slate-200 font-sans selection:bg-emerald-500 selection:text-black">
-      <header className="sticky top-0 z-50 bg-[#071720]/95 backdrop-blur border-b border-emerald-900/40 px-6 py-3.5">
+    <div className="relative min-h-screen bg-[#040d12] text-slate-200 font-sans selection:bg-emerald-500 selection:text-black overflow-x-clip">
+      <ThemeNavbar slug="biotech" isStandalone={isStandalone} />
+      <div id="hero">
+      <header className=" bg-[#071720]/95 backdrop-blur border-b border-emerald-900/40 px-6 py-3.5">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-emerald-950/80 hover:bg-emerald-900 text-emerald-400 text-xs font-semibold border border-emerald-600/30 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -193,6 +196,8 @@ export const CRISPRGeneticsBiotechWebsite: React.FC<{ isStandalone?: boolean }> 
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="biotech" />
     </div>
   );
 };

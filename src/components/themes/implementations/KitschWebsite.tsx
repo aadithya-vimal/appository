@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Flame, Heart, Sun } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const KitschWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#1A002A] text-[#FFE5EC] font-serif selection:bg-[#FF006E] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-[#FF006E] to-[#FFBE0B] text-black text-[10px] font-sans uppercase tracking-[0.2em] font-black hover:opacity-90 transition-all shadow-[0_0_15px_rgba(255,0,110,0.6)]"
-        >
-          ← APPOSITORY // TIKI-KITSCH
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#1A002A] text-[#FFE5EC] font-serif selection:bg-[#FF006E] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="kitsch" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Glitter tinsel glow */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -66,12 +61,9 @@ export const KitschWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalo
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-[#FF006E] pt-4 flex flex-wrap justify-between text-xs font-sans text-[#FFBE0B] uppercase tracking-widest font-black">
-          <span>SO TASTELESS IT BECOMES SUBLIME</span>
-          <span>GENUINE RETRO AMERICANA NOVELTY</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="kitsch" footerNote={"SO TASTELESS IT BECOMES SUBLIME GENUINE RETRO AMERICANA NOVELTY"} />
     </div>
   );
 };

@@ -2,20 +2,15 @@
 
 import React from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const NinetiesWebWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#C0C0C0] text-[#000000] font-serif selection:bg-blue-800 selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-3 left-3 z-50 px-2 py-1 bg-[#D4D0C8] border-2 border-t-white border-l-white border-b-black border-r-black text-black text-xs font-sans font-bold"
-        >
-          ← APPOSITORY // HTML-1995
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#C0C0C0] text-[#000000] font-serif selection:bg-blue-800 selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="90s-web" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-3xl mx-auto space-y-6 bg-white border-4 border-t-white border-l-white border-b-[#808080] border-r-[#808080] p-6 sm:p-10 shadow-md">
         <header className="space-y-2">
@@ -72,12 +67,9 @@ export const NinetiesWebWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSta
         </div>
 
         <hr className="border-t-2 border-b-2 border-t-[#808080] border-b-white my-4" />
-
-        <footer className="text-xs text-neutral-600 space-y-1">
-          <div>Maintained by the Webmaster. Last modified: September 14, 1995.</div>
-          <div>CERN — European Organization for Nuclear Research.</div>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="90s-web" footerNote={"Maintained by the Webmaster. Last modified: September 14, 1995. CERN — European Organization for Nuclear Research."} />
     </div>
   );
 };

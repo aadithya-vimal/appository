@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { AlertTriangle, Hammer, Shield, Compass } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const IndustrialExpandedMetalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#11141A] text-[#E2E8F0] font-mono selection:bg-[#EAB308] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#EAB308] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // EXPANDED-TREADPLATE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#11141A] text-[#E2E8F0] font-mono selection:bg-[#EAB308] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="industrial-metal" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Diamond treadplate industrial texture */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -75,12 +70,9 @@ export const IndustrialExpandedMetalWebsite: React.FC<{ isStandalone?: boolean }
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-700 pt-6 flex flex-wrap justify-between text-xs font-mono text-slate-500 uppercase tracking-widest font-bold">
-          <span>NATIONAL ASSOCIATION OF ARCHITECTURAL METAL MANUFACTURERS (NAAMM)</span>
-          <span>HEAVY DUTY INDUSTRIAL SPECIFICATION GRATING</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="industrial-metal" footerNote={"NATIONAL ASSOCIATION OF ARCHITECTURAL METAL MANUFACTURERS (NAAMM) HEAVY DUTY INDUSTRIAL SPECIFICATION GRATING"} />
     </div>
   );
 };

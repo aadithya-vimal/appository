@@ -12,7 +12,8 @@ import {
   RotateCw,
   Heart
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface NineteenTwentiesProps {
   isStandalone?: boolean;
 }
@@ -23,7 +24,9 @@ export const RoaringTwentiesArtDecoSpeakeasyWebsite: React.FC<NineteenTwentiesPr
   const [activeCocktail, setActiveCocktail] = useState<"sidecar" | "french-75" | "bees-knees">("sidecar");
 
   return (
-    <div className={`min-h-screen bg-[#0d0d0f] text-[#d4af37] font-serif selection:bg-[#d4af37] selection:text-black relative overflow-hidden ${isStandalone ? "" : "p-2"}`}>
+    <div className={`min-h-screen bg-[#0d0d0f] text-[#d4af37] font-serif selection:bg-[#d4af37] selection:text-black relative overflow-x-clip ${isStandalone ? "" : "p-2"}`}>
+      <ThemeNavbar slug="1920s" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Background Art Deco Geometric Sunburst Overlay */}
       <div 
         className="fixed inset-0 pointer-events-none opacity-15"
@@ -36,7 +39,7 @@ export const RoaringTwentiesArtDecoSpeakeasyWebsite: React.FC<NineteenTwentiesPr
       />
 
       {/* Top Deco Header */}
-      <header className="border-b-2 border-[#d4af37]/60 bg-[#141418]/90 backdrop-blur px-8 py-6 sticky top-0 z-50">
+      <header className="border-b-2 border-[#d4af37]/60 bg-[#141418]/90 backdrop-blur px-8 py-6 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-full border-2 border-[#d4af37] bg-black text-[#d4af37] flex items-center justify-center font-bold shadow-[0_0_15px_rgba(212,175,55,0.4)]">
@@ -122,6 +125,8 @@ export const RoaringTwentiesArtDecoSpeakeasyWebsite: React.FC<NineteenTwentiesPr
           </aside>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="1920s" />
     </div>
   );
 };

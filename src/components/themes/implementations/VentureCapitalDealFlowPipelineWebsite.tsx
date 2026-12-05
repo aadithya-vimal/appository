@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Rocket, TrendingUp, DollarSign, Filter, ChevronRight, CheckCircle2, Award } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface DealOpportunity {
   id: string;
   startupName: string;
@@ -24,13 +25,15 @@ export const VentureCapitalDealFlowPipelineWebsite: React.FC<{ isStandalone?: bo
   isStandalone = false,
 }) => {
   return (
-    <div className="min-h-screen bg-[#0A0D14] text-slate-100 font-sans selection:bg-emerald-500 selection:text-black text-xs">
+    <div className="relative min-h-screen bg-[#0A0D14] text-slate-100 font-sans selection:bg-emerald-500 selection:text-black text-xs overflow-x-clip">
+      <ThemeNavbar slug="investment" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-[#0E131F] border-b border-slate-800 px-6 py-4">
+      <header className=" bg-[#0E131F] border-b border-slate-800 px-6 py-4">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-emerald-400 font-bold text-xs border border-emerald-500/20 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -124,9 +127,8 @@ export const VentureCapitalDealFlowPipelineWebsite: React.FC<{ isStandalone?: bo
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-slate-800 py-6 px-6 text-center text-slate-500 font-mono">
-        <p>Horizon Venture Partners LLC • Silicon Valley • London • Theme: Investment</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="investment" footerNote={"Horizon Venture Partners LLC • Silicon Valley • London • Theme: Investment"} />
     </div>
   );
 };

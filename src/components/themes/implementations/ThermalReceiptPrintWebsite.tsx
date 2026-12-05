@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Receipt, Barcode, CheckCircle2 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ThermalReceiptPrintWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#E5E5E0] text-[#1A1A1A] font-mono selection:bg-[#1A1A1A] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#1A1A1A] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // 80MM-THERMAL-ROLL
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#E5E5E0] text-[#1A1A1A] font-mono selection:bg-[#1A1A1A] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="receipt" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* 80mm receipt ribbon container */}
       <div className="max-w-md mx-auto space-y-6">
@@ -88,6 +83,8 @@ export const ThermalReceiptPrintWebsite: React.FC<{ isStandalone?: boolean }> = 
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="receipt" />
     </div>
   );
 };

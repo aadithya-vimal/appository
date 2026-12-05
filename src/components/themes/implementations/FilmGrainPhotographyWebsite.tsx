@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Camera, Sparkles, Compass, Sliders, Moon } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const FilmGrainPhotographyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [iso, setIso] = useState(1600);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0A0A0C] text-[#E5E7EB] font-mono selection:bg-white selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-white text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-neutral-400 transition-all shadow-md"
-        >
-          ← APPOSITORY // KODAK-TRI-X-400
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0A0A0C] text-[#E5E7EB] font-mono selection:bg-white selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="grain" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Silver halide film grain container */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -102,12 +97,9 @@ export const FilmGrainPhotographyWebsite: React.FC<{ isStandalone?: boolean }> =
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-neutral-800 pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-bold">
-          <span>ROCHESTER NEW YORK EMULSION BATCH #7402-KODAK TRI-X</span>
-          <span>ANALOG FILM GRAIN HAS SOUL; DIGITAL NOISE HAS ARTIFACTS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="grain" footerNote={"ROCHESTER NEW YORK EMULSION BATCH #7402-KODAK TRI-X ANALOG FILM GRAIN HAS SOUL; DIGITAL NOISE HAS ARTIFACTS"} />
     </div>
   );
 };

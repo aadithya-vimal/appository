@@ -14,7 +14,8 @@ import {
   Tv, 
   RotateCcw
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface NetArtArtifact {
   id: string;
   title: string;
@@ -64,7 +65,9 @@ export const InternetNetArtHypermediaCollageWebsite: React.FC<WebArtProps> = ({
   const currentArt = artifacts.find((a) => a.id === activeArtifactId) || artifacts[0];
 
   return (
-    <div className={`min-h-screen bg-[#000080] text-[#ffff00] font-mono selection:bg-[#ff00ff] selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#000080] text-[#ffff00] font-mono selection:bg-[#ff00ff] selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="web-art" isStandalone={isStandalone} />
+      <div id="hero">
       {/* 90s Net Art Top Bar */}
       <header className="border-b-4 border-[#c0c0c0] bg-[#c0c0c0] text-black px-4 py-2 flex flex-wrap justify-between items-center text-xs">
         <div className="flex items-center gap-2">
@@ -142,6 +145,8 @@ export const InternetNetArtHypermediaCollageWebsite: React.FC<WebArtProps> = ({
           </aside>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="web-art" />
     </div>
   );
 };

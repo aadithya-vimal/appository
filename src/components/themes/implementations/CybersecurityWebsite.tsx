@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { ShieldAlert, AlertTriangle, Terminal, Activity, Lock, Radio } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface CybersecurityWebsiteProps {
   isStandalone?: boolean;
 }
@@ -13,15 +14,9 @@ export const CybersecurityWebsite: React.FC<CybersecurityWebsiteProps> = ({ isSt
   const [mitigatedCount, setMitigatedCount] = useState(14820);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#05080E] text-[#00FF66] font-mono selection:bg-[#FF003C] selection:text-white overflow-x-hidden text-left p-4 sm:p-8">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-black text-[#FF003C] border border-[#FF003C] text-xs font-bold uppercase tracking-wider hover:bg-[#FF003C] hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // CYBERSEC-SOC
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#05080E] text-[#00FF66] font-mono selection:bg-[#FF003C] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="cybersecurity" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-8">
 
       <div className="max-w-5xl mx-auto space-y-6">
         <header className="p-6 rounded-xl bg-[#09101A] border-2 border-[#FF003C] shadow-[0_0_30px_rgba(255,0,60,0.25)] flex flex-wrap items-center justify-between gap-4">
@@ -81,6 +76,8 @@ export const CybersecurityWebsite: React.FC<CybersecurityWebsiteProps> = ({ isSt
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="cybersecurity" />
     </div>
   );
 };

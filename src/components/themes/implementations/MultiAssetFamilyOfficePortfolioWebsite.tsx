@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, PieChart, TrendingUp, Shield, Layers, Award, Landmark, Briefcase } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface PortfolioHolding {
   id: string;
   name: string;
@@ -24,13 +25,15 @@ export const MultiAssetFamilyOfficePortfolioWebsite: React.FC<{ isStandalone?: b
   isStandalone = false,
 }) => {
   return (
-    <div className="min-h-screen bg-[#FBFBFA] text-[#1E2022] font-sans selection:bg-[#2C3E50] selection:text-white text-xs">
+    <div className="relative min-h-screen bg-[#FBFBFA] text-[#1E2022] font-sans selection:bg-[#2C3E50] selection:text-white text-xs overflow-x-clip">
+      <ThemeNavbar slug="portfolio" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-[#EAEAE8] px-6 py-4">
+      <header className=" bg-white/95 backdrop-blur-md border-b border-[#EAEAE8] px-6 py-4">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-[#F0F0EE] hover:bg-[#E4E4E0] text-[#484A4D] font-medium text-xs transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -104,9 +107,8 @@ export const MultiAssetFamilyOfficePortfolioWebsite: React.FC<{ isStandalone?: b
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-[#EAEAE8] py-8 px-6 text-center text-xs text-[#7A7E82]">
-        <p>© 2026 Vanderbilt & Hawthorne Family Office • Private & Confidential • Theme: Portfolio</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="portfolio" footerNote={"© 2026 Vanderbilt & Hawthorne Family Office • Private & Confidential • Theme: Portfolio"} />
     </div>
   );
 };

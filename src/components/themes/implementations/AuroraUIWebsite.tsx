@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Moon, Sun, Wind, Waves, Compass, ArrowRight } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const AuroraUIWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
@@ -44,7 +45,9 @@ export const AuroraUIWebsite: React.FC<{ isStandalone?: boolean }> = ({
   const current = presets[auroraPreset];
 
   return (
-    <div className="relative min-h-screen w-full bg-[#04060E] text-[#F1F5F9] font-sans selection:bg-[#06B6D4] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
+    <div className="relative min-h-screen w-full bg-[#04060E] text-[#F1F5F9] font-sans selection:bg-[#06B6D4] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="aurora-ui" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
       {/* Animated Ethereal Spectral Aurora Light Fields (CSS blur orbs) */}
       <div
         style={{ opacity: glowIntensity / 100 }}
@@ -56,14 +59,6 @@ export const AuroraUIWebsite: React.FC<{ isStandalone?: boolean }> = ({
       </div>
 
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-4 py-2 rounded-full bg-white/10 backdrop-blur-xl border border-white/20 hover:border-white text-white font-bold text-xs uppercase tracking-wider shadow-lg transition-all"
-        >
-          ← APPOSITORY // AURORA
-        </a>
-      )}
 
       {/* Main Aurora Glass Container */}
       <div className="max-w-5xl mx-auto space-y-10 relative z-10">
@@ -159,6 +154,8 @@ export const AuroraUIWebsite: React.FC<{ isStandalone?: boolean }> = ({
           </div>
         </section>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="aurora-ui" />
     </div>
   );
 };

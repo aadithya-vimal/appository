@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Compass, Shield } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const PolishedMetalSculptureWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#080C14] text-[#F1F5F9] font-sans selection:bg-[#38BDF8] selection:text-black overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-white to-[#CBD5E1] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-[#38BDF8] transition-all shadow-[0_0_20px_rgba(255,255,255,0.7)]"
-        >
-          ← APPOSITORY // CLOUD-GATE-MIRROR
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#080C14] text-[#F1F5F9] font-sans selection:bg-[#38BDF8] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="polished-metal" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Seamless mirror-polished curvature reflections */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const PolishedMetalSculptureWebsite: React.FC<{ isStandalone?: boolean }>
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-white/10 pt-6 flex flex-wrap justify-between text-xs font-mono text-slate-400 uppercase tracking-widest font-bold">
-          <span>SURFACE ROUGHNESS RA LESS THAN 0.05 MICRONS // OPTICAL GRADE MIRROR</span>
-          <span>THE SKY IS BROUGHT DOWN TO THE EARTH</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="polished-metal" footerNote={"SURFACE ROUGHNESS RA LESS THAN 0.05 MICRONS // OPTICAL GRADE MIRROR THE SKY IS BROUGHT DOWN TO THE EARTH"} />
     </div>
   );
 };

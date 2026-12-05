@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, CheckCircle, Clock, Zap, Target, BookOpen, Sparkles, Moon, Sun } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface FocusTask {
   id: string;
   title: string;
@@ -38,13 +39,15 @@ export const FlowStateProductivityWorkspaceWebsite: React.FC<{ isStandalone?: bo
   };
 
   return (
-    <div className="min-h-screen bg-[#0F1117] text-slate-200 font-sans selection:bg-emerald-500 selection:text-black text-xs">
+    <div className="relative min-h-screen bg-[#0F1117] text-slate-200 font-sans selection:bg-emerald-500 selection:text-black text-xs overflow-x-clip">
+      <ThemeNavbar slug="productivity" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-[#141720]/90 backdrop-blur-md border-b border-slate-800 px-6 py-4">
+      <header className=" bg-[#141720]/90 backdrop-blur-md border-b border-slate-800 px-6 py-4">
         <div className="max-w-4xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-emerald-400 font-semibold text-xs border border-emerald-500/20 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -152,9 +155,8 @@ export const FlowStateProductivityWorkspaceWebsite: React.FC<{ isStandalone?: bo
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-slate-800 py-6 px-6 text-center text-slate-500">
-        <p>FlowState Workspace • Distraction-Free Deep Productivity • Theme: Productivity</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="productivity" footerNote={"FlowState Workspace • Distraction-Free Deep Productivity • Theme: Productivity"} />
     </div>
   );
 };

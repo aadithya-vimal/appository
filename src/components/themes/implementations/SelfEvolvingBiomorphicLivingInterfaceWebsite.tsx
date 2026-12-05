@@ -1,12 +1,15 @@
 import React, { useState } from 'react';
 import { Sparkles, Dna, Activity, RefreshCw, Layers, Compass, Wind } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SelfEvolvingBiomorphicLivingInterfaceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [generationCount, setGenerationCount] = useState(148);
   const [entropyLevel, setEntropyLevel] = useState(12);
 
   return (
-    <div className={`min-h-screen bg-[#070D0B] text-[#D8E8E2] font-sans selection:bg-[#10B981] selection:text-black ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#070D0B] text-[#D8E8E2] font-sans selection:bg-[#10B981] selection:text-black ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="living-interface" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
       <header className="border-b border-emerald-900/40 bg-[#0E1A16] px-6 py-4 flex justify-between items-center">
         <div className="flex items-center gap-3">
@@ -49,9 +52,8 @@ export const SelfEvolvingBiomorphicLivingInterfaceWebsite: React.FC<{ isStandalo
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-emerald-900/40 bg-[#0E1A16] py-4 text-center text-xs text-slate-500 font-mono">
-        &copy; 2026 Biomorphic Digital Organisms &bull; Genetic Algorithm Canvas Specification
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="living-interface" footerNote={"© 2026 Biomorphic Digital Organisms · Genetic Algorithm Canvas Specification"} />
     </div>
   );
 };

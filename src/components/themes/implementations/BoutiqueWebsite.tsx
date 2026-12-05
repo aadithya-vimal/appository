@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { ShoppingBag, Sparkles, Heart } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const BoutiqueWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [activeCategory, setActiveCategory] = useState("all");
@@ -30,15 +31,9 @@ export const BoutiqueWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStanda
   ];
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF7F2] text-[#292621] font-serif selection:bg-[#B89B72] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#292621] text-[#FAF7F2] text-[10px] font-sans uppercase tracking-[0.25em] hover:bg-[#786953] transition-all shadow-md"
-        >
-          ← APPOSITORY // BOUTIQUE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF7F2] text-[#292621] font-serif selection:bg-[#B89B72] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="boutique" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       <div className="max-w-4xl mx-auto space-y-16">
         <header className="border-b border-[#E6DEC8] pb-10 text-center space-y-4">
@@ -75,12 +70,9 @@ export const BoutiqueWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStanda
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#E6DEC8] pt-8 flex flex-wrap justify-between items-center text-xs font-sans text-[#8C7A60] uppercase tracking-widest">
-          <span>7 Rue des Rosiers, 75004 Paris</span>
-          <span>Mercredi au Samedi · 11:00 — 19:30</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="boutique" footerNote={"7 Rue des Rosiers, 75004 Paris Mercredi au Samedi · 11:00 — 19:30"} />
     </div>
   );
 };

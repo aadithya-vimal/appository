@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Gamepad2, Sparkles, Compass, Tv, Zap } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ArcadeCrtScanlinesWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#05040B] text-[#EDE9FE] font-mono selection:bg-[#EC4899] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#EC4899] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-[#06B6D4] hover:text-black transition-all shadow-[0_0_20px_#EC4899]"
-        >
-          ← APPOSITORY // 240P-ARCADE-SCANLINE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#05040B] text-[#EDE9FE] font-mono selection:bg-[#EC4899] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="scanlines" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* 240p CRT scanline container */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -75,12 +70,9 @@ export const ArcadeCrtScanlinesWebsite: React.FC<{ isStandalone?: boolean }> = (
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-pink-950 pt-6 flex flex-wrap justify-between text-xs font-mono text-pink-400/50 uppercase tracking-widest font-bold">
-          <span>NANAO MS9 29-INCH ARCADE CHASSIS SPECIFICATION // JAPAN</span>
-          <span>THE AUTHENTIC VISUAL EXPERIENCE OF 90S ARCADE GAMING</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="scanlines" footerNote={"NANAO MS9 29-INCH ARCADE CHASSIS SPECIFICATION // JAPAN THE AUTHENTIC VISUAL EXPERIENCE OF 90S ARCADE GAMING"} />
     </div>
   );
 };

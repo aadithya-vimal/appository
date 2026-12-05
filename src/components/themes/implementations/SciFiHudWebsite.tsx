@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Crosshair, Shield, Navigation, Target } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SciFiHudWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [locked, setLocked] = useState(true);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#020907] text-[#00FF7F] font-mono selection:bg-[#00FF7F] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#00FF7F] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_15px_rgba(0,255,127,0.5)]"
-        >
-          ← APPOSITORY // TACTICAL-HUD
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#020907] text-[#00FF7F] font-mono selection:bg-[#00FF7F] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="sci-fi-hud" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Cockpit HUD reticle lines */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(0,255,127,0.05)_0%,transparent_60%)] pointer-events-none" />
@@ -74,12 +69,9 @@ export const SciFiHudWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStanda
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#00FF7F]/30 pt-4 flex flex-wrap justify-between text-xs text-[#00FF7F]/50 uppercase tracking-widest font-bold">
-          <span>MASTER ARM: ARMED (SIMULATION MODE)</span>
-          <span>EJECTION SEAT: ARMED &amp; SEQUENCED</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="sci-fi-hud" footerNote={"MASTER ARM: ARMED (SIMULATION MODE) EJECTION SEAT: ARMED & SEQUENCED"} />
     </div>
   );
 };

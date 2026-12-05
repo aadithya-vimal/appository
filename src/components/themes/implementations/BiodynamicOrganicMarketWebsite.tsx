@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Sprout, Sun, Droplets, CheckCircle2, ShieldCheck, ShoppingCart, Calendar, Heart } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface HarvestProduce {
   name: string;
   variety: string;
@@ -23,13 +24,15 @@ export const BiodynamicOrganicMarketWebsite: React.FC<{ isStandalone?: boolean }
   isStandalone = false,
 }) => {
   return (
-    <div className="min-h-screen bg-[#f7f9f4] text-slate-800 font-sans selection:bg-emerald-200">
+    <div className="relative min-h-screen bg-[#f7f9f4] text-slate-800 font-sans selection:bg-emerald-200 overflow-x-clip">
+      <ThemeNavbar slug="organic-food" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Header */}
-      <header className="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-emerald-900/10 px-8 py-4">
+      <header className=" bg-white/95 backdrop-blur border-b border-emerald-900/10 px-8 py-4">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-900 text-xs font-semibold border border-emerald-200 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -101,6 +104,8 @@ export const BiodynamicOrganicMarketWebsite: React.FC<{ isStandalone?: boolean }
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="organic-food" />
     </div>
   );
 };

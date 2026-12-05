@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Radio, Star, Music } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface Retro50sWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const Retro50sWebsite: React.FC<Retro50sWebsiteProps> = ({ isStandalone =
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#183B3B] text-[#FFF] font-sans selection:bg-[#FF4D6D] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#FF4D6D] text-white text-xs font-black uppercase tracking-wider hover:bg-white hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // 50S-DINER
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#183B3B] text-[#FFF] font-sans selection:bg-[#FF4D6D] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="retro-50s" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-8">
         <header className="p-8 sm:p-12 rounded-[36px] bg-[#4ECDC4] border-6 border-white shadow-[12px_12px_0px_#FF4D6D] space-y-4 text-center">
@@ -55,6 +50,8 @@ export const Retro50sWebsite: React.FC<Retro50sWebsiteProps> = ({ isStandalone =
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="retro-50s" />
     </div>
   );
 };

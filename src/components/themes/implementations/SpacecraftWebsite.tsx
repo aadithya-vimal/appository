@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Rocket, Orbit, Fuel, Gauge, AlertCircle } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SpacecraftWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
@@ -22,16 +23,10 @@ export const SpacecraftWebsite: React.FC<{ isStandalone?: boolean }> = ({
   };
 
   return (
-    <div className="relative min-h-screen w-full bg-[#02040A] text-[#E0F2FE] font-mono selection:bg-[#00F0FF] selection:text-black overflow-x-hidden text-left p-4 sm:p-8">
+    <div className="relative min-h-screen w-full bg-[#02040A] text-[#E0F2FE] font-mono selection:bg-[#00F0FF] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="spacecraft" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-8">
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#081220] border border-[#00F0FF] text-[#00F0FF] text-xs font-bold uppercase tracking-wider rounded shadow-[0_0_12px_rgba(0,240,255,0.4)] transition-all"
-        >
-          ← APPOSITORY // AVIONICS
-        </a>
-      )}
 
       {/* Main Orbital Flight Deck Container */}
       <div className="max-w-5xl mx-auto space-y-6 relative z-10">
@@ -159,6 +154,8 @@ export const SpacecraftWebsite: React.FC<{ isStandalone?: boolean }> = ({
           </div>
         </section>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="spacecraft" />
     </div>
   );
 };

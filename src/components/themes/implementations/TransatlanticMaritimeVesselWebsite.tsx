@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Anchor, Compass, Waves, Navigation, Shield, Wind, Ship } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface MaritimeVessel {
   mmsi: string;
   name: string;
@@ -28,13 +29,15 @@ export const TransatlanticMaritimeVesselWebsite: React.FC<{ isStandalone?: boole
   const [selectedVessel, setSelectedVessel] = useState<MaritimeVessel>(FLEET[0]);
 
   return (
-    <div className="min-h-screen bg-[#070e17] text-slate-200 font-mono selection:bg-cyan-500 selection:text-black text-xs">
+    <div className="relative min-h-screen bg-[#070e17] text-slate-200 font-mono selection:bg-cyan-500 selection:text-black text-xs overflow-x-clip">
+      <ThemeNavbar slug="maritime" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top AIS Tracking Header */}
-      <header className="sticky top-0 z-50 bg-[#0c1726] border-b border-cyan-900/40 px-6 py-3">
+      <header className=" bg-[#0c1726] border-b border-cyan-900/40 px-6 py-3">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1 rounded bg-slate-800 hover:bg-slate-700 text-cyan-400 font-bold border border-cyan-500/20 transition-colors"
             >
               <ArrowLeft size={13} /> Back
@@ -140,6 +143,8 @@ export const TransatlanticMaritimeVesselWebsite: React.FC<{ isStandalone?: boole
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="maritime" />
     </div>
   );
 };

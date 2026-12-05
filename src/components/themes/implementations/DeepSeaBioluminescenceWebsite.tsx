@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Droplets, Compass, Waves, Eye } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const DeepSeaBioluminescenceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#01060D] text-[#E0F2FE] font-mono selection:bg-[#22D3EE] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#22D3EE] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_#22D3EE]"
-        >
-          ← APPOSITORY // MBARI-HADAL-ABYSS
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#01060D] text-[#E0F2FE] font-mono selection:bg-[#22D3EE] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="bioluminescent" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Deep sea bioluminescent flash atmosphere */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -82,12 +77,9 @@ export const DeepSeaBioluminescenceWebsite: React.FC<{ isStandalone?: boolean }>
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-cyan-950 pt-6 flex flex-wrap justify-between text-xs font-mono text-cyan-500/50 uppercase tracking-widest font-bold">
-          <span>MONTEREY BAY AQUARIUM RESEARCH INSTITUTE ROV DOC RICKETTS</span>
-          <span>THE LARGEST LIVING SPACE ON EARTH IS ILLUMINATED BY LIVING LIGHT</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="bioluminescent" footerNote={"MONTEREY BAY AQUARIUM RESEARCH INSTITUTE ROV DOC RICKETTS THE LARGEST LIVING SPACE ON EARTH IS ILLUMINATED BY LIVING LIGHT"} />
     </div>
   );
 };

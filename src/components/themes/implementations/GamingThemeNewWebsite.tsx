@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Swords, Shield, Heart, Trophy, Zap } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface GamingThemeNewWebsiteProps {
   isStandalone?: boolean;
 }
@@ -13,15 +14,9 @@ export const GamingThemeNewWebsite: React.FC<GamingThemeNewWebsiteProps> = ({ is
   const [hp, setHp] = useState(88);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0B061A] text-[#F3E8FF] font-mono selection:bg-[#A855F7] selection:text-white overflow-x-hidden text-left p-4 sm:p-8">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-black text-[#A855F7] border border-[#A855F7] text-xs font-bold uppercase tracking-wider hover:bg-[#A855F7] hover:text-black transition-all shadow-[0_0_15px_#A855F7]"
-        >
-          ← APPOSITORY // ESPORTS-HUD
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0B061A] text-[#F3E8FF] font-mono selection:bg-[#A855F7] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="gaming" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-8">
 
       <div className="max-w-5xl mx-auto space-y-6">
         <header className="p-6 rounded-2xl bg-[#170C36] border-2 border-[#A855F7] shadow-[0_0_35px_rgba(168,85,247,0.3)] flex flex-wrap items-center justify-between gap-4">
@@ -65,6 +60,8 @@ export const GamingThemeNewWebsite: React.FC<GamingThemeNewWebsiteProps> = ({ is
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="gaming" />
     </div>
   );
 };

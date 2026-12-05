@@ -3,19 +3,14 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Maximize2, Layers } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ArchitecturalLuxuryWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   return (
-    <div className="relative min-h-screen w-full bg-[#EAE8E3] text-[#1E1D1A] font-mono selection:bg-[#1E1D1A] selection:text-[#EAE8E3] overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#1E1D1A] text-[#EAE8E3] text-[10px] uppercase tracking-[0.25em] hover:bg-neutral-700 transition-all shadow-md"
-        >
-          ← APPOSITORY // ARCH-LUX
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#EAE8E3] text-[#1E1D1A] font-mono selection:bg-[#1E1D1A] selection:text-[#EAE8E3] overflow-x-clip text-left">
+      <ThemeNavbar slug="architectural-luxury" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       <div className="max-w-4xl mx-auto space-y-16">
         <header className="border-b-2 border-[#1E1D1A] pb-10 space-y-4">
@@ -64,6 +59,8 @@ export const ArchitecturalLuxuryWebsite: React.FC<{ isStandalone?: boolean }> = 
           <span>Orientation: 18° South-Southwest</span>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="architectural-luxury" />
     </div>
   );
 };

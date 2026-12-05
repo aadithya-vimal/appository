@@ -3,20 +3,23 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, BookOpen, Clock, Volume2, Share2, Bookmark, Sparkles, Feather } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const EducationalEssayReviewMagazineWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
   const [isPlayingAudio, setIsPlayingAudio] = useState(false);
 
   return (
-    <div className="min-h-screen bg-[#faf8f5] text-slate-800 font-serif selection:bg-amber-100">
+    <div className="relative min-h-screen bg-[#faf8f5] text-slate-800 font-serif selection:bg-amber-100 overflow-x-clip">
+      <ThemeNavbar slug="educational-editorial" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Editorial Masthead */}
-      <header className="border-b border-slate-200 bg-white/80 backdrop-blur sticky top-0 z-50 px-8 py-4 font-sans">
+      <header className="border-b border-slate-200 bg-white/80 backdrop-blur px-8 py-4 font-sans">
         <div className="max-w-4xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -81,6 +84,8 @@ export const EducationalEssayReviewMagazineWebsite: React.FC<{ isStandalone?: bo
           </p>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="educational-editorial" />
     </div>
   );
 };

@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { AlertTriangle, Flame, ShieldAlert, Radio, Volume2 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MeltdownSystemFailureWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#120202] text-[#FEE2E2] font-mono selection:bg-[#DC2626] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#DC2626] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white hover:text-black transition-all shadow-[0_0_25px_#DC2626] animate-pulse"
-        >
-          ← APPOSITORY // CORE-MELTDOWN-ALARM
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#120202] text-[#FEE2E2] font-mono selection:bg-[#DC2626] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="system-failure" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Flashing nuclear SCRAM emergency container */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -78,12 +73,9 @@ export const MeltdownSystemFailureWebsite: React.FC<{ isStandalone?: boolean }> 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-red-900 pt-6 flex flex-wrap justify-between text-xs font-mono text-red-500/60 uppercase tracking-widest font-bold">
-          <span>INTERNATIONAL ATOMIC ENERGY AGENCY (IAEA) EMERGENCY BROADCAST</span>
-          <span>ALL PERSONNEL REPORT TO SECURE FALLOUT SHELTERS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="system-failure" footerNote={"INTERNATIONAL ATOMIC ENERGY AGENCY (IAEA) EMERGENCY BROADCAST ALL PERSONNEL REPORT TO SECURE FALLOUT SHELTERS"} />
     </div>
   );
 };

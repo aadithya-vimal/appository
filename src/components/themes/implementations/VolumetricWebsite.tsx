@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Box, Layers, Maximize2, Sparkles } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const VolumetricWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#060913] text-[#D8E6F8] font-mono selection:bg-[#3B82F6] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#3B82F6] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-blue-600 transition-all shadow-md"
-        >
-          ← APPOSITORY // VOXEL-3D
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#060913] text-[#D8E6F8] font-mono selection:bg-[#3B82F6] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="volumetric" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border border-blue-900/40 rounded-3xl bg-[#0B1124] p-8 space-y-4 shadow-2xl">
@@ -74,12 +69,9 @@ export const VolumetricWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStan
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-blue-900/30 pt-4 flex flex-wrap justify-between text-xs text-slate-500 uppercase tracking-widest font-bold">
-          <span>SPATIAL COMPUTING BENCHMARK: ISO-VOLUMETRIC</span>
-          <span>CHAMBER PRESSURE: HELIUM PURGED ATMOSPHERE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="volumetric" footerNote={"SPATIAL COMPUTING BENCHMARK: ISO-VOLUMETRIC CHAMBER PRESSURE: HELIUM PURGED ATMOSPHERE"} />
     </div>
   );
 };

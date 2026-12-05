@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Disc, RotateCcw, Clock, Sparkles } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MechanicalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [woundHours, setWoundHours] = useState(64);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0D0F13] text-[#DCE2EA] font-mono selection:bg-[#1E40AF] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#1E40AF] text-white text-[10px] uppercase tracking-[0.25em] font-bold hover:bg-blue-600 transition-all shadow-md"
-        >
-          ← APPOSITORY // HOROLOGY
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0D0F13] text-[#DCE2EA] font-mono selection:bg-[#1E40AF] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="mechanical" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Mechanical circular gear lines */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_40%,rgba(30,64,175,0.08)_0%,transparent_60%)] pointer-events-none" />
@@ -90,12 +85,9 @@ export const MechanicalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStan
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-800 pt-4 flex flex-wrap justify-between text-xs text-slate-500 uppercase tracking-widest">
-          <span>Poinçon de Genève Certified</span>
-          <span>Individual Serial: No. 14 / 25</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="mechanical" footerNote={"Poinçon de Genève Certified Individual Serial: No. 14 / 25"} />
     </div>
   );
 };

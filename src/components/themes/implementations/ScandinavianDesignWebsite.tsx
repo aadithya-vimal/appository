@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Sun, Wind, Sparkles } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ScandinavianDesignWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const ScandinavianDesignWebsite: React.FC<ScandinavianDesignWebsiteProps>
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#EFECE6] text-[#292623] font-sans selection:bg-[#C9C3B6] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#292623] text-[#EFECE6] text-xs font-sans uppercase tracking-widest hover:bg-black transition-all shadow-md"
-        >
-          ← APPOSITORY // DANISH-MODERN
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#EFECE6] text-[#292623] font-sans selection:bg-[#C9C3B6] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="scandinavian" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-b border-[#D5CFCE] pb-8 space-y-4 text-center">
@@ -53,6 +48,8 @@ export const ScandinavianDesignWebsite: React.FC<ScandinavianDesignWebsiteProps>
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="scandinavian" />
     </div>
   );
 };

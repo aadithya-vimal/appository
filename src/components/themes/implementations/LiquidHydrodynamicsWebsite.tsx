@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Droplets, Sparkles, Compass, Waves } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const LiquidHydrodynamicsWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#030A14] text-[#E0F2FE] font-mono selection:bg-[#38BDF8] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#38BDF8] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_#38BDF8]"
-        >
-          ← APPOSITORY // EDGERTON-MILK-DROP
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#030A14] text-[#E0F2FE] font-mono selection:bg-[#38BDF8] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="liquid" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* High-speed liquid splash container */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -75,12 +70,9 @@ export const LiquidHydrodynamicsWebsite: React.FC<{ isStandalone?: boolean }> = 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-blue-950 pt-6 flex flex-wrap justify-between text-xs font-mono text-blue-400/50 uppercase tracking-widest font-bold">
-          <span>MIT STANES EXPERIMENTAL STROBE PHOTOGRAPHY LABORATORY</span>
-          <span>SEEING THE UNSEEN SPLENDOR OF EVERYDAY FLUID MOTION</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="liquid" footerNote={"MIT STANES EXPERIMENTAL STROBE PHOTOGRAPHY LABORATORY SEEING THE UNSEEN SPLENDOR OF EVERYDAY FLUID MOTION"} />
     </div>
   );
 };

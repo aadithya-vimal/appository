@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Edit3, Compass } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const CharcoalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#1A1A1C] text-[#EDEAE4] font-serif selection:bg-[#48484A] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#48484A] text-white text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-white hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // WILLOW-CHARCOAL
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#1A1A1C] text-[#EDEAE4] font-serif selection:bg-[#48484A] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="charcoal" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Textured paper grain & carbon smudges */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const CharcoalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStanda
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-neutral-700 pt-6 flex flex-wrap justify-between text-xs font-sans text-neutral-500 uppercase tracking-widest font-bold">
-          <span>ATELIER DES BEAUX-ARTS LIFE DRAWING SESSION</span>
-          <span>MATTE WORKABLE FIXATIVE APPLIED // NON-YELLOWING</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="charcoal" footerNote={"ATELIER DES BEAUX-ARTS LIFE DRAWING SESSION MATTE WORKABLE FIXATIVE APPLIED // NON-YELLOWING"} />
     </div>
   );
 };

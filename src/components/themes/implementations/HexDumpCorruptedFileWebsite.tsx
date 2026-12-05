@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Terminal, AlertTriangle, ShieldAlert, Sparkles } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const HexDumpCorruptedFileWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#03060D] text-[#EDE9FE] font-mono selection:bg-[#EF4444] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#EF4444] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white hover:text-black transition-all shadow-[0_0_20px_#EF4444]"
-        >
-          ← APPOSITORY // HEX-CORRUPT-DUMP
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#03060D] text-[#EDE9FE] font-mono selection:bg-[#EF4444] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="corrupted" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Hex editor file corruption container */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -79,12 +74,9 @@ export const HexDumpCorruptedFileWebsite: React.FC<{ isStandalone?: boolean }> =
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-red-950 pt-6 flex flex-wrap justify-between text-xs font-mono text-red-500/50 uppercase tracking-widest font-bold">
-          <span>FATAL DISK I/O ERROR ON SECTOR 492019 // ECC CORRECTION FAILED</span>
-          <span>BINARY DATA INTEGRITY COMPROMISED</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="corrupted" footerNote={"FATAL DISK I/O ERROR ON SECTOR 492019 // ECC CORRECTION FAILED BINARY DATA INTEGRITY COMPROMISED"} />
     </div>
   );
 };

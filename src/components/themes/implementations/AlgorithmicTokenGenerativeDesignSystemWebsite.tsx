@@ -1,13 +1,16 @@
 import React, { useState } from 'react';
 import { Sparkles, Sliders, RefreshCw, Layers, Code2, Palette, Check, ShieldCheck } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const AlgorithmicTokenGenerativeDesignSystemWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [primaryHue, setPrimaryHue] = useState(260);
   const [baseRadius, setBaseRadius] = useState(16);
   const [contrastRatio, setContrastRatio] = useState(7.5);
 
   return (
-    <div className={`min-h-screen bg-[#0C0B12] text-[#E7E4F2] font-sans selection:bg-[#7C3AED] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#0C0B12] text-[#E7E4F2] font-sans selection:bg-[#7C3AED] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="generative-design-system" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
       <header className="border-b border-[#2E2744] bg-[#141220] px-6 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
         <div className="flex items-center gap-3">
@@ -119,9 +122,8 @@ export const AlgorithmicTokenGenerativeDesignSystemWebsite: React.FC<{ isStandal
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-[#2E2744] bg-[#141220] py-6 text-center text-xs text-slate-500 font-mono">
-        &copy; 2026 Algorithmic Generative Design Systems &bull; Design Tokens Community Group (DTCG) Compliant &bull; Theme 716 / 716
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="generative-design-system" footerNote={"© 2026 Algorithmic Generative Design Systems · Design Tokens Community Group (DTCG) Compliant · Theme 716 / 716"} />
     </div>
   );
 };

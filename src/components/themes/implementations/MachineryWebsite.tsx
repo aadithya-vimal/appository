@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Gauge, Shield, AlertTriangle, Disc, Flame } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MachineryWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [throttle, setThrottle] = useState(72);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#111111] text-[#E0E0E0] font-mono selection:bg-[#FFB300] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#FFB300] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // MACHINERY
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#111111] text-[#E0E0E0] font-mono selection:bg-[#FFB300] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="machinery" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-4 border-[#FFB300] bg-[#1C1C1C] p-8 space-y-4 shadow-[8px_8px_0px_#000]">
@@ -99,12 +94,9 @@ export const MachineryWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStand
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-neutral-800 pt-4 flex flex-wrap justify-between text-xs text-neutral-500 uppercase tracking-widest font-bold">
-          <span>CAN-BUS PROTOCOL: SAE J1939</span>
-          <span>EMISSIONS: EPA TIER 4 FINAL / EU STAGE V</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="machinery" footerNote={"CAN-BUS PROTOCOL: SAE J1939 EMISSIONS: EPA TIER 4 FINAL / EU STAGE V"} />
     </div>
   );
 };

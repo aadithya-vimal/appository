@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Book, MapPin, Sparkles } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const LeatherJournalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#18110D] text-[#EFE4D6] font-serif selection:bg-[#C59B27] selection:text-black overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#C59B27] text-black text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // TRAVELERS-NOTEBOOK
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#18110D] text-[#EFE4D6] font-serif selection:bg-[#C59B27] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="journal" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Vegetable-tanned raw leather patina */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const LeatherJournalWebsite: React.FC<{ isStandalone?: boolean }> = ({ is
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#3D2614] pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-bold">
-          <span>FOR ALL THE TRAVELERS WHO HAVE A FREE SPIRIT // TOKYO DESIGN</span>
-          <span>THE MORE YOU USE IT, THE MORE IT BECOMES YOURS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="journal" footerNote={"FOR ALL THE TRAVELERS WHO HAVE A FREE SPIRIT // TOKYO DESIGN THE MORE YOU USE IT, THE MORE IT BECOMES YOURS"} />
     </div>
   );
 };

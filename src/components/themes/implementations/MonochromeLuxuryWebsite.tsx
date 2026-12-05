@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Diamond, Crown, Sparkles, Shield } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface MonochromeLuxuryWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const MonochromeLuxuryWebsite: React.FC<MonochromeLuxuryWebsiteProps> = (
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0A0A0A] text-[#FFFFFF] font-serif selection:bg-[#FFFFFF] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-white text-black text-xs font-sans uppercase tracking-widest hover:bg-neutral-300 transition-all shadow-md"
-        >
-          ← APPOSITORY // MONO-LUXURY
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0A0A0A] text-[#FFFFFF] font-serif selection:bg-[#FFFFFF] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="monochrome-luxury" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-b border-white/20 pb-8 space-y-4 text-center">
@@ -53,6 +48,8 @@ export const MonochromeLuxuryWebsite: React.FC<MonochromeLuxuryWebsiteProps> = (
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="monochrome-luxury" />
     </div>
   );
 };

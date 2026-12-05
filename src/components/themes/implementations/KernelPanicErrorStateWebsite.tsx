@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { AlertOctagon, Terminal, ShieldAlert, RotateCcw } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const KernelPanicErrorStateWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0000AA] text-[#FFFFFF] font-mono selection:bg-[#FFFFFF] selection:text-[#0000AA] overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-white text-[#0000AA] text-[10px] uppercase tracking-[0.2em] font-black hover:bg-neutral-200 transition-all shadow-md"
-        >
-          ← APPOSITORY // KERNEL-PANIC-BSOD
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0000AA] text-[#FFFFFF] font-mono selection:bg-[#FFFFFF] selection:text-[#0000AA] overflow-x-clip text-left">
+      <ThemeNavbar slug="error-state" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Classic BSOD / Kernel panic console */}
       <div className="max-w-4xl mx-auto space-y-10">
@@ -54,12 +49,9 @@ export const KernelPanicErrorStateWebsite: React.FC<{ isStandalone?: boolean }> 
           <div>Physical memory dump complete.</div>
           <div className="text-cyan-300">Contact your system administrator or technical support group for further assistance.</div>
         </div>
-
-        <footer className="border-t border-white/40 pt-6 flex flex-wrap justify-between text-xs text-neutral-300 uppercase tracking-widest font-bold">
-          <span>SYSTEM HALTED // POWER CYCLE REQUIRED</span>
-          <span>MEMORY DUMP LOG: /VAR/LOG/CORE.4920</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="error-state" footerNote={"SYSTEM HALTED // POWER CYCLE REQUIRED MEMORY DUMP LOG: /VAR/LOG/CORE.4920"} />
     </div>
   );
 };

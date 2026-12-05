@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Flame, ShieldAlert, Zap } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const PunkDesignWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#E5E5E5] text-black font-mono selection:bg-[#FFF000] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#FF007F] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-black transition-all shadow-[0_0_15px_rgba(255,0,127,0.7)] rotate-[-3deg]"
-        >
-          ← APPOSITORY // JAMIE-REID-77
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#E5E5E5] text-black font-mono selection:bg-[#FFF000] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="punk-design" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Xerox toner grit and torn paper */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -69,12 +64,9 @@ export const PunkDesignWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStan
             </div>
           ))}
         </div>
-
-        <footer className="border-t-4 border-black pt-6 flex flex-wrap justify-between text-xs text-black uppercase tracking-widest font-black">
-          <span>NO FUTURE FOR YOU // RAW DIY INDEPENDENCE</span>
-          <span>PRINTED ON CHEAP PHOTOCOPIERS AT MIDNIGHT</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="punk-design" footerNote={"NO FUTURE FOR YOU // RAW DIY INDEPENDENCE PRINTED ON CHEAP PHOTOCOPIERS AT MIDNIGHT"} />
     </div>
   );
 };

@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Camera, Eye, ArrowRight, Sparkles } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface MonochromeFashionWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const MonochromeFashionWebsite: React.FC<MonochromeFashionWebsiteProps> =
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#000000] font-sans selection:bg-[#000000] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-black text-white text-xs font-mono uppercase tracking-widest hover:bg-neutral-800 transition-all shadow-md"
-        >
-          ← APPOSITORY // MONO-PARIS
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#000000] font-sans selection:bg-[#000000] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="monochrome-fashion" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-b-2 border-black pb-8 space-y-4 text-center">
@@ -53,6 +48,8 @@ export const MonochromeFashionWebsite: React.FC<MonochromeFashionWebsiteProps> =
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="monochrome-fashion" />
     </div>
   );
 };

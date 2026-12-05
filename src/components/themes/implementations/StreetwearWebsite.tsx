@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Tag, Sparkles, Clock, Flame, ShoppingBag } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface StreetwearWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const StreetwearWebsite: React.FC<StreetwearWebsiteProps> = ({ isStandalo
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#000000] text-[#FFFFFF] font-mono selection:bg-[#FFE600] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#FFE600] text-black text-xs font-black uppercase tracking-wider hover:bg-white transition-all shadow-[4px_4px_0px_#FFF]"
-        >
-          ← APPOSITORY // DROP-ZONE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#000000] text-[#FFFFFF] font-mono selection:bg-[#FFE600] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="streetwear" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-8">
         <header className="p-8 sm:p-12 bg-[#111111] border-4 border-white shadow-[12px_12px_0px_#FFE600] space-y-4">
@@ -54,6 +49,8 @@ export const StreetwearWebsite: React.FC<StreetwearWebsiteProps> = ({ isStandalo
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="streetwear" />
     </div>
   );
 };

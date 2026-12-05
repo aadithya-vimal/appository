@@ -2,20 +2,15 @@
 
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const NewWaveTypographyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-black font-sans selection:bg-[#FF007F] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#FF007F] text-white text-[10px] font-mono uppercase tracking-[0.2em] font-black hover:bg-black transition-all shadow-md rotate-[-2deg]"
-        >
-          ← APPOSITORY // WEINGART-NEW-WAVE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-black font-sans selection:bg-[#FF007F] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="new-wave" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Stepped rules & halftone pattern */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -65,12 +60,9 @@ export const NewWaveTypographyWebsite: React.FC<{ isStandalone?: boolean }> = ({
             </div>
           ))}
         </div>
-
-        <footer className="border-t-4 border-black pt-6 flex flex-wrap justify-between text-xs font-mono text-black uppercase tracking-widest font-black">
-          <span>THE SWISS PUNK TYPOGRAPHY EXPLOSION</span>
-          <span>RULES ARE MADE TO BE SYSTEMATICALLY DECONSTRUCTED</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="new-wave" footerNote={"THE SWISS PUNK TYPOGRAPHY EXPLOSION RULES ARE MADE TO BE SYSTEMATICALLY DECONSTRUCTED"} />
     </div>
   );
 };

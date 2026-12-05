@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Orbit, Sparkles, Radio } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SciFiWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [warpFactor, setWarpFactor] = useState(6.4);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#000000] text-[#FF9900] font-mono selection:bg-[#FF9900] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#FF9900] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // LCARS-SCIFI
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#000000] text-[#FF9900] font-mono selection:bg-[#FF9900] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="sci-fi" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-6">
         {/* Curved LCARS Style Header */}
@@ -71,12 +66,9 @@ export const SciFiWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalon
           <div className="h-6 rounded-full bg-[#CC6699]" />
           <div className="h-6 rounded-full bg-[#9999CC]" />
         </div>
-
-        <footer className="border-t border-[#FF9900]/20 pt-4 flex justify-between text-xs text-[#FF9900]/60">
-          <span>LCARS COMPUTER PROTOCOL 24.2</span>
-          <span>COMMAND ACCESS: GRANTED</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="sci-fi" footerNote={"LCARS COMPUTER PROTOCOL 24.2 COMMAND ACCESS: GRANTED"} />
     </div>
   );
 };

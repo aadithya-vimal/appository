@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Droplets, Heart, Sun } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const BeautyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FDFBF7] text-[#2D2625] font-serif selection:bg-[#E8C5C8] selection:text-[#2D2625] overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#E8C5C8] text-[#2D2625] text-[10px] font-sans uppercase tracking-[0.2em] font-bold hover:bg-[#2D2625] hover:text-white transition-all shadow-sm"
-        >
-          ← APPOSITORY // BOTANICAL-GLOW
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FDFBF7] text-[#2D2625] font-serif selection:bg-[#E8C5C8] selection:text-[#2D2625] overflow-x-clip text-left">
+      <ThemeNavbar slug="beauty" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border border-[#EADBCE] rounded-3xl bg-white/90 p-8 sm:p-14 space-y-6 text-center shadow-sm">
@@ -70,12 +65,9 @@ export const BeautyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalo
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#EADBCE] pt-6 flex flex-wrap justify-between text-xs font-sans text-neutral-400 uppercase tracking-widest font-bold">
-          <span>CRUELTY-FREE · LEAPING BUNNY CERTIFIED · ZERO SYNTHETIC FRAGRANCE</span>
-          <span>PACKAGED IN INFINITELY RECYCLABLE AMBER GLASS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="beauty" footerNote={"CRUELTY-FREE · LEAPING BUNNY CERTIFIED · ZERO SYNTHETIC FRAGRANCE PACKAGED IN INFINITELY RECYCLABLE AMBER GLASS"} />
     </div>
   );
 };

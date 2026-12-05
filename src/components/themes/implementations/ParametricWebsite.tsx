@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Cpu, Maximize2, Compass, Layers } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ParametricWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#080E1A] text-[#E0F2FE] font-mono selection:bg-[#0EA5E9] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#0EA5E9] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_rgba(14,165,233,0.5)]"
-        >
-          ← APPOSITORY // PARAMETRIC-GRASSHOPPER
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#080E1A] text-[#E0F2FE] font-mono selection:bg-[#0EA5E9] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="parametric" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Computational flow lines */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -75,12 +70,9 @@ export const ParametricWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStan
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-sky-900/40 pt-6 flex flex-wrap justify-between text-xs text-sky-400/60 uppercase tracking-widest font-bold">
-          <span>ALGORITHMIC DESIGN: GRASSHOPPER &amp; PYTHON KERNEL</span>
-          <span>GEOMETRIC FLUIDITY EXCEEDING EUCLIDEAN LIMITS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="parametric" footerNote={"ALGORITHMIC DESIGN: GRASSHOPPER & PYTHON KERNEL GEOMETRIC FLUIDITY EXCEEDING EUCLIDEAN LIMITS"} />
     </div>
   );
 };

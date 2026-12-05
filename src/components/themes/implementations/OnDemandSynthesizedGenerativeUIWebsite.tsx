@@ -1,12 +1,15 @@
 import React, { useState } from 'react';
 import { Sparkles, Wand2, RefreshCw, Layout, Code2, Sliders, Check } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const OnDemandSynthesizedGenerativeUIWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [prompt, setPrompt] = useState('Build a real-time financial portfolio heat-map with currency swap widget');
   const [componentType, setComponentType] = useState<'finance' | 'booking' | 'analytics'>('finance');
 
   return (
-    <div className={`min-h-screen bg-[#0D0B14] text-[#E8E6F0] font-sans selection:bg-[#8B5CF6] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#0D0B14] text-[#E8E6F0] font-sans selection:bg-[#8B5CF6] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="generative-ui" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Banner */}
       <header className="border-b border-[#2D283E] bg-[#13101E] px-6 py-4">
         <div className="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
@@ -120,9 +123,8 @@ export const OnDemandSynthesizedGenerativeUIWebsite: React.FC<{ isStandalone?: b
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-[#2D283E] bg-[#13101E] py-6 text-center text-xs text-slate-500 font-mono">
-        &copy; 2026 Generative UI Engine &bull; Zero Pre-baked Templates &bull; 100% Dynamic On-Demand
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="generative-ui" footerNote={"© 2026 Generative UI Engine · Zero Pre-baked Templates · 100% Dynamic On-Demand"} />
     </div>
   );
 };

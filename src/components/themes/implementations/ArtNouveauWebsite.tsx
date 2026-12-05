@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { Sparkles, Flower2, Leaf, Feather, ArrowRight, Heart } from "lucide-react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ArtNouveauWebsiteProps {
   isStandalone?: boolean;
 }
@@ -19,16 +20,10 @@ export const ArtNouveauWebsite: React.FC<ArtNouveauWebsiteProps> = ({ isStandalo
   ];
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F7F3E9] text-[#243320] font-serif selection:bg-[#3D5236] selection:text-[#F7F3E9] overflow-x-hidden text-left p-4 sm:p-12">
+    <div className="relative min-h-screen w-full bg-[#F7F3E9] text-[#243320] font-serif selection:bg-[#3D5236] selection:text-[#F7F3E9] overflow-x-clip text-left">
+      <ThemeNavbar slug="art-nouveau" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-4 py-2 bg-[#243320] text-[#F7F3E9] hover:bg-[#3D5236] text-xs font-sans uppercase tracking-[0.2em] rounded-full border border-[#D4AF37] transition-all shadow-md"
-        >
-          ← Appository
-        </a>
-      )}
 
       {/* Decorative Whiplash Border Container */}
       <div className="max-w-5xl mx-auto border-2 border-[#D4AF37]/60 p-4 sm:p-10 rounded-[3rem] relative shadow-[0_10px_40px_rgba(36,51,32,0.06)] bg-[#FCFAF5]">
@@ -112,6 +107,8 @@ export const ArtNouveauWebsite: React.FC<ArtNouveauWebsiteProps> = ({ isStandalo
           </div>
         </section>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="art-nouveau" />
     </div>
   );
 };

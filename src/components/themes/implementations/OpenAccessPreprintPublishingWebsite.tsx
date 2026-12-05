@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, BookOpen, Search, UploadCloud, FileText, CheckCircle, Clock, Tag } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface PreprintItem {
   id: string;
   category: string;
@@ -32,13 +33,15 @@ export const OpenAccessPreprintPublishingWebsite: React.FC<{ isStandalone?: bool
   );
 
   return (
-    <div className="min-h-screen bg-[#fbfbfd] text-slate-800 font-sans selection:bg-red-500 selection:text-white text-xs">
+    <div className="relative min-h-screen bg-[#fbfbfd] text-slate-800 font-sans selection:bg-red-500 selection:text-white text-xs overflow-x-clip">
+      <ThemeNavbar slug="scientific-publishing" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Banner */}
-      <header className="sticky top-0 z-50 bg-[#8b0000] text-white px-6 py-3 shadow-md">
+      <header className=" bg-[#8b0000] text-white px-6 py-3 shadow-md">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1 rounded bg-black/20 hover:bg-black/30 text-white font-semibold transition-colors"
             >
               <ArrowLeft size={13} /> Back
@@ -109,6 +112,8 @@ export const OpenAccessPreprintPublishingWebsite: React.FC<{ isStandalone?: bool
           ))}
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="scientific-publishing" />
     </div>
   );
 };

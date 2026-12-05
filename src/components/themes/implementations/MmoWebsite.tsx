@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Swords, Shield, Trophy, Users, Award } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MmoWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0E0F14] text-[#E2E8F0] font-sans selection:bg-[#FF8000] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#FF8000] text-black text-[10px] font-mono uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_rgba(255,128,0,0.6)]"
-        >
-          ← APPOSITORY // MYTHIC-RAID
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0E0F14] text-[#E2E8F0] font-sans selection:bg-[#FF8000] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="mmo" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-2 border-[#A335EE] rounded-3xl bg-[#161822] p-8 sm:p-14 space-y-6 shadow-2xl relative">
@@ -78,12 +73,9 @@ export const MmoWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-purple-900/50 pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-bold">
-          <span>RAID SCHEDULE: TUE/WED/THU 8:00PM - 12:00AM EST</span>
-          <span>RECRUITMENT: OPEN FOR EXCEPTIONAL RANGE DPS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="mmo" footerNote={"RAID SCHEDULE: TUE/WED/THU 8:00PM - 12:00AM EST RECRUITMENT: OPEN FOR EXCEPTIONAL RANGE DPS"} />
     </div>
   );
 };

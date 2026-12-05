@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Wine, Compass, Award, BookOpen, Clock, Globe, ShieldCheck } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface GrandCruWine {
   estate: string;
   appellation: string;
@@ -26,13 +27,15 @@ export const GrandCruTerroirWineEditorialWebsite: React.FC<{ isStandalone?: bool
   const [selectedWine, setSelectedWine] = useState<GrandCruWine>(GRAND_CRUS[0]);
 
   return (
-    <div className="min-h-screen bg-[#100b0d] text-[#f4ebed] font-serif selection:bg-[#780016] selection:text-white">
+    <div className="relative min-h-screen bg-[#100b0d] text-[#f4ebed] font-serif selection:bg-[#780016] selection:text-white overflow-x-clip">
+      <ThemeNavbar slug="wine-editorial" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Wine Review Header */}
-      <header className="sticky top-0 z-50 bg-[#170e12]/95 backdrop-blur border-b border-[#3b1c26] px-8 py-4 font-sans">
+      <header className=" bg-[#170e12]/95 backdrop-blur border-b border-[#3b1c26] px-8 py-4 font-sans">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded bg-[#24121a] hover:bg-[#331a26] text-[#e06b8b] text-xs font-semibold border border-[#4a2434] transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -117,6 +120,8 @@ export const GrandCruTerroirWineEditorialWebsite: React.FC<{ isStandalone?: bool
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="wine-editorial" />
     </div>
   );
 };

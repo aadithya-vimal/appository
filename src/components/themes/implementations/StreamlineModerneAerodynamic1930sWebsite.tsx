@@ -12,7 +12,8 @@ import {
   Flame,
   Radio
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface NineteenThirtiesProps {
   isStandalone?: boolean;
 }
@@ -23,9 +24,11 @@ export const StreamlineModerneAerodynamic1930sWebsite: React.FC<NineteenThirties
   const [selectedStreamliner, setSelectedStreamliner] = useState<"prr-s1" | "zephyr" | "coldspot">("prr-s1");
 
   return (
-    <div className={`min-h-screen bg-[#e8ecf1] text-[#1c222b] font-sans selection:bg-[#3a506b] selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#e8ecf1] text-[#1c222b] font-sans selection:bg-[#3a506b] selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="1930s" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Streamlined Header */}
-      <header className="border-b-2 border-[#1c222b] bg-[#d9e2ec] px-8 py-6 sticky top-0 z-50">
+      <header className="border-b-2 border-[#1c222b] bg-[#d9e2ec] px-8 py-6 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-full bg-[#1c222b] text-white flex items-center justify-center font-bold">
@@ -110,6 +113,8 @@ export const StreamlineModerneAerodynamic1930sWebsite: React.FC<NineteenThirties
           </aside>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="1930s" />
     </div>
   );
 };

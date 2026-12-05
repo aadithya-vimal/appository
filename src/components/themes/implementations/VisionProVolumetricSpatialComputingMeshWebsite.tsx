@@ -1,14 +1,17 @@
 import React, { useState } from 'react';
 import { Eye, Layers, Compass, Box, Sparkles, Navigation, Globe2, Radio, Maximize } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const VisionProVolumetricSpatialComputingMeshWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [immersionLevel, setImmersionLevel] = useState(75);
   const [selectedSpatialWindow, setSelectedSpatialWindow] = useState<'safari' | 'keynote' | 'mindfulness'>('safari');
 
   return (
-    <div className={`min-h-screen bg-[#000000] text-[#FFFFFF] font-sans selection:bg-[#30D158] selection:text-black ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#000000] text-[#FFFFFF] font-sans selection:bg-[#30D158] selection:text-black ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="spatial-computing" isStandalone={isStandalone} />
+      <div id="hero">
       {/* visionOS Translucent Glass Navigation Bar */}
-      <header className="border-b border-white/10 bg-white/5 backdrop-blur-2xl px-6 py-4 sticky top-0 z-30">
+      <header className="border-b border-white/10 bg-white/5 backdrop-blur-2xl px-6 py-4 ">
         <div className="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-full bg-white/10 border border-white/20 flex items-center justify-center text-white backdrop-blur-xl shadow-lg">
@@ -90,12 +93,8 @@ export const VisionProVolumetricSpatialComputingMeshWebsite: React.FC<{ isStanda
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-white/10 bg-black/40 backdrop-blur-xl py-6 text-center text-xs text-white/40">
-        <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-2">
-          <span>&copy; 2026 Spatial Computing Ecosystem &bull; Volumetric SDK</span>
-          <span>Apple Vision Pro Compatible &bull; RealityKit 4.0</span>
-        </div>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="spatial-computing" footerNote={"© 2026 Spatial Computing Ecosystem · Volumetric SDK Apple Vision Pro Compatible · RealityKit 4.0"} />
     </div>
   );
 };

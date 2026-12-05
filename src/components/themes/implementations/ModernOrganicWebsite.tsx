@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Leaf, Sun, Droplets, Wind } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ModernOrganicWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,12 +13,9 @@ export const ModernOrganicWebsite: React.FC<ModernOrganicWebsiteProps> = ({ isSt
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#EEF0E8] text-[#2C3322] font-sans selection:bg-[#7A9A5A] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a href="/" className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#2C3322] text-[#EEF0E8] text-xs uppercase tracking-widest hover:bg-black transition-all shadow-md">
-          ← APPOSITORY // ORGANIC-NOW
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#EEF0E8] text-[#2C3322] font-sans selection:bg-[#7A9A5A] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="modern-organic" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-b border-[#CDD4BC] pb-8 space-y-4">
@@ -44,6 +42,8 @@ export const ModernOrganicWebsite: React.FC<ModernOrganicWebsiteProps> = ({ isSt
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="modern-organic" />
     </div>
   );
 };

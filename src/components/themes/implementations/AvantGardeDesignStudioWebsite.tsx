@@ -12,7 +12,8 @@ import {
   Globe,
   Grid
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface DesignStudioProps {
   isStandalone?: boolean;
 }
@@ -67,9 +68,11 @@ export const AvantGardeDesignStudioWebsite: React.FC<DesignStudioProps> = ({
   ];
 
   return (
-    <div className={`min-h-screen bg-[#f8f9fa] text-neutral-900 font-sans antialiased selection:bg-neutral-900 selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#f8f9fa] text-neutral-900 font-sans antialiased selection:bg-neutral-900 selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="design-studio" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Studio Top Navigation */}
-      <header className="border-b border-neutral-300 bg-[#f8f9fa]/90 backdrop-blur sticky top-0 z-50 px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-neutral-300 bg-[#f8f9fa]/90 backdrop-blur px-6 py-4 flex items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-6 w-6 bg-neutral-900 text-white flex items-center justify-center font-serif text-sm font-black">
             V
@@ -233,14 +236,8 @@ export const AvantGardeDesignStudioWebsite: React.FC<DesignStudioProps> = ({
       </section>
 
       {/* Studio Footer */}
-      <footer className="max-w-7xl mx-auto px-6 py-12 flex flex-col sm:flex-row justify-between items-center text-xs font-mono text-neutral-500 gap-4">
-        <div>© 2026 STUDIO VOID AG // ALL RIGHTS RESERVED</div>
-        <div className="flex space-x-6">
-          <span>BAHNHOFSTRASSE 44, ZÜRICH</span>
-          <span>•</span>
-          <span>SHIBUYA-KU, TOKYO</span>
-        </div>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="design-studio" footerNote={"© 2026 STUDIO VOID AG // ALL RIGHTS RESERVED BAHNHOFSTRASSE 44, ZÜRICH • SHIBUYA-KU, TOKYO"} />
     </div>
   );
 };

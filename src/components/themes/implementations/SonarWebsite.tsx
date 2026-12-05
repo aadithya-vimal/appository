@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Radio, Compass, Volume2, ShieldAlert, Target, Waves } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SonarWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
@@ -22,19 +23,13 @@ export const SonarWebsite: React.FC<{ isStandalone?: boolean }> = ({
   };
 
   return (
-    <div className="relative min-h-screen w-full bg-[#030908] text-[#39FF14] font-mono selection:bg-[#00FF88] selection:text-black overflow-x-hidden text-left p-4 sm:p-8">
+    <div className="relative min-h-screen w-full bg-[#030908] text-[#39FF14] font-mono selection:bg-[#00FF88] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="technical" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-8">
       {/* CRT Scanline Overlay */}
       <div className="absolute inset-0 bg-[linear-gradient(rgba(0,255,136,0.03)_50%,transparent_50%)] bg-[size:100%_4px] pointer-events-none z-20" />
 
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#081510] border border-[#00FF88] text-[#00FF88] text-xs font-bold uppercase tracking-wider rounded shadow-[0_0_15px_rgba(0,255,136,0.3)] transition-all"
-        >
-          ← APPOSITORY // SONAR CONSOLE
-        </a>
-      )}
 
       {/* Submarine Sonar Tactical Workspace */}
       <div className="max-w-6xl mx-auto space-y-6 relative z-10">
@@ -166,6 +161,8 @@ export const SonarWebsite: React.FC<{ isStandalone?: boolean }> = ({
           </div>
         </section>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="technical" />
     </div>
   );
 };

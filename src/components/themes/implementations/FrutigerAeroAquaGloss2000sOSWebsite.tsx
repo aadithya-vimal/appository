@@ -1,12 +1,15 @@
 import React, { useState } from 'react';
 import { Droplet, Sun, Wind, Sparkles, Monitor, Disc, Compass, Volume2, Shield } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const FrutigerAeroAquaGloss2000sOSWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [activeWindow, setActiveWindow] = useState<'mediaPlayer' | 'aurora' | 'ecoSphere'>('mediaPlayer');
   const [glassTransparency, setGlassTransparency] = useState(85);
 
   return (
-    <div className={`min-h-screen bg-gradient-to-b from-[#3A88E9] via-[#6DC9EE] to-[#A3E57B] text-[#0A2540] font-sans selection:bg-[#00B4D8] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-gradient-to-b from-[#3A88E9] via-[#6DC9EE] to-[#A3E57B] text-[#0A2540] font-sans selection:bg-[#00B4D8] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="2000s-2" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Aero Glass Bar */}
       <header className="bg-white/40 backdrop-blur-md border-b border-white/60 shadow-lg px-6 py-4">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
@@ -120,14 +123,8 @@ export const FrutigerAeroAquaGloss2000sOSWebsite: React.FC<{ isStandalone?: bool
       </main>
 
       {/* Aero Taskbar Footer */}
-      <footer className="bg-black/30 backdrop-blur-xl border-t border-white/40 py-4 text-center text-xs font-bold text-white">
-        <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-2">
-          <span>&copy; 2006 Frutiger Aero Computing Corporation &bull; Genuine OS License</span>
-          <span className="flex items-center gap-1 text-cyan-200">
-            <Shield className="w-3.5 h-3.5" /> Windows Security Center: Protected
-          </span>
-        </div>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="2000s-2" footerNote={"© 2006 Frutiger Aero Computing Corporation · Genuine OS License Windows Security Center: Protected"} />
     </div>
   );
 };

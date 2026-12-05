@@ -2,17 +2,15 @@
 
 import React from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const NeoEditorialWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   return (
-    <div className="relative min-h-screen w-full bg-[#0D0D0D] text-white selection:bg-white selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
+    <div className="relative min-h-screen w-full bg-[#0D0D0D] text-white selection:bg-white selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="neo-editorial" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
       <style>{`@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans&display=swap');`}</style>
-      {isStandalone && (
-        <a href="/" className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-white text-black text-xs font-sans uppercase tracking-widest hover:bg-neutral-200 transition-all shadow-md">
-          ← APPOSITORY // NEO-EDITORIAL
-        </a>
-      )}
       <div className="max-w-3xl mx-auto space-y-10">
         <header className="space-y-4">
           <span className="text-[10px] font-mono text-white/30 uppercase tracking-[0.5em]">NEO-EDITORIAL · WHERE TRADITION MEETS DARK MODE</span>
@@ -36,6 +34,8 @@ export const NeoEditorialWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSt
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="neo-editorial" />
     </div>
   );
 };

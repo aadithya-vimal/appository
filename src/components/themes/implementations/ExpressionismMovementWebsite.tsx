@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Eye, Film, Sparkles, Moon } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ExpressionismMovementWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#080706] text-[#E8E2D8] font-serif selection:bg-[#B3261E] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#B3261E] text-white text-[10px] font-sans uppercase tracking-[0.2em] font-black hover:bg-white hover:text-black transition-all shadow-md rotate-[-3deg]"
-        >
-          ← APPOSITORY // CALIGARI-1920
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#080706] text-[#E8E2D8] font-serif selection:bg-[#B3261E] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="expressionism" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Crooked expressionist set shadows */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -68,12 +63,9 @@ export const ExpressionismMovementWebsite: React.FC<{ isStandalone?: boolean }> 
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-[#E8E2D8]/40 pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-black">
-          <span>THE FILM OF EXPRESSIONISM: EXTERNALIZING PSYCHOSIS</span>
-          <span>WEIMAR CINEMA CHIAROSCURO HERITAGE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="expressionism" footerNote={"THE FILM OF EXPRESSIONISM: EXTERNALIZING PSYCHOSIS WEIMAR CINEMA CHIAROSCURO HERITAGE"} />
     </div>
   );
 };

@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Tv, Play, Sparkles, Compass, Sliders } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const VhsTapeGlitchWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#05040A] text-[#EDE9FE] font-mono selection:bg-[#EC4899] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#22C55E] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-[#EC4899] hover:text-white transition-all shadow-md"
-        >
-          ← APPOSITORY // VCR-TRACKING-1994
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#05040A] text-[#EDE9FE] font-mono selection:bg-[#EC4899] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="glitch-2" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* VHS tape tracking glitch container */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -78,12 +73,9 @@ export const VhsTapeGlitchWebsite: React.FC<{ isStandalone?: boolean }> = ({ isS
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-emerald-950 pt-6 flex flex-wrap justify-between text-xs font-mono text-emerald-500/50 uppercase tracking-widest font-bold">
-          <span>JVC VICTOR COMPANY OF JAPAN VHS FORMAT SPECIFICATION 1976</span>
-          <span>PLEASE BE KIND, REWIND BEFORE RETURNING</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="glitch-2" footerNote={"JVC VICTOR COMPANY OF JAPAN VHS FORMAT SPECIFICATION 1976 PLEASE BE KIND, REWIND BEFORE RETURNING"} />
     </div>
   );
 };

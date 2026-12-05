@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Droplets, Compass, Shapes } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const OrganicMetaballBlobWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0B0916] text-[#FAF5FF] font-sans selection:bg-[#EC4899] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-[#EC4899] via-[#A855F7] to-[#06B6D4] text-white text-[10px] font-mono uppercase tracking-[0.2em] font-black hover:scale-105 transition-all shadow-[0_0_20px_#EC4899]"
-        >
-          ← APPOSITORY // METABALL-BLOB
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0B0916] text-[#FAF5FF] font-sans selection:bg-[#EC4899] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="blob" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Floating organic metaball blobs */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const OrganicMetaballBlobWebsite: React.FC<{ isStandalone?: boolean }> = 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-pink-900/40 pt-6 flex flex-wrap justify-between text-xs font-mono text-pink-400/50 uppercase tracking-widest font-bold">
-          <span>JIM BLINN 1982 MOLECULAR MODELING ELECTRON DENSITY VISUALIZATION</span>
-          <span>THE ORGANIC PURSUIT OF CURVILINEAR PERFECTION</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="blob" footerNote={"JIM BLINN 1982 MOLECULAR MODELING ELECTRON DENSITY VISUALIZATION THE ORGANIC PURSUIT OF CURVILINEAR PERFECTION"} />
     </div>
   );
 };

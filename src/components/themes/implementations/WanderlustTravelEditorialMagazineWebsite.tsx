@@ -3,7 +3,8 @@
 import React from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Compass, MapPin, Camera, Sun, Utensils, Calendar, Bookmark, Heart, Globe } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface DestinationGuide {
   destination: string;
   region: string;
@@ -22,13 +23,15 @@ export const WanderlustTravelEditorialMagazineWebsite: React.FC<{ isStandalone?:
   isStandalone = false,
 }) => {
   return (
-    <div className="min-h-screen bg-[#faf8f5] text-slate-800 font-sans selection:bg-amber-200">
+    <div className="relative min-h-screen bg-[#faf8f5] text-slate-800 font-sans selection:bg-amber-200 overflow-x-clip">
+      <ThemeNavbar slug="travel-editorial" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Editorial Masthead */}
-      <header className="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200 px-8 py-4">
+      <header className=" bg-white/95 backdrop-blur border-b border-slate-200 px-8 py-4">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-5">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -109,6 +112,8 @@ export const WanderlustTravelEditorialMagazineWebsite: React.FC<{ isStandalone?:
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="travel-editorial" />
     </div>
   );
 };

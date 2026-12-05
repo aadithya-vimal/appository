@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Compass } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SumieInkWashWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF5EB] text-[#1D1B18] font-serif selection:bg-[#DC2626] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#1D1B18] text-[#FAF5EB] text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-[#DC2626] transition-all shadow-md"
-        >
-          ← APPOSITORY // SUMI-E-PINE-SOOT
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF5EB] text-[#1D1B18] font-serif selection:bg-[#DC2626] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="ink" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Absorbent Xuan rice paper texture */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const SumieInkWashWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSt
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#DDD3C2] pt-6 flex flex-wrap justify-between text-xs font-sans text-neutral-400 uppercase tracking-widest font-bold">
-          <span>SESSHŪ TŌYŌ // THE POETRY OF EMPTINESS AND SPACE</span>
-          <span>WHITE PAPER IS NOT EMPTY; IT IS FULL OF POTENTIAL</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="ink" footerNote={"SESSHŪ TŌYŌ // THE POETRY OF EMPTINESS AND SPACE WHITE PAPER IS NOT EMPTY; IT IS FULL OF POTENTIAL"} />
     </div>
   );
 };

@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sliders, Volume2, Power, Disc } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface NewSkeuomorphismWebsiteProps {
   isStandalone?: boolean;
 }
@@ -13,15 +14,9 @@ export const NewSkeuomorphismWebsite: React.FC<NewSkeuomorphismWebsiteProps> = (
   const [knobVal, setKnobVal] = useState(65);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#D6D9DF] text-[#333842] font-sans selection:bg-[#3B82F6] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#E2E5EB] text-[#333842] text-xs font-bold uppercase tracking-wider shadow-[4px_4px_8px_#B8BCC6,-4px_-4px_8px_#FFFFFF] hover:brightness-105 transition-all"
-        >
-          ← APPOSITORY // NEO-SKEUO
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#D6D9DF] text-[#333842] font-sans selection:bg-[#3B82F6] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="new-skeuomorphism" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-8">
         <header className="p-8 sm:p-12 rounded-3xl bg-[#E2E5EB] shadow-[12px_12px_24px_#B8BCC6,-12px_-12px_24px_#FFFFFF] space-y-4">
@@ -51,6 +46,8 @@ export const NewSkeuomorphismWebsite: React.FC<NewSkeuomorphismWebsiteProps> = (
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="new-skeuomorphism" />
     </div>
   );
 };

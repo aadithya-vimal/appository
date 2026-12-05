@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Activity, Zap, Droplets, Radio, Shield } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const InfrastructureWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0E131B] text-[#DCE6F1] font-mono selection:bg-[#00B4D8] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#00B4D8] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // INFRASTRUCTURE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0E131B] text-[#DCE6F1] font-mono selection:bg-[#00B4D8] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="infrastructure" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Grid schematic background */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#00B4D80A_1px,transparent_1px),linear-gradient(to_bottom,#00B4D80A_1px,transparent_1px)] bg-[size:40px_40px] pointer-events-none" />
@@ -79,12 +74,9 @@ export const InfrastructureWebsite: React.FC<{ isStandalone?: boolean }> = ({ is
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-800 pt-4 flex flex-wrap justify-between text-xs text-slate-400 uppercase tracking-widest">
-          <span>SCADA FAILOVER: REDUNDANT HOT-STANDBY SITES</span>
-          <span>CYBER ENCLAVE: IEC 62443 COMPLIANT</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="infrastructure" footerNote={"SCADA FAILOVER: REDUNDANT HOT-STANDBY SITES CYBER ENCLAVE: IEC 62443 COMPLIANT"} />
     </div>
   );
 };

@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Trophy, Award, Sparkles, CheckCircle2 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const AchievementWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0A0C10] text-[#EDEAF5] font-sans selection:bg-[#F59E0B] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#F59E0B] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_rgba(245,158,11,0.6)]"
-        >
-          ← APPOSITORY // PLATINUM-TROPHY
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0A0C10] text-[#EDEAF5] font-sans selection:bg-[#F59E0B] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="achievement" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         {/* Popped Trophy Unlocked Notification Banner */}
@@ -65,12 +60,9 @@ export const AchievementWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSta
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-800 pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-bold">
-          <span>CONSOLE GAMER TAG: VANGUARD_ZERO · SYNCED TO CLOUD</span>
-          <span>TROPHY POP AUDIO EFFECT: CHIME ACTIVE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="achievement" footerNote={"CONSOLE GAMER TAG: VANGUARD_ZERO · SYNCED TO CLOUD TROPHY POP AUDIO EFFECT: CHIME ACTIVE"} />
     </div>
   );
 };

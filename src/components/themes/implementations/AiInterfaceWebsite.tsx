@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Bot, Terminal, Play, CheckCircle2 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const AiInterfaceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#080914] text-[#E0E7FF] font-sans selection:bg-[#6366F1] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-[#6366F1] via-[#A855F7] to-[#EC4899] text-white text-[10px] font-mono uppercase tracking-[0.2em] font-black hover:opacity-90 transition-all shadow-[0_0_20px_rgba(99,102,241,0.4)]"
-        >
-          ← APPOSITORY // AI-AGENT
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#080914] text-[#E0E7FF] font-sans selection:bg-[#6366F1] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="ai-interface" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Ambient generative gradient orbs */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(99,102,241,0.15)_0%,transparent_50%)] pointer-events-none" />
@@ -81,12 +76,9 @@ export const AiInterfaceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSta
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-indigo-500/20 pt-4 flex flex-wrap justify-between text-xs font-mono text-indigo-400/50 uppercase tracking-widest font-bold">
-          <span>COGNITIVE SAFETY RAILS: ENGAGED</span>
-          <span>HUMAN-IN-THE-LOOP CHECKPOINT: PASSED</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="ai-interface" footerNote={"COGNITIVE SAFETY RAILS: ENGAGED HUMAN-IN-THE-LOOP CHECKPOINT: PASSED"} />
     </div>
   );
 };

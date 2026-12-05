@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Feather, Droplets, Leaf } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const NatureInspiredWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F4F6F0] text-[#1E2D24] font-mono selection:bg-[#3A5A40] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#3A5A40] text-white text-[10px] uppercase tracking-[0.2em] font-bold hover:bg-[#1E2D24] transition-all shadow-md"
-        >
-          ← APPOSITORY // BIOMIMICRY
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F4F6F0] text-[#1E2D24] font-mono selection:bg-[#3A5A40] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="nature-inspired" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-2 border-[#588157] rounded-3xl bg-white p-8 sm:p-12 space-y-4 shadow-sm">
@@ -65,12 +60,9 @@ export const NatureInspiredWebsite: React.FC<{ isStandalone?: boolean }> = ({ is
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#CCD5AE] pt-4 flex flex-wrap justify-between text-xs text-[#588157] uppercase tracking-widest font-bold">
-          <span>LIFE CREATES CONDITIONS CONDUCIVE TO LIFE</span>
-          <span>NATURE AS MODEL, MEASURE &amp; MENTOR</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="nature-inspired" footerNote={"LIFE CREATES CONDITIONS CONDUCIVE TO LIFE NATURE AS MODEL, MEASURE & MENTOR"} />
     </div>
   );
 };

@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { CheckCircle2, Circle, MapPin, Sparkles, Award } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const QuestUiWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [activeCategory, setActiveCategory] = useState<"MAIN" | "CONTRACTS" | "TREASURE">("CONTRACTS");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#18130E] text-[#EDE4DA] font-serif selection:bg-[#C59B27] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#C59B27] text-black text-[10px] font-sans uppercase tracking-[0.2em] font-bold hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // QUEST-JOURNAL
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#18130E] text-[#EDE4DA] font-serif selection:bg-[#C59B27] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="quest-ui" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-2 border-[#523A26] rounded-2xl bg-[#231B14] p-8 sm:p-14 space-y-6 shadow-2xl">
@@ -84,12 +79,9 @@ export const QuestUiWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandal
             </div>
           </div>
         </div>
-
-        <footer className="border-t border-[#3D2C1D] pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-bold">
-          <span>JOURNAL ENTRY CODEX V3 // AUTOMATIC QUEST LOG ARCHIVE</span>
-          <span>PRESS [J] KEY TO ACCESS ALL ADVENTURE LOGS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="quest-ui" footerNote={"JOURNAL ENTRY CODEX V3 // AUTOMATIC QUEST LOG ARCHIVE PRESS [J] KEY TO ACCESS ALL ADVENTURE LOGS"} />
     </div>
   );
 };

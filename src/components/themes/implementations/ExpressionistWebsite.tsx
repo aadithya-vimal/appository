@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Flame, Eye, Sparkles } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ExpressionistWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#120E0A] text-[#F0E6D2] font-serif selection:bg-[#B3261E] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#B3261E] text-white text-[10px] font-sans uppercase tracking-[0.2em] font-black hover:bg-white hover:text-black transition-all shadow-md rotate-[-3deg]"
-        >
-          ← APPOSITORY // EXPRESSIONIST
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#120E0A] text-[#F0E6D2] font-serif selection:bg-[#B3261E] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="expressionist" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Raw emotional gouache texture */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -68,12 +63,9 @@ export const ExpressionistWebsite: React.FC<{ isStandalone?: boolean }> = ({ isS
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-[#F0E6D2]/30 pt-4 flex flex-wrap justify-between text-xs font-mono text-[#D4C5AD] uppercase tracking-widest font-black">
-          <span>KANDINSKY, MARC, KIRCHNER, SCHIELE</span>
-          <span>ART AS THE EXTERIORIZATION OF INNER TURMOIL</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="expressionist" footerNote={"KANDINSKY, MARC, KIRCHNER, SCHIELE ART AS THE EXTERIORIZATION OF INNER TURMOIL"} />
     </div>
   );
 };

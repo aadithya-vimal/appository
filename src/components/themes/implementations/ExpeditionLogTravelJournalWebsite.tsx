@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Compass, MapPin, Mountain, Wind, Sun, CloudRain, Clock, Feather, Sparkles } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface JournalEntry {
   day: number;
   date: string;
@@ -26,13 +27,15 @@ export const ExpeditionLogTravelJournalWebsite: React.FC<{ isStandalone?: boolea
   const [selectedEntry, setSelectedEntry] = useState<JournalEntry>(ENTRIES[0]);
 
   return (
-    <div className="min-h-screen bg-[#14120e] text-[#e8dfd3] font-serif selection:bg-[#8b6508] selection:text-white">
+    <div className="relative min-h-screen bg-[#14120e] text-[#e8dfd3] font-serif selection:bg-[#8b6508] selection:text-white overflow-x-clip">
+      <ThemeNavbar slug="travel-journal" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Banner */}
-      <header className="sticky top-0 z-50 bg-[#1c1914]/95 backdrop-blur border-b border-[#3b3327] px-6 py-3.5 font-sans">
+      <header className=" bg-[#1c1914]/95 backdrop-blur border-b border-[#3b3327] px-6 py-3.5 font-sans">
         <div className="max-w-5xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded bg-[#2a241b] hover:bg-[#383023] text-[#d4af37] text-xs font-semibold border border-[#4d402f] transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -113,6 +116,8 @@ export const ExpeditionLogTravelJournalWebsite: React.FC<{ isStandalone?: boolea
           </div>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="travel-journal" />
     </div>
   );
 };

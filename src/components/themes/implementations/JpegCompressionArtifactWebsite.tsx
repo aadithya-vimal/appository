@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Image, Sparkles, Compass, Sliders, AlertTriangle } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const JpegCompressionArtifactWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [quality, setQuality] = useState(15);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#080B12] text-[#E2E8F0] font-mono selection:bg-[#F97316] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#F97316] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white hover:text-black transition-all shadow-[0_0_20px_#F97316]"
-        >
-          ← APPOSITORY // JPEG-DCT-BLOCKS
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#080B12] text-[#E2E8F0] font-mono selection:bg-[#F97316] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="compression-artifact" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* JPEG 8x8 DCT compression block container */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -91,12 +86,9 @@ export const JpegCompressionArtifactWebsite: React.FC<{ isStandalone?: boolean }
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-orange-950 pt-6 flex flex-wrap justify-between text-xs font-mono text-slate-500 uppercase tracking-widest font-bold">
-          <span>JOINT PHOTOGRAPHIC EXPERTS GROUP (JPEG) ISO/IEC 10918-1 STANDARD</span>
-          <span>THE ICONIC VISUAL SIGNATURE OF EARLY EARLY WORLD WIDE WEB IMAGES</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="compression-artifact" footerNote={"JOINT PHOTOGRAPHIC EXPERTS GROUP (JPEG) ISO/IEC 10918-1 STANDARD THE ICONIC VISUAL SIGNATURE OF EARLY EARLY WORLD WIDE WEB IMAGES"} />
     </div>
   );
 };

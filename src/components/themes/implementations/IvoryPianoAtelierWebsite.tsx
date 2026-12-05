@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Music, Sparkles, Compass } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const IvoryPianoAtelierWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF5EB] text-[#29221B] font-serif selection:bg-[#D4AF37] selection:text-black overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#29221B] text-[#FAF5EB] text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-[#D4AF37] hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // STEINWAY-ATELIER
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF5EB] text-[#29221B] font-serif selection:bg-[#D4AF37] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="ivory" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       <div className="max-w-4xl mx-auto space-y-16">
         <header className="border-b-2 border-[#D4AF37] pb-10 space-y-6">
@@ -65,12 +60,9 @@ export const IvoryPianoAtelierWebsite: React.FC<{ isStandalone?: boolean }> = ({
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#E3DAC8] pt-6 flex flex-wrap justify-between text-xs font-sans text-neutral-400 uppercase tracking-widest font-bold">
-          <span>THE INSTRUMENT OF THE IMMORTALS // 12,116 INDIVIDUAL PARTS</span>
-          <span>VOICED BY MASTER TECHNICIAN FRANZ SCHMIDT</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="ivory" footerNote={"THE INSTRUMENT OF THE IMMORTALS // 12,116 INDIVIDUAL PARTS VOICED BY MASTER TECHNICIAN FRANZ SCHMIDT"} />
     </div>
   );
 };

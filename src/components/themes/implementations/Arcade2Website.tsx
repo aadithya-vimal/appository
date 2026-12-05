@@ -2,7 +2,8 @@
 
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface Arcade2WebsiteProps {
   isStandalone?: boolean;
 }
@@ -30,15 +31,9 @@ export const Arcade2Website: React.FC<Arcade2WebsiteProps> = ({ isStandalone = f
   const toggle = (id: string) => setPressed((p) => (p === id ? null : id));
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0B0D14] text-[#E0E7FF] font-mono selection:bg-[#FF007F] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#FF007F] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white hover:text-black transition-all shadow-[0_0_20px_rgba(255,0,127,0.7)]"
-        >
-          ← APPOSITORY // CANDY-CAB-ASTRO
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0B0D14] text-[#E0E7FF] font-mono selection:bg-[#FF007F] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="arcade-2" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-5xl mx-auto space-y-10 pt-14">
         <div className="border-4 border-[#00F0FF] bg-gradient-to-b from-[#1A2036] to-[#121624] p-1.5 shadow-[0_0_40px_rgba(0,240,255,0.35)]">
@@ -129,12 +124,9 @@ export const Arcade2Website: React.FC<Arcade2WebsiteProps> = ({ isStandalone = f
             </div>
           ))}
         </section>
-
-        <footer className="border-t border-white/20 pt-6 flex flex-wrap justify-between gap-2 text-xs text-neutral-500 uppercase tracking-widest font-black">
-          <span>AKIHABARA CLUB SEGA 1994 // 2-PLAYER VERSUS LINKED CAB</span>
-          <span>INSERT COIN TO CONTINUE // COUNTDOWN: 09</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="arcade-2" footerNote={"AKIHABARA CLUB SEGA 1994 // 2-PLAYER VERSUS LINKED CAB INSERT COIN TO CONTINUE // COUNTDOWN: 09"} />
     </div>
   );
 };

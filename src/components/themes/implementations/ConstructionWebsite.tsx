@@ -3,19 +3,14 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { HardHat, ShieldCheck, Truck, Wind, Clock } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ConstructionWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   return (
-    <div className="relative min-h-screen w-full bg-[#1E2024] text-[#E4E7EB] font-mono selection:bg-[#FF6D00] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#FF6D00] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // JOBSITE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#1E2024] text-[#E4E7EB] font-mono selection:bg-[#FF6D00] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="construction" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Hi-vis diagonal hazard marker */}
       <div className="h-3 w-full bg-[repeating-linear-gradient(45deg,#FF6D00,#FF6D00_12px,#1E2024_12px,#1E2024_24px)] mb-6" />
@@ -86,12 +81,9 @@ export const ConstructionWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSt
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-700 pt-4 flex flex-wrap justify-between text-xs text-slate-400 uppercase tracking-widest">
-          <span>OSHA COMPLIANCE OFFICER: SIGNED ON SITE</span>
-          <span>EMERGENCY MUSTER POINT: GATE 3 NORTH</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="construction" footerNote={"OSHA COMPLIANCE OFFICER: SIGNED ON SITE EMERGENCY MUSTER POINT: GATE 3 NORTH"} />
     </div>
   );
 };

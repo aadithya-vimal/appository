@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Hammer, Building, Layers, Compass } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const IndustrialArchitectureWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#181A1D] text-[#E5E7EB] font-mono selection:bg-[#B34728] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#B34728] text-white text-[10px] uppercase tracking-[0.25em] font-black hover:bg-white hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // TURBINE-HALL
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#181A1D] text-[#E5E7EB] font-mono selection:bg-[#B34728] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="industrial-architecture" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-4 border-[#373D45] bg-[#22262B] p-8 sm:p-14 space-y-6 shadow-2xl">
@@ -65,12 +60,9 @@ export const IndustrialArchitectureWebsite: React.FC<{ isStandalone?: boolean }>
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-[#373D45] pt-6 flex flex-wrap justify-between text-xs text-neutral-500 uppercase tracking-widest font-bold">
-          <span>CIVIL ENGINEERING PRESERVED // INDUSTRIAL HERITAGE</span>
-          <span>4.2 MILLION BRICKS RESTORED</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="industrial-architecture" footerNote={"CIVIL ENGINEERING PRESERVED // INDUSTRIAL HERITAGE 4.2 MILLION BRICKS RESTORED"} />
     </div>
   );
 };

@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Box, Layers, Maximize2 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const BlueprintArchitectureWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#08307A] text-[#E0EBFF] font-mono selection:bg-white selection:text-[#08307A] overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-white text-[#08307A] text-[10px] uppercase tracking-[0.2em] font-black hover:bg-cyan-300 transition-all shadow-md border-2 border-[#08307A]"
-        >
-          ← APPOSITORY // DIAZOTYPE-BLUEPRINT
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#08307A] text-[#E0EBFF] font-mono selection:bg-white selection:text-[#08307A] overflow-x-clip text-left">
+      <ThemeNavbar slug="blueprint-architecture" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Blueprint fine grid lines */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff15_1px,transparent_1px),linear-gradient(to_bottom,#ffffff15_1px,transparent_1px)] bg-[size:32px_32px] pointer-events-none" />
@@ -78,12 +73,9 @@ export const BlueprintArchitectureWebsite: React.FC<{ isStandalone?: boolean }> 
             <span className="text-base text-cyan-300 font-black">A-104</span>
           </div>
         </div>
-
-        <footer className="border-t-2 border-white pt-4 flex flex-wrap justify-between text-xs text-blue-200 uppercase tracking-widest font-bold">
-          <span>DO NOT SCALE DRAWINGS // USE FIGURED DIMENSIONS ONLY</span>
-          <span>FIELD VERIFY ALL CONDITIONS PRIOR TO CONSTRUCTION</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="blueprint-architecture" footerNote={"DO NOT SCALE DRAWINGS // USE FIGURED DIMENSIONS ONLY FIELD VERIFY ALL CONDITIONS PRIOR TO CONSTRUCTION"} />
     </div>
   );
 };

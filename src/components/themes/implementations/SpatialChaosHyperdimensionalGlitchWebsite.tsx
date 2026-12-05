@@ -18,7 +18,8 @@ import {
   Eye,
   Sliders
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface SpatialChaosProps {
   isStandalone?: boolean;
 }
@@ -38,8 +39,10 @@ export const SpatialChaosHyperdimensionalGlitchWebsite: React.FC<SpatialChaosPro
   }, []);
 
   return (
-    <div className={`min-h-screen bg-[#07000e] text-[#e0b0ff] font-mono selection:bg-fuchsia-500 selection:text-black relative overflow-hidden ${isStandalone ? "" : "p-2"}`}>
-      <header className="border-b border-fuchsia-800/60 bg-[#120224]/90 backdrop-blur sticky top-0 z-40 px-4 py-3">
+    <div className={`min-h-screen bg-[#07000e] text-[#e0b0ff] font-mono selection:bg-fuchsia-500 selection:text-black relative overflow-x-clip ${isStandalone ? "" : "p-2"}`}>
+      <ThemeNavbar slug="spatial-chaos" isStandalone={isStandalone} />
+      <div id="hero">
+      <header className="border-b border-fuchsia-800/60 bg-[#120224]/90 backdrop-blur px-4 py-3">
         <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3 text-xs">
           <div className="flex items-center gap-3">
             <div className="h-3 w-3 rounded-full bg-fuchsia-400 animate-ping" />
@@ -127,6 +130,8 @@ export const SpatialChaosHyperdimensionalGlitchWebsite: React.FC<SpatialChaosPro
           />
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="spatial-chaos" />
     </div>
   );
 };

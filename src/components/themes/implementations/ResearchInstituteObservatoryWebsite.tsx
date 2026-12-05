@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, BookOpen, FlaskConical, Award, Globe, Users, FileText, Search } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface Publication {
   id: string;
   title: string;
@@ -68,12 +69,14 @@ export const ResearchInstituteObservatoryWebsite: React.FC<{ isStandalone?: bool
   });
 
   return (
-    <div className="min-h-screen bg-[#070b14] text-slate-100 font-sans selection:bg-cyan-500 selection:text-black">
-      <header className="sticky top-0 z-50 bg-[#0c1220]/95 backdrop-blur border-b border-cyan-900/40 px-6 py-3.5">
+    <div className="relative min-h-screen bg-[#070b14] text-slate-100 font-sans selection:bg-cyan-500 selection:text-black overflow-x-clip">
+      <ThemeNavbar slug="research" isStandalone={isStandalone} />
+      <div id="hero">
+      <header className=" bg-[#0c1220]/95 backdrop-blur border-b border-cyan-900/40 px-6 py-3.5">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-cyan-400 text-xs font-semibold border border-cyan-500/20 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -237,6 +240,8 @@ export const ResearchInstituteObservatoryWebsite: React.FC<{ isStandalone?: bool
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="research" />
     </div>
   );
 };

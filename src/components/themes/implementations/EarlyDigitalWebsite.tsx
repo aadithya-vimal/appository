@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Activity, Mic, Sliders, Play } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const EarlyDigitalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#051108] text-[#39FF14] font-mono selection:bg-[#39FF14] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#39FF14] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // FAIRLIGHT-CMI
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#051108] text-[#39FF14] font-mono selection:bg-[#39FF14] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="early-digital" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Vector phosphor scanlines */}
       <div className="max-w-4xl mx-auto space-y-8">
@@ -68,12 +63,9 @@ export const EarlyDigitalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSt
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#39FF14]/30 pt-4 flex flex-wrap justify-between text-xs text-[#39FF14]/60 uppercase tracking-widest font-black">
-          <span>SYDNEY, AUSTRALIA · PETER VOGEL &amp; KIM RYRIE 1979</span>
-          <span>ORIGINAL SAMPLE RATE: 30.2 KHZ</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="early-digital" footerNote={"SYDNEY, AUSTRALIA · PETER VOGEL & KIM RYRIE 1979 ORIGINAL SAMPLE RATE: 30.2 KHZ"} />
     </div>
   );
 };

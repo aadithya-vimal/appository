@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Zap, Gamepad2, Layers } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SixteenBitWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#120824] text-[#E0E7FF] font-mono selection:bg-[#FF0055] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-gradient-to-r from-[#0055FF] to-[#FF0055] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:opacity-90 transition-all shadow-md"
-        >
-          ← APPOSITORY // 16-BIT
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#120824] text-[#E0E7FF] font-mono selection:bg-[#FF0055] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="16-bit" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-8">
         <header className="border-4 border-[#5E2B97] rounded-2xl bg-[#1E0E38] p-6 sm:p-8 space-y-4 shadow-[8px_8px_0px_#000]">
@@ -74,12 +69,9 @@ export const SixteenBitWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStan
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-[#5E2B97] pt-4 flex flex-wrap justify-between text-xs text-purple-400 uppercase tracking-widest font-black">
-          <span>SUPER NINTENDO &amp; SEGA GENESIS // 1991</span>
-          <span>BLAST PROCESSING CAPABILITY CERTIFIED</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="16-bit" footerNote={"SUPER NINTENDO & SEGA GENESIS // 1991 BLAST PROCESSING CAPABILITY CERTIFIED"} />
     </div>
   );
 };

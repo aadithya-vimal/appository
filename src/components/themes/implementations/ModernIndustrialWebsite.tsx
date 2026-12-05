@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Factory, Wrench, Gauge, Flame } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ModernIndustrialWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,12 +13,9 @@ export const ModernIndustrialWebsite: React.FC<ModernIndustrialWebsiteProps> = (
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#1C1C1C] text-[#D6D0C4] font-mono selection:bg-[#E07B39] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a href="/" className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#E07B39] text-black text-xs font-black uppercase tracking-wider hover:bg-white transition-all shadow-md border-2 border-black">
-          ← APPOSITORY // FACTORY-FLOOR
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#1C1C1C] text-[#D6D0C4] font-mono selection:bg-[#E07B39] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="modern-industrial" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-8">
         <header className="p-8 sm:p-12 bg-[#252525] border-l-8 border-[#E07B39] space-y-4 shadow-[8px_8px_0px_rgba(0,0,0,0.4)]">
@@ -46,6 +44,8 @@ export const ModernIndustrialWebsite: React.FC<ModernIndustrialWebsiteProps> = (
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="modern-industrial" />
     </div>
   );
 };

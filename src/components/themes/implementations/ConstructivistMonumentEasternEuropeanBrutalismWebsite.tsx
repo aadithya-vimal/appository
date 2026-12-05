@@ -12,7 +12,8 @@ import {
   RotateCw,
   Flame
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface EasternBrutalismProps {
   isStandalone?: boolean;
 }
@@ -23,9 +24,11 @@ export const ConstructivistMonumentEasternEuropeanBrutalismWebsite: React.FC<Eas
   const [selectedMonolith, setSelectedMonolith] = useState<"genex" | "buzludzha" | "kadinjaca">("genex");
 
   return (
-    <div className={`min-h-screen bg-[#1e2024] text-[#d4d8e0] font-sans selection:bg-[#e63946] selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#1e2024] text-[#d4d8e0] font-sans selection:bg-[#e63946] selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="brutalist-eastern-european" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Heavy Concrete Header */}
-      <header className="border-b-4 border-[#3a3e47] bg-[#252830] px-8 py-6 sticky top-0 z-50">
+      <header className="border-b-4 border-[#3a3e47] bg-[#252830] px-8 py-6 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 bg-[#e63946] text-white flex items-center justify-center font-black">
@@ -106,6 +109,8 @@ export const ConstructivistMonumentEasternEuropeanBrutalismWebsite: React.FC<Eas
           </aside>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="brutalist-eastern-european" />
     </div>
   );
 };

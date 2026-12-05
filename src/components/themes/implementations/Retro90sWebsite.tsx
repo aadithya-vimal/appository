@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Disc, Zap, Flame, Radio } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface Retro90sWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const Retro90sWebsite: React.FC<Retro90sWebsiteProps> = ({ isStandalone =
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#1F1D1A] text-[#F3ECE0] font-sans selection:bg-[#E11D48] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#E11D48] text-white text-xs font-black uppercase tracking-wider hover:bg-white hover:text-black transition-all shadow-[4px_4px_0px_#000]"
-        >
-          ← APPOSITORY // 90S-ZINE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#1F1D1A] text-[#F3ECE0] font-sans selection:bg-[#E11D48] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="retro-90s" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Photocopied Xerox Noise Texture */}
       <div className="absolute inset-0 bg-[radial-gradient(#00000030_1px,transparent_1px)] bg-[size:8px_8px] pointer-events-none" />
@@ -56,6 +51,8 @@ export const Retro90sWebsite: React.FC<Retro90sWebsiteProps> = ({ isStandalone =
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="retro-90s" />
     </div>
   );
 };

@@ -2,20 +2,15 @@
 
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const JapaneseMinimalismWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF8F5] text-[#2C2E33] font-serif selection:bg-[#4A4E57] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#2C2E33] text-[#FAF8F5] text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-neutral-600 transition-all shadow-sm"
-        >
-          ← APPOSITORY // MA-MINIMAL
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF8F5] text-[#2C2E33] font-serif selection:bg-[#4A4E57] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="japanese-minimalism" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       <div className="max-w-3xl mx-auto space-y-20">
         <header className="space-y-6 pt-10">
@@ -59,12 +54,9 @@ export const JapaneseMinimalismWebsite: React.FC<{ isStandalone?: boolean }> = (
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#E8E2D8] pt-6 flex justify-between text-xs font-sans text-neutral-400 uppercase tracking-widest">
-          <span>SUKIYA-STYLE CARPENTRY // WITHOUT NAILS</span>
-          <span>REVERENCE FOR IMPERMANENCE &amp; SILENCE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="japanese-minimalism" footerNote={"SUKIYA-STYLE CARPENTRY // WITHOUT NAILS REVERENCE FOR IMPERMANENCE & SILENCE"} />
     </div>
   );
 };

@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sun, Sparkles, Sliders, Moon, Tv } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const AmbientBacklightWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [scene, setScene] = useState<"sunset" | "ocean" | "aurora">("sunset");
@@ -17,18 +18,12 @@ export const AmbientBacklightWebsite: React.FC<{ isStandalone?: boolean }> = ({ 
   const current = scenes[scene];
 
   return (
-    <div className="relative min-h-screen w-full bg-[#080B12] text-[#E2E8F0] font-sans selection:bg-[#F43F5E] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-white/20 backdrop-blur-xl border border-white/20 text-white text-[10px] font-mono uppercase tracking-[0.2em] font-medium hover:bg-white hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // AMBILIGHT-BIAS
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#080B12] text-[#E2E8F0] font-sans selection:bg-[#F43F5E] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="ambient-light" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Reactive diffused ambient backlight wall glow */}
-      <div className={`fixed inset-0 bg-gradient-to-t ${current.grad} pointer-events-none transition-all duration-1000`} />
+      <div className={`absolute inset-0 bg-gradient-to-t ${current.grad} pointer-events-none transition-all duration-1000`} />
 
       <div className="relative z-10 max-w-4xl mx-auto space-y-16">
         <header className="border border-white/10 rounded-[36px] bg-slate-900/60 backdrop-blur-2xl p-8 sm:p-16 space-y-6 shadow-2xl">
@@ -89,12 +84,9 @@ export const AmbientBacklightWebsite: React.FC<{ isStandalone?: boolean }> = ({ 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-white/10 pt-6 flex flex-wrap justify-between text-xs font-mono text-slate-500 uppercase tracking-widest font-bold">
-          <span>SOCIETY OF MOTION PICTURE &amp; TELEVISION ENGINEERS (SMPTE) RECOMMENDED</span>
-          <span>WALL COLOR TEMPERATURE: 6,500K D65 BALANCED</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="ambient-light" footerNote={"SOCIETY OF MOTION PICTURE & TELEVISION ENGINEERS (SMPTE) RECOMMENDED WALL COLOR TEMPERATURE: 6,500K D65 BALANCED"} />
     </div>
   );
 };

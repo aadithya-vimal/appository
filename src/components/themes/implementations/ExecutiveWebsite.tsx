@@ -3,19 +3,14 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Briefcase, BarChart3, Lock, ShieldAlert, ArrowUpRight } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ExecutiveWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   return (
-    <div className="relative min-h-screen w-full bg-[#0C121E] text-[#E2E8F0] font-sans selection:bg-[#1E3A8A] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#1E3A8A] text-white text-[10px] font-mono uppercase tracking-[0.2em] font-bold hover:bg-blue-700 transition-all shadow-md"
-        >
-          ← APPOSITORY // EXECUTIVE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0C121E] text-[#E2E8F0] font-sans selection:bg-[#1E3A8A] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="executive" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-b border-slate-700/60 pb-8 flex flex-wrap justify-between items-start gap-4">
@@ -80,6 +75,8 @@ export const ExecutiveWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStand
           <span>DOCUMENT ENCRYPTED: AES-256 GCM</span>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="executive" />
     </div>
   );
 };

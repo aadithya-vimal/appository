@@ -12,7 +12,8 @@ import {
   ChevronRight,
   Layers
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface NodeGraphProps {
   isStandalone?: boolean;
 }
@@ -50,7 +51,9 @@ export const VisualShaderDataflowNodeGraphWebsite: React.FC<NodeGraphProps> = ({
   ];
 
   return (
-    <div className={`min-h-screen bg-[#0a0c10] text-slate-100 font-mono select-none antialiased ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#0a0c10] text-slate-100 font-mono select-none antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="node-graph" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Node Graph Header */}
       <header className="border-b border-slate-800 bg-[#121620] px-6 py-3 flex items-center justify-between">
         <div className="flex items-center space-x-3">
@@ -137,9 +140,8 @@ export const VisualShaderDataflowNodeGraphWebsite: React.FC<NodeGraphProps> = ({
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-slate-800 py-6 px-6 mt-12 text-center text-xs font-mono text-slate-500">
-        <p>© 2026 NODEFLOW VISUAL SHADER SUITE // WEBGPU SPIR-V CODEGEN ENGINE</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="node-graph" footerNote={"© 2026 NODEFLOW VISUAL SHADER SUITE // WEBGPU SPIR-V CODEGEN ENGINE"} />
     </div>
   );
 };

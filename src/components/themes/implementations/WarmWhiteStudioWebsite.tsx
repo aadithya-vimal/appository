@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sun, Sparkles, Compass } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const WarmWhiteStudioWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF7F0] text-[#332A24] font-serif selection:bg-[#E2D4BF] selection:text-[#332A24] overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#332A24] text-[#FAF7F0] text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-[#8C7462] transition-all shadow-md"
-        >
-          ← APPOSITORY // LIMEWASH-AEGEAN
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF7F0] text-[#332A24] font-serif selection:bg-[#E2D4BF] selection:text-[#332A24] overflow-x-clip text-left">
+      <ThemeNavbar slug="warm-white" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Chalky lime-wash plaster texture */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const WarmWhiteStudioWebsite: React.FC<{ isStandalone?: boolean }> = ({ i
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#E5DAC8] pt-6 flex flex-wrap justify-between text-xs font-sans text-neutral-400 uppercase tracking-widest font-bold">
-          <span>VERNACULAR CYCLADIC THERMAL REGULATION PRINCIPLES</span>
-          <span>SOLAR COLOR TEMPERATURE: 2700K GOLDEN AMBER</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="warm-white" footerNote={"VERNACULAR CYCLADIC THERMAL REGULATION PRINCIPLES SOLAR COLOR TEMPERATURE: 2700K GOLDEN AMBER"} />
     </div>
   );
 };

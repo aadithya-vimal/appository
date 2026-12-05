@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { FileText, Download, Bookmark, ExternalLink } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface AcademicPaperWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const AcademicPaperWebsite: React.FC<AcademicPaperWebsiteProps> = ({ isSt
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#111111] font-serif selection:bg-[#B0C4DE] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-black text-white text-xs font-sans font-bold uppercase tracking-wider hover:bg-neutral-800 transition-all shadow-md"
-        >
-          ← APPOSITORY // IEEE-JOURNAL
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#111111] font-serif selection:bg-[#B0C4DE] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="academic" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-6">
         <header className="border-b border-[#CCCCCC] pb-6 space-y-2 text-center">
@@ -75,6 +70,8 @@ export const AcademicPaperWebsite: React.FC<AcademicPaperWebsiteProps> = ({ isSt
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="academic" />
     </div>
   );
 };

@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Heart, Camera, Bookmark, Sparkles } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ScrapbookWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#EADCC9] text-[#3D281D] font-serif selection:bg-[#B27357] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#B27357] text-white text-[10px] font-sans uppercase tracking-[0.2em] font-bold hover:bg-[#3D281D] transition-all shadow-md rotate-[-2deg]"
-        >
-          ← APPOSITORY // SCRAPBOOK
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#EADCC9] text-[#3D281D] font-serif selection:bg-[#B27357] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="scrapbook" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         {/* Scrapbook Album Cover / Page Header */}
@@ -81,12 +76,9 @@ export const ScrapbookWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStand
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#C4AF98] pt-4 flex flex-wrap justify-between text-xs font-sans text-[#8A634E] uppercase tracking-widest">
-          <span>BOUND WITH LINEN THREAD &amp; ACID-FREE GLUE</span>
-          <span>KEEP FOREVER</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="scrapbook" footerNote={"BOUND WITH LINEN THREAD & ACID-FREE GLUE KEEP FOREVER"} />
     </div>
   );
 };

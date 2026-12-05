@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, FlaskConical, Dna, ShieldCheck, CheckCircle2, Layers, Activity } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface BioreactorBatch {
   batchId: string;
   biologicProduct: string;
@@ -23,13 +24,15 @@ export const BiopharmaceuticalFormulationLabWebsite: React.FC<{ isStandalone?: b
   isStandalone = false,
 }) => {
   return (
-    <div className="min-h-screen bg-[#070A0F] text-slate-200 font-mono selection:bg-teal-500 selection:text-black text-xs">
+    <div className="relative min-h-screen bg-[#070A0F] text-slate-200 font-mono selection:bg-teal-500 selection:text-black text-xs overflow-x-clip">
+      <ThemeNavbar slug="pharmaceutical" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-[#0C1018] border-b border-teal-900/40 px-6 py-3">
+      <header className=" bg-[#0C1018] border-b border-teal-900/40 px-6 py-3">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1 rounded bg-slate-800 hover:bg-slate-700 text-teal-400 font-bold border border-teal-500/20 transition-colors"
             >
               <ArrowLeft size={13} /> Back
@@ -91,9 +94,8 @@ export const BiopharmaceuticalFormulationLabWebsite: React.FC<{ isStandalone?: b
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-slate-800 py-6 px-6 text-center text-slate-500">
-        <p>GenoPharm Biopharmaceutical Manufacturing • FDA 21 CFR Part 11 Compliant • Theme: Pharmaceutical</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="pharmaceutical" footerNote={"GenoPharm Biopharmaceutical Manufacturing • FDA 21 CFR Part 11 Compliant • Theme: Pharmaceutical"} />
     </div>
   );
 };

@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Play, Sparkles, Compass, Video, Wifi } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const DegradedDigitalMpegWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#080B12] text-[#E2E8F0] font-mono selection:bg-[#0284C7] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#0284C7] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // REALPLAYER-1998
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#080B12] text-[#E2E8F0] font-mono selection:bg-[#0284C7] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="degraded-digital" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Degraded digital video streaming container */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -78,12 +73,9 @@ export const DegradedDigitalMpegWebsite: React.FC<{ isStandalone?: boolean }> = 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-800 pt-6 flex flex-wrap justify-between text-xs font-mono text-slate-500 uppercase tracking-widest font-bold">
-          <span>PROGRESSIVE NETWORKS / REALNETWORKS SEATTLE ARCHIVE 1998</span>
-          <span>THE FIRST GENERATION OF INTERNET BROADCASTING</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="degraded-digital" footerNote={"PROGRESSIVE NETWORKS / REALNETWORKS SEATTLE ARCHIVE 1998 THE FIRST GENERATION OF INTERNET BROADCASTING"} />
     </div>
   );
 };

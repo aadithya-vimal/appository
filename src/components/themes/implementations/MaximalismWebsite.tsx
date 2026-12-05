@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Flame, Sparkles, VolumeX, Volume2, Eye, Zap, AlertTriangle } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MaximalismWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
@@ -12,19 +13,13 @@ export const MaximalismWebsite: React.FC<{ isStandalone?: boolean }> = ({
   const [chaosSpin, setChaosSpin] = useState<boolean>(false);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FA00FF] text-black font-sans selection:bg-[#00FF66] selection:text-black overflow-x-hidden text-left p-4 sm:p-8">
+    <div className="relative min-h-screen w-full bg-[#FA00FF] text-black font-sans selection:bg-[#00FF66] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="maximalism" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-8">
       {/* Background Checkerboard & Cheetah Clash Grid */}
       <div className="absolute inset-0 bg-[radial-gradient(#FFE600_20%,transparent_20%),radial-gradient(#00F0FF_20%,transparent_20%)] bg-[size:40px_40px] opacity-60 pointer-events-none" />
 
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-4 py-2 bg-[#FFE600] border-4 border-black font-black text-xs uppercase tracking-widest text-black shadow-[4px_4px_0px_#000] rotate-[-3deg] hover:rotate-0 transition-transform"
-        >
-          [ ← ESCAPE MAXIMUM ]
-        </a>
-      )}
 
       {/* Maximalist Multi-Layered Collision Canvas */}
       <div className="max-w-6xl mx-auto space-y-8 relative z-10">
@@ -101,6 +96,8 @@ export const MaximalismWebsite: React.FC<{ isStandalone?: boolean }> = ({
           </div>
         </section>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="maximalism" />
     </div>
   );
 };

@@ -13,7 +13,8 @@ import {
   Users,
   ChevronRight
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface TicketingProps {
   isStandalone?: boolean;
 }
@@ -34,9 +35,11 @@ export const EventHorizonTicketingBoxOfficeWebsite: React.FC<TicketingProps> = (
   const totalPrice = tiers[selectedTier].price * ticketCount;
 
   return (
-    <div className={`min-h-screen bg-[#090b10] text-neutral-100 font-sans antialiased selection:bg-purple-600 selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#090b10] text-neutral-100 font-sans antialiased selection:bg-purple-600 selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="ticketing" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Box Office Masthead */}
-      <header className="border-b border-neutral-800 bg-[#090b10]/95 backdrop-blur sticky top-0 z-50 px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-neutral-800 bg-[#090b10]/95 backdrop-blur px-6 py-4 flex items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-lg bg-gradient-to-tr from-purple-600 to-indigo-500 flex items-center justify-center text-white font-bold text-sm">
             <Ticket className="w-4 h-4" />
@@ -178,9 +181,8 @@ export const EventHorizonTicketingBoxOfficeWebsite: React.FC<TicketingProps> = (
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-neutral-800 py-6 px-6 mt-12 text-center text-xs font-mono text-neutral-500">
-        <p>© 2026 EVENT HORIZON TICKETING // ENCRYPTED RFID DIGITAL TICKETING STANDARD</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="ticketing" footerNote={"© 2026 EVENT HORIZON TICKETING // ENCRYPTED RFID DIGITAL TICKETING STANDARD"} />
     </div>
   );
 };

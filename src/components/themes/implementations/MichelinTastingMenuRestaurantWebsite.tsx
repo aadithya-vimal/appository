@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Utensils, Wine, Sparkles, Calendar, Clock, Star, Heart } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface MenuCourse {
   courseNo: number;
   name: string;
@@ -22,13 +23,15 @@ export const MichelinTastingMenuRestaurantWebsite: React.FC<{ isStandalone?: boo
   isStandalone = false,
 }) => {
   return (
-    <div className="min-h-screen bg-[#0e0c0a] text-[#f2ece4] font-serif selection:bg-[#d4af37] selection:text-black">
+    <div className="relative min-h-screen bg-[#0e0c0a] text-[#f2ece4] font-serif selection:bg-[#d4af37] selection:text-black overflow-x-clip">
+      <ThemeNavbar slug="restaurant" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Header */}
-      <header className="sticky top-0 z-50 bg-[#161310]/95 backdrop-blur border-b border-[#302820] px-8 py-4 font-sans">
+      <header className=" bg-[#161310]/95 backdrop-blur border-b border-[#302820] px-8 py-4 font-sans">
         <div className="max-w-5xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-[#241f1a] hover:bg-[#332c25] text-[#d4af37] text-xs font-semibold border border-[#42392f] transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -88,6 +91,8 @@ export const MichelinTastingMenuRestaurantWebsite: React.FC<{ isStandalone?: boo
           ))}
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="restaurant" />
     </div>
   );
 };

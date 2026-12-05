@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, BarChart3, TrendingUp, PieChart, Layers, Download, Filter, Calendar } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface MetricKpi {
   title: string;
   value: string;
@@ -25,13 +26,15 @@ export const ExecutiveBiAnalyticsHubWebsite: React.FC<{ isStandalone?: boolean }
   const [selectedCohort, setSelectedCohort] = useState<string>('Enterprise');
 
   return (
-    <div className="min-h-screen bg-[#0F121A] text-slate-100 font-sans selection:bg-indigo-600 selection:text-white text-xs">
+    <div className="relative min-h-screen bg-[#0F121A] text-slate-100 font-sans selection:bg-indigo-600 selection:text-white text-xs overflow-x-clip">
+      <ThemeNavbar slug="business-intelligence" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-[#141824]/90 backdrop-blur-md border-b border-slate-800 px-6 py-4">
+      <header className=" bg-[#141824]/90 backdrop-blur-md border-b border-slate-800 px-6 py-4">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-indigo-400 font-semibold text-xs border border-indigo-500/20 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -121,9 +124,8 @@ export const ExecutiveBiAnalyticsHubWebsite: React.FC<{ isStandalone?: boolean }
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-slate-800 py-6 px-6 text-center text-slate-500">
-        <p>Vantage Business Intelligence Systems • Theme: Business Intelligence</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="business-intelligence" footerNote={"Vantage Business Intelligence Systems • Theme: Business Intelligence"} />
     </div>
   );
 };

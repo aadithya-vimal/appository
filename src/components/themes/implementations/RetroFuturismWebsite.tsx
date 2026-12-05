@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Rocket, Sparkles, Orbit, Radio } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const RetroFuturismWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF5E8] text-[#1E293B] font-sans selection:bg-[#FF6F61] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#FF6F61] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-slate-800 transition-all shadow-md"
-        >
-          ← APPOSITORY // ATOM-FUTURE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF5E8] text-[#1E293B] font-sans selection:bg-[#FF6F61] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="retro-futurism" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Atomic boomerang starbursts */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -66,12 +61,9 @@ export const RetroFuturismWebsite: React.FC<{ isStandalone?: boolean }> = ({ isS
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-[#1E293B] pt-4 flex flex-wrap justify-between text-xs text-slate-600 uppercase tracking-widest font-black">
-          <span>PROGRESS IS OUR MOST IMPORTANT PRODUCT</span>
-          <span>APPROVED BY THE ATOMIC ENERGY COMMISSION</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="retro-futurism" footerNote={"PROGRESS IS OUR MOST IMPORTANT PRODUCT APPROVED BY THE ATOMIC ENERGY COMMISSION"} />
     </div>
   );
 };

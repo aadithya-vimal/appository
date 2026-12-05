@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Atom, Sparkles, Compass, Zap, Target } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const QuantumParticleColliderWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#03040A] text-[#EDE9FE] font-mono selection:bg-[#FACC15] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#FACC15] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_#FACC15]"
-        >
-          ← APPOSITORY // CERN-13.6TEV-COLLIDER
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#03040A] text-[#EDE9FE] font-mono selection:bg-[#FACC15] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="particle" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Particle collision event tracks */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -75,12 +70,9 @@ export const QuantumParticleColliderWebsite: React.FC<{ isStandalone?: boolean }
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-yellow-950 pt-6 flex flex-wrap justify-between text-xs font-mono text-yellow-500/50 uppercase tracking-widest font-bold">
-          <span>EUROPEAN ORGANIZATION FOR NUCLEAR RESEARCH (CERN) // GENEVA SWITZERLAND</span>
-          <span>UNVEILING THE FUNDAMENTAL BUILDING BLOCKS OF THE UNIVERSE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="particle" footerNote={"EUROPEAN ORGANIZATION FOR NUCLEAR RESEARCH (CERN) // GENEVA SWITZERLAND UNVEILING THE FUNDAMENTAL BUILDING BLOCKS OF THE UNIVERSE"} />
     </div>
   );
 };

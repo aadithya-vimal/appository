@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Terminal, Shield, Cpu, Lock, Activity } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface CyberMinimalWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const CyberMinimalWebsite: React.FC<CyberMinimalWebsiteProps> = ({ isStan
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#000000] text-[#00FF66] font-mono selection:bg-[#00FF66] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-black text-[#00FF66] border border-[#00FF66] text-xs font-bold uppercase tracking-wider hover:bg-[#00FF66] hover:text-black transition-all shadow-[0_0_10px_#00FF66]"
-        >
-          ← APPOSITORY // CYBER-MINIMAL
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#000000] text-[#00FF66] font-mono selection:bg-[#00FF66] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="cyber-minimal" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-8">
         <header className="p-8 border border-[#00FF66]/50 bg-black space-y-4 shadow-[0_0_20px_rgba(0,255,102,0.15)]">
@@ -55,6 +50,8 @@ export const CyberMinimalWebsite: React.FC<CyberMinimalWebsiteProps> = ({ isStan
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="cyber-minimal" />
     </div>
   );
 };

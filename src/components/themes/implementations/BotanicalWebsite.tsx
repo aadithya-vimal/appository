@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Leaf, Flower2, Sprout, Compass } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface BotanicalWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const BotanicalWebsite: React.FC<BotanicalWebsiteProps> = ({ isStandalone
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF7F0] text-[#2D3319] font-serif selection:bg-[#586438] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#2D3319] text-[#FAF7F0] text-xs font-sans uppercase tracking-widest hover:bg-black transition-all shadow-md"
-        >
-          ← APPOSITORY // HERBARIUM
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF7F0] text-[#2D3319] font-serif selection:bg-[#586438] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="botanical" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-b border-[#D8D2C2] pb-8 space-y-4 text-center">
@@ -53,6 +48,8 @@ export const BotanicalWebsite: React.FC<BotanicalWebsiteProps> = ({ isStandalone
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="botanical" />
     </div>
   );
 };

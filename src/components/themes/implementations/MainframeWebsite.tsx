@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Terminal, Database, Server } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MainframeWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#001000] text-[#00FF33] font-mono selection:bg-[#00FF33] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#00FF33] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // IBM-3270
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#001000] text-[#00FF33] font-mono selection:bg-[#00FF33] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="mainframe" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* 3270 CRT terminal scanline effect */}
       <div className="absolute inset-0 bg-[linear-gradient(rgba(0,255,51,0.02)_50%,rgba(0,0,0,0.6)_50%)] bg-[size:100%_4px] pointer-events-none" />
@@ -74,12 +69,9 @@ export const MainframeWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStand
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#00FF33]/30 pt-3 flex justify-between text-xs text-[#00FF33]/50">
-          <span>OPERATOR KEYPAD: PF1=HELP &nbsp;PF3=EXIT &nbsp;PF7=UP &nbsp;PF8=DOWN &nbsp;ENTER=EXEC</span>
-          <span>READY FOR INPUT</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="mainframe" footerNote={"OPERATOR KEYPAD: PF1=HELP &nbsp;PF3=EXIT &nbsp;PF7=UP &nbsp;PF8=DOWN &nbsp;ENTER=EXEC READY FOR INPUT"} />
     </div>
   );
 };

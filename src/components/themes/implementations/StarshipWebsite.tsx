@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Shield, Sparkles, Navigation, Disc } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const StarshipWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#08040F] text-[#EDE4F8] font-mono selection:bg-[#A855F7] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#A855F7] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-violet-600 transition-all shadow-[0_0_20px_rgba(168,85,247,0.5)]"
-        >
-          ← APPOSITORY // STARSHIP
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#08040F] text-[#EDE4F8] font-mono selection:bg-[#A855F7] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="starship" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Deep space nebula subtle violet haze */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,rgba(168,85,247,0.1)_0%,transparent_60%)] pointer-events-none" />
@@ -77,12 +72,9 @@ export const StarshipWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStanda
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-purple-900/30 pt-4 flex flex-wrap justify-between text-xs text-purple-400/60 uppercase tracking-widest font-bold">
-          <span>FLAGSHIP OF THE EXPLORATION FLEET</span>
-          <span>CURRENT VECTOR: GALACTIC CORE 240° AZIMUTH</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="starship" footerNote={"FLAGSHIP OF THE EXPLORATION FLEET CURRENT VECTOR: GALACTIC CORE 240° AZIMUTH"} />
     </div>
   );
 };

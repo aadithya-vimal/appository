@@ -15,7 +15,8 @@ import {
   Boxes,
   Maximize2
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface NeoWebProps {
   isStandalone?: boolean;
 }
@@ -67,7 +68,9 @@ export const NeoWebHyperdimensionalPortalWebsite: React.FC<NeoWebProps> = ({
   ];
 
   return (
-    <div className={`min-h-screen bg-[#070913] text-slate-100 font-sans selection:bg-fuchsia-500 selection:text-white antialiased ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#070913] text-slate-100 font-sans selection:bg-fuchsia-500 selection:text-white antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="neo-web" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Background Holographic Aura */}
       <div className="fixed inset-0 pointer-events-none overflow-hidden">
         <div className="absolute -top-40 -left-40 w-[600px] h-[600px] bg-gradient-to-br from-fuchsia-600/20 via-purple-600/10 to-transparent rounded-full blur-3xl animate-pulse" />
@@ -236,9 +239,8 @@ export const NeoWebHyperdimensionalPortalWebsite: React.FC<NeoWebProps> = ({
       </main>
 
       {/* Footer */}
-      <footer className="relative z-10 border-t border-white/10 bg-[#070913]/90 py-8 px-6 mt-16 text-center text-xs font-mono text-slate-500">
-        <p>© 2026 NEO-WEB SPATIAL FOUNDATION // OPEN SPECIFICATION 4.0</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="neo-web" footerNote={"© 2026 NEO-WEB SPATIAL FOUNDATION // OPEN SPECIFICATION 4.0"} />
     </div>
   );
 };

@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Disc, Play, Pause, RotateCw } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const CassetteWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [side, setSide] = useState<"A" | "B">("A");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#1A1614] text-[#E8DEC8] font-mono selection:bg-[#B3541E] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#B3541E] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-amber-600 transition-all shadow-md"
-        >
-          ← APPOSITORY // C-90-TAPE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#1A1614] text-[#E8DEC8] font-mono selection:bg-[#B3541E] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="cassette" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-3xl mx-auto space-y-8">
         {/* Cassette Shell Enclosure */}
@@ -68,12 +63,9 @@ export const CassetteWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStanda
             <span className="text-neutral-400 text-[11px]">TAPE SPEED: 4.76 CM/SEC</span>
           </div>
         </div>
-
-        <footer className="border-t border-neutral-800 pt-4 flex justify-between text-xs text-neutral-500 uppercase tracking-widest">
-          <span>COMPACT CASSETTE PATENT: PHILIPS 1963</span>
-          <span>RECORDING WRITE PROTECT TABS: INTACT</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="cassette" footerNote={"COMPACT CASSETTE PATENT: PHILIPS 1963 RECORDING WRITE PROTECT TABS: INTACT"} />
     </div>
   );
 };

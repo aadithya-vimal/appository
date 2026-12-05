@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Hexagon, Grid, Triangle, Square } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ModernGeometricWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,12 +13,9 @@ export const ModernGeometricWebsite: React.FC<ModernGeometricWebsiteProps> = ({ 
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F8F7F5] text-[#1A1A1A] font-sans selection:bg-[#E63E3E] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a href="/" className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#1A1A1A] text-white text-xs font-mono uppercase tracking-wider hover:bg-[#E63E3E] transition-all shadow-md">
-          ← APPOSITORY // MOD-GEO
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F8F7F5] text-[#1A1A1A] font-sans selection:bg-[#E63E3E] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="modern-geometric" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Geometric pattern overlay */}
       <div className="absolute inset-0 opacity-[0.03] pointer-events-none"
@@ -55,6 +53,8 @@ export const ModernGeometricWebsite: React.FC<ModernGeometricWebsiteProps> = ({ 
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="modern-geometric" />
     </div>
   );
 };

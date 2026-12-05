@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sun, Leaf, Wind, Droplets, BatteryCharging, Sparkles } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface SolarpunkWebsiteProps {
   isStandalone?: boolean;
 }
@@ -13,15 +14,9 @@ export const SolarpunkWebsite: React.FC<SolarpunkWebsiteProps> = ({ isStandalone
   const [activeTab, setActiveTab] = useState<"canopy" | "bioreactor" | "commons">("canopy");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#1A2E1A] text-[#F3EFE0] font-sans selection:bg-[#E8A838] selection:text-[#1A2E1A] overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#2D4A2D] text-[#E8A838] border border-[#E8A838]/50 text-xs font-bold uppercase tracking-wider hover:bg-[#E8A838] hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // SOLARPUNK
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#1A2E1A] text-[#F3EFE0] font-sans selection:bg-[#E8A838] selection:text-[#1A2E1A] overflow-x-clip text-left">
+      <ThemeNavbar slug="solarpunk" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-8">
         <header className="p-8 sm:p-12 rounded-[36px] bg-gradient-to-br from-[#2D4A2D] to-[#1E361E] border-2 border-[#E8A838] shadow-[0_12px_36px_rgba(232,168,56,0.18)] space-y-4">
@@ -54,6 +49,8 @@ export const SolarpunkWebsite: React.FC<SolarpunkWebsiteProps> = ({ isStandalone
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="solarpunk" />
     </div>
   );
 };

@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Camera, Layers, Sliders, Eye } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const BlackAndWhitePhotographyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [selectedZone, setSelectedZone] = useState("ZONE V // 18% MIDDLE GRAY");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#111113] text-[#E4E4E7] font-mono selection:bg-white selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-white text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-neutral-300 transition-all shadow-sm"
-        >
-          ← APPOSITORY // ZONE-SYSTEM-GELATIN
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#111113] text-[#E4E4E7] font-mono selection:bg-white selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="black-white" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-2 border-neutral-700 bg-[#18181B] p-8 sm:p-14 space-y-6 shadow-2xl">
@@ -92,12 +87,9 @@ export const BlackAndWhitePhotographyWebsite: React.FC<{ isStandalone?: boolean 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-neutral-700 pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-bold">
-          <span>YOU DON'T MAKE A PHOTOGRAPH JUST WITH A CAMERA // ANSEL ADAMS</span>
-          <span>PRINT ARCHIVE NUMBER: AA-1942-YOS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="black-white" footerNote={"YOU DON'T MAKE A PHOTOGRAPH JUST WITH A CAMERA // ANSEL ADAMS PRINT ARCHIVE NUMBER: AA-1942-YOS"} />
     </div>
   );
 };

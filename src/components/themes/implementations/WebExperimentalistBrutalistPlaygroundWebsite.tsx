@@ -18,7 +18,8 @@ import {
   Radio,
   Share2
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface WebExperimentalistProps {
   isStandalone?: boolean;
 }
@@ -83,9 +84,11 @@ export const WebExperimentalistBrutalistPlaygroundWebsite: React.FC<WebExperimen
   ];
 
   return (
-    <div className={`min-h-screen bg-black text-neutral-100 font-mono select-none antialiased ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-black text-neutral-100 font-mono select-none antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="web-experimentalist" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Cyber Brutalist Header */}
-      <header className="border-b-2 border-neutral-800 bg-neutral-950/90 backdrop-blur sticky top-0 z-50 px-4 py-3 flex flex-wrap items-center justify-between gap-4">
+      <header className="border-b-2 border-neutral-800 bg-neutral-950/90 backdrop-blur px-4 py-3 flex flex-wrap items-center justify-between gap-4">
         <div className="flex items-center space-x-3">
           <div className="h-6 w-6 bg-lime-400 flex items-center justify-center font-black text-black text-xs animate-pulse">
             ✕
@@ -326,9 +329,8 @@ export const WebExperimentalistBrutalistPlaygroundWebsite: React.FC<WebExperimen
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-neutral-800 mt-12 py-6 px-4 text-center text-xs text-neutral-600">
-        <p>© 2026 LAB.EXPERIMENTALIST // ANONYMOUS ALGORITHMIC CREATIVE ENGINE</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="web-experimentalist" footerNote={"© 2026 LAB.EXPERIMENTALIST // ANONYMOUS ALGORITHMIC CREATIVE ENGINE"} />
     </div>
   );
 };

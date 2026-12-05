@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Box, Layers, Maximize2 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MinimalismArtWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#EAEAEA] text-[#111111] font-mono selection:bg-black selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-black text-white text-[10px] uppercase tracking-[0.25em] font-black hover:bg-neutral-700 transition-all shadow-sm"
-        >
-          ← APPOSITORY // PRIMARY-STRUCTURES
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#EAEAEA] text-[#111111] font-mono selection:bg-black selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="minimalism-2" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       <div className="max-w-4xl mx-auto space-y-16">
         <header className="space-y-6 pt-10 border-b-2 border-black pb-12">
@@ -62,12 +57,9 @@ export const MinimalismArtWebsite: React.FC<{ isStandalone?: boolean }> = ({ isS
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-black pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-black">
-          <span>WHAT YOU SEE IS WHAT YOU SEE // FRANK STELLA</span>
-          <span>ELIMINATION OF METAPHOR, ILLUSION &amp; EXPRESSION</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="minimalism-2" footerNote={"WHAT YOU SEE IS WHAT YOU SEE // FRANK STELLA ELIMINATION OF METAPHOR, ILLUSION & EXPRESSION"} />
     </div>
   );
 };

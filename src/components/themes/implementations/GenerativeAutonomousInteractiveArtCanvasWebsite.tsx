@@ -18,7 +18,8 @@ import {
   Compass,
   Cpu
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface GenerativeArtProps {
   isStandalone?: boolean;
 }
@@ -101,8 +102,10 @@ export const GenerativeAutonomousInteractiveArtCanvasWebsite: React.FC<Generativ
   }, [isPlaying, activeAlgorithm, particleDensity]);
 
   return (
-    <div className={`min-h-screen bg-[#08080c] text-[#ececf1] font-sans selection:bg-rose-500 selection:text-white ${isStandalone ? "" : "p-2"}`}>
-      <header className="border-b border-[#20202c] bg-[#0c0c14]/90 backdrop-blur sticky top-0 z-50 px-6 py-4">
+    <div className={`relative min-h-screen bg-[#08080c] text-[#ececf1] font-sans selection:bg-rose-500 selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="interactive-art" isStandalone={isStandalone} />
+      <div id="hero">
+      <header className="border-b border-[#20202c] bg-[#0c0c14]/90 backdrop-blur px-6 py-4">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-7 h-7 rounded-full bg-gradient-to-tr from-rose-500 to-purple-500 flex items-center justify-center">
@@ -190,6 +193,8 @@ export const GenerativeAutonomousInteractiveArtCanvasWebsite: React.FC<Generativ
           </aside>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="interactive-art" />
     </div>
   );
 };

@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Server, Activity, ShieldCheck, Cpu, HardDrive, Network, CheckCircle2 } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ClusterNode {
   id: string;
   region: string;
@@ -26,13 +27,15 @@ export const CloudScaleEnterpriseInfrastructureWebsite: React.FC<{ isStandalone?
   const [activeCluster, setActiveCluster] = useState<string>('node-us-east');
 
   return (
-    <div className="min-h-screen bg-[#0B0F17] text-slate-200 font-mono selection:bg-cyan-500 selection:text-black">
+    <div className="relative min-h-screen bg-[#0B0F17] text-slate-200 font-mono selection:bg-cyan-500 selection:text-black overflow-x-clip">
+      <ThemeNavbar slug="enterprise" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Enterprise Infrastructure Header */}
-      <header className="sticky top-0 z-50 bg-[#0E131F]/90 backdrop-blur-md border-b border-slate-800 px-6 py-4">
+      <header className=" bg-[#0E131F]/90 backdrop-blur-md border-b border-slate-800 px-6 py-4">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded bg-slate-800 hover:bg-slate-700 text-cyan-400 font-semibold text-xs border border-cyan-500/20 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -138,9 +141,8 @@ export const CloudScaleEnterpriseInfrastructureWebsite: React.FC<{ isStandalone?
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-slate-800 py-8 px-6 text-center text-xs text-slate-500">
-        <p>CloudScale Global Enterprise Core • SOC2 / ISO 27001 Certified • Theme: Enterprise</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="enterprise" footerNote={"CloudScale Global Enterprise Core • SOC2 / ISO 27001 Certified • Theme: Enterprise"} />
     </div>
   );
 };

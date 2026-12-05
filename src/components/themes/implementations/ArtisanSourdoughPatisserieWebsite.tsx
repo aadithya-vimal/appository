@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Cake, Clock, Flame, Sparkles, Check, ShoppingBag, Wheat } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface BakedGood {
   name: string;
   category: string;
@@ -23,13 +24,15 @@ export const ArtisanSourdoughPatisserieWebsite: React.FC<{ isStandalone?: boolea
   isStandalone = false,
 }) => {
   return (
-    <div className="min-h-screen bg-[#faf6f0] text-slate-800 font-serif selection:bg-amber-200">
+    <div className="relative min-h-screen bg-[#faf6f0] text-slate-800 font-serif selection:bg-amber-200 overflow-x-clip">
+      <ThemeNavbar slug="bakery" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Bakery Header */}
-      <header className="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-amber-900/20 px-8 py-4 font-sans">
+      <header className=" bg-white/95 backdrop-blur border-b border-amber-900/20 px-8 py-4 font-sans">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-900 text-xs font-semibold border border-amber-200 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -100,6 +103,8 @@ export const ArtisanSourdoughPatisserieWebsite: React.FC<{ isStandalone?: boolea
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="bakery" />
     </div>
   );
 };

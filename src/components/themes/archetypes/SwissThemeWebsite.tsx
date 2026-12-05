@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { ArrowUpRight, Grid, Bookmark, Check } from "lucide-react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface SwissThemeWebsiteProps {
   themeName?: string;
   isStandalone?: boolean;
@@ -24,16 +25,10 @@ export const SwissThemeWebsite: React.FC<SwissThemeWebsiteProps> = ({
   ];
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAFAFA] text-[#111111] font-sans selection:bg-[#E53935] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
+    <div className="relative min-h-screen w-full bg-[#FAFAFA] text-[#111111] font-sans selection:bg-[#E53935] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="swiss-international" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-white border border-[#111111] hover:bg-[#111111] hover:text-white text-[#111111] text-xs font-bold uppercase transition-all tracking-wider"
-        >
-          ← Appository
-        </a>
-      )}
 
       {/* Main Poster Layout */}
       <div className="max-w-6xl mx-auto space-y-12 border-t-4 border-[#111111] pt-6">
@@ -109,6 +104,8 @@ export const SwissThemeWebsite: React.FC<SwissThemeWebsiteProps> = ({
           </div>
         </section>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="swiss-international" />
     </div>
   );
 };

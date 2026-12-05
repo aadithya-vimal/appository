@@ -15,7 +15,8 @@ import {
   Maximize,
   ArrowRight
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface DigitalArtGalleryProps {
   isStandalone?: boolean;
 }
@@ -91,9 +92,11 @@ export const GenerativeDigitalArtGalleryWebsite: React.FC<DigitalArtGalleryProps
     : artworks.filter(a => a.category === activeCategory);
 
   return (
-    <div className={`min-h-screen bg-[#08080a] text-neutral-200 font-sans antialiased ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#08080a] text-neutral-200 font-sans antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="digital-art-gallery" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Gallery Masthead */}
-      <header className="border-b border-neutral-800/80 bg-[#08080a]/90 backdrop-blur sticky top-0 z-50 px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-neutral-800/80 bg-[#08080a]/90 backdrop-blur px-6 py-4 flex items-center justify-between">
         <div className="flex items-center space-x-4">
           <div className="h-8 w-8 rounded-full border border-neutral-700 flex items-center justify-center bg-gradient-to-tr from-purple-500 to-cyan-400">
             <Sparkles className="w-4 h-4 text-white" />
@@ -284,10 +287,8 @@ export const GenerativeDigitalArtGalleryWebsite: React.FC<DigitalArtGalleryProps
       </section>
 
       {/* Gallery Institutional Footer */}
-      <footer className="border-t border-neutral-900 bg-black/60 py-10 px-6 mt-16 text-center text-xs font-mono text-neutral-500 space-y-2">
-        <p>GALERIE LUMEN NUMERIQUE // PARIS • TOKYO • NEW YORK • ETHEREUM</p>
-        <p className="text-[11px] text-neutral-600">ALL TRANSACTIONS ARE RECORDED IMMUTABLY VIA SMART CONTRACT PROTOCOL</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="digital-art-gallery" footerNote={"GALERIE LUMEN NUMERIQUE // PARIS • TOKYO • NEW YORK • ETHEREUM ALL TRANSACTIONS ARE RECORDED IMMUTABLY VIA SMART CONTRACT PROTOCOL"} />
     </div>
   );
 };

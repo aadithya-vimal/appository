@@ -1,12 +1,15 @@
 import React, { useState } from 'react';
 import { Eye, Sun, Compass, Disc, Sparkles, Heart, Zap, Play } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const PsychedelicCarnabyStreet1960sModWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [kalColor, setKalColor] = useState<'orange' | 'purple' | 'green'>('orange');
   const [isPlaying, setIsPlaying] = useState(false);
 
   return (
-    <div className={`min-h-screen bg-[#F8E71C] text-[#220B38] font-sans selection:bg-[#BD10E0] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#F8E71C] text-[#220B38] font-sans selection:bg-[#BD10E0] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="1960s" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Trippy Psychedelic Wave Banner */}
       <header className="relative bg-gradient-to-r from-[#D0021B] via-[#BD10E0] to-[#4A90E2] text-white p-8 md:p-14 overflow-hidden border-b-8 border-[#220B38]">
         {/* Swirling Background Op-Art Circles */}
@@ -116,14 +119,8 @@ export const PsychedelicCarnabyStreet1960sModWebsite: React.FC<{ isStandalone?: 
       </main>
 
       {/* Peace & Love Footer */}
-      <footer className="bg-[#220B38] text-white py-8 border-t-8 border-[#220B38] text-center">
-        <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-black uppercase tracking-widest">
-          <span className="flex items-center gap-2 text-yellow-400">
-            <Heart className="w-4 h-4 fill-current text-pink-500" /> Peace, Love &amp; Flower Power
-          </span>
-          <span className="text-gray-400">&copy; 1967 Aquarian Exposition &bull; Carnaby London W1</span>
-        </div>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="1960s" footerNote={"Peace, Love & Flower Power © 1967 Aquarian Exposition · Carnaby London W1"} />
     </div>
   );
 };

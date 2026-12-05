@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { CloudRain, Eye, Shield, Terminal, Zap } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface CyberNoirWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const CyberNoirWebsite: React.FC<CyberNoirWebsiteProps> = ({ isStandalone
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#05060A] text-[#E2E8F0] font-mono selection:bg-[#00F0FF] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-black text-[#00F0FF] border border-[#00F0FF] text-xs font-bold uppercase tracking-wider hover:bg-[#00F0FF] hover:text-black transition-all shadow-[0_0_12px_#00F0FF]"
-        >
-          ← APPOSITORY // SECTOR-04
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#05060A] text-[#E2E8F0] font-mono selection:bg-[#00F0FF] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="cyber-noir" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Rain Slicked Reflection Texture */}
       <div className="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(0,240,255,0.03)_1px,transparent_1px)] bg-[size:100%_8px] pointer-events-none opacity-40" />
@@ -57,6 +52,8 @@ export const CyberNoirWebsite: React.FC<CyberNoirWebsiteProps> = ({ isStandalone
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="cyber-noir" />
     </div>
   );
 };

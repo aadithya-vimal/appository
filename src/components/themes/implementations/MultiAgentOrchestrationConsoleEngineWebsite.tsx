@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Bot, Cpu, Terminal, Play, Pause, RefreshCw, CheckCircle2, AlertCircle, Layers } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MultiAgentOrchestrationConsoleEngineWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [swarmState, setSwarmState] = useState<'running' | 'paused'>('running');
   const [agents, setAgents] = useState([
@@ -11,7 +12,9 @@ export const MultiAgentOrchestrationConsoleEngineWebsite: React.FC<{ isStandalon
   ]);
 
   return (
-    <div className={`min-h-screen bg-[#0A0C10] text-[#D8DEE9] font-mono selection:bg-[#4C566A] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#0A0C10] text-[#D8DEE9] font-mono selection:bg-[#4C566A] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="agent-console" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
       <header className="border-b border-[#2E3440] bg-[#10131A] px-6 py-4 flex justify-between items-center">
         <div className="flex items-center gap-3">
@@ -59,9 +62,8 @@ export const MultiAgentOrchestrationConsoleEngineWebsite: React.FC<{ isStandalon
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-[#2E3440] bg-[#10131A] py-4 text-center text-xs text-slate-500 font-mono">
-        &copy; 2026 Autonomous Agent Mesh Architecture &bull; Distributed Consensus Protocol
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="agent-console" footerNote={"© 2026 Autonomous Agent Mesh Architecture · Distributed Consensus Protocol"} />
     </div>
   );
 };

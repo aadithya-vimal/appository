@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Star, Sparkles, Heart, Music } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MagazinePopWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FFF0F8] text-[#331122] font-sans selection:bg-[#FF3399] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#FF3399] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-black transition-all shadow-md"
-        >
-          ← APPOSITORY // POP-MAG
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FFF0F8] text-[#331122] font-sans selection:bg-[#FF3399] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="magazine-pop" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-10">
         {/* Magazine Cover Header */}
@@ -71,12 +66,9 @@ export const MagazinePopWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSta
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-pink-200 pt-4 flex flex-wrap justify-between text-xs text-[#FF3399] uppercase tracking-widest font-black">
-          <span>ON SALE AT ALL NEWSAGENTS EVERY FORTNIGHT</span>
-          <span>CIRCULATION: 850,000 COPIES</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="magazine-pop" footerNote={"ON SALE AT ALL NEWSAGENTS EVERY FORTNIGHT CIRCULATION: 850,000 COPIES"} />
     </div>
   );
 };

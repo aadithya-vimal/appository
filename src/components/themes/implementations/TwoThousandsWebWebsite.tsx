@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Search, Mail, Cloud, TrendingUp } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const TwoThousandsWebWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#000000] font-sans selection:bg-[#003399] selection:text-white overflow-x-hidden text-left p-2 sm:p-6 text-xs">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-2 left-2 z-50 px-2 py-0.5 bg-[#003399] text-white text-[10px] uppercase font-bold"
-        >
-          ← APPOSITORY // PORTAL-2002
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#000000] font-sans selection:bg-[#003399] selection:text-white overflow-x-clip text-left text-xs">
+      <ThemeNavbar slug="2000s-web" isStandalone={isStandalone} />
+      <div id="hero" className="p-2 sm:p-6">
 
       <div className="max-w-4xl mx-auto space-y-4">
         {/* Top portal header bar */}
@@ -99,11 +94,9 @@ export const TwoThousandsWebWebsite: React.FC<{ isStandalone?: boolean }> = ({ i
             </div>
           </div>
         </div>
-
-        <footer className="border-t border-neutral-300 pt-3 text-center text-[10px] text-neutral-500">
-          Copyright © 2002 Portal Network Inc. · Privacy Policy · Terms of Service
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="2000s-web" footerNote={"Copyright © 2002 Portal Network Inc. · Privacy Policy · Terms of Service"} />
     </div>
   );
 };

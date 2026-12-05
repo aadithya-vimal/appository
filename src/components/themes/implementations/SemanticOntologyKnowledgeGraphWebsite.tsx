@@ -12,7 +12,8 @@ import {
   Database,
   ArrowRight
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface KnowledgeGraphProps {
   isStandalone?: boolean;
 }
@@ -46,7 +47,9 @@ export const SemanticOntologyKnowledgeGraphWebsite: React.FC<KnowledgeGraphProps
   ];
 
   return (
-    <div className={`min-h-screen bg-[#090c13] text-slate-100 font-mono select-none antialiased ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#090c13] text-slate-100 font-mono select-none antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="knowledge-graph" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Knowledge Graph Header */}
       <header className="border-b border-slate-800 bg-[#0f1422] px-6 py-3 flex items-center justify-between">
         <div className="flex items-center space-x-3">
@@ -110,9 +113,8 @@ export const SemanticOntologyKnowledgeGraphWebsite: React.FC<KnowledgeGraphProps
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-slate-800 py-6 px-6 mt-12 text-center text-xs font-mono text-slate-500">
-        <p>© 2026 ONTOS SEMANTIC WEB FOUNDATION // W3C LINKED DATA COMPLIANT</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="knowledge-graph" footerNote={"© 2026 ONTOS SEMANTIC WEB FOUNDATION // W3C LINKED DATA COMPLIANT"} />
     </div>
   );
 };

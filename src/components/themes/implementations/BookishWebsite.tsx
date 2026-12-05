@@ -2,16 +2,14 @@
 
 import React from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const BookishWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   return (
-    <div className="relative min-h-screen w-full bg-[#F0EDE5] text-[#2C2416] font-serif selection:bg-[#8B5E3C] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a href="/" className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#2C2416] text-[#F0EDE5] text-xs font-sans uppercase tracking-widest hover:bg-[#8B5E3C] transition-all">
-          ← APPOSITORY // BOOKISH
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F0EDE5] text-[#2C2416] font-serif selection:bg-[#8B5E3C] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="bookish" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
       <div className="max-w-3xl mx-auto space-y-10">
         <header className="space-y-4">
           <span className="text-[10px] font-sans uppercase tracking-[0.5em] text-[#8B5E3C]">SHELF · A READER'S INTERFACE</span>
@@ -34,6 +32,8 @@ export const BookishWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandal
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="bookish" />
     </div>
   );
 };

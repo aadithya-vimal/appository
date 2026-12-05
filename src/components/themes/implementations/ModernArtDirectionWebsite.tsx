@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Camera, Eye, ArrowRight, Crop } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ModernArtDirectionWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,12 +13,9 @@ export const ModernArtDirectionWebsite: React.FC<ModernArtDirectionWebsiteProps>
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0C0C0C] text-[#F0EDE8] font-sans selection:bg-[#F0EDE8] selection:text-black overflow-x-hidden text-left">
-      {isStandalone && (
-        <a href="/" className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-white text-black text-xs font-mono uppercase tracking-widest hover:bg-neutral-300 transition-all shadow-md">
-          ← APPOSITORY // ART-DIR
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0C0C0C] text-[#F0EDE8] font-sans selection:bg-[#F0EDE8] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="modern-art-direction" isStandalone={isStandalone} />
+      <div id="hero">
 
       {/* Full-bleed hero composition */}
       <div className="h-72 sm:h-96 relative overflow-hidden bg-gradient-to-br from-[#1A0A0A] via-[#0A0A1A] to-[#0A1A0A]">
@@ -51,6 +49,8 @@ export const ModernArtDirectionWebsite: React.FC<ModernArtDirectionWebsiteProps>
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="modern-art-direction" />
     </div>
   );
 };

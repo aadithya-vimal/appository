@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Play, Pause, FastForward, Rewind } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const VhsWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [isPlaying, setIsPlaying] = useState(true);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#050505] text-[#33FF33] font-mono selection:bg-[#33FF33] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#33FF33] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // VHS-TAPE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#050505] text-[#33FF33] font-mono selection:bg-[#33FF33] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="vhs" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Simulated VHS Static Noise Bar */}
       <div className="absolute top-1/3 left-0 w-full h-8 bg-[repeating-linear-gradient(90deg,#33FF33_0px,#000_2px,#fff_3px,#000_4px)] opacity-20 pointer-events-none" />
@@ -79,12 +74,9 @@ export const VhsWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#33FF33]/20 pt-4 flex flex-wrap justify-between text-xs text-[#33FF33]/60 uppercase tracking-widest font-bold">
-          <span>T-120 BLANK CASSETTE // MADE IN JAPAN</span>
-          <span>PLEASE BE KIND, REWIND</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="vhs" footerNote={"T-120 BLANK CASSETTE // MADE IN JAPAN PLEASE BE KIND, REWIND"} />
     </div>
   );
 };

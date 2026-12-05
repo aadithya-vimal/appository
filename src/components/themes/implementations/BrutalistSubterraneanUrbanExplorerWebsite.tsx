@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Flashlight, ShieldAlert, AlertTriangle, Terminal, Camera, MapPin, EyeOff } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface InfiltrationSite {
   code: string;
   name: string;
@@ -25,13 +26,15 @@ export const BrutalistSubterraneanUrbanExplorerWebsite: React.FC<{ isStandalone?
   const [selectedSite, setSelectedSite] = useState<InfiltrationSite>(LOCATIONS[0]);
 
   return (
-    <div className="min-h-screen bg-[#0a0a0a] text-[#e0e0e0] font-mono selection:bg-yellow-400 selection:text-black text-xs">
+    <div className="relative min-h-screen bg-[#0a0a0a] text-[#e0e0e0] font-mono selection:bg-yellow-400 selection:text-black text-xs overflow-x-clip">
+      <ThemeNavbar slug="urban-explorer" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Gritty Industrial Stencil Header */}
-      <header className="sticky top-0 z-50 bg-[#121212] border-b-2 border-yellow-500 px-6 py-3">
+      <header className=" bg-[#121212] border-b-2 border-yellow-500 px-6 py-3">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1 bg-yellow-400 text-black font-bold uppercase tracking-wider transition-colors hover:bg-yellow-300"
             >
               <ArrowLeft size={13} /> Back
@@ -102,6 +105,8 @@ export const BrutalistSubterraneanUrbanExplorerWebsite: React.FC<{ isStandalone?
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="urban-explorer" />
     </div>
   );
 };

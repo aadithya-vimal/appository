@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Brain, Activity, Zap, Cpu, Radio, Shield, Waves } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface BrainRegion {
   name: string;
   broadmannArea: string;
@@ -27,13 +28,15 @@ export const NeuralBrainConnectomeWebsite: React.FC<{ isStandalone?: boolean }> 
   const [bandFilter, setBandFilter] = useState<string>('Gamma (30-80Hz)');
 
   return (
-    <div className="min-h-screen bg-[#07050d] text-slate-200 font-sans selection:bg-purple-500 selection:text-white">
+    <div className="relative min-h-screen bg-[#07050d] text-slate-200 font-sans selection:bg-purple-500 selection:text-white overflow-x-clip">
+      <ThemeNavbar slug="neural-brain" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-[#0e0a1b]/95 backdrop-blur border-b border-purple-900/40 px-6 py-3.5">
+      <header className=" bg-[#0e0a1b]/95 backdrop-blur border-b border-purple-900/40 px-6 py-3.5">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-purple-950/80 hover:bg-purple-900 text-purple-300 text-xs font-semibold border border-purple-600/30 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -173,6 +176,8 @@ export const NeuralBrainConnectomeWebsite: React.FC<{ isStandalone?: boolean }> 
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="neural-brain" />
     </div>
   );
 };

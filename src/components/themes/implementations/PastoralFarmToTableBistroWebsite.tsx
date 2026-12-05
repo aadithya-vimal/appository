@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Utensils, MapPin, Compass, Sun, Flame, Trees, Heart } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface FarmOriginDish {
   dish: string;
   growerPartner: string;
@@ -22,13 +23,15 @@ export const PastoralFarmToTableBistroWebsite: React.FC<{ isStandalone?: boolean
   isStandalone = false,
 }) => {
   return (
-    <div className="min-h-screen bg-[#14120e] text-[#f2ece2] font-serif selection:bg-[#785938] selection:text-white">
+    <div className="relative min-h-screen bg-[#14120e] text-[#f2ece2] font-serif selection:bg-[#785938] selection:text-white overflow-x-clip">
+      <ThemeNavbar slug="farm-to-table" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Banner */}
-      <header className="sticky top-0 z-50 bg-[#1c1813]/95 backdrop-blur border-b border-[#3b3124] px-8 py-4 font-sans">
+      <header className=" bg-[#1c1813]/95 backdrop-blur border-b border-[#3b3124] px-8 py-4 font-sans">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded bg-[#292219] hover:bg-[#382f23] text-[#d4af37] text-xs font-semibold border border-[#4a3e2e] transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -100,6 +103,8 @@ export const PastoralFarmToTableBistroWebsite: React.FC<{ isStandalone?: boolean
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="farm-to-table" />
     </div>
   );
 };

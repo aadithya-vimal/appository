@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Cpu, Sparkles, Zap, Shield, Radio, Activity } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const CyberGlowInterfaceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [syncRate, setSyncRate] = useState(98.4);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#050614] text-[#E0E7FF] font-mono selection:bg-[#00F0FF] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#00F0FF] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-[#FF007F] hover:text-white transition-all shadow-[0_0_20px_#00F0FF]"
-        >
-          ← APPOSITORY // NEURAL-HUD-2099
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#050614] text-[#E0E7FF] font-mono selection:bg-[#00F0FF] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="cyber-glow" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Cybernetic neural HUD container */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -94,12 +89,9 @@ export const CyberGlowInterfaceWebsite: React.FC<{ isStandalone?: boolean }> = (
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-cyan-950 pt-6 flex flex-wrap justify-between text-xs font-mono text-cyan-500/50 uppercase tracking-widest font-bold">
-          <span>PUBLIC SECURITY SECTION 9 CYBER TACTICAL PROTOCOL</span>
-          <span>STAND ALONE COMPLEX // ALL SYSTEMS NOMINAL</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="cyber-glow" footerNote={"PUBLIC SECURITY SECTION 9 CYBER TACTICAL PROTOCOL STAND ALONE COMPLEX // ALL SYSTEMS NOMINAL"} />
     </div>
   );
 };

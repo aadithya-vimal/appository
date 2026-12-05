@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Camera, Sparkles, Compass } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const DarkEditorialModeWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#09090B] text-[#FFFFFF] font-mono selection:bg-[#FF5500] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#FF5500] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // 032C-BERLIN
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#09090B] text-[#FFFFFF] font-mono selection:bg-[#FF5500] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="dark-editorial" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-4 border-white bg-[#121216] p-8 sm:p-14 space-y-6 shadow-[10px_10px_0px_#FF5500]">
@@ -65,12 +60,9 @@ export const DarkEditorialModeWebsite: React.FC<{ isStandalone?: boolean }> = ({
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-white pt-6 flex flex-wrap justify-between text-xs text-neutral-500 uppercase tracking-widest font-black">
-          <span>032C WORKSHOP &amp; RESEARCH ARCHIVE // KREUZBERG BERLIN</span>
-          <span>WE BELIEVE IN THE RADICAL AUTONOMY OF THE INDIVIDUAL</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="dark-editorial" footerNote={"032C WORKSHOP & RESEARCH ARCHIVE // KREUZBERG BERLIN WE BELIEVE IN THE RADICAL AUTONOMY OF THE INDIVIDUAL"} />
     </div>
   );
 };

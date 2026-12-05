@@ -2,20 +2,15 @@
 
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const OrganicMinimalismWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F6F4EE] text-[#292623] font-serif selection:bg-[#C2B7A3] selection:text-black overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#292623] text-[#F6F4EE] text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-[#C2B7A3] hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // JAPANDI-MIN
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F6F4EE] text-[#292623] font-serif selection:bg-[#C2B7A3] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="organic-minimalism" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       <div className="max-w-3xl mx-auto space-y-20">
         <header className="space-y-6 pt-10">
@@ -58,12 +53,9 @@ export const OrganicMinimalismWebsite: React.FC<{ isStandalone?: boolean }> = ({
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#E2DDD3] pt-6 flex justify-between text-xs font-sans text-neutral-400 uppercase tracking-widest">
-          <span>REDUCTION TO THE ESSENTIAL ESSENCE</span>
-          <span>MATERIAL TIME HONESTY</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="organic-minimalism" footerNote={"REDUCTION TO THE ESSENTIAL ESSENCE MATERIAL TIME HONESTY"} />
     </div>
   );
 };

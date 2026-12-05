@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Flower2, Compass, Droplets } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const WatercolorBotanicalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF7F2] text-[#2C241E] font-serif selection:bg-[#FCE7F3] selection:text-[#9D174D] overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#15803D] text-white text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-[#E11D48] transition-all shadow-md"
-        >
-          ← APPOSITORY // REDOUTÉ-WATERCOLOR
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF7F2] text-[#2C241E] font-serif selection:bg-[#FCE7F3] selection:text-[#9D174D] overflow-x-clip text-left">
+      <ThemeNavbar slug="watercolor" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Heavy cold-press cotton paper texture */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const WatercolorBotanicalWebsite: React.FC<{ isStandalone?: boolean }> = 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#E0D7C6] pt-6 flex flex-wrap justify-between text-xs font-sans text-neutral-400 uppercase tracking-widest font-bold">
-          <span>ROYAL BOTANIC GARDENS KEW ARCHIVAL HERBARIUM</span>
-          <span>DANIEL SMITH EXTRA-FINE WATERCOLOR MEDIUM</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="watercolor" footerNote={"ROYAL BOTANIC GARDENS KEW ARCHIVAL HERBARIUM DANIEL SMITH EXTRA-FINE WATERCOLOR MEDIUM"} />
     </div>
   );
 };

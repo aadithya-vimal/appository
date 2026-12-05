@@ -74,7 +74,7 @@ export const GlassPricing: React.FC<GlassPricingProps> = ({ onSelectPlan }) => {
         </p>
 
         {/* Billing toggle */}
-        <div className="mt-8 inline-flex items-center gap-3 p-1.5 rounded-2xl bg-white/[0.05] backdrop-blur-xl border border-white/10">
+        <div className="mt-8 inline-flex flex-wrap justify-center max-w-full items-center gap-2 sm:gap-3 p-1.5 rounded-2xl bg-white/[0.05] backdrop-blur-xl border border-white/10">
           <button
             onClick={() => setBillingCycle("monthly")}
             className={`px-4 py-1.5 rounded-xl text-xs font-medium transition-all ${

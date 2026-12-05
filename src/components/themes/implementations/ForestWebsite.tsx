@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Trees, Wind, Compass, Cloud } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ForestWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0B1710] text-[#E0ECE3] font-serif selection:bg-[#2D5A3A] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#2D5A3A] text-white text-[10px] font-sans uppercase tracking-[0.2em] font-bold hover:bg-emerald-600 transition-all shadow-md"
-        >
-          ← APPOSITORY // BOREAL-FOREST
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0B1710] text-[#E0ECE3] font-serif selection:bg-[#2D5A3A] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="forest" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border border-[#2D5A3A]/40 rounded-3xl bg-[#122319] p-8 sm:p-14 space-y-6 shadow-2xl backdrop-blur-md">
@@ -65,12 +60,9 @@ export const ForestWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalo
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#2D5A3A]/30 pt-6 flex flex-wrap justify-between text-xs font-sans text-[#7CAE8B]/70 uppercase tracking-widest">
-          <span>PROTECTED WILDERNESS RESERVE // ZERO COMMERCIAL LOGGING</span>
-          <span>AIR QUALITY INDEX: 002 (PURE)</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="forest" footerNote={"PROTECTED WILDERNESS RESERVE // ZERO COMMERCIAL LOGGING AIR QUALITY INDEX: 002 (PURE)"} />
     </div>
   );
 };

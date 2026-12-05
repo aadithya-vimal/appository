@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Book, Edit3, Compass, Sparkles } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MoleskineSketchbookWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF5E6] text-[#262421] font-serif selection:bg-[#E8DCC2] selection:text-[#262421] overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#1C1C1E] text-[#FAF5E6] text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-[#C49746] hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // MOLESKINE-NOTEBOOK
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF5E6] text-[#262421] font-serif selection:bg-[#E8DCC2] selection:text-[#262421] overflow-x-clip text-left">
+      <ThemeNavbar slug="sketchbook" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Heavy ivory sketchbook paper texture */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const MoleskineSketchbookWebsite: React.FC<{ isStandalone?: boolean }> = 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#DCD0B4] pt-6 flex flex-wrap justify-between text-xs font-sans text-neutral-400 uppercase tracking-widest font-bold">
-          <span>IN CASE OF LOSS, PLEASE RETURN TO: TRAVELER AT HEART</span>
-          <span>REWARD: PROMISE OF AN UNFINISHED TALE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="sketchbook" footerNote={"IN CASE OF LOSS, PLEASE RETURN TO: TRAVELER AT HEART REWARD: PROMISE OF AN UNFINISHED TALE"} />
     </div>
   );
 };

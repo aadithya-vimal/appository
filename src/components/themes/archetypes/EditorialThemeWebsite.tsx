@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { BookOpen, ArrowRight, Share2, Eye } from "lucide-react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface EditorialThemeWebsiteProps {
   themeName?: string;
   isStandalone?: boolean;
@@ -17,16 +18,10 @@ export const EditorialThemeWebsite: React.FC<EditorialThemeWebsiteProps> = ({
   const [readProgress, setReadProgress] = useState(65);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FBFBFA] text-[#191919] font-serif selection:bg-[#E2E8F0] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
+    <div className="relative min-h-screen w-full bg-[#FBFBFA] text-[#191919] font-serif selection:bg-[#E2E8F0] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="editorial-magazine" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-white border border-[#D0D0CE] hover:border-black text-black text-xs font-sans uppercase tracking-wider transition-all"
-        >
-          ← Appository
-        </a>
-      )}
 
       <article className="max-w-4xl mx-auto space-y-10">
         {/* Newspaper / Magazine Masthead */}
@@ -69,7 +64,7 @@ export const EditorialThemeWebsite: React.FC<EditorialThemeWebsiteProps> = ({
         </div>
 
         {/* Article Metadata Footer */}
-        <footer className="pt-6 border-t border-black flex flex-wrap items-center justify-between gap-4 font-sans text-xs text-[#666666]">
+        <div className="pt-6 border-t border-black flex flex-wrap items-center justify-between gap-4 font-sans text-xs text-[#666666]">
           <div className="flex items-center gap-4">
             <span>Published by Appository Press</span>
             <span>•</span>
@@ -78,8 +73,10 @@ export const EditorialThemeWebsite: React.FC<EditorialThemeWebsiteProps> = ({
           <button className="px-4 py-2 border border-black hover:bg-black hover:text-white font-bold uppercase transition-colors">
             Share Journal Dispatch
           </button>
-        </footer>
+        </div>
       </article>
+      </div>
+      <ThemeEcosystemSuite slug="editorial-magazine" />
     </div>
   );
 };

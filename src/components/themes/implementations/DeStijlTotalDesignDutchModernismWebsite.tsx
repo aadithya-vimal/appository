@@ -12,7 +12,8 @@ import {
   Scissors,
   Check
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface DutchModernismProps {
   isStandalone?: boolean;
 }
@@ -23,9 +24,11 @@ export const DeStijlTotalDesignDutchModernismWebsite: React.FC<DutchModernismPro
   const [selectedMovement, setSelectedMovement] = useState<"de-stijl" | "total-design" | "gridnik">("de-stijl");
 
   return (
-    <div className={`min-h-screen bg-[#ffffff] text-[#111111] font-sans selection:bg-[#ffee00] selection:text-black ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#ffffff] text-[#111111] font-sans selection:bg-[#ffee00] selection:text-black ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="dutch-modernism" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Heavy De Stijl Top Banner */}
-      <header className="border-b-4 border-black bg-white px-8 py-6 sticky top-0 z-50">
+      <header className="border-b-4 border-black bg-white px-8 py-6 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 bg-[#0044ff] text-white flex items-center justify-center font-black">
@@ -113,6 +116,8 @@ export const DeStijlTotalDesignDutchModernismWebsite: React.FC<DutchModernismPro
           </aside>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="dutch-modernism" />
     </div>
   );
 };

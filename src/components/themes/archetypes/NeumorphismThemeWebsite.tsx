@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { Volume2, Play, Pause, Disc, Power, Sparkles, Sliders } from "lucide-react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface NeumorphismThemeWebsiteProps {
   themeName?: string;
   isStandalone?: boolean;
@@ -19,16 +20,10 @@ export const NeumorphismThemeWebsite: React.FC<NeumorphismThemeWebsiteProps> = (
   const [activeToggle, setActiveToggle] = useState(true);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#E0E5EC] text-[#4D5B7C] font-sans selection:bg-[#99A8BC] selection:text-white overflow-x-hidden text-left p-6 sm:p-12">
+    <div className="relative min-h-screen w-full bg-[#E0E5EC] text-[#4D5B7C] font-sans selection:bg-[#99A8BC] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="neumorphism" isStandalone={isStandalone} />
+      <div id="hero" className="p-6 sm:p-12">
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-4 py-2 bg-[#E0E5EC] rounded-xl shadow-[-4px_-4px_8px_rgba(255,255,255,0.9),4px_4px_8px_rgba(163,177,198,0.6)] hover:shadow-[-2px_-2px_4px_rgba(255,255,255,0.9),2px_2px_4px_rgba(163,177,198,0.6)] text-[#4D5B7C] text-xs font-bold transition-all"
-        >
-          ← Appository
-        </a>
-      )}
 
       <div className="max-w-4xl mx-auto space-y-10">
         {/* Soft UI Header */}
@@ -101,6 +96,8 @@ export const NeumorphismThemeWebsite: React.FC<NeumorphismThemeWebsiteProps> = (
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="neumorphism" />
     </div>
   );
 };

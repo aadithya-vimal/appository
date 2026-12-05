@@ -2,20 +2,15 @@
 
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const PureBlackWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#000000] text-[#FFFFFF] font-mono selection:bg-white selection:text-black overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-white text-black text-[10px] uppercase tracking-[0.25em] font-black hover:bg-neutral-300 transition-all shadow-sm"
-        >
-          ← APPOSITORY // ABSOLUTE-000
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#000000] text-[#FFFFFF] font-mono selection:bg-white selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="pure-black" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       <div className="max-w-3xl mx-auto space-y-20">
         <header className="space-y-6 pt-10 border-b border-[#222222] pb-12">
@@ -59,12 +54,9 @@ export const PureBlackWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStand
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#222222] pt-6 flex justify-between text-xs text-[#555555] uppercase tracking-widest font-bold">
-          <span>KAZIMIR MALEVICH // BLACK SQUARE 1915</span>
-          <span>THE SUPREMATIST ZERO OF FORM</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="pure-black" footerNote={"KAZIMIR MALEVICH // BLACK SQUARE 1915 THE SUPREMATIST ZERO OF FORM"} />
     </div>
   );
 };

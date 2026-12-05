@@ -1,12 +1,15 @@
 import React, { useState } from 'react';
 import { Gamepad2, Zap, Tv, Play, Trophy, Sparkles, Flame, Sliders } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SynthwaveMemphisNeon1980sArcadeWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [highScore, setHighScore] = useState(999420);
   const [arcadeMode, setArcadeMode] = useState<'synthwave' | 'memphis' | 'vhs'>('synthwave');
 
   return (
-    <div className={`min-h-screen bg-[#0E0720] text-[#00FFFF] font-sans selection:bg-[#FF007F] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#0E0720] text-[#00FFFF] font-sans selection:bg-[#FF007F] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="1980s" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Laser Grid Background Header */}
       <header className="relative bg-gradient-to-b from-[#1E0836] via-[#0E0720] to-[#0A0014] border-b-4 border-[#FF007F] p-8 md:p-14 overflow-hidden">
         {/* Wireframe Perspective Grid Simulation */}
@@ -110,12 +113,8 @@ export const SynthwaveMemphisNeon1980sArcadeWebsite: React.FC<{ isStandalone?: b
       </main>
 
       {/* Retro 80s Footer */}
-      <footer className="border-t-4 border-[#FF007F] bg-[#0A0014] py-8 text-center text-xs font-mono text-pink-300">
-        <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-3">
-          <span>&copy; 1984 Atari / Sega / Roland &bull; MADE IN JAPAN &bull; NTSC 60Hz</span>
-          <span className="text-[#00FFFF] font-bold">GAME OVER &mdash; CONTINUE? 9..8..7..</span>
-        </div>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="1980s" footerNote={"© 1984 Atari / Sega / Roland · MADE IN JAPAN · NTSC 60Hz GAME OVER — CONTINUE? 9..8..7.."} />
     </div>
   );
 };

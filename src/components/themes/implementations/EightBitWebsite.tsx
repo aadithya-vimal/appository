@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Gamepad2, Trophy, Volume2 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const EightBitWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#000000] text-[#FCFCFC] font-mono selection:bg-[#D82800] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3 py-1 bg-[#D82800] text-white text-[10px] uppercase font-black border-2 border-white shadow-[2px_2px_0px_#000]"
-        >
-          ← APPOSITORY // NES-8BIT
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#000000] text-[#FCFCFC] font-mono selection:bg-[#D82800] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="8-bit" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-3xl mx-auto space-y-6">
         {/* NES Style Title Banner */}
@@ -57,12 +52,9 @@ export const EightBitWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStanda
             ))}
           </div>
         </div>
-
-        <footer className="border-t-4 border-[#FCFCFC] pt-4 flex flex-wrap justify-between text-xs text-neutral-400 uppercase tracking-widest font-black">
-          <span>NINTENDO ENTERTAINMENT SYSTEM 1985</span>
-          <span>PRESS START BUTTON TO CONTINUE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="8-bit" footerNote={"NINTENDO ENTERTAINMENT SYSTEM 1985 PRESS START BUTTON TO CONTINUE"} />
     </div>
   );
 };

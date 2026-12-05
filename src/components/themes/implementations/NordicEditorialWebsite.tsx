@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { BookOpen, Compass, CloudSnow, Wind } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface NordicEditorialWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const NordicEditorialWebsite: React.FC<NordicEditorialWebsiteProps> = ({ 
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F4F1EC] text-[#22201D] font-serif selection:bg-[#22201D] selection:text-[#F4F1EC] overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#22201D] text-[#F4F1EC] text-xs font-sans uppercase tracking-widest hover:bg-black transition-all shadow-md"
-        >
-          ← APPOSITORY // NORDIC-REVIEW
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F4F1EC] text-[#22201D] font-serif selection:bg-[#22201D] selection:text-[#F4F1EC] overflow-x-clip text-left">
+      <ThemeNavbar slug="nordic-editorial" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-b border-[#DCD6CB] pb-8 space-y-4 text-center">
@@ -53,6 +48,8 @@ export const NordicEditorialWebsite: React.FC<NordicEditorialWebsiteProps> = ({ 
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="nordic-editorial" />
     </div>
   );
 };

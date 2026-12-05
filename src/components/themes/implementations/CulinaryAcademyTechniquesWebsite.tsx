@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, ChefHat, Award, BookOpen, Clock, Utensils, CheckCircle, ChevronRight } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ClassicalCut {
   name: string;
   frenchTerm: string;
@@ -24,13 +25,15 @@ export const CulinaryAcademyTechniquesWebsite: React.FC<{ isStandalone?: boolean
   const [selectedCut, setSelectedCut] = useState<ClassicalCut>(KNIFE_CUTS[0]);
 
   return (
-    <div className="min-h-screen bg-[#0f1216] text-slate-200 font-sans selection:bg-amber-500 selection:text-black">
+    <div className="relative min-h-screen bg-[#0f1216] text-slate-200 font-sans selection:bg-amber-500 selection:text-black overflow-x-clip">
+      <ThemeNavbar slug="culinary" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Header */}
-      <header className="sticky top-0 z-50 bg-[#161c24]/95 backdrop-blur border-b border-slate-800 px-8 py-4">
+      <header className=" bg-[#161c24]/95 backdrop-blur border-b border-slate-800 px-8 py-4">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-5">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-amber-400 text-xs font-semibold border border-amber-500/20 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -126,6 +129,8 @@ export const CulinaryAcademyTechniquesWebsite: React.FC<{ isStandalone?: boolean
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="culinary" />
     </div>
   );
 };

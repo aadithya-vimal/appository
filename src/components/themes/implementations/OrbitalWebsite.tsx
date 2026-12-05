@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Orbit, Compass, Globe, Radio } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const OrbitalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#060912] text-[#D8E6F5] font-mono selection:bg-[#06B6D4] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#06B6D4] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // ORBITAL-KEPLER
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#060912] text-[#D8E6F5] font-mono selection:bg-[#06B6D4] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="orbital" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-8">
         <header className="border border-cyan-900/40 rounded-2xl bg-[#0C1222] p-6 sm:p-8 space-y-3 shadow-xl">
@@ -53,12 +48,9 @@ export const OrbitalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandal
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-800 pt-4 flex flex-wrap justify-between text-xs text-slate-500 uppercase tracking-widest font-bold">
-          <span>COORDINATE FRAME: J2000 INERTIAL</span>
-          <span>ORBIT DETERMINATION: KALMAN FILTER CONVERGED</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="orbital" footerNote={"COORDINATE FRAME: J2000 INERTIAL ORBIT DETERMINATION: KALMAN FILTER CONVERGED"} />
     </div>
   );
 };

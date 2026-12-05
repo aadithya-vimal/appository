@@ -1,12 +1,15 @@
 import React, { useState } from 'react';
 import { Disc, Zap, Eye, Sparkles, Radio, Shield, Terminal, Globe } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const CyberY2KMetallicFuturismWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [cdDriveLoaded, setCdDriveLoaded] = useState(true);
   const [cyberFilter, setCyberFilter] = useState<'chrome' | 'matrix' | 'acid'>('chrome');
 
   return (
-    <div className={`min-h-screen bg-[#070B19] text-[#E0E7FF] font-mono selection:bg-[#FF007F] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#070B19] text-[#E0E7FF] font-mono selection:bg-[#FF007F] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="post-y2k" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Cyber Y2K Chrome Header */}
       <header className="relative bg-gradient-to-r from-[#1E293B] via-[#0F172A] to-[#1E1B4B] border-b-2 border-[#38BDF8] p-8 md:p-12 overflow-hidden shadow-[0_4px_30px_rgba(56,189,248,0.3)]">
         {/* Holographic lens flare shimmer */}
@@ -99,12 +102,8 @@ export const CyberY2KMetallicFuturismWebsite: React.FC<{ isStandalone?: boolean 
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-[#38BDF8]/40 bg-[#070B19] py-8 text-center text-xs text-slate-400">
-        <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-3">
-          <span>&copy; 2001 CyberY2K Millennium Matrix &bull; All Rights Reserved</span>
-          <span className="text-[#38BDF8] font-bold">Optimized for Macromedia Shockwave Flash 5.0</span>
-        </div>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="post-y2k" footerNote={"© 2001 CyberY2K Millennium Matrix · All Rights Reserved Optimized for Macromedia Shockwave Flash 5.0"} />
     </div>
   );
 };

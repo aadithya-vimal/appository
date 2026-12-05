@@ -1,12 +1,15 @@
 import React, { useState } from 'react';
 import { Eye, Layers, Box, Sparkles, Navigation, Globe, Shield, RefreshCw } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const HolographicPhysicalOcclusionMixedRealityWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [occlusionShader, setOcclusionShader] = useState<'depth-stencil' | 'neural-radiance' | 'point-cloud'>('depth-stencil');
   const [anchoredHolograms, setAnchoredHolograms] = useState(6);
 
   return (
-    <div className={`min-h-screen bg-[#07090E] text-[#E2E8F0] font-mono selection:bg-[#00E5FF] selection:text-black ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#07090E] text-[#E2E8F0] font-mono selection:bg-[#00E5FF] selection:text-black ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="mixed-reality" isStandalone={isStandalone} />
+      <div id="hero">
       {/* MR HUD Header */}
       <header className="border-b border-[#00E5FF]/30 bg-[#0B0F19]/90 backdrop-blur-xl px-6 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
         <div className="flex items-center gap-3">
@@ -93,9 +96,8 @@ export const HolographicPhysicalOcclusionMixedRealityWebsite: React.FC<{ isStand
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-[#00E5FF]/20 bg-[#0B0F19] py-6 text-center text-xs text-slate-500">
-        &copy; 2026 Mixed Reality Holographic Consortium &bull; OpenXR Volumetric Specification
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="mixed-reality" footerNote={"© 2026 Mixed Reality Holographic Consortium · OpenXR Volumetric Specification"} />
     </div>
   );
 };

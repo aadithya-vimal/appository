@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Sparkles, Smile, Shapes, RotateCw, Heart, Music, Shuffle, Award } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ToyBlock {
   id: string;
   shape: 'cube' | 'cylinder' | 'pyramid' | 'arch' | 'star';
@@ -57,13 +58,15 @@ export const PlayfulToyBlocksWebsite: React.FC<{ isStandalone?: boolean }> = ({
   };
 
   return (
-    <div className="min-h-screen bg-amber-50 text-slate-900 font-sans selection:bg-rose-300 selection:text-rose-900">
+    <div className="relative min-h-screen bg-amber-50 text-slate-900 font-sans selection:bg-rose-300 selection:text-rose-900 overflow-x-clip">
+      <ThemeNavbar slug="playful-2" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header Bar */}
-      <header className="sticky top-0 z-50 bg-amber-100/90 backdrop-blur-md border-b-4 border-amber-300 px-6 py-4 shadow-sm">
+      <header className=" bg-amber-100/90 backdrop-blur-md border-b-4 border-amber-300 px-6 py-4 shadow-sm">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-amber-200 hover:bg-amber-300 text-amber-900 font-bold border-2 border-amber-400 text-sm shadow-[0_4px_0_#d97706] active:translate-y-1 active:shadow-none transition-all"
             >
               <ArrowLeft size={16} /> Back
@@ -231,21 +234,8 @@ export const PlayfulToyBlocksWebsite: React.FC<{ isStandalone?: boolean }> = ({
       </main>
 
       {/* Playful Footer */}
-      <footer className="mt-16 bg-slate-900 text-amber-100 py-10 px-6 border-t-4 border-amber-400">
-        <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
-          <div className="space-y-1">
-            <p className="text-lg font-black text-rose-400 flex items-center justify-center md:justify-start gap-2">
-              <span>🤹</span> Made with Joy & Kinetic Delight
-            </p>
-            <p className="text-xs text-slate-400">Blockiverse Wooden Toy Co. • Certified Safe & Childlike</p>
-          </div>
-          <div className="flex items-center gap-3">
-            <span className="text-xs bg-slate-800 text-amber-300 font-black px-4 py-2 rounded-xl border border-slate-700">
-              v4.2.0 • Playful-2 Engine
-            </span>
-          </div>
-        </div>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="playful-2" footerNote={"🤹 Made with Joy & Kinetic Delight Blockiverse Wooden Toy Co. • Certified Safe & Childlike v4.2.0 • Playful-2 Engine"} />
     </div>
   );
 }

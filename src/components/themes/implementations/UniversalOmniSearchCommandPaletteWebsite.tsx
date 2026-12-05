@@ -14,7 +14,8 @@ import {
   CornerDownLeft,
   Keyboard
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface CommandPaletteProps {
   isStandalone?: boolean;
 }
@@ -39,7 +40,9 @@ export const UniversalOmniSearchCommandPaletteWebsite: React.FC<CommandPalettePr
   );
 
   return (
-    <div className={`min-h-screen bg-[#0a0b10] text-neutral-100 font-mono select-none antialiased ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#0a0b10] text-neutral-100 font-mono select-none antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="command-palette" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Header */}
       <header className="border-b border-neutral-800 bg-[#10121a] px-6 py-3 flex items-center justify-between">
         <div className="flex items-center space-x-3">
@@ -130,9 +133,8 @@ export const UniversalOmniSearchCommandPaletteWebsite: React.FC<CommandPalettePr
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-neutral-800 py-6 px-6 mt-12 text-center text-xs font-mono text-neutral-500">
-        <p>© 2026 OMNI.CMD RUNTIME // UNIFIED COMMAND ORCHESTRATION</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="command-palette" footerNote={"© 2026 OMNI.CMD RUNTIME // UNIFIED COMMAND ORCHESTRATION"} />
     </div>
   );
 };

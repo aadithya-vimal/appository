@@ -16,7 +16,8 @@ import {
   BarChart3,
   Flame
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface CreatorEconomyProps {
   isStandalone?: boolean;
 }
@@ -60,9 +61,11 @@ export const CreatorEconomyMonetizationEngineWebsite: React.FC<CreatorEconomyPro
   ];
 
   return (
-    <div className={`min-h-screen bg-[#0b0c10] text-neutral-100 font-sans antialiased selection:bg-rose-500 selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#0b0c10] text-neutral-100 font-sans antialiased selection:bg-rose-500 selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="creator-economy" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Navigation */}
-      <header className="border-b border-neutral-800 bg-[#0b0c10]/90 backdrop-blur sticky top-0 z-50 px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-neutral-800 bg-[#0b0c10]/90 backdrop-blur px-6 py-4 flex items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-xl bg-gradient-to-tr from-rose-500 to-amber-400 flex items-center justify-center font-black text-black text-sm">
             ✦
@@ -260,9 +263,8 @@ export const CreatorEconomyMonetizationEngineWebsite: React.FC<CreatorEconomyPro
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-neutral-800 py-10 px-6 mt-16 text-center text-xs font-mono text-neutral-500">
-        <p>© 2026 NEXUS CREATOR ENGINE INC. // POWERING INDEPENDENT CREATIVE SOVEREIGNTY</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="creator-economy" footerNote={"© 2026 NEXUS CREATOR ENGINE INC. // POWERING INDEPENDENT CREATIVE SOVEREIGNTY"} />
     </div>
   );
 };

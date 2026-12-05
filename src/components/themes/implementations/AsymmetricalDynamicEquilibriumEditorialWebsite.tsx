@@ -8,7 +8,8 @@ import {
   Compass, 
   MoveRight 
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface AsymmetricProps {
   isStandalone?: boolean;
 }
@@ -17,7 +18,9 @@ export const AsymmetricalDynamicEquilibriumEditorialWebsite: React.FC<Asymmetric
   isStandalone = true,
 }) => {
   return (
-    <div className={`min-h-screen bg-[#f3f4f6] text-neutral-900 font-sans antialiased selection:bg-black selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#f3f4f6] text-neutral-900 font-sans antialiased selection:bg-black selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="asymmetric" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Asymmetrical Top Navigation */}
       <header className="border-b-2 border-black bg-white px-8 py-4 flex items-center justify-between">
         <div className="flex items-baseline space-x-4">
@@ -78,10 +81,8 @@ export const AsymmetricalDynamicEquilibriumEditorialWebsite: React.FC<Asymmetric
       </main>
 
       {/* Footer */}
-      <footer className="border-t-2 border-black bg-white py-8 px-8 mt-16 text-xs font-mono text-neutral-500 flex justify-between items-center">
-        <div>© 2026 ASYMMETRY EDITORIAL // ZÜRICH &amp; TOKYO</div>
-        <div>DYNAMIC COMPOSITION</div>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="asymmetric" footerNote={"© 2026 ASYMMETRY EDITORIAL // ZÜRICH & TOKYO DYNAMIC COMPOSITION"} />
     </div>
   );
 };

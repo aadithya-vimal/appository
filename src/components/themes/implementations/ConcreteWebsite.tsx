@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Building2, Box, Layers, Maximize2 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ConcreteWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const ConcreteWebsite: React.FC<ConcreteWebsiteProps> = ({ isStandalone =
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#8E8B82] text-[#1E1C1A] font-sans selection:bg-[#1E1C1A] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#1E1C1A] text-white text-xs font-mono font-bold uppercase tracking-wider hover:bg-black transition-all shadow-md"
-        >
-          ← APPOSITORY // BETON-BRUT
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#8E8B82] text-[#1E1C1A] font-sans selection:bg-[#1E1C1A] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="architectural" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Board-Formed Concrete Wood Grain Texture */}
       <div className="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(0,0,0,0.06)_1px,transparent_1px)] bg-[size:100%_18px] pointer-events-none opacity-40" />
@@ -53,6 +48,8 @@ export const ConcreteWebsite: React.FC<ConcreteWebsiteProps> = ({ isStandalone =
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="architectural" />
     </div>
   );
 };

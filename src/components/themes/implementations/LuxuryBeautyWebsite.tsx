@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Crown, Sparkles, Award, Shield } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const LuxuryBeautyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#081710] text-[#EDEFEA] font-serif selection:bg-[#E5C158] selection:text-black overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#E5C158] text-black text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-white transition-all shadow-[0_0_20px_rgba(229,193,88,0.5)]"
-        >
-          ← APPOSITORY // PRESTIGE-BEAUTÉ
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#081710] text-[#EDEFEA] font-serif selection:bg-[#E5C158] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="luxury-beauty" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       <div className="max-w-4xl mx-auto space-y-16">
         <header className="border border-[#E5C158]/40 rounded-[36px] bg-[#0E2419]/90 p-8 sm:p-14 space-y-6 shadow-2xl backdrop-blur-md">
@@ -65,12 +60,9 @@ export const LuxuryBeautyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSt
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#E5C158]/30 pt-6 flex flex-wrap justify-between text-xs font-sans text-[#E5C158]/70 uppercase tracking-widest font-bold">
-          <span>HAND-BLOWN HEAVY FLACON IN OPALINE CRISTAL</span>
-          <span>AVAILABLE EXCLUSIVELY AT SELECT HAUTE SALONS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="luxury-beauty" footerNote={"HAND-BLOWN HEAVY FLACON IN OPALINE CRISTAL AVAILABLE EXCLUSIVELY AT SELECT HAUTE SALONS"} />
     </div>
   );
 };

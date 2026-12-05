@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Play, Volume2, Sparkles, Moon, Sun, Music } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface VaporwaveWebsiteProps {
   isStandalone?: boolean;
 }
@@ -13,15 +14,9 @@ export const VaporwaveWebsite: React.FC<VaporwaveWebsiteProps> = ({ isStandalone
   const [isPlaying, setIsPlaying] = useState(true);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#12072B] text-[#00F0FF] font-sans selection:bg-[#FF71CE] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-black/80 backdrop-blur-md text-[#FF71CE] border border-[#FF71CE] text-xs font-bold uppercase tracking-wider hover:bg-[#FF71CE] hover:text-black transition-all shadow-[0_0_15px_#FF71CE]"
-        >
-          ← APPOSITORY // VAPORWAVE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#12072B] text-[#00F0FF] font-sans selection:bg-[#FF71CE] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="retro-80s" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* CRT Scanline Overlay */}
       <div className="absolute inset-0 bg-[linear-gradient(rgba(18,7,43,0)_50%,rgba(0,0,0,0.4)_50%)] bg-[size:100%_4px] pointer-events-none z-20 opacity-60" />
@@ -76,6 +71,8 @@ export const VaporwaveWebsite: React.FC<VaporwaveWebsiteProps> = ({ isStandalone
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="retro-80s" />
     </div>
   );
 };

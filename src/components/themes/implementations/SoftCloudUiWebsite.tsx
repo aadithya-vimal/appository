@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Cloud, Feather, Moon, Volume2, Shield, Heart, Bell } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SoftCloudUiWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
@@ -18,13 +19,15 @@ export const SoftCloudUiWebsite: React.FC<{ isStandalone?: boolean }> = ({
   };
 
   return (
-    <div className={`min-h-screen bg-gradient-to-br ${presets[activePreset]} text-slate-700 font-sans transition-all duration-700`}>
+    <div className={`relative min-h-screen bg-gradient-to-br ${presets[activePreset]} text-slate-700 font-sans transition-all duration-700 overflow-x-clip`}>
+      <ThemeNavbar slug="soft" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Soft Header */}
-      <header className="sticky top-0 z-50 backdrop-blur-lg bg-white/40 border-b border-white/60 px-6 py-4 shadow-[0_4px_20px_rgba(0,0,0,0.02)]">
+      <header className=" backdrop-blur-lg bg-white/40 border-b border-white/60 px-6 py-4 shadow-[0_4px_20px_rgba(0,0,0,0.02)]">
         <div className="max-w-5xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-white/70 hover:bg-white text-slate-600 font-semibold text-xs shadow-[inset_0_1px_1px_rgba(255,255,255,0.8),0_2px_8px_rgba(0,0,0,0.04)] transition-all"
             >
               <ArrowLeft size={14} /> Back
@@ -141,9 +144,8 @@ export const SoftCloudUiWebsite: React.FC<{ isStandalone?: boolean }> = ({
       </main>
 
       {/* Soft Footer */}
-      <footer className="mt-16 border-t border-white/50 py-8 px-6 text-center text-xs text-slate-400">
-        <p>Quietly crafted for serene digital moments • Theme: Soft</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="soft" footerNote={"Quietly crafted for serene digital moments • Theme: Soft"} />
     </div>
   );
 };

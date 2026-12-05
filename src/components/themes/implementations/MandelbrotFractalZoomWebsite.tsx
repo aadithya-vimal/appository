@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Compass, Sliders, Maximize2, Zap } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MandelbrotFractalZoomWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [zoomLevel, setZoomLevel] = useState(1000);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#040112] text-[#F3E8FF] font-mono selection:bg-[#F59E0B] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#F59E0B] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_#F59E0B]"
-        >
-          ← APPOSITORY // MANDELBROT-SET
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#040112] text-[#F3E8FF] font-mono selection:bg-[#F59E0B] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="fractal" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Mandelbrot fractal container */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -95,12 +90,9 @@ export const MandelbrotFractalZoomWebsite: React.FC<{ isStandalone?: boolean }> 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-purple-950 pt-6 flex flex-wrap justify-between text-xs font-mono text-purple-400/50 uppercase tracking-widest font-bold">
-          <span>IBM THOMAS J. WATSON RESEARCH CENTER FRACTAL GEOMETRY 1980</span>
-          <span>COMPLEXITY BORN FROM ULTIMATE SIMPLICITY</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="fractal" footerNote={"IBM THOMAS J. WATSON RESEARCH CENTER FRACTAL GEOMETRY 1980 COMPLEXITY BORN FROM ULTIMATE SIMPLICITY"} />
     </div>
   );
 };

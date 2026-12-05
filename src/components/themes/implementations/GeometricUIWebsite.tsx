@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Triangle, Square, Circle, Hexagon } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface GeometricUIWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const GeometricUIWebsite: React.FC<GeometricUIWebsiteProps> = ({ isStanda
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0D0E13] text-[#E8ECF2] font-mono selection:bg-[#6C63FF] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#6C63FF] text-white text-xs font-bold uppercase tracking-wider hover:bg-white hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // GEO-MATRIX
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0D0E13] text-[#E8ECF2] font-mono selection:bg-[#6C63FF] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="geometric-ui" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Geometric Background Grid */}
       <div className="absolute inset-0 opacity-10 pointer-events-none"
@@ -59,6 +54,8 @@ export const GeometricUIWebsite: React.FC<GeometricUIWebsiteProps> = ({ isStanda
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="geometric-ui" />
     </div>
   );
 };

@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Tag, Sparkles, Compass } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const OffWhiteSneakerWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F4F1EA] text-[#0A0A0A] font-mono selection:bg-[#FF4F00] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#FF4F00] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-black transition-all shadow-md"
-        >
-          ← APPOSITORY // "THE-TEN"
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F4F1EA] text-[#0A0A0A] font-mono selection:bg-[#FF4F00] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="off-white" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Industrial quotation deconstruction */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -66,12 +61,9 @@ export const OffWhiteSneakerWebsite: React.FC<{ isStandalone?: boolean }> = ({ i
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-black pt-6 flex flex-wrap justify-between text-xs text-neutral-600 uppercase tracking-widest font-black">
-          <span>"DEFINING THE GREY AREA BETWEEN BLACK AND WHITE AS THE COLOR OFF-WHITE"</span>
-          <span>DO NOT REMOVE RED ZIP-TIE TAG</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="off-white" footerNote={"\"DEFINING THE GREY AREA BETWEEN BLACK AND WHITE AS THE COLOR OFF-WHITE\" DO NOT REMOVE RED ZIP-TIE TAG"} />
     </div>
   );
 };

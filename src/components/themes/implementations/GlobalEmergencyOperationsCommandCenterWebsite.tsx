@@ -13,7 +13,8 @@ import {
   CheckCircle,
   MapPin
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface CommandCenterProps {
   isStandalone?: boolean;
 }
@@ -48,7 +49,9 @@ export const GlobalEmergencyOperationsCommandCenterWebsite: React.FC<CommandCent
   ];
 
   return (
-    <div className={`min-h-screen bg-[#110e0e] text-red-100 font-mono select-none antialiased ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#110e0e] text-red-100 font-mono select-none antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="command-center" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Command Center Masthead */}
       <header className="border-b-2 border-red-700/60 bg-[#1c1212] px-6 py-3 flex items-center justify-between">
         <div className="flex items-center space-x-3">
@@ -155,9 +158,8 @@ export const GlobalEmergencyOperationsCommandCenterWebsite: React.FC<CommandCent
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-red-900/40 py-6 px-6 mt-12 text-center text-xs text-red-600">
-        <p>© 2026 GLOBAL EMERGENCY OPERATIONS CENTER // INTEGRATED PUBLIC ALERT &amp; WARNING</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="command-center" footerNote={"© 2026 GLOBAL EMERGENCY OPERATIONS CENTER // INTEGRATED PUBLIC ALERT & WARNING"} />
     </div>
   );
 };

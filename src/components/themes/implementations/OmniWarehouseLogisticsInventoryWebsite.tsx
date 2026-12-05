@@ -13,7 +13,8 @@ import {
   PackageCheck,
   Barcode
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface InventoryProps {
   isStandalone?: boolean;
 }
@@ -38,7 +39,9 @@ export const OmniWarehouseLogisticsInventoryWebsite: React.FC<InventoryProps> = 
   });
 
   return (
-    <div className={`min-h-screen bg-[#0d1017] text-slate-100 font-mono select-none antialiased ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#0d1017] text-slate-100 font-mono select-none antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="inventory" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Inventory Header */}
       <header className="border-b border-slate-800 bg-[#161b26] px-6 py-3 flex items-center justify-between">
         <div className="flex items-center space-x-3">
@@ -133,9 +136,8 @@ export const OmniWarehouseLogisticsInventoryWebsite: React.FC<InventoryProps> = 
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-slate-800 py-6 px-6 mt-12 text-center text-xs text-slate-500">
-        <p>© 2026 OMNI-WAREHOUSE AUTOMATED WMS // RFID ASSET TRACKING SYSTEM</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="inventory" footerNote={"© 2026 OMNI-WAREHOUSE AUTOMATED WMS // RFID ASSET TRACKING SYSTEM"} />
     </div>
   );
 };

@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Hammer, Sparkles, Compass, Shield } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SilversmithAtelierWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0F131A] text-[#E2E8F0] font-serif selection:bg-[#94A3B8] selection:text-black overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#E2E8F0] text-[#0F131A] text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // GEORG-JENSEN-STERLING
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0F131A] text-[#E2E8F0] font-serif selection:bg-[#94A3B8] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="silver" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Planished sterling silver hammer marks */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const SilversmithAtelierWebsite: React.FC<{ isStandalone?: boolean }> = (
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-700 pt-6 flex flex-wrap justify-between text-xs font-sans text-slate-400 uppercase tracking-widest font-bold">
-          <span>HALLMARKED WITH DANISH THREE TOWERS &amp; STERLING STAMP</span>
-          <span>SILVER IS THE MIRROR OF MOONLIGHT // HENNING KOPPEL</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="silver" footerNote={"HALLMARKED WITH DANISH THREE TOWERS & STERLING STAMP SILVER IS THE MIRROR OF MOONLIGHT // HENNING KOPPEL"} />
     </div>
   );
 };

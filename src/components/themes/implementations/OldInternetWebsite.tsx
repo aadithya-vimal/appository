@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Globe, Heart, Star, Sparkles } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const OldInternetWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#000033] text-[#FFFFCC] font-serif selection:bg-[#FFFF00] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3 py-1 bg-[#FFCC00] text-black text-xs font-bold font-sans uppercase hover:bg-white transition-all border-2 border-black"
-        >
-          ← APPOSITORY // GEOCITIES-96
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#000033] text-[#FFFFCC] font-serif selection:bg-[#FFFF00] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="old-internet" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Geocities style starry web page */}
       <div className="max-w-3xl mx-auto space-y-6 bg-[#000066] border-4 border-double border-[#FFFF00] p-6 sm:p-10 shadow-2xl">
@@ -61,14 +56,9 @@ export const OldInternetWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSta
             004819
           </div>
         </div>
-
-        <footer className="text-center text-xs text-[#FFFFCC] space-y-2 border-t border-[#FFFF00]/40 pt-4 font-sans">
-          <div>Best viewed with Netscape Navigator 3.0 at 800×600 resolution.</div>
-          <div className="text-[11px] text-[#00FFFF]">
-            Member of the Sci-Fi CyberWebRing [Prev] · [Next] · [Random Site]
-          </div>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="old-internet" footerNote={"Best viewed with Netscape Navigator 3.0 at 800×600 resolution. Member of the Sci-Fi CyberWebRing [Prev] · [Next] · [Random Site]"} />
     </div>
   );
 };

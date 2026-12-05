@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Zap, Sparkles, Power, Flame } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface NeonSignWebsiteProps {
   isStandalone?: boolean;
 }
@@ -18,15 +19,9 @@ export const NeonSignWebsite: React.FC<NeonSignWebsiteProps> = ({ isStandalone =
   };
 
   return (
-    <div className="relative min-h-screen w-full bg-[#08080C] text-[#00F0FF] font-mono selection:bg-[#FF0055] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-black text-[#FF0055] border border-[#FF0055] text-xs font-bold uppercase tracking-wider hover:bg-[#FF0055] hover:text-black transition-all shadow-[0_0_15px_#FF0055]"
-        >
-          ← APPOSITORY // NEON
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#08080C] text-[#00F0FF] font-mono selection:bg-[#FF0055] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="neon" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Dark Brick Wall Pattern Overlay */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#00000040_1px,transparent_1px),linear-gradient(to_bottom,#00000040_1px,transparent_1px)] bg-[size:40px_20px] pointer-events-none opacity-50" />
@@ -69,6 +64,8 @@ export const NeonSignWebsite: React.FC<NeonSignWebsiteProps> = ({ isStandalone =
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="neon" />
     </div>
   );
 };

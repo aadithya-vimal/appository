@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Layers, Workflow, CheckCircle, ShieldCheck, Zap, Database, Lock } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface AutomationRule {
   id: string;
   name: string;
@@ -31,13 +32,15 @@ export const EnterpriseScaleWorkflowEngineWebsite: React.FC<{ isStandalone?: boo
   };
 
   return (
-    <div className="min-h-screen bg-[#090C12] text-slate-200 font-sans selection:bg-cyan-500 selection:text-black">
+    <div className="relative min-h-screen bg-[#090C12] text-slate-200 font-sans selection:bg-cyan-500 selection:text-black overflow-x-clip">
+      <ThemeNavbar slug="enterprise-saas" isStandalone={isStandalone} />
+      <div id="hero">
       {/* SaaS Header */}
-      <header className="sticky top-0 z-50 bg-[#0D111A] border-b border-slate-800 px-6 py-4">
+      <header className=" bg-[#0D111A] border-b border-slate-800 px-6 py-4">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded bg-slate-800 hover:bg-slate-700 text-cyan-400 font-semibold text-xs border border-cyan-500/20 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -134,9 +137,8 @@ export const EnterpriseScaleWorkflowEngineWebsite: React.FC<{ isStandalone?: boo
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-slate-800 py-8 px-6 text-center text-xs text-slate-500">
-        <p>Nexus Enterprise SaaS Systems • Enterprise Cloud Agreement v4.0 • Theme: Enterprise SaaS</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="enterprise-saas" footerNote={"Nexus Enterprise SaaS Systems • Enterprise Cloud Agreement v4.0 • Theme: Enterprise SaaS"} />
     </div>
   );
 };

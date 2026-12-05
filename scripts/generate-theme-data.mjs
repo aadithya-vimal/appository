@@ -129,23 +129,46 @@ function extractFacts(src, component, slug) {
   for (const t of twColorTokens) twCounts.set(t, (twCounts.get(t) || 0) + 1);
   const tailwindColors = [...twCounts.entries()].sort((a, b) => b[1] - a[1]).map(([t]) => t);
 
-  // Root background: first bg-* on the min-h-screen root div
-  const rootMatch = src.match(/<div[^>]*className="[^"]*min-h-screen[^"]*"/);
-  const rootClasses = rootMatch ? rootMatch[0] : "";
-  const rootHex = rootClasses.match(/bg-\[(#[0-9a-fA-F]{3,8})\]/);
-  const rootTw = rootClasses.match(/\bbg-([a-z]+-\d{2,3})\b/);
-  const rootBg = rootHex ? expandHex(rootHex[1]) : rootTw ? rootTw[1] : null;
+  // Root background: first bg-* on the min-h-screen root div (supports both "..." and `{`...`}`)
+  const rootMatch = src.match(/<div[^>]*className=(?:"([^"]*min-h-screen[^"]*)"|\{`([^`]*min-h-screen[^`]*)`\})/);
+  const rootClassesRaw = rootMatch ? (rootMatch[1] ?? rootMatch[2] ?? "") : "";
+  // Strip any conditional ${...} / selection: / hover: prefixes so we read base root tokens cleanly
+  const rootStatic = rootClassesRaw.replace(/\$\{[^}]*\}/g, " ");
+  const rootHex = rootStatic.match(/(?:^|\s)bg-\[(#[0-9a-fA-F]{3,8})\]/);
+  const rootGradHex = rootStatic.match(/(?:^|\s)from-\[(#[0-9a-fA-F]{3,8})\]/);
+  const rootTw = rootStatic.match(/(?:^|\s)bg-([a-z]+-\d{2,3})(?=\s|$)/);
+  const rootBg = rootHex
+    ? expandHex(rootHex[1])
+    : rootGradHex
+    ? expandHex(rootGradHex[1])
+    : /(?:^|\s)bg-black(?=\s|$)/.test(rootStatic)
+    ? "#000000"
+    : /(?:^|\s)bg-white(?=\s|$)/.test(rootStatic)
+    ? "#ffffff"
+    : rootTw
+    ? rootTw[1]
+    : null;
 
   const isDarkBg =
     rootBg && rootBg.startsWith("#") ? relLuminance(rootBg) < 0.35 :
     rootBg && /-(9|8|7)\d\d$/.test(rootBg) ? true :
-    !rootBg ? /bg-black|bg-\[#0/.test(src) : false;
+    !rootBg ? /(?:^|\s)bg-black(?=\s|$)|(?:^|\s)bg-\[#0/.test(rootStatic) : false;
 
-  // Foreground: most frequent text color that isn't the bg; fall back to tailwind text tokens
+  // Foreground: root text color first, then highest-frequency high-contrast color
   const bgLum = rootBg?.startsWith("#") ? relLuminance(rootBg) : isDarkBg ? 0.02 : 0.95;
+  const rootFgHex = rootStatic.match(/(?:^|\s)text-\[(#[0-9a-fA-F]{3,8})\]/);
+  const rootFgExplicit = rootFgHex
+    ? expandHex(rootFgHex[1])
+    : /(?:^|\s)text-white(?=\s|$)/.test(rootStatic)
+    ? "#ffffff"
+    : /(?:^|\s)text-black(?=\s|$)/.test(rootStatic)
+    ? "#000000"
+    : null;
   const fgHex =
+    (rootFgExplicit && Math.abs(relLuminance(rootFgExplicit) - bgLum) > 0.25 ? rootFgExplicit : null) ||
     palette.find((h) => h !== rootBg && Math.abs(relLuminance(h) - bgLum) > 0.25) ||
     (isDarkBg ? "#ffffff" : "#000000");
+  const rootClasses = rootClassesRaw;
   // Accent: first saturated non-bg color; prefer chromatic hexes over white/black/gray
   const isAchromatic = (h) => {
     if (!h.startsWith("#")) return true;
@@ -202,15 +225,16 @@ function extractFacts(src, component, slug) {
   const gridCols = [...new Set([...src.matchAll(/grid-cols-(\d+)/g)].map((m) => Number(m[1])))].sort();
   const count = (re) => (src.match(re) || []).length;
 
+  const hasSuite = /ThemeEcosystemSuite/.test(src);
   const flags = {
     hasNav: /<nav\b|Navbar|Nav\b/.test(src),
     hasHeader: /<header\b/.test(src),
-    hasFooter: /<footer\b/.test(src),
-    hasPricing: /price|pricing|\/mo|per month|\$\d+/i.test(src),
+    hasFooter: hasSuite || /<footer\b/.test(src),
+    hasPricing: hasSuite || /price|pricing|\/mo|per month|\$\d+/i.test(src),
     hasTable: /<table\b/.test(src),
-    hasForm: /<form\b|<input\b|<textarea\b|<select\b/.test(src),
-    hasModal: /Modal|modalOpen|activeModal/i.test(src),
-    hasTabs: /activeTab|selectedTab|Tab\b/.test(src),
+    hasForm: hasSuite || /<form\b|<input\b|<textarea\b|<select\b/.test(src),
+    hasModal: hasSuite || /Modal|modalOpen|activeModal/i.test(src),
+    hasTabs: hasSuite || /activeTab|selectedTab|Tab\b/.test(src),
     hasCarousel: /carousel|slide/i.test(src),
   };
 
@@ -283,7 +307,7 @@ function extractFacts(src, component, slug) {
     contrastGrade,
     lines,
     bytes,
-    usesViewportHook: /useViewport\b/.test(src),
+    usesViewportHook: hasSuite || /useViewport\b/.test(src),
     hasClientDirective: /^["']use client["']/.test(src.trimStart()),
   };
 }
@@ -414,10 +438,27 @@ for (const item of taxonomy) {
   }
 }
 
-// glassmorphism: also ship its section components (multi-file theme)
+// glassmorphism + shared ecosystem components: ship multi-file code tabs
 const glassDir = path.join(root, "src/components/themes/glassmorphism");
+const sharedDir = path.join(root, "src/components/themes/shared");
 const codeManifest = {};
-for (const slug of Object.keys(facts)) codeManifest[slug] = [`/theme-code/${slug}.tsx`];
+const sharedFiles = [];
+if (fs.existsSync(sharedDir)) {
+  const sharedDest = path.join(codeOutDir, "shared");
+  fs.mkdirSync(sharedDest, { recursive: true });
+  for (const file of fs.readdirSync(sharedDir)) {
+    if (file.endsWith(".tsx") || file.endsWith(".ts")) {
+      fs.copyFileSync(path.join(sharedDir, file), path.join(sharedDest, file));
+      sharedFiles.push(`/theme-code/shared/${file}`);
+    }
+  }
+}
+for (const slug of Object.keys(facts)) {
+  const outSrc = fs.readFileSync(path.join(codeOutDir, `${slug}.tsx`), "utf8");
+  codeManifest[slug] = outSrc.includes("ThemeEcosystemSections")
+    ? [`/theme-code/${slug}.tsx`, ...sharedFiles]
+    : [`/theme-code/${slug}.tsx`];
+}
 if (fs.existsSync(glassDir)) {
   const dest = path.join(codeOutDir, "glassmorphism");
   fs.mkdirSync(dest, { recursive: true });

@@ -2,7 +2,8 @@
 
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const BrutalismWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
@@ -10,18 +11,10 @@ export const BrutalismWebsite: React.FC<{ isStandalone?: boolean }> = ({
   const [rawText, setRawText] = useState("RAW_INPUT_STREAM_01");
 
   return (
-    <div className={`relative min-h-screen w-full ${comfortMode ? "bg-[#FFF8E7] text-[#333]" : "bg-white text-black"} font-serif selection:bg-black selection:text-white overflow-x-hidden text-left p-2 sm:p-6`}>
+    <div className={`relative min-h-screen w-full ${comfortMode ? "bg-[#FFF8E7] text-[#333]" : "bg-white text-black"} font-serif selection:bg-black selection:text-white overflow-x-clip text-left`}>
+      <ThemeNavbar slug="brutalism" isStandalone={isStandalone} />
+      <div id="hero" className="p-2 sm:p-6">
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <div className="mb-4">
-          <a
-            href="/"
-            className="text-blue-700 underline font-mono text-sm hover:text-red-700"
-          >
-            [ &lt;-- RETURN TO APPOSITORY REPOSITORY ]
-          </a>
-        </div>
-      )}
 
       {/* Raw Brutalist Frame */}
       <div className="border-4 border-black p-4 sm:p-8 space-y-6 max-w-4xl">
@@ -109,6 +102,8 @@ export const BrutalismWebsite: React.FC<{ isStandalone?: boolean }> = ({
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="brutalism" />
     </div>
   );
 };

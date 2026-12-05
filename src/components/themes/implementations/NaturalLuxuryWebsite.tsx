@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sun, Compass, Sparkles, Moon } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const NaturalLuxuryWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#EDE7DF] text-[#2C2621] font-serif selection:bg-[#8C7D70] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#2C2621] text-[#EDE7DF] text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-[#8C7D70] transition-all shadow-md"
-        >
-          ← APPOSITORY // NATURE-LUXE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#EDE7DF] text-[#2C2621] font-serif selection:bg-[#8C7D70] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="natural-luxury" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       <div className="max-w-4xl mx-auto space-y-16">
         <header className="text-center space-y-6 pt-8 border-b border-[#D8CFC5] pb-12">
@@ -64,12 +59,9 @@ export const NaturalLuxuryWebsite: React.FC<{ isStandalone?: boolean }> = ({ isS
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#D8CFC5] pt-8 flex flex-wrap justify-between items-center text-xs font-sans text-[#8C7D70] uppercase tracking-widest">
-          <span>SUSTAINABILITY: LEED CERTIFIED PLATINUM ECO-RESORT</span>
-          <span>DISCREET ARRIVALS VIA PRIVATE DESERT HELIPAD</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="natural-luxury" footerNote={"SUSTAINABILITY: LEED CERTIFIED PLATINUM ECO-RESORT DISCREET ARRIVALS VIA PRIVATE DESERT HELIPAD"} />
     </div>
   );
 };

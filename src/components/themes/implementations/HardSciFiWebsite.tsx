@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Orbit, Compass, Radio, Activity } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const HardSciFiWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0A0C0E] text-[#D0D8E0] font-mono selection:bg-[#F59E0B] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#F59E0B] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // HARD-SCIFI
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0A0C0E] text-[#D0D8E0] font-mono selection:bg-[#F59E0B] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="hard-sci-fi" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-2 border-slate-700 bg-[#12161A] p-8 space-y-4 shadow-2xl">
@@ -74,12 +69,9 @@ export const HardSciFiWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStand
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-800 pt-4 flex flex-wrap justify-between text-xs text-slate-500 uppercase tracking-widest font-bold">
-          <span>ORBITAL EQUATION: TSIOLKOVSKY Δv = I_sp · g_0 · ln(m_0 / m_f)</span>
-          <span>RELATIVISTIC CORRECTION: γ = 1.00000004</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="hard-sci-fi" footerNote={"ORBITAL EQUATION: TSIOLKOVSKY Δv = I_sp · g_0 · ln(m_0 / m_f) RELATIVISTIC CORRECTION: γ = 1.00000004"} />
     </div>
   );
 };

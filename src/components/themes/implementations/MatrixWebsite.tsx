@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Terminal, Eye, ShieldAlert, Zap } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MatrixWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [pill, setPill] = useState<"red" | "blue" | null>("red");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#020702] text-[#00FF41] font-mono selection:bg-[#00FF41] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#00FF41] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_15px_rgba(0,255,65,0.4)]"
-        >
-          ← APPOSITORY // THE-MATRIX
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#020702] text-[#00FF41] font-mono selection:bg-[#00FF41] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="matrix" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Subtle green code stream simulation overlay */}
       <div className="absolute inset-0 bg-[linear-gradient(rgba(0,255,65,0.03)_1px,transparent_1px)] bg-[size:100%_16px] pointer-events-none" />
@@ -89,12 +84,9 @@ export const MatrixWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalo
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#00FF41]/20 pt-4 flex flex-wrap justify-between text-xs text-[#00FF41]/60">
-          <span>THE ONE HAS AWAKENED</span>
-          <span>SYSTEM TRACE: 0.00% DETECTABILITY</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="matrix" footerNote={"THE ONE HAS AWAKENED SYSTEM TRACE: 0.00% DETECTABILITY"} />
     </div>
   );
 };

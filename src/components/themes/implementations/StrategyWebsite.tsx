@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Shield, Coins, BookOpen, Crown } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const StrategyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#11161D] text-[#E2E8F0] font-mono selection:bg-[#F59E0B] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#F59E0B] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // 4X-CIVILIZATION
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#11161D] text-[#E2E8F0] font-mono selection:bg-[#F59E0B] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="strategy" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-2 border-slate-700 rounded-3xl bg-[#1A222C] p-8 sm:p-14 space-y-6 shadow-2xl">
@@ -78,12 +73,9 @@ export const StrategyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStanda
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-700 pt-6 flex flex-wrap justify-between text-xs text-slate-500 uppercase tracking-widest font-bold">
-          <span>VICTORY CONDITIONS: DOMINATION · SCIENCE · CULTURE · ECONOMIC</span>
-          <span>AUTOSAVE SAVED // NEXT TURN READY</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="strategy" footerNote={"VICTORY CONDITIONS: DOMINATION · SCIENCE · CULTURE · ECONOMIC AUTOSAVE SAVED // NEXT TURN READY"} />
     </div>
   );
 };

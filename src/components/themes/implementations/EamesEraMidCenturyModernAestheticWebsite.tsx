@@ -12,7 +12,8 @@ import {
   Heart, 
   Maximize2
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface MidCenturyProps {
   isStandalone?: boolean;
 }
@@ -23,9 +24,11 @@ export const EamesEraMidCenturyModernAestheticWebsite: React.FC<MidCenturyProps>
   const [selectedFurniture, setSelectedFurniture] = useState<"lounge" | "shell" | "hang-it-all">("lounge");
 
   return (
-    <div className={`min-h-screen bg-[#faf5eb] text-[#2b2520] font-sans selection:bg-[#c85a17] selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#faf5eb] text-[#2b2520] font-sans selection:bg-[#c85a17] selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="mid-century-modern" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Studio Header */}
-      <header className="border-b-2 border-[#2b2520] bg-[#faf5eb] px-8 py-6 sticky top-0 z-50">
+      <header className="border-b-2 border-[#2b2520] bg-[#faf5eb] px-8 py-6 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-full bg-[#c85a17] text-white flex items-center justify-center font-bold">
@@ -106,6 +109,8 @@ export const EamesEraMidCenturyModernAestheticWebsite: React.FC<MidCenturyProps>
           </aside>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="mid-century-modern" />
     </div>
   );
 };

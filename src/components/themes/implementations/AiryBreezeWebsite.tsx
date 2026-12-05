@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Wind, Compass, Sparkles } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const AiryBreezeWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-gradient-to-b from-[#F2F8F9] via-[#F8FAFB] to-[#F1F6F8] text-[#334155] font-sans selection:bg-[#E0F2FE] selection:text-[#0369A1] overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#0284C7] text-white text-[10px] uppercase tracking-[0.2em] font-medium hover:bg-[#0369A1] transition-all shadow-sm"
-        >
-          ← APPOSITORY // TROPICAL-BREEZE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-gradient-to-b from-[#F2F8F9] via-[#F8FAFB] to-[#F1F6F8] text-[#334155] font-sans selection:bg-[#E0F2FE] selection:text-[#0369A1] overflow-x-clip text-left">
+      <ThemeNavbar slug="airy" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Floating airy breeze atmosphere */}
       <div className="max-w-4xl mx-auto space-y-20">
@@ -69,12 +64,9 @@ export const AiryBreezeWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStan
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-sky-100 pt-6 flex flex-wrap justify-between text-xs font-mono text-slate-400 uppercase tracking-widest font-bold">
-          <span>ZERO AIR-CONDITIONING // 100% NATURAL THERMAL REGULATION</span>
-          <span>AIR EXCHANGE RATE: 12 COMPLETE CYCLES PER HOUR</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="airy" footerNote={"ZERO AIR-CONDITIONING // 100% NATURAL THERMAL REGULATION AIR EXCHANGE RATE: 12 COMPLETE CYCLES PER HOUR"} />
     </div>
   );
 };

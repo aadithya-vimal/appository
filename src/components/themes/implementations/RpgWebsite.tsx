@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Shield, Sparkles, Heart, Sword } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const RpgWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [diceRoll, setDiceRoll] = useState<number | null>(20);
@@ -13,15 +14,9 @@ export const RpgWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone 
   };
 
   return (
-    <div className="relative min-h-screen w-full bg-[#EFE6D2] text-[#2B231D] font-serif selection:bg-[#9E2A2B] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#9E2A2B] text-white text-[10px] font-sans uppercase tracking-[0.2em] font-bold hover:bg-[#2B231D] transition-all shadow-md border border-[#2B231D]"
-        >
-          ← APPOSITORY // TABLETOP-SHEET
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#EFE6D2] text-[#2B231D] font-serif selection:bg-[#9E2A2B] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="rpg" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-4 border-[#2B231D] rounded-2xl bg-[#FAF4E6] p-8 sm:p-14 space-y-6 shadow-[8px_8px_0px_#2B231D]">
@@ -101,12 +96,9 @@ export const RpgWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone 
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-[#2B231D] pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-600 uppercase tracking-widest font-bold">
-          <span>DUNGEON MASTER SANCTIONED COMPENDIUM</span>
-          <span>MAY YOUR ROLLS ALWAYS BE NATURAL TWENTIES</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="rpg" footerNote={"DUNGEON MASTER SANCTIONED COMPENDIUM MAY YOUR ROLLS ALWAYS BE NATURAL TWENTIES"} />
     </div>
   );
 };

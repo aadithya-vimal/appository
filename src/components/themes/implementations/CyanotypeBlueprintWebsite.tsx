@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Sun, Layers, Shield } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const CyanotypeBlueprintWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0A2239] text-[#E0F2FE] font-mono selection:bg-white selection:text-[#0A2239] overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-white text-[#0A2239] text-[10px] uppercase tracking-[0.2em] font-black hover:bg-[#38BDF8] transition-all shadow-md"
-        >
-          ← APPOSITORY // PRUSSIAN-CYANOTYPE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0A2239] text-[#E0F2FE] font-mono selection:bg-white selection:text-[#0A2239] overflow-x-clip text-left">
+      <ThemeNavbar slug="blueprint-paper" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Deep Prussian blue sun print paper grid */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -79,12 +74,9 @@ export const CyanotypeBlueprintWebsite: React.FC<{ isStandalone?: boolean }> = (
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-cyan-400/40 pt-6 flex flex-wrap justify-between text-xs text-cyan-400/60 uppercase tracking-widest font-bold">
-          <span>ROYAL OBSERVATORY GREENWICH ARCHIVAL PHOTOGRAMS</span>
-          <span>DATED 1842 // SOLAR SENSITIVITY FORMULA</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="blueprint-paper" footerNote={"ROYAL OBSERVATORY GREENWICH ARCHIVAL PHOTOGRAMS DATED 1842 // SOLAR SENSITIVITY FORMULA"} />
     </div>
   );
 };

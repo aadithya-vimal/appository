@@ -2,7 +2,8 @@
 
 import React from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface HighFashion2WebsiteProps {
   isStandalone?: boolean;
 }
@@ -32,26 +33,20 @@ export const HighFashion2Website: React.FC<HighFashion2WebsiteProps> = ({ isStan
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#08080A] text-[#F4F4F5] font-sans selection:bg-[#A3E635] selection:text-black overflow-x-hidden text-left">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#A3E635] text-black text-[10px] font-mono uppercase tracking-[0.25em] font-black hover:bg-white transition-all shadow-[0_0_20px_rgba(163,230,53,0.5)]"
-        >
-          ← APPOSITORY // KAWAKUBO-COUTURE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#08080A] text-[#F4F4F5] font-sans selection:bg-[#A3E635] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="high-fashion-2" isStandalone={isStandalone} />
+      <div id="hero">
 
       <div className={`flex ${isMobileView ? "flex-col" : "flex-row"}`}>
         <aside
-          className={`${isMobileView ? "w-full border-b" : "w-12 border-r fixed top-0 left-0 h-screen"} border-neutral-800 bg-[#0C0C10] flex items-center justify-center py-6`}
+          className={`${isMobileView ? "w-full border-b" : "w-12 shrink-0 border-r sticky top-0 self-start min-h-[32rem]"} border-neutral-800 bg-[#0C0C10] flex items-center justify-center py-6`}
         >
           <p className="text-[10px] font-mono uppercase tracking-[0.35em] text-neutral-500 [writing-mode:vertical-rl] whitespace-nowrap">
             FIG. 01–03 · BODY MEETS DRESS, MEETS BODY · COMME DES GARÇONS ARCHIVAL RETROSPECTIVE · PARIS AW 1997
           </p>
         </aside>
 
-        <div className={`${isMobileView ? "w-full pt-16" : "w-full ml-12"} flex flex-col min-h-screen`}>
+        <div className={`${isMobileView ? "w-full pt-8" : "flex-1 min-w-0"} flex flex-col min-h-screen`}>
           <section className={`grid border-b border-neutral-800 ${isMobileView ? "grid-cols-1" : "grid-cols-2"}`}>
             <div className="p-8 sm:p-12 border-neutral-800 flex flex-col justify-between gap-10 min-h-[60vh]">
               <div className="flex flex-wrap justify-between gap-2 text-[10px] font-mono text-[#A3E635] uppercase tracking-[0.3em] font-bold border-b border-neutral-800 pb-3">
@@ -107,13 +102,10 @@ export const HighFashion2Website: React.FC<HighFashion2WebsiteProps> = ({ isStan
               </article>
             ))}
           </section>
-
-          <footer className="px-8 sm:px-12 py-6 flex flex-wrap justify-between gap-2 text-[10px] font-mono text-neutral-500 uppercase tracking-widest font-bold">
-            <span>THE DRESS IS NOT AN ORNAMENT // THE DRESS IS A SCULPTURAL BODY</span>
-            <span>FASHION AS RADICAL CONTEMPORARY ART</span>
-          </footer>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="high-fashion-2" footerNote={"THE DRESS IS NOT AN ORNAMENT // THE DRESS IS A SCULPTURAL BODY FASHION AS RADICAL CONTEMPORARY ART"} />
     </div>
   );
 };

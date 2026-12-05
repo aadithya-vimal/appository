@@ -13,7 +13,8 @@ import {
   RotateCw,
   Anchor
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface MediterraneanProps {
   isStandalone?: boolean;
 }
@@ -24,9 +25,11 @@ export const AegeanCoastMediterraneanSunlightWebsite: React.FC<MediterraneanProp
   const [activeIsland, setActiveIsland] = useState<"santorini" | "hydra" | "amorgos">("santorini");
 
   return (
-    <div className={`min-h-screen bg-[#faf8f2] text-[#2c2720] font-serif selection:bg-[#005bb5] selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#faf8f2] text-[#2c2720] font-serif selection:bg-[#005bb5] selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="mediterranean" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Mediterranean Header */}
-      <header className="border-b border-[#e5dfd0] bg-[#faf8f2]/90 backdrop-blur px-8 py-6 sticky top-0 z-50">
+      <header className="border-b border-[#e5dfd0] bg-[#faf8f2]/90 backdrop-blur px-8 py-6 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-full bg-[#005bb5] text-white flex items-center justify-center font-bold">
@@ -107,6 +110,8 @@ export const AegeanCoastMediterraneanSunlightWebsite: React.FC<MediterraneanProp
           </aside>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="mediterranean" />
     </div>
   );
 };

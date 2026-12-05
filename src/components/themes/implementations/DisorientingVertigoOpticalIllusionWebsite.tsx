@@ -9,7 +9,8 @@ import {
   Sliders, 
   Layers 
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface DisorientingProps {
   isStandalone?: boolean;
 }
@@ -28,9 +29,11 @@ export const DisorientingVertigoOpticalIllusionWebsite: React.FC<DisorientingPro
   }, []);
 
   return (
-    <div className={`min-h-screen bg-black text-white font-mono select-none antialiased ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-black text-white font-mono select-none antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="disorienting" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Op-Art Header */}
-      <header className="border-b-2 border-white bg-black px-6 py-4 flex items-center justify-between sticky top-0 z-50">
+      <header className="border-b-2 border-white bg-black px-6 py-4 flex items-center justify-between ">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-full border-2 border-white flex items-center justify-center animate-spin" style={{ animationDuration: "8s" }}>
             <Eye className="w-4 h-4 text-white" />
@@ -105,9 +108,8 @@ export const DisorientingVertigoOpticalIllusionWebsite: React.FC<DisorientingPro
       </main>
 
       {/* Footer */}
-      <footer className="border-t-2 border-white py-6 px-6 mt-12 text-center text-xs font-mono text-neutral-500">
-        <p>© 2026 VERTIGO OP-ART EXPERIMENTS // KINETIC RETINAL RESEARCH</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="disorienting" footerNote={"© 2026 VERTIGO OP-ART EXPERIMENTS // KINETIC RETINAL RESEARCH"} />
     </div>
   );
 };

@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { Disc, Play, Pause, FastForward, Rewind, Volume2, Sparkles, Radio, Zap } from "lucide-react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface Y2KWebsiteProps {
   isStandalone?: boolean;
 }
@@ -14,16 +15,10 @@ export const Y2KWebsite: React.FC<Y2KWebsiteProps> = ({ isStandalone = false }) 
   const [activeEq, setActiveEq] = useState("MEGA BASS");
 
   return (
-    <div className="relative min-h-screen w-full bg-gradient-to-br from-[#CBD5E1] via-[#E2E8F0] to-[#94A3B8] text-[#0F172A] font-sans selection:bg-[#F43F5E] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
+    <div className="relative min-h-screen w-full bg-gradient-to-br from-[#CBD5E1] via-[#E2E8F0] to-[#94A3B8] text-[#0F172A] font-sans selection:bg-[#F43F5E] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="y2k" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-4 py-1.5 bg-gradient-to-b from-white to-[#CBD5E1] text-[#0F172A] hover:to-[#94A3B8] text-xs font-black uppercase tracking-wider rounded-full border border-white shadow-[0_4px_10px_rgba(0,0,0,0.15)] transition-all"
-        >
-          ← Appository
-        </a>
-      )}
 
       {/* Cyber Hardware Deck Chassis */}
       <div className="max-w-4xl mx-auto rounded-[2.5rem] bg-gradient-to-b from-[#E2E8F0] to-[#94A3B8] p-6 sm:p-10 border-4 border-white/80 shadow-[0_20px_50px_rgba(15,23,42,0.25),inset_0_2px_4px_rgba(255,255,255,0.9)] space-y-8">
@@ -143,6 +138,8 @@ export const Y2KWebsite: React.FC<Y2KWebsiteProps> = ({ isStandalone = false }) 
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="y2k" />
     </div>
   );
 };

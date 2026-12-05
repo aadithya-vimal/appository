@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Triangle, Circle, Square } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface MemphisWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const MemphisWebsite: React.FC<MemphisWebsiteProps> = ({ isStandalone = f
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FFD1DC] text-[#222222] font-sans selection:bg-[#40E0D0] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#40E0D0] border-3 border-black text-black font-black text-xs uppercase tracking-wider hover:bg-white transition-all shadow-[3px_3px_0px_#000]"
-        >
-          ← APPOSITORY // MEMPHIS-MILANO
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FFD1DC] text-[#222222] font-sans selection:bg-[#40E0D0] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="memphis" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-8">
         <header className="p-8 sm:p-12 bg-[#FFF8DC] border-6 border-black shadow-[12px_12px_0px_#000] space-y-3 relative overflow-hidden">
@@ -51,6 +46,8 @@ export const MemphisWebsite: React.FC<MemphisWebsiteProps> = ({ isStandalone = f
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="memphis" />
     </div>
   );
 };

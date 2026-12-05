@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Sparkles, Anchor, Sun } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const LightLuxuryVillaWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF7F2] text-[#241F1A] font-serif selection:bg-[#D4AF37] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#D4AF37] text-black text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-[#241F1A] hover:text-white transition-all shadow-md"
-        >
-          ← APPOSITORY // CAP-FERRAT-VILLA
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF7F2] text-[#241F1A] font-serif selection:bg-[#D4AF37] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="light-luxury" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Sunlit Riviera terrace balustrade */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const LightLuxuryVillaWebsite: React.FC<{ isStandalone?: boolean }> = ({ 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#E3DAC8] pt-6 flex flex-wrap justify-between text-xs font-sans text-neutral-400 uppercase tracking-widest font-bold">
-          <span>SOTHEBY'S INTERNATIONAL REALTY HISTORIC ASSET ARCHIVE</span>
-          <span>ESTATE GROUNDS: 4.2 HECTARES OF BOTANICAL PALMS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="light-luxury" footerNote={"SOTHEBY'S INTERNATIONAL REALTY HISTORIC ASSET ARCHIVE ESTATE GROUNDS: 4.2 HECTARES OF BOTANICAL PALMS"} />
     </div>
   );
 };

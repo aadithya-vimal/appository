@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Shield, Crosshair, Zap, Compass, AlertTriangle } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const TacticalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [selectedTarget, setSelectedTarget] = useState(0);
@@ -15,15 +16,9 @@ export const TacticalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStanda
   ];
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0B0F14] text-[#E0EAF4] font-mono selection:bg-[#10B981] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#10B981] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_rgba(16,185,129,0.5)]"
-        >
-          ← APPOSITORY // TACTICAL-GRID
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0B0F14] text-[#E0EAF4] font-mono selection:bg-[#10B981] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="tactical" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Grid crosshair coordinate lines */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -100,12 +95,9 @@ export const TacticalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStanda
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-800 pt-6 flex flex-wrap justify-between text-xs text-slate-500 uppercase tracking-widest font-bold">
-          <span>RNG PROBABILITY ENGINE: UNSEEDED PSEUDORANDOM</span>
-          <span>END TURN PROMPT READY</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="tactical" footerNote={"RNG PROBABILITY ENGINE: UNSEEDED PSEUDORANDOM END TURN PROMPT READY"} />
     </div>
   );
 };

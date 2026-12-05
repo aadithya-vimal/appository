@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Layers, Eye, Sparkles } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const InteriorDesignWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#EAE5DF] text-[#1F1A17] font-serif selection:bg-[#8C7A6B] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#1F1A17] text-[#EAE5DF] text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-[#8C7A6B] transition-all shadow-md"
-        >
-          ← APPOSITORY // INTERIOR-STUDIO
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#EAE5DF] text-[#1F1A17] font-serif selection:bg-[#8C7A6B] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="interior-design" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border border-[#D4CBC0] rounded-3xl bg-white p-8 sm:p-14 space-y-4 shadow-sm">
@@ -65,12 +60,9 @@ export const InteriorDesignWebsite: React.FC<{ isStandalone?: boolean }> = ({ is
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#D4CBC0] pt-4 flex flex-wrap justify-between text-xs font-sans text-neutral-400 uppercase tracking-widest font-bold">
-          <span>ARCHITECTURAL DIGEST AD100 STUDIO STANDARDS</span>
-          <span>LIGHTING COLOR TEMPERATURE: 2700K WARM DIM</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="interior-design" footerNote={"ARCHITECTURAL DIGEST AD100 STUDIO STANDARDS LIGHTING COLOR TEMPERATURE: 2700K WARM DIM"} />
     </div>
   );
 };

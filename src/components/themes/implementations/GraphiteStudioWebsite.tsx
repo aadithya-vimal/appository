@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Edit3, Compass, Layers, Sliders } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const GraphiteStudioWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [selectedLead, setSelectedLead] = useState("4B (VERY SOFT)");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#1C1D21] text-[#E1E4EA] font-mono selection:bg-[#4E525C] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#4E525C] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // STAEDTLER-LEAD
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#1C1D21] text-[#E1E4EA] font-mono selection:bg-[#4E525C] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="graphite" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Carbon luster metallic texture */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -63,12 +58,9 @@ export const GraphiteStudioWebsite: React.FC<{ isStandalone?: boolean }> = ({ is
             ))}
           </div>
         </div>
-
-        <footer className="border-t border-[#3E424B] pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-bold">
-          <span>MINED FROM BORROWDALE CUMBRIA GRAPHITE SEAMS</span>
-          <span>CRYSTALLINE CARBON ALLOTROPE STRUCTURE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="graphite" footerNote={"MINED FROM BORROWDALE CUMBRIA GRAPHITE SEAMS CRYSTALLINE CARBON ALLOTROPE STRUCTURE"} />
     </div>
   );
 };

@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Globe, Layers, Satellite, Crosshair, Sliders, Database, Eye, Sparkles } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface SpectralBand {
   id: string;
   name: string;
@@ -25,13 +26,15 @@ export const GeospatialSatelliteEarthEngineWebsite: React.FC<{ isStandalone?: bo
   const [cloudCoverMax, setCloudCoverMax] = useState<number>(10);
 
   return (
-    <div className="min-h-screen bg-[#070b12] text-slate-200 font-mono selection:bg-emerald-400 selection:text-black text-xs">
+    <div className="relative min-h-screen bg-[#070b12] text-slate-200 font-mono selection:bg-emerald-400 selection:text-black text-xs overflow-x-clip">
+      <ThemeNavbar slug="geospatial" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-[#0d1522] border-b border-emerald-900/40 px-6 py-3">
+      <header className=" bg-[#0d1522] border-b border-emerald-900/40 px-6 py-3">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1 rounded bg-slate-800 hover:bg-slate-700 text-emerald-400 font-bold border border-emerald-500/20 transition-colors"
             >
               <ArrowLeft size={13} /> Back
@@ -135,6 +138,8 @@ export const GeospatialSatelliteEarthEngineWebsite: React.FC<{ isStandalone?: bo
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="geospatial" />
     </div>
   );
 };

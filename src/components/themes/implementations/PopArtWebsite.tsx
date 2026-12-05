@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, MessageCircle, Heart, Star, Flame } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface PopArtWebsiteProps {
   isStandalone?: boolean;
 }
@@ -13,15 +14,9 @@ export const PopArtWebsite: React.FC<PopArtWebsiteProps> = ({ isStandalone = fal
   const [activeMood, setActiveMood] = useState<"KABOOM!" | "WOW!" | "POW!">("KABOOM!");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FFE600] text-black font-sans selection:bg-[#FF0055] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-white border-3 border-black text-black font-black text-xs uppercase tracking-wider hover:bg-black hover:text-white transition-all shadow-[3px_3px_0px_#000]"
-        >
-          ← APPOSITORY // POP-ART
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FFE600] text-black font-sans selection:bg-[#FF0055] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="pop-art" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Halftone Ben-Day Dot Pattern Simulation */}
       <div className="absolute inset-0 bg-[radial-gradient(#FF0055_22%,transparent_22%)] bg-[size:18px_18px] opacity-35 pointer-events-none" />
@@ -69,6 +64,8 @@ export const PopArtWebsite: React.FC<PopArtWebsiteProps> = ({ isStandalone = fal
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="pop-art" />
     </div>
   );
 };

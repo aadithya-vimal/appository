@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Dna, Shield, Cpu, Activity } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SyntheticWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F4F6F9] text-[#1E293B] font-mono selection:bg-[#0D9488] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#0D9488] text-white text-[10px] uppercase tracking-[0.2em] font-bold hover:bg-teal-700 transition-all shadow-sm"
-        >
-          ← APPOSITORY // SYNTH-BIO
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F4F6F9] text-[#1E293B] font-mono selection:bg-[#0D9488] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="synthetic" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border border-slate-300 rounded-3xl bg-white p-8 space-y-4 shadow-sm">
@@ -74,12 +69,9 @@ export const SyntheticWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStand
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-200 pt-4 flex flex-wrap justify-between text-xs text-slate-400 uppercase tracking-widest">
-          <span>CLEANROOM BIO-SAFETY LEVEL: BSL-4</span>
-          <span>ETHICAL OVERSIGHT PROTOCOL: SIGNED</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="synthetic" footerNote={"CLEANROOM BIO-SAFETY LEVEL: BSL-4 ETHICAL OVERSIGHT PROTOCOL: SIGNED"} />
     </div>
   );
 };

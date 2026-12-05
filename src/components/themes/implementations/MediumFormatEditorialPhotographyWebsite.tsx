@@ -13,7 +13,8 @@ import {
   Info,
   ChevronRight
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface PhotographyProps {
   isStandalone?: boolean;
 }
@@ -64,9 +65,11 @@ export const MediumFormatEditorialPhotographyWebsite: React.FC<PhotographyProps>
   ];
 
   return (
-    <div className={`min-h-screen bg-[#070709] text-neutral-200 font-sans antialiased selection:bg-neutral-100 selection:text-black ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#070709] text-neutral-200 font-sans antialiased selection:bg-neutral-100 selection:text-black ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="photography" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Photo Studio Navigation */}
-      <header className="border-b border-neutral-800/80 bg-[#070709]/90 backdrop-blur sticky top-0 z-50 px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-neutral-800/80 bg-[#070709]/90 backdrop-blur px-6 py-4 flex items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-7 w-7 rounded-full bg-white text-black flex items-center justify-center font-bold text-xs">
             <Camera className="w-3.5 h-3.5" />
@@ -192,9 +195,8 @@ export const MediumFormatEditorialPhotographyWebsite: React.FC<PhotographyProps>
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-neutral-900 py-10 px-6 mt-16 text-center text-xs font-mono text-neutral-600">
-        <p>© 2026 LUKAS KAUFMANN ATELIER // ALL RIGHTS RESERVED • BERLIN &amp; OSLO</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="photography" footerNote={"© 2026 LUKAS KAUFMANN ATELIER // ALL RIGHTS RESERVED • BERLIN & OSLO"} />
     </div>
   );
 };

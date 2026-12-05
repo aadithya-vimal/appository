@@ -3,19 +3,14 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Shield, EyeOff, CreditCard, Lock } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const BlackLabelWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   return (
-    <div className="relative min-h-screen w-full bg-[#000000] text-[#D8D8D8] font-sans selection:bg-[#222222] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#1A1A1A] border border-[#333333] text-neutral-300 text-[10px] font-mono uppercase tracking-[0.25em] hover:bg-neutral-800 transition-all shadow-md"
-        >
-          ← APPOSITORY // BLACK-LABEL
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#000000] text-[#D8D8D8] font-sans selection:bg-[#222222] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="black-label" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Subtle pitch black grain */}
       <div className="absolute inset-0 bg-[radial-gradient(#151515_1px,transparent_1px)] [background-size:12px_12px] opacity-60 pointer-events-none" />
@@ -82,6 +77,8 @@ export const BlackLabelWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStan
           <span>STRICT CONFIDENTIALITY CLAUSE APPLIES</span>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="black-label" />
     </div>
   );
 };

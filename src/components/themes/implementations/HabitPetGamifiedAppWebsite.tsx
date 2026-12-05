@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, CheckCircle2, Flame, Heart, Sparkles, Award, Plus, Trophy } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface DailyHabit {
   id: string;
   title: string;
@@ -37,13 +38,15 @@ export const HabitPetGamifiedAppWebsite: React.FC<{ isStandalone?: boolean }> = 
   const completedCount = habitList.filter(h => h.completed).length;
 
   return (
-    <div className="min-h-screen bg-teal-50/70 text-slate-800 font-sans selection:bg-teal-200">
+    <div className="relative min-h-screen bg-teal-50/70 text-slate-800 font-sans selection:bg-teal-200 overflow-x-clip">
+      <ThemeNavbar slug="consumer-app" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Mobile Consumer App Top Bar */}
-      <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-teal-100 px-6 py-4 shadow-sm">
+      <header className=" bg-white/90 backdrop-blur-md border-b border-teal-100 px-6 py-4 shadow-sm">
         <div className="max-w-4xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-teal-100/80 hover:bg-teal-200 text-teal-900 font-bold text-xs transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -147,9 +150,8 @@ export const HabitPetGamifiedAppWebsite: React.FC<{ isStandalone?: boolean }> = 
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-teal-100 py-8 px-6 text-center text-xs text-teal-700">
-        <p>HabitBuddy Inc. • Gamified Habit Building • Theme: Consumer App</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="consumer-app" footerNote={"HabitBuddy Inc. • Gamified Habit Building • Theme: Consumer App"} />
     </div>
   );
 };

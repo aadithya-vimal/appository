@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Eye, Headphones, Sparkles, Move3d } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ImmersiveWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#07050E] text-[#F3E8FF] font-sans selection:bg-[#8B5CF6] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white text-[10px] font-mono uppercase tracking-[0.2em] font-bold hover:bg-white hover:text-black transition-all shadow-lg"
-        >
-          ← APPOSITORY // IMMERSIVE-SPATIAL
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#07050E] text-[#F3E8FF] font-sans selection:bg-[#8B5CF6] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="immersive" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Floating ambient spatial gradient blobs */}
       <div className="absolute top-1/4 left-1/3 w-96 h-96 bg-purple-600/15 rounded-full blur-3xl pointer-events-none" />
@@ -73,12 +68,9 @@ export const ImmersiveWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStand
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-white/10 pt-6 flex flex-wrap justify-between text-xs font-mono text-purple-300/50 uppercase tracking-widest">
-          <span>SPATIAL AUDIO: DOLBY ATMOS BINAURAL</span>
-          <span>FIELD OF VIEW: 110° DIAGONAL STEREO</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="immersive" footerNote={"SPATIAL AUDIO: DOLBY ATMOS BINAURAL FIELD OF VIEW: 110° DIAGONAL STEREO"} />
     </div>
   );
 };

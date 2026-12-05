@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Package, Download, Terminal, CheckCircle2 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const DeveloperToolingWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
@@ -14,15 +15,9 @@ export const DeveloperToolingWebsite: React.FC<{ isStandalone?: boolean }> = ({ 
   ];
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0D0F14] text-[#E5E9F0] font-mono selection:bg-[#FF5722] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#FF5722] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-orange-600 transition-all shadow-md"
-        >
-          ← APPOSITORY // DEV-TOOLING
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0D0F14] text-[#E5E9F0] font-mono selection:bg-[#FF5722] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="developer-tooling" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-8">
         <header className="border border-orange-950/40 rounded-2xl bg-[#141820] p-6 sm:p-8 space-y-4 shadow-xl">
@@ -72,12 +67,9 @@ export const DeveloperToolingWebsite: React.FC<{ isStandalone?: boolean }> = ({ 
             ))}
           </div>
         </div>
-
-        <footer className="border-t border-slate-800 pt-4 flex flex-wrap justify-between text-xs text-slate-500 uppercase tracking-widest font-bold">
-          <span>COMPILER TARGETS: x86_64, aarch64, wasm32-unknown</span>
-          <span>LICENSE: MIT / APACHE-2.0</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="developer-tooling" footerNote={"COMPILER TARGETS: x86_64, aarch64, wasm32-unknown LICENSE: MIT / APACHE-2.0"} />
     </div>
   );
 };

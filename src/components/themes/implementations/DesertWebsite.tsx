@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sun, Wind, Compass, Sparkles } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const DesertWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F4EADB] text-[#3D2C1E] font-serif selection:bg-[#C86432] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#C86432] text-white text-[10px] font-sans uppercase tracking-[0.2em] font-bold hover:bg-[#3D2C1E] transition-all shadow-md"
-        >
-          ← APPOSITORY // MOJAVE-DESERT
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F4EADB] text-[#3D2C1E] font-serif selection:bg-[#C86432] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="desert" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Sun-rippled sand dunes */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -66,12 +61,9 @@ export const DesertWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalo
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#E0D0BE] pt-6 flex flex-wrap justify-between text-xs font-sans text-[#A8582C] uppercase tracking-widest font-bold">
-          <span>HIGH DESERT CLIMATE: 42°C DAY · 4°C NIGHT</span>
-          <span>THE BEAUTY OF RIGOROUS ADAPTATION</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="desert" footerNote={"HIGH DESERT CLIMATE: 42°C DAY · 4°C NIGHT THE BEAUTY OF RIGOROUS ADAPTATION"} />
     </div>
   );
 };

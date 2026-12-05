@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Shuffle, RotateCw, Layers, Zap } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface AbstractUIWebsiteProps {
   isStandalone?: boolean;
 }
@@ -20,15 +21,9 @@ export const AbstractUIWebsite: React.FC<AbstractUIWebsiteProps> = ({ isStandalo
   const palette = colors[seed % colors.length];
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0B0C12] text-[#F0F4FF] font-sans selection:bg-[#A855F7] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md text-white text-xs font-mono font-bold uppercase tracking-wider hover:bg-white hover:text-black transition-all shadow-md border border-white/20"
-        >
-          ← APPOSITORY // ABSTRACT
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0B0C12] text-[#F0F4FF] font-sans selection:bg-[#A855F7] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="abstract-ui" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Generative Abstract Shapes */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -72,6 +67,8 @@ export const AbstractUIWebsite: React.FC<AbstractUIWebsiteProps> = ({ isStandalo
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="abstract-ui" />
     </div>
   );
 };

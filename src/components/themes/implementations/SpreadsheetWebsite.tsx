@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Table, Plus, Download, Filter, FileSpreadsheet } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface SpreadsheetWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const SpreadsheetWebsite: React.FC<SpreadsheetWebsiteProps> = ({ isStanda
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#1E293B] font-mono selection:bg-[#22C55E] selection:text-black overflow-x-hidden text-left p-4 sm:p-8">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-black text-[#22C55E] text-xs font-bold uppercase tracking-wider hover:bg-neutral-800 transition-all shadow-md"
-        >
-          ← APPOSITORY // SPREADSHEET
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#1E293B] font-mono selection:bg-[#22C55E] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="spreadsheet" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-8">
 
       <div className="max-w-5xl mx-auto space-y-4">
         {/* Spreadsheet Header Toolbar */}
@@ -72,6 +67,8 @@ export const SpreadsheetWebsite: React.FC<SpreadsheetWebsiteProps> = ({ isStanda
           </table>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="spreadsheet" />
     </div>
   );
 };

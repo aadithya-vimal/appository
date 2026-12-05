@@ -14,7 +14,8 @@ import {
   Calendar,
   Search
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface DigitalMuseumProps {
   isStandalone?: boolean;
 }
@@ -66,9 +67,11 @@ export const VirtualAntiquitiesDigitalMuseumWebsite: React.FC<DigitalMuseumProps
   ];
 
   return (
-    <div className={`min-h-screen bg-[#0c0d10] text-[#e2e4ea] font-serif antialiased selection:bg-amber-700 selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#0c0d10] text-[#e2e4ea] font-serif antialiased selection:bg-amber-700 selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="digital-museum" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Museum Masthead */}
-      <header className="border-b border-neutral-800 bg-[#0c0d10]/95 backdrop-blur sticky top-0 z-50 px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-neutral-800 bg-[#0c0d10]/95 backdrop-blur px-6 py-4 flex items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded bg-amber-600/20 border border-amber-500/40 flex items-center justify-center text-amber-400">
             <Landmark className="w-4 h-4" />
@@ -217,9 +220,8 @@ export const VirtualAntiquitiesDigitalMuseumWebsite: React.FC<DigitalMuseumProps
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-neutral-900 py-10 px-6 mt-16 text-center text-xs font-mono text-neutral-600">
-        <p>© 2026 INTERNATIONAL CONSORTIUM FOR DIGITAL ANTIQUITIES // UNESCO HERITAGE PARTNER</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="digital-museum" footerNote={"© 2026 INTERNATIONAL CONSORTIUM FOR DIGITAL ANTIQUITIES // UNESCO HERITAGE PARTNER"} />
     </div>
   );
 };

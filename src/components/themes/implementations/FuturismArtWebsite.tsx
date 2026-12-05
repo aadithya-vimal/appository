@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Flame, Zap, Compass, FastForward } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const FuturismArtWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#120F0D] text-[#F5EDE0] font-sans selection:bg-[#E50914] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#E50914] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white hover:text-black transition-all shadow-md rotate-[-2deg]"
-        >
-          ← APPOSITORY // VELOCITÀ-1909
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#120F0D] text-[#F5EDE0] font-sans selection:bg-[#E50914] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="futurism" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-4 border-[#E50914] bg-[#211B17] p-8 sm:p-14 space-y-6 shadow-[10px_10px_0px_#FFB703] relative rotate-[-0.5deg]">
@@ -65,12 +60,9 @@ export const FuturismArtWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSta
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-[#E50914] pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-400 uppercase tracking-widest font-black">
-          <span>PAROLE IN LIBERTÀ // WORDS IN RADICAL FREEDOM</span>
-          <span>WE SING THE LOVE OF DANGER, THE HABIT OF ENERGY &amp; RASHNESS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="futurism" footerNote={"PAROLE IN LIBERTÀ // WORDS IN RADICAL FREEDOM WE SING THE LOVE OF DANGER, THE HABIT OF ENERGY & RASHNESS"} />
     </div>
   );
 };

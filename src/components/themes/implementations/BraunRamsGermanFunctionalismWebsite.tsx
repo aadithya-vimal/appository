@@ -12,7 +12,8 @@ import {
   RotateCw, 
   CheckCircle2
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface GermanFunctionalismProps {
   isStandalone?: boolean;
 }
@@ -24,9 +25,11 @@ export const BraunRamsGermanFunctionalismWebsite: React.FC<GermanFunctionalismPr
   const [powerOn, setPowerOn] = useState<boolean>(true);
 
   return (
-    <div className={`min-h-screen bg-[#e5e5e5] text-[#222222] font-sans selection:bg-[#ff5500] selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#e5e5e5] text-[#222222] font-sans selection:bg-[#ff5500] selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="german-functionalism" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Functional Header */}
-      <header className="border-b border-[#cccccc] bg-[#ededed] px-8 py-6 sticky top-0 z-50">
+      <header className="border-b border-[#cccccc] bg-[#ededed] px-8 py-6 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded bg-[#222222] text-white flex items-center justify-center font-bold">
@@ -115,6 +118,8 @@ export const BraunRamsGermanFunctionalismWebsite: React.FC<GermanFunctionalismPr
           </aside>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="german-functionalism" />
     </div>
   );
 };

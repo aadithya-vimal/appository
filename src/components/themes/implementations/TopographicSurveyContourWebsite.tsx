@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Mountain, Compass, MapPin, Sparkles } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const TopographicSurveyContourWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF5E6] text-[#2C1E14] font-serif selection:bg-[#9A3412] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#9A3412] text-white text-[10px] font-mono uppercase tracking-[0.2em] font-bold hover:bg-[#2C1E14] transition-all shadow-md"
-        >
-          ← APPOSITORY // USGS-TOPOGRAPHIC-7.5M
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF5E6] text-[#2C1E14] font-serif selection:bg-[#9A3412] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="topographic" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Topographic contour map parchment layout */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const TopographicSurveyContourWebsite: React.FC<{ isStandalone?: boolean 
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-[#2C1E14] pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-bold">
-          <span>FOR SALE BY U.S. GEOLOGICAL SURVEY, DENVER COLORADO OR RESTON VIRGINIA</span>
-          <span>MAGNETIC DECLINATION: 13.5° EAST // NAD83 DATUM</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="topographic" footerNote={"FOR SALE BY U.S. GEOLOGICAL SURVEY, DENVER COLORADO OR RESTON VIRGINIA MAGNETIC DECLINATION: 13.5° EAST // NAD83 DATUM"} />
     </div>
   );
 };

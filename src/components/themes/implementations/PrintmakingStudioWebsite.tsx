@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Layers, Sparkles, Compass, Hammer } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const PrintmakingStudioWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF5E8] text-[#241F1A] font-serif selection:bg-[#B45309] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#18181C] text-[#FAF5E8] text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-[#B45309] transition-all shadow-md"
-        >
-          ← APPOSITORY // INTAGLIO-PRESS
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF5E8] text-[#241F1A] font-serif selection:bg-[#B45309] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="printmaking" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Plate mark deboss indentation */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const PrintmakingStudioWebsite: React.FC<{ isStandalone?: boolean }> = ({
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-[#18181C] pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-bold">
-          <span>MASTER PRINTER ATELIER CHOP EMBOSSED AT LOWER MARGIN</span>
-          <span>LIMITED EDITION PRINTS // NO RE-STRIKES AUTHORIZED</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="printmaking" footerNote={"MASTER PRINTER ATELIER CHOP EMBOSSED AT LOWER MARGIN LIMITED EDITION PRINTS // NO RE-STRIKES AUTHORIZED"} />
     </div>
   );
 };

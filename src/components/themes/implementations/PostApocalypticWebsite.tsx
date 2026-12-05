@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { AlertTriangle, Radiation, ShieldAlert, Zap } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const PostApocalypticWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#120F0B] text-[#E0D8C8] font-mono selection:bg-[#EAB308] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#EAB308] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-red-600 hover:text-white transition-all shadow-md rotate-[-2deg]"
-        >
-          ← APPOSITORY // RAD-WASTELAND
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#120F0B] text-[#E0D8C8] font-mono selection:bg-[#EAB308] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="post-apocalyptic" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Rusted corrugated metal texture */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -78,12 +73,9 @@ export const PostApocalypticWebsite: React.FC<{ isStandalone?: boolean }> = ({ i
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-[#9A3412] pt-6 flex flex-wrap justify-between text-xs font-mono text-[#8C7D64] uppercase tracking-widest font-black">
-          <span>WAR. WAR NEVER CHANGES // YEAR 2187 SALVAGE DICTIONARY</span>
-          <span>BUNKER VAULT DOOR SEAL: BREACHED</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="post-apocalyptic" footerNote={"WAR. WAR NEVER CHANGES // YEAR 2187 SALVAGE DICTIONARY BUNKER VAULT DOOR SEAL: BREACHED"} />
     </div>
   );
 };

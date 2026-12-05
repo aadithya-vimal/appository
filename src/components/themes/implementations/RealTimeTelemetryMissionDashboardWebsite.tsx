@@ -15,7 +15,8 @@ import {
   Filter,
   RotateCw
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface DashboardProps {
   isStandalone?: boolean;
 }
@@ -44,9 +45,11 @@ export const RealTimeTelemetryMissionDashboardWebsite: React.FC<DashboardProps> 
   ];
 
   return (
-    <div className={`min-h-screen bg-[#090d16] text-slate-100 font-sans antialiased selection:bg-cyan-500 selection:text-black ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#090d16] text-slate-100 font-sans antialiased selection:bg-cyan-500 selection:text-black ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="dashboard" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Dashboard Top Header */}
-      <header className="border-b border-slate-800 bg-[#0f172a]/90 backdrop-blur sticky top-0 z-50 px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-slate-800 bg-[#0f172a]/90 backdrop-blur px-6 py-4 flex items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-lg bg-cyan-500 flex items-center justify-center text-black font-black text-sm">
             <Activity className="w-5 h-5" />
@@ -178,9 +181,8 @@ export const RealTimeTelemetryMissionDashboardWebsite: React.FC<DashboardProps> 
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-slate-800 py-6 px-6 mt-12 text-center text-xs font-mono text-slate-500">
-        <p>© 2026 REALTIME TELEMETRY ENGINE // DISTRIBUTED HIGH-AVAILABILITY FABRIC</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="dashboard" footerNote={"© 2026 REALTIME TELEMETRY ENGINE // DISTRIBUTED HIGH-AVAILABILITY FABRIC"} />
     </div>
   );
 };

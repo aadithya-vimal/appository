@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { BookOpen, Compass, Shield, Award } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MuseumWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF8F5] text-[#1B222C] font-serif selection:bg-[#C5A059] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#0C131F] text-[#C5A059] text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-[#C5A059] hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // CURATORIAL-MUSEUM
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF8F5] text-[#1B222C] font-serif selection:bg-[#C5A059] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="museum" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-b-2 border-[#C5A059] pb-8 space-y-4">
@@ -69,12 +64,9 @@ export const MuseumWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalo
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#E0DACE] pt-6 flex flex-wrap justify-between text-xs font-sans text-neutral-400 uppercase tracking-widest">
-          <span>ENVIRONMENTAL CONTROL: 20°C ± 1°C · 50% RELATIVE HUMIDITY</span>
-          <span>SCHOLARLY ACCESS &amp; RESEARCH ARCHIVES OPEN TO PUBLIC</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="museum" footerNote={"ENVIRONMENTAL CONTROL: 20°C ± 1°C · 50% RELATIVE HUMIDITY SCHOLARLY ACCESS & RESEARCH ARCHIVES OPEN TO PUBLIC"} />
     </div>
   );
 };

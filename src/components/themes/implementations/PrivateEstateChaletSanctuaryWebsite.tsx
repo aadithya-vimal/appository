@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Sparkles, Mountain, Snowflake, Key, ShieldCheck, HeartHandshake, PhoneCall } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface LuxuryChalet {
   name: string;
   resortLocation: string;
@@ -25,13 +26,15 @@ export const PrivateEstateChaletSanctuaryWebsite: React.FC<{ isStandalone?: bool
   const [selectedChalet, setSelectedChalet] = useState<LuxuryChalet>(CHALETS[0]);
 
   return (
-    <div className="min-h-screen bg-[#0e0f12] text-[#eceff4] font-sans selection:bg-[#d8dee9] selection:text-black">
+    <div className="relative min-h-screen bg-[#0e0f12] text-[#eceff4] font-sans selection:bg-[#d8dee9] selection:text-black overflow-x-clip">
+      <ThemeNavbar slug="luxury-hospitality" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Banner */}
-      <header className="sticky top-0 z-50 bg-[#16181d]/95 backdrop-blur border-b border-slate-800 px-8 py-4">
+      <header className=" bg-[#16181d]/95 backdrop-blur border-b border-slate-800 px-8 py-4">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-5">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold border border-slate-700 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -113,6 +116,8 @@ export const PrivateEstateChaletSanctuaryWebsite: React.FC<{ isStandalone?: bool
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="luxury-hospitality" />
     </div>
   );
 };

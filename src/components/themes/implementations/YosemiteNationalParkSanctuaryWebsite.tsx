@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Trees, ShieldAlert, Mountain, AlertTriangle, CheckCircle, Compass, Sun, MapPin } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface TrailStatus {
   name: string;
   distance: string;
@@ -24,7 +25,9 @@ export const YosemiteNationalParkSanctuaryWebsite: React.FC<{ isStandalone?: boo
   const [selectedTrail, setSelectedTrail] = useState<TrailStatus>(TRAILS[0]);
 
   return (
-    <div className="min-h-screen bg-[#11140e] text-slate-100 font-sans selection:bg-amber-600 selection:text-white">
+    <div className="relative min-h-screen bg-[#11140e] text-slate-100 font-sans selection:bg-amber-600 selection:text-white overflow-x-clip">
+      <ThemeNavbar slug="national-park" isStandalone={isStandalone} />
+      <div id="hero">
       {/* NPS Ranger Brown Top Bar */}
       <div className="bg-[#241c12] border-b border-[#3b2e1e] text-[#d4c3aa] text-xs px-6 py-2 flex items-center justify-between font-medium">
         <div className="flex items-center gap-4">
@@ -40,11 +43,11 @@ export const YosemiteNationalParkSanctuaryWebsite: React.FC<{ isStandalone?: boo
       </div>
 
       {/* Main Ranger Header */}
-      <header className="sticky top-0 z-50 bg-[#191f14]/95 backdrop-blur border-b border-[#36422b] px-8 py-4">
+      <header className=" bg-[#191f14]/95 backdrop-blur border-b border-[#36422b] px-8 py-4">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-5">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-[#252f1e] hover:bg-[#323f29] text-[#a9d984] text-xs font-semibold border border-[#48593a] transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -123,6 +126,8 @@ export const YosemiteNationalParkSanctuaryWebsite: React.FC<{ isStandalone?: boo
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="national-park" />
     </div>
   );
 };

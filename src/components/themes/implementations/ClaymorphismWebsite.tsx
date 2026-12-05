@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Heart, Smile, Palette, ArrowRight } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ClaymorphismWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
@@ -41,16 +42,10 @@ export const ClaymorphismWebsite: React.FC<{ isStandalone?: boolean }> = ({
   const currentGlaze = glazePalettes[clayGlaze];
 
   return (
-    <div className={`relative min-h-screen w-full ${currentGlaze.bg} ${currentGlaze.text} font-sans selection:bg-[#FB923C] selection:text-white overflow-x-hidden text-left p-4 sm:p-10 transition-colors duration-300`}>
+    <div className={`relative min-h-screen w-full ${currentGlaze.bg} ${currentGlaze.text} font-sans selection:bg-[#FB923C] selection:text-white overflow-x-clip text-left transition-colors duration-300`}>
+      <ThemeNavbar slug="claymorphism" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className={`fixed top-4 left-4 z-50 px-5 py-2.5 rounded-full ${currentGlaze.card} ${currentGlaze.btnShadow} font-black text-xs uppercase tracking-wider transition-transform hover:scale-105 active:scale-95`}
-        >
-          ← APPOSITORY // CLAY STUDIO
-        </a>
-      )}
 
       {/* Main Claymorphic Canvas Frame */}
       <div className="max-w-5xl mx-auto space-y-10 relative z-10">
@@ -141,6 +136,8 @@ export const ClaymorphismWebsite: React.FC<{ isStandalone?: boolean }> = ({
           </div>
         </section>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="claymorphism" />
     </div>
   );
 };

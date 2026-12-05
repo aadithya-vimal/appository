@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { ShieldAlert, Terminal, Lock, Activity, Zap } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface DarkCyberWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const DarkCyberWebsite: React.FC<DarkCyberWebsiteProps> = ({ isStandalone
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#030305] text-[#9D4EDD] font-mono selection:bg-[#9D4EDD] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-black text-[#9D4EDD] border border-[#9D4EDD] text-xs font-bold uppercase tracking-wider hover:bg-[#9D4EDD] hover:text-black transition-all shadow-[0_0_15px_rgba(157,78,221,0.3)]"
-        >
-          ← APPOSITORY // SHADOW-NET
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#030305] text-[#9D4EDD] font-mono selection:bg-[#9D4EDD] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="dark-cyber" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-8">
         <header className="p-8 sm:p-12 rounded-2xl bg-[#0A0712] border-2 border-[#9D4EDD] shadow-[0_0_40px_rgba(157,78,221,0.25)] space-y-4">
@@ -54,6 +49,8 @@ export const DarkCyberWebsite: React.FC<DarkCyberWebsiteProps> = ({ isStandalone
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="dark-cyber" />
     </div>
   );
 };

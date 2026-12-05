@@ -16,7 +16,8 @@ import {
   ChevronRight,
   Maximize2
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface EditorialProps {
   isStandalone?: boolean;
 }
@@ -28,7 +29,9 @@ export const AvantGardeExperimentalEditorialMagazineWebsite: React.FC<EditorialP
   const [invertContrast, setInvertContrast] = useState<boolean>(false);
 
   return (
-    <div className={`min-h-screen ${invertContrast ? "bg-black text-[#f0ede6]" : "bg-[#f7f5ee] text-[#111111]"} font-serif transition-colors duration-300 selection:bg-black selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen ${invertContrast ? "bg-black text-[#f0ede6]" : "bg-[#f7f5ee] text-[#111111]"} font-serif transition-colors duration-300 selection:bg-black selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="experimental-editorial" isStandalone={isStandalone} />
+      <div id="hero">
       <div className="bg-black text-white py-1 px-4 text-[11px] font-mono tracking-widest uppercase flex justify-between">
         <span>AVANT-GARDE REVIEW // CRITICAL SPECULATION</span>
         <span>VOL. XXIV</span>
@@ -77,6 +80,8 @@ export const AvantGardeExperimentalEditorialMagazineWebsite: React.FC<EditorialP
           </div>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="experimental-editorial" />
     </div>
   );
 };

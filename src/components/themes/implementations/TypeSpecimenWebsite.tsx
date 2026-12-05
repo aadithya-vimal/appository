@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Type, Sliders, AlignLeft, RefreshCw } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface TypeSpecimenWebsiteProps {
   isStandalone?: boolean;
 }
@@ -14,15 +15,9 @@ export const TypeSpecimenWebsite: React.FC<TypeSpecimenWebsiteProps> = ({ isStan
   const [fontSize, setFontSize] = useState(48);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAFAF8] text-[#1A1A1A] font-sans selection:bg-[#FF4500] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-black text-white text-xs font-mono font-bold uppercase tracking-wider hover:bg-[#FF4500] transition-all shadow-md"
-        >
-          ← APPOSITORY // FOUNDRY-SPECIMEN
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAFAF8] text-[#1A1A1A] font-sans selection:bg-[#FF4500] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="type-specimen" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-5xl mx-auto space-y-8">
         <header className="border-b-2 border-black pb-6 space-y-3">
@@ -91,6 +86,8 @@ export const TypeSpecimenWebsite: React.FC<TypeSpecimenWebsiteProps> = ({ isStan
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="type-specimen" />
     </div>
   );
 };

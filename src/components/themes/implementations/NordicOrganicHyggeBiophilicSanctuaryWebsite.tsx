@@ -13,7 +13,8 @@ import {
   RotateCw,
   CheckCircle2
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface NordicOrganicProps {
   isStandalone?: boolean;
 }
@@ -24,9 +25,11 @@ export const NordicOrganicHyggeBiophilicSanctuaryWebsite: React.FC<NordicOrganic
   const [selectedWood, setSelectedWood] = useState<"birch" | "pine" | "oak">("birch");
 
   return (
-    <div className={`min-h-screen bg-[#f7f5f0] text-[#2c2a26] font-sans selection:bg-[#344e41] selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#f7f5f0] text-[#2c2a26] font-sans selection:bg-[#344e41] selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="nordic-organic" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Biophilic Header */}
-      <header className="border-b border-[#ded9cb] bg-[#f7f5f0]/90 backdrop-blur px-8 py-6 sticky top-0 z-50">
+      <header className="border-b border-[#ded9cb] bg-[#f7f5f0]/90 backdrop-blur px-8 py-6 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-full bg-[#344e41] text-white flex items-center justify-center">
@@ -107,6 +110,8 @@ export const NordicOrganicHyggeBiophilicSanctuaryWebsite: React.FC<NordicOrganic
           </aside>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="nordic-organic" />
     </div>
   );
 };

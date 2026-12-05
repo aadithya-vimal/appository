@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Compass, Sliders, ArrowDownUp, Layers } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const AsdfPixelSortWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [threshold, setThreshold] = useState(128);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#05070E] text-[#EDE9FE] font-mono selection:bg-[#F59E0B] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#F59E0B] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_#F59E0B]"
-        >
-          ← APPOSITORY // ASDF-PIXEL-SORT
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#05070E] text-[#EDE9FE] font-mono selection:bg-[#F59E0B] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="pixel-sorting" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Pixel sort cascading streaks container */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -91,12 +86,9 @@ export const AsdfPixelSortWebsite: React.FC<{ isStandalone?: boolean }> = ({ isS
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-yellow-950 pt-6 flex flex-wrap justify-between text-xs font-mono text-yellow-500/50 uppercase tracking-widest font-bold">
-          <span>KIM ASDF PROCESSING OPEN-SOURCE PIXEL SORT SPECIFICATION</span>
-          <span>DISORDERING THE ORDERLY TO CREATE NEW VISUAL POETRY</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="pixel-sorting" footerNote={"KIM ASDF PROCESSING OPEN-SOURCE PIXEL SORT SPECIFICATION DISORDERING THE ORDERLY TO CREATE NEW VISUAL POETRY"} />
     </div>
   );
 };

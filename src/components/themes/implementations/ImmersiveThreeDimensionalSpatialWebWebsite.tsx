@@ -16,7 +16,8 @@ import {
   Compass, 
   Radio
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface SpatialAnchor {
   id: string;
   name: string;
@@ -68,8 +69,10 @@ export const ImmersiveThreeDimensionalSpatialWebWebsite: React.FC<Immersive3DPro
   const currentNode = spatialNodes.find((n) => n.id === selectedAnchorId) || spatialNodes[0];
 
   return (
-    <div className={`min-h-screen bg-[#060810] text-[#c9d4ea] font-sans selection:bg-cyan-500 selection:text-black ${isStandalone ? "" : "p-2"}`}>
-      <header className="border-b border-[#182035] bg-[#0c1020]/90 backdrop-blur px-6 py-4 sticky top-0 z-50">
+    <div className={`relative min-h-screen bg-[#060810] text-[#c9d4ea] font-sans selection:bg-cyan-500 selection:text-black ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="immersive-3d" isStandalone={isStandalone} />
+      <div id="hero">
+      <header className="border-b border-[#182035] bg-[#0c1020]/90 backdrop-blur px-6 py-4 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-lg bg-gradient-to-tr from-cyan-500 to-blue-600 flex items-center justify-center text-black font-bold shadow-[0_0_15px_#06b6d4]">
@@ -210,6 +213,8 @@ export const ImmersiveThreeDimensionalSpatialWebWebsite: React.FC<Immersive3DPro
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="immersive-3d" />
     </div>
   );
 };

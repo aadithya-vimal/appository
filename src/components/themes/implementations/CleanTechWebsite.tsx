@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Wind, Sun, BatteryCharging, Zap, ArrowDownRight, Leaf } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface CleanTechWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const CleanTechWebsite: React.FC<CleanTechWebsiteProps> = ({ isStandalone
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0A1A14] text-[#E6F4EA] font-sans selection:bg-[#00E5A3] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#00E5A3] text-black text-xs font-mono font-bold uppercase tracking-wider hover:bg-white transition-all shadow-[0_0_15px_#00E5A3]"
-        >
-          ← APPOSITORY // CLEAN-GRID
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0A1A14] text-[#E6F4EA] font-sans selection:bg-[#00E5A3] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="clean-tech" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-8">
         <header className="p-8 sm:p-12 rounded-3xl bg-[#102920] border-2 border-[#00E5A3] shadow-[0_0_35px_rgba(0,229,163,0.2)] space-y-4">
@@ -54,6 +49,8 @@ export const CleanTechWebsite: React.FC<CleanTechWebsiteProps> = ({ isStandalone
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="clean-tech" />
     </div>
   );
 };

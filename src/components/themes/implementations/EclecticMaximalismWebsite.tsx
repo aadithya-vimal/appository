@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Crown, Heart, Flower2 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const EclecticMaximalismWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#1A0933] text-[#FFE8D6] font-serif selection:bg-[#E8B800] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#E8B800] text-black text-[10px] font-sans uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_rgba(232,184,0,0.6)]"
-        >
-          ← APPOSITORY // MAXIMAL-MORE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#1A0933] text-[#FFE8D6] font-serif selection:bg-[#E8B800] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="eclectic-maximalism" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Jewel-toned maximalist explosion */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -66,12 +61,9 @@ export const EclecticMaximalismWebsite: React.FC<{ isStandalone?: boolean }> = (
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-[#E8B800]/40 pt-6 flex flex-wrap justify-between text-xs font-sans text-[#E8B800] uppercase tracking-widest font-black">
-          <span>IRIS APFEL PHILOSOPHY: MORE IS MORE</span>
-          <span>FEARLESS PATTERN CLASHING</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="eclectic-maximalism" footerNote={"IRIS APFEL PHILOSOPHY: MORE IS MORE FEARLESS PATTERN CLASHING"} />
     </div>
   );
 };

@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Table, Filter, ArrowUpDown, Download, Search } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const DataGridWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [filterText, setFilterText] = useState("");
@@ -17,15 +18,9 @@ export const DataGridWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStanda
   ];
 
   return (
-    <div className="relative min-h-screen w-full bg-[#080C14] text-[#E1E7F0] font-mono selection:bg-[#3B82F6] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#3B82F6] text-white text-[10px] uppercase tracking-[0.2em] font-bold hover:bg-blue-600 transition-all shadow-md"
-        >
-          ← APPOSITORY // DATA-GRID
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#080C14] text-[#E1E7F0] font-mono selection:bg-[#3B82F6] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="data-grid" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-6">
         <header className="border border-slate-800 rounded-xl bg-[#0F1626] p-6 space-y-4 shadow-xl">
@@ -106,12 +101,9 @@ export const DataGridWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStanda
             </tbody>
           </table>
         </div>
-
-        <footer className="border-t border-slate-800 pt-3 flex justify-between text-xs text-slate-500 font-bold">
-          <span>PAGE 1 OF 572 (25 ITEMS PER PAGE)</span>
-          <span>LATENCY: 4.2 MS TO MATCHING ENGINE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="data-grid" footerNote={"PAGE 1 OF 572 (25 ITEMS PER PAGE) LATENCY: 4.2 MS TO MATCHING ENGINE"} />
     </div>
   );
 };

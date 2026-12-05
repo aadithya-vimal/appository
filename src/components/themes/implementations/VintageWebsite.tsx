@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Plane, MapPin, Globe } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface VintageWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const VintageWebsite: React.FC<VintageWebsiteProps> = ({ isStandalone = f
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#EADCC9] text-[#332211] font-serif selection:bg-[#B3442C] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#332211] text-[#EADCC9] text-xs font-sans uppercase tracking-widest hover:bg-black transition-all shadow-md"
-        >
-          ← APPOSITORY // PAN-AM-1936
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#EADCC9] text-[#332211] font-serif selection:bg-[#B3442C] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="vintage" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-4 border-[#332211] p-8 sm:p-12 bg-[#F2E8D8] shadow-[10px_10px_0px_#B3442C] space-y-4 text-center">
@@ -53,6 +48,8 @@ export const VintageWebsite: React.FC<VintageWebsiteProps> = ({ isStandalone = f
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="vintage" />
     </div>
   );
 };

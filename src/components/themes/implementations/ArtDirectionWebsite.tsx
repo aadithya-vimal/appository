@@ -2,16 +2,14 @@
 
 import React from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ArtDirectionWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   return (
-    <div className="relative min-h-screen w-full bg-[#0F0F0F] text-white font-sans selection:bg-white selection:text-black overflow-x-hidden text-left">
-      {isStandalone && (
-        <a href="/" className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-white text-black text-xs font-mono uppercase tracking-widest hover:bg-neutral-200 transition-all shadow-md">
-          ← APPOSITORY // DIRECTION
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0F0F0F] text-white font-sans selection:bg-white selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="art-direction" isStandalone={isStandalone} />
+      <div id="hero">
       <div className="min-h-screen flex flex-col">
         {/* Massive typographic hero */}
         <div className="flex-1 flex items-center px-8 sm:px-16 py-20">
@@ -31,6 +29,8 @@ export const ArtDirectionWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSt
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="art-direction" />
     </div>
   );
 };

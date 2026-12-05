@@ -2,16 +2,14 @@
 
 import React from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SerifEditorialWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   return (
-    <div className="relative min-h-screen w-full bg-[#F9F6F0] text-[#1C1714] font-serif selection:bg-[#1C1714] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a href="/" className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#1C1714] text-white text-xs font-sans uppercase tracking-widest hover:bg-neutral-800 transition-all">
-          ← APPOSITORY // SERIF-ED
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F9F6F0] text-[#1C1714] font-serif selection:bg-[#1C1714] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="serif-editorial" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
       <div className="max-w-3xl mx-auto space-y-10">
         <header className="border-b-2 border-[#1C1714] pb-6 space-y-2">
           <span className="text-[10px] font-sans uppercase tracking-[0.6em] text-neutral-400">THE LONGFORM REVIEW · ISSUE 23</span>
@@ -33,6 +31,8 @@ export const SerifEditorialWebsite: React.FC<{ isStandalone?: boolean }> = ({ is
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="serif-editorial" />
     </div>
   );
 };

@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, BookOpen, Feather, Sparkles, Heart, Eye } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface Artwork {
   id: string;
   title: string;
@@ -57,13 +58,15 @@ export const HandCraftedEditorialIllustrationWebsite: React.FC<{ isStandalone?: 
   };
 
   return (
-    <div className="min-h-screen bg-[#FBF7EE] text-[#2C2825] font-serif selection:bg-[#EAD8B7]">
+    <div className="relative min-h-screen bg-[#FBF7EE] text-[#2C2825] font-serif selection:bg-[#EAD8B7] overflow-x-clip">
+      <ThemeNavbar slug="illustrative" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-[#FBF7EE]/90 backdrop-blur-md border-b border-[#E3D9C6] px-6 py-4">
+      <header className=" bg-[#FBF7EE]/90 backdrop-blur-md border-b border-[#E3D9C6] px-6 py-4">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EFE7D5] hover:bg-[#E3D9C6] text-[#4A423B] font-sans font-medium text-xs transition-colors"
             >
               <ArrowLeft size={14} /> Themes
@@ -159,9 +162,8 @@ export const HandCraftedEditorialIllustrationWebsite: React.FC<{ isStandalone?: 
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-[#E3D9C6] py-8 px-6 text-center text-xs text-[#8A7D71] font-sans">
-        <p>Tactile textures & literary storytelling • Theme: Illustrative</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="illustrative" footerNote={"Tactile textures & literary storytelling • Theme: Illustrative"} />
     </div>
   );
 };

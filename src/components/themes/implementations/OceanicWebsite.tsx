@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Waves, Droplets, Sparkles } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const OceanicWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#020714] text-[#E0F2FE] font-sans selection:bg-[#00F5D4] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#00F5D4] text-black text-[10px] font-mono uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_rgba(0,245,212,0.5)]"
-        >
-          ← APPOSITORY // ABYSS-OCEAN
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#020714] text-[#E0F2FE] font-sans selection:bg-[#00F5D4] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="oceanic" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Bioluminescent deep water shimmer */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_20%,rgba(0,245,212,0.08)_0%,transparent_60%)] pointer-events-none" />
@@ -68,12 +63,9 @@ export const OceanicWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandal
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-cyan-900/30 pt-6 flex flex-wrap justify-between text-xs font-mono text-cyan-400/50 uppercase tracking-widest">
-          <span>SALINITY: 34.8 PSU · TEMPERATURE: 1.2°C</span>
-          <span>THE LARGEST HABITABLE VOLUME ON PLANET EARTH</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="oceanic" footerNote={"SALINITY: 34.8 PSU · TEMPERATURE: 1.2°C THE LARGEST HABITABLE VOLUME ON PLANET EARTH"} />
     </div>
   );
 };

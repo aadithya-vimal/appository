@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Bot, Cpu, Zap, Activity, ShieldCheck, Terminal, GitBranch } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface AgenticUIWebsiteProps {
   isStandalone?: boolean;
 }
@@ -13,15 +14,9 @@ export const AgenticUIWebsite: React.FC<AgenticUIWebsiteProps> = ({ isStandalone
   const [tokensPerSec, setTokensPerSec] = useState(192);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#050811] text-[#E0E7FF] font-mono selection:bg-[#6366F1] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-black text-[#818CF8] border border-[#6366F1] text-xs font-bold uppercase tracking-wider hover:bg-[#6366F1] hover:text-white transition-all shadow-[0_0_15px_rgba(99,102,241,0.4)]"
-        >
-          ← APPOSITORY // AGENT-CONSOLE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#050811] text-[#E0E7FF] font-mono selection:bg-[#6366F1] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="agentic-ui" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-5xl mx-auto space-y-8">
         <header className="p-8 rounded-3xl bg-[#0B1021] border-2 border-[#6366F1] shadow-[0_0_35px_rgba(99,102,241,0.3)] space-y-3">
@@ -55,6 +50,8 @@ export const AgenticUIWebsite: React.FC<AgenticUIWebsiteProps> = ({ isStandalone
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="agentic-ui" />
     </div>
   );
 };

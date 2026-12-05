@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Box, Layers, Shield, Compass } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const BrutalistArchitectureWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#1C1E22] text-[#E4E6EA] font-mono selection:bg-[#E5E7EB] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#787C82] text-white text-[10px] uppercase tracking-[0.25em] font-black hover:bg-white hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // BÉTON-BRUT
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#1C1E22] text-[#E4E6EA] font-mono selection:bg-[#E5E7EB] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="brutalist-architecture" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Board-formed concrete ridges */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -66,12 +61,9 @@ export const BrutalistArchitectureWebsite: React.FC<{ isStandalone?: boolean }> 
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-[#3E4249] pt-6 flex flex-wrap justify-between text-xs text-neutral-500 uppercase tracking-widest font-black">
-          <span>MATERIAL HONESTY: UNPLASTERED, UNPAINTED STONE</span>
-          <span>THE HEROIC PERIOD OF PUBLIC INFRASTRUCTURE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="brutalist-architecture" footerNote={"MATERIAL HONESTY: UNPLASTERED, UNPAINTED STONE THE HEROIC PERIOD OF PUBLIC INFRASTRUCTURE"} />
     </div>
   );
 };

@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Activity, Play, Pause, RotateCw, AlertCircle } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const FactoryWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [lineRunning, setLineRunning] = useState(true);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#12151A] text-[#DCE2EC] font-mono selection:bg-[#00E676] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#00E676] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // FACTORY
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#12151A] text-[#DCE2EC] font-mono selection:bg-[#00E676] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="factory" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-10">
         <header className="border-2 border-slate-700 bg-[#1A1F26] p-8 space-y-4 shadow-xl">
@@ -102,12 +97,9 @@ export const FactoryWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandal
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-800 pt-4 flex flex-wrap justify-between text-xs text-slate-400 uppercase tracking-wider">
-          <span>PLC CONTROLLER: SIEMENS S7-1500 PROFINET</span>
-          <span>SHIFT SUPERVISOR: STATION LOGGED</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="factory" footerNote={"PLC CONTROLLER: SIEMENS S7-1500 PROFINET SHIFT SUPERVISOR: STATION LOGGED"} />
     </div>
   );
 };

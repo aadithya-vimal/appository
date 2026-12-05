@@ -2,7 +2,8 @@
 
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface Web20WebsiteProps {
   isStandalone?: boolean;
 }
@@ -31,15 +32,9 @@ export const Web20Website: React.FC<Web20WebsiteProps> = ({ isStandalone = false
   const [activeTab, setActiveTab] = useState<(typeof tabs)[number]>("FEATURES");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#EBF4FA] text-[#1E3A5F] font-sans selection:bg-[#7ED957] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-4 py-1.5 rounded-full bg-gradient-to-b from-[#7ED957] to-[#55AE2B] border-2 border-white text-white text-xs font-bold uppercase tracking-wider hover:brightness-105 transition-all shadow-[0_4px_8px_rgba(0,0,0,0.2)]"
-        >
-          ← APPOSITORY // WEB 2.0
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#EBF4FA] text-[#1E3A5F] font-sans selection:bg-[#7ED957] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="web-2-0-2" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="absolute inset-0 bg-[linear-gradient(45deg,#D9ECF7_25%,transparent_25%,transparent_50%,#D9ECF7_50%,#D9ECF7_75%,transparent_75%,transparent)] bg-[size:20px_20px] opacity-40 pointer-events-none" />
 
@@ -145,12 +140,9 @@ export const Web20Website: React.FC<Web20WebsiteProps> = ({ isStandalone = false
             )}
           </div>
         </div>
-
-        <footer className="border-t border-[#CDE0ED] pt-6 flex flex-wrap justify-between gap-2 text-xs text-neutral-400">
-          <span>Copyright © 2006 Web 2.0 Era · All Rights Reserved</span>
-          <span>Valid XHTML 1.0 Strict · Valid CSS 2.1</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="web-2-0-2" footerNote={"Copyright © 2006 Web 2.0 Era · All Rights Reserved Valid XHTML 1.0 Strict · Valid CSS 2.1"} />
     </div>
   );
 };

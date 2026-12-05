@@ -18,7 +18,8 @@ import {
   Flame,
   Globe2
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface Megastructure {
   id: string;
   name: string;
@@ -97,8 +98,10 @@ export const MonumentalBrutalistMegastructureWebsite: React.FC<MonumentalProps> 
   const currentMegastructure = structures.find((s) => s.id === selectedStructureId) || structures[0];
 
   return (
-    <div className={`min-h-screen bg-[#111215] text-[#d6d8dd] font-sans selection:bg-neutral-100 selection:text-black ${isStandalone ? "" : "p-2"}`}>
-      <header className="border-b-4 border-[#2b2e35] bg-[#16181e] px-6 py-4 sticky top-0 z-50">
+    <div className={`relative min-h-screen bg-[#111215] text-[#d6d8dd] font-sans selection:bg-neutral-100 selection:text-black ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="monumental" isStandalone={isStandalone} />
+      <div id="hero">
+      <header className="border-b-4 border-[#2b2e35] bg-[#16181e] px-6 py-4 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div>
             <div className="flex items-center gap-3">
@@ -218,6 +221,8 @@ export const MonumentalBrutalistMegastructureWebsite: React.FC<MonumentalProps> 
           </div>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="monumental" />
     </div>
   );
 };

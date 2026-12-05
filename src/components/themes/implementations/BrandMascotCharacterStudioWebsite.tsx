@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Sparkles, Smile, Zap, RefreshCw, Layers, Sliders } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface MascotPose {
   id: string;
   name: string;
@@ -52,13 +53,15 @@ export const BrandMascotCharacterStudioWebsite: React.FC<{ isStandalone?: boolea
   const activePose = POSES[activePoseIndex];
 
   return (
-    <div className="min-h-screen bg-amber-500/10 text-slate-900 font-sans selection:bg-orange-300">
+    <div className="relative min-h-screen bg-amber-500/10 text-slate-900 font-sans selection:bg-orange-300 overflow-x-clip">
+      <ThemeNavbar slug="mascot" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b-2 border-orange-200 px-6 py-4 shadow-sm">
+      <header className=" bg-white/90 backdrop-blur-md border-b-2 border-orange-200 px-6 py-4 shadow-sm">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-orange-100 hover:bg-orange-200 text-orange-950 font-black text-xs transition-colors"
             >
               <ArrowLeft size={14} /> Themes
@@ -160,9 +163,8 @@ export const BrandMascotCharacterStudioWebsite: React.FC<{ isStandalone?: boolea
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 bg-orange-600 text-white py-8 px-6 text-center text-xs font-bold">
-        <p>Dynamic character identity & mascot empathy systems • Theme: Mascot</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="mascot" footerNote={"Dynamic character identity & mascot empathy systems • Theme: Mascot"} />
     </div>
   );
 };

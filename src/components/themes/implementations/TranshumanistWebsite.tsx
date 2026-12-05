@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Zap, Heart, Eye, Cpu, Shield } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const TranshumanistWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#081018] text-[#D8EDF8] font-mono selection:bg-[#00F2FE] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#00F2FE] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_rgba(0,242,254,0.4)]"
-        >
-          ← APPOSITORY // CYBER-AUG
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#081018] text-[#D8EDF8] font-mono selection:bg-[#00F2FE] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="transhumanist" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border border-cyan-500/30 rounded-3xl bg-[#0D1926] p-8 space-y-4 shadow-2xl">
@@ -74,12 +69,9 @@ export const TranshumanistWebsite: React.FC<{ isStandalone?: boolean }> = ({ isS
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-800 pt-4 flex flex-wrap justify-between text-xs text-slate-500 uppercase tracking-widest font-bold">
-          <span>HUMAN PROGRESSION DIRECTIVE: LEVEL 4 EMBED</span>
-          <span>REJECTION RATE: 0.00% WITH IMMUNOMODULATOR</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="transhumanist" footerNote={"HUMAN PROGRESSION DIRECTIVE: LEVEL 4 EMBED REJECTION RATE: 0.00% WITH IMMUNOMODULATOR"} />
     </div>
   );
 };

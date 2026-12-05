@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Shield, Sword, Sparkles, Heart, Zap, Award, UserCheck } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface RPGHero {
   id: string;
   name: string;
@@ -75,13 +76,15 @@ export const CharacterDrivenGamingWebsite: React.FC<{ isStandalone?: boolean }> 
   };
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 font-sans selection:bg-amber-500 selection:text-black">
+    <div className="relative min-h-screen bg-slate-950 text-slate-100 font-sans selection:bg-amber-500 selection:text-black overflow-x-clip">
+      <ThemeNavbar slug="character-driven" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-slate-900/90 backdrop-blur-md border-b border-amber-500/30 px-6 py-4 shadow-xl">
+      <header className=" bg-slate-900/90 backdrop-blur-md border-b border-amber-500/30 px-6 py-4 shadow-xl">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-400 font-bold text-xs border border-amber-500/30 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -221,9 +224,8 @@ export const CharacterDrivenGamingWebsite: React.FC<{ isStandalone?: boolean }> 
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-slate-800 py-8 px-6 text-center text-xs text-slate-500">
-        <p>Aethel Epic Lore & Character Narrative System • Theme: Character-Driven</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="character-driven" footerNote={"Aethel Epic Lore & Character Narrative System • Theme: Character-Driven"} />
     </div>
   );
 };

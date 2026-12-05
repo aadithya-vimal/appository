@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Bug, Skull, Globe, Shield, Search } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ThreatIntelligenceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
@@ -14,15 +15,9 @@ export const ThreatIntelligenceWebsite: React.FC<{ isStandalone?: boolean }> = (
   ];
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0A0507] text-[#EDE0E3] font-mono selection:bg-[#E11D48] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#E11D48] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-red-600 transition-all shadow-md"
-        >
-          ← APPOSITORY // CTI-INTEL
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0A0507] text-[#EDE0E3] font-mono selection:bg-[#E11D48] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="threat-intelligence" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-8">
         <header className="border border-rose-950/60 rounded-2xl bg-[#140A0D] p-6 sm:p-8 space-y-3 shadow-xl">
@@ -78,12 +73,9 @@ export const ThreatIntelligenceWebsite: React.FC<{ isStandalone?: boolean }> = (
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-rose-950/40 pt-4 flex flex-wrap justify-between text-xs text-neutral-500 uppercase tracking-widest font-bold">
-          <span>TAXII FEED SYNDICATION: ACTIVE 2.1 SPEC</span>
-          <span>TLP:AMBER+STRICT · AUTHORIZED ACCESS ONLY</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="threat-intelligence" footerNote={"TAXII FEED SYNDICATION: ACTIVE 2.1 SPEC TLP:AMBER+STRICT · AUTHORIZED ACCESS ONLY"} />
     </div>
   );
 };

@@ -15,7 +15,8 @@ import {
   ChevronRight,
   Flame
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface CreativeAgencyProps {
   isStandalone?: boolean;
 }
@@ -67,9 +68,11 @@ export const BespokeCreativeAgencyRosterWebsite: React.FC<CreativeAgencyProps> =
   ];
 
   return (
-    <div className={`min-h-screen bg-[#0e0e11] text-white font-sans antialiased selection:bg-orange-500 selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#0e0e11] text-white font-sans antialiased selection:bg-orange-500 selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="creative-agency" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Agency Navigation */}
-      <header className="border-b border-neutral-800 bg-[#0e0e11]/90 backdrop-blur sticky top-0 z-50 px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-neutral-800 bg-[#0e0e11]/90 backdrop-blur px-6 py-4 flex items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-full bg-gradient-to-tr from-orange-500 to-amber-400 flex items-center justify-center font-black text-black text-sm">
             ⚡
@@ -222,9 +225,8 @@ export const BespokeCreativeAgencyRosterWebsite: React.FC<CreativeAgencyProps> =
       </section>
 
       {/* Agency Footer */}
-      <footer className="border-t border-neutral-800 py-10 px-6 mt-16 text-center text-xs font-mono text-neutral-500">
-        <p>© 2026 PULSE &amp; VECTOR WORLDWIDE INC. // LOS ANGELES • LONDON • TOKYO</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="creative-agency" footerNote={"© 2026 PULSE & VECTOR WORLDWIDE INC. // LOS ANGELES • LONDON • TOKYO"} />
     </div>
   );
 };

@@ -1,12 +1,15 @@
 import React, { useState } from 'react';
 import { Gauge, Activity, AlertTriangle, Cpu, Sliders, Zap, RefreshCw, Power } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const IndustrialSCADAMachineTelemetryInterfaceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [turbineSpeed, setTurbineSpeed] = useState(3600);
   const [hydraulicsPressure, setHydraulicsPressure] = useState(240);
 
   return (
-    <div className={`min-h-screen bg-[#121417] text-[#E0E2E5] font-mono selection:bg-[#F59E0B] selection:text-black ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#121417] text-[#E0E2E5] font-mono selection:bg-[#F59E0B] selection:text-black ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="machine-interface" isStandalone={isStandalone} />
+      <div id="hero">
       {/* SCADA Industrial Bar */}
       <header className="border-b-2 border-[#2A2E35] bg-[#1A1D23] px-6 py-4 flex justify-between items-center">
         <div className="flex items-center gap-3">
@@ -57,9 +60,8 @@ export const IndustrialSCADAMachineTelemetryInterfaceWebsite: React.FC<{ isStand
       </main>
 
       {/* Footer */}
-      <footer className="border-t-2 border-[#2A2E35] bg-[#1A1D23] py-4 text-center text-xs text-slate-500 font-mono">
-        &copy; 2026 Industrial Automation Telemetry Systems &bull; IEC 61131-3 Standard
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="machine-interface" footerNote={"© 2026 Industrial Automation Telemetry Systems · IEC 61131-3 Standard"} />
     </div>
   );
 };

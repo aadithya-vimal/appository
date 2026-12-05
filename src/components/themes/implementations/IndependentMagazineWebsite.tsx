@@ -2,16 +2,14 @@
 
 import React from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const IndependentMagazineWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   return (
-    <div className="relative min-h-screen w-full bg-[#FFFCF6] text-[#1A1814] font-sans selection:bg-[#FF5722] selection:text-white overflow-x-hidden text-left">
-      {isStandalone && (
-        <a href="/" className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#FF5722] text-white text-xs font-bold uppercase tracking-wider hover:bg-black transition-all shadow-md">
-          ← APPOSITORY // INDIE-MAG
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FFFCF6] text-[#1A1814] font-sans selection:bg-[#FF5722] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="independent-magazine" isStandalone={isStandalone} />
+      <div id="hero">
       <div className="max-w-4xl mx-auto p-4 sm:p-10">
         {/* Magazine masthead */}
         <div className="border-4 border-[#FF5722] p-3 mb-6 text-center">
@@ -52,6 +50,8 @@ export const IndependentMagazineWebsite: React.FC<{ isStandalone?: boolean }> = 
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="independent-magazine" />
     </div>
   );
 };

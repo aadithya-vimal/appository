@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { Zap, Star, ArrowUpRight, Sparkles, Check, Heart, Shield, Terminal } from "lucide-react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface NeoBrutalismThemeWebsiteProps {
   themeName?: string;
   isStandalone?: boolean;
@@ -18,16 +19,10 @@ export const NeoBrutalismThemeWebsite: React.FC<NeoBrutalismThemeWebsiteProps> =
   const [activeTab, setActiveTab] = useState("features");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FEF08A] text-black font-sans selection:bg-[#F472B6] selection:text-black overflow-x-hidden text-left p-4 sm:p-8">
+    <div className="relative min-h-screen w-full bg-[#FEF08A] text-black font-sans selection:bg-[#F472B6] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="neo-brutalism" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-8">
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-4 py-2 bg-white border-3 border-black shadow-[4px_4px_0px_#000] hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-[2px_2px_0px_#000] text-black font-bold text-xs transition-all uppercase"
-        >
-          ← Appository
-        </a>
-      )}
 
       {/* Main Neo-Brutalist Frame */}
       <div className="max-w-6xl mx-auto space-y-8">
@@ -115,6 +110,8 @@ export const NeoBrutalismThemeWebsite: React.FC<NeoBrutalismThemeWebsiteProps> =
           </div>
         </section>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="neo-brutalism" />
     </div>
   );
 };

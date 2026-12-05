@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Play, Sparkles, Volume2, Camera } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const RunwayCoutureWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [currentLook, setCurrentLook] = useState("LOOK #24");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#050505] text-white font-sans selection:bg-[#FFD700] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#FFD700] text-black text-[10px] font-mono uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_rgba(255,215,0,0.5)]"
-        >
-          ← APPOSITORY // RUNWAY-CATWALK
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#050505] text-white font-sans selection:bg-[#FFD700] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="runway" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Catwalk perspective runway line */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -85,12 +80,9 @@ export const RunwayCoutureWebsite: React.FC<{ isStandalone?: boolean }> = ({ isS
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-neutral-800 pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-bold">
-          <span>RUNWAY SHOW DURATION: 14 MINUTES · 42 LOOKS</span>
-          <span>CREATIVE DIRECTION &amp; SOUNDTRACK BY HAUTE ATELIER</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="runway" footerNote={"RUNWAY SHOW DURATION: 14 MINUTES · 42 LOOKS CREATIVE DIRECTION & SOUNDTRACK BY HAUTE ATELIER"} />
     </div>
   );
 };

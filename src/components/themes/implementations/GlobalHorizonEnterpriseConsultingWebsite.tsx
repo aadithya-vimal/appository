@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Building2, TrendingUp, ShieldCheck, Globe, Users2, ChevronRight, BarChart3 } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface MetricItem {
   label: string;
   value: string;
@@ -38,13 +39,15 @@ export const GlobalHorizonEnterpriseConsultingWebsite: React.FC<{ isStandalone?:
   };
 
   return (
-    <div className="min-h-screen bg-slate-900 text-slate-100 font-sans selection:bg-blue-600 selection:text-white">
+    <div className="relative min-h-screen bg-slate-900 text-slate-100 font-sans selection:bg-blue-600 selection:text-white overflow-x-clip">
+      <ThemeNavbar slug="corporate" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Corporate Top Navigation */}
-      <header className="sticky top-0 z-50 bg-slate-900/90 backdrop-blur-md border-b border-slate-800 px-6 py-4 shadow-md">
+      <header className=" bg-slate-900/90 backdrop-blur-md border-b border-slate-800 px-6 py-4 shadow-md">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 font-semibold text-xs border border-slate-700 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -137,9 +140,8 @@ export const GlobalHorizonEnterpriseConsultingWebsite: React.FC<{ isStandalone?:
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-slate-800 py-8 px-6 text-center text-xs text-slate-500">
-        <p>© 2026 Global Horizon Partners LLP • All Rights Reserved • Theme: Corporate</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="corporate" footerNote={"© 2026 Global Horizon Partners LLP • All Rights Reserved • Theme: Corporate"} />
     </div>
   );
 };

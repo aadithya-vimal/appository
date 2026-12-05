@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Sun, Moon, Compass, Eye } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const UvFluorescenceLabWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [uvMode, setUvMode] = useState<"SW" | "LW" | "DAY">("SW");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#040208] text-[#F5F3FF] font-mono selection:bg-[#8B5CF6] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#8B5CF6] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white hover:text-black transition-all shadow-[0_0_20px_#8B5CF6]"
-        >
-          ← APPOSITORY // 365NM-UV-EXCITATION
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#040208] text-[#F5F3FF] font-mono selection:bg-[#8B5CF6] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="uv" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Dark UV fluorescent chamber */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -99,12 +94,9 @@ export const UvFluorescenceLabWebsite: React.FC<{ isStandalone?: boolean }> = ({
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-purple-950 pt-6 flex flex-wrap justify-between text-xs font-mono text-purple-500/50 uppercase tracking-widest font-bold">
-          <span>FRANKLIN NEW JERSEY FLUORESCENT MINERAL CAPITAL OF THE WORLD</span>
-          <span>UV-INDUCED VISIBLE FLUORESCENCE ARCHIVE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="uv" footerNote={"FRANKLIN NEW JERSEY FLUORESCENT MINERAL CAPITAL OF THE WORLD UV-INDUCED VISIBLE FLUORESCENCE ARCHIVE"} />
     </div>
   );
 };

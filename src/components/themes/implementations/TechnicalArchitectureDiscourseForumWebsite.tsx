@@ -11,7 +11,8 @@ import {
   Sparkles,
   ChevronRight
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ForumProps {
   isStandalone?: boolean;
 }
@@ -63,9 +64,11 @@ export const TechnicalArchitectureDiscourseForumWebsite: React.FC<ForumProps> = 
   };
 
   return (
-    <div className={`min-h-screen bg-[#0d1017] text-slate-100 font-sans antialiased selection:bg-amber-500 selection:text-black ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#0d1017] text-slate-100 font-sans antialiased selection:bg-amber-500 selection:text-black ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="forum" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Forum Header */}
-      <header className="border-b border-slate-800 bg-[#161b26] px-6 py-3 flex items-center justify-between sticky top-0 z-50">
+      <header className="border-b border-slate-800 bg-[#161b26] px-6 py-3 flex items-center justify-between ">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-lg bg-amber-500 text-black flex items-center justify-center font-bold text-sm">
             <MessageSquare className="w-4 h-4" />
@@ -137,9 +140,8 @@ export const TechnicalArchitectureDiscourseForumWebsite: React.FC<ForumProps> = 
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-slate-800 py-6 px-6 mt-12 text-center text-xs font-mono text-slate-500">
-        <p>© 2026 DISCOURSE.ARCH // OPEN COLLABORATIVE ENGINEERING FOUNDATION</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="forum" footerNote={"© 2026 DISCOURSE.ARCH // OPEN COLLABORATIVE ENGINEERING FOUNDATION"} />
     </div>
   );
 };

@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Shield, Sparkles, Compass, Zap, Flame } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MagneticToroidFieldWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#05070C] text-[#F3E8FF] font-mono selection:bg-[#A855F7] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#A855F7] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-[#22D3EE] hover:text-black transition-all shadow-[0_0_25px_#A855F7]"
-        >
-          ← APPOSITORY // ITER-TOKAMAK-TOROID
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#05070C] text-[#F3E8FF] font-mono selection:bg-[#A855F7] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="energy-field" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Magnetic confinement flux surfaces */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -78,12 +73,9 @@ export const MagneticToroidFieldWebsite: React.FC<{ isStandalone?: boolean }> = 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-purple-950 pt-6 flex flex-wrap justify-between text-xs font-mono text-purple-400/50 uppercase tracking-widest font-bold">
-          <span>INTERNATIONAL THERMONUCLEAR EXPERIMENTAL REACTOR (ITER) CADARACHE</span>
-          <span>BRINGING THE POWER OF THE SUN TO THE EARTH</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="energy-field" footerNote={"INTERNATIONAL THERMONUCLEAR EXPERIMENTAL REACTOR (ITER) CADARACHE BRINGING THE POWER OF THE SUN TO THE EARTH"} />
     </div>
   );
 };

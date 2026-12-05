@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Building2, TrendingUp, Users, Globe, ChevronRight } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ModernCorporateWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,12 +13,9 @@ export const ModernCorporateWebsite: React.FC<ModernCorporateWebsiteProps> = ({ 
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAFCFF] text-[#1A2332] font-sans selection:bg-[#1A5AFF] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a href="/" className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#1A5AFF] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#0040D8] transition-all shadow-md">
-          ← APPOSITORY // CORPORATE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAFCFF] text-[#1A2332] font-sans selection:bg-[#1A5AFF] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="modern-corporate" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-16">
         <header className="flex flex-wrap justify-between items-start gap-6 border-b border-[#E2E8F0] pb-8">
@@ -58,6 +56,8 @@ export const ModernCorporateWebsite: React.FC<ModernCorporateWebsiteProps> = ({ 
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="modern-corporate" />
     </div>
   );
 };

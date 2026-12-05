@@ -2,20 +2,15 @@
 
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SwissStyleWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#000000] font-sans selection:bg-[#E30613] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#E30613] text-white text-[10px] font-mono uppercase tracking-[0.2em] font-bold hover:bg-black transition-all shadow-md"
-        >
-          ← APPOSITORY // BASEL-SWISS
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#000000] font-sans selection:bg-[#E30613] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="swiss-style" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       <div className="max-w-4xl mx-auto space-y-16">
         <header className="space-y-6 pt-6 border-b-4 border-black pb-12">
@@ -61,12 +56,9 @@ export const SwissStyleWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStan
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-black pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-bold">
-          <span>EMIL RUDER TYPOGRAPHIE // BASEL SWITZERLAND</span>
-          <span>OBJECTIVE FUNCTIONAL GRAPHIC COMMUNICATION</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="swiss-style" footerNote={"EMIL RUDER TYPOGRAPHIE // BASEL SWITZERLAND OBJECTIVE FUNCTIONAL GRAPHIC COMMUNICATION"} />
     </div>
   );
 };

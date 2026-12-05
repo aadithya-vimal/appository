@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Moon, Wind, Heart, Sparkles } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MeditativeWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [phase, setPhase] = useState<"Inhale" | "Hold" | "Exhale">("Inhale");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#181614] text-[#EBE6DF] font-serif selection:bg-[#D5A071] selection:text-black overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#D5A071] text-black text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // MEDITATIVE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#181614] text-[#EBE6DF] font-serif selection:bg-[#D5A071] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="meditative" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Gentle breathing ambient aura */}
       <div className="max-w-3xl mx-auto space-y-16">
@@ -88,12 +83,9 @@ export const MeditativeWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStan
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#3D3731] pt-6 flex flex-wrap justify-between text-xs font-sans text-neutral-500 uppercase tracking-widest">
-          <span>PRESENT IN THIS VERY BREATH</span>
-          <span>MAY ALL BEINGS BE FREE FROM SUFFERING</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="meditative" footerNote={"PRESENT IN THIS VERY BREATH MAY ALL BEINGS BE FREE FROM SUFFERING"} />
     </div>
   );
 };

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { MessageSquare, Send, Bot, User, Sparkles, RefreshCw, Paperclip, CornerDownLeft } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const NaturalLanguageDiscourseConversationFirstWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [messages, setMessages] = useState([
     { role: 'assistant', text: 'Hello! I am your conversational operating interface. What would you like to accomplish today?' },
@@ -16,7 +17,9 @@ export const NaturalLanguageDiscourseConversationFirstWebsite: React.FC<{ isStan
   };
 
   return (
-    <div className={`min-h-screen bg-[#0F1117] text-[#E6EAF2] font-sans selection:bg-[#3B82F6] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#0F1117] text-[#E6EAF2] font-sans selection:bg-[#3B82F6] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="conversation-first" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
       <header className="border-b border-[#212638] bg-[#141824] px-6 py-4 flex justify-between items-center">
         <div className="flex items-center gap-3">
@@ -70,6 +73,8 @@ export const NaturalLanguageDiscourseConversationFirstWebsite: React.FC<{ isStan
           </button>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="conversation-first" />
     </div>
   );
 };

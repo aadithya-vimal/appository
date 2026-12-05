@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Gem, Sparkles, ShieldCheck } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const JewelryLuxuryWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [selectedGem, setSelectedGem] = useState(0);
@@ -38,15 +39,9 @@ export const JewelryLuxuryWebsite: React.FC<{ isStandalone?: boolean }> = ({ isS
   const current = gems[selectedGem];
 
   return (
-    <div className="relative min-h-screen w-full bg-[#08080A] text-[#EDEAE2] font-serif selection:bg-[#D4AF37] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#D4AF37] text-black text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:brightness-110 transition-all shadow-[0_0_15px_rgba(212,175,55,0.4)]"
-        >
-          ← APPOSITORY // HIGH-JEWELRY
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#08080A] text-[#EDEAE2] font-serif selection:bg-[#D4AF37] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="jewelry-luxury" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Subtle diamond facets backdrop */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_20%,rgba(212,175,55,0.06)_0%,transparent_60%)] pointer-events-none" />
@@ -130,6 +125,8 @@ export const JewelryLuxuryWebsite: React.FC<{ isStandalone?: boolean }> = ({ isS
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="jewelry-luxury" />
     </div>
   );
 };

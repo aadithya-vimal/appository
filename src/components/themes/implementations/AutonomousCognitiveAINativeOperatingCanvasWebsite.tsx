@@ -1,12 +1,15 @@
 import React, { useState } from 'react';
 import { Bot, Cpu, Sparkles, Brain, Zap, Terminal, RefreshCw, Layers } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const AutonomousCognitiveAINativeOperatingCanvasWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [agentStatus, setAgentStatus] = useState<'idle' | 'executing' | 'synthesizing'>('executing');
   const [completedSubtasks, setCompletedSubtasks] = useState(14);
 
   return (
-    <div className={`min-h-screen bg-[#06080F] text-[#E2E8F0] font-mono selection:bg-[#3B82F6] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#06080F] text-[#E2E8F0] font-mono selection:bg-[#3B82F6] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="ai-native-2" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
       <header className="border-b border-blue-900/40 bg-[#0B1120]/80 backdrop-blur-xl px-6 py-4 flex justify-between items-center">
         <div className="flex items-center gap-3">
@@ -74,9 +77,8 @@ export const AutonomousCognitiveAINativeOperatingCanvasWebsite: React.FC<{ isSta
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-blue-900/40 bg-[#0B1120] py-4 text-center text-xs text-slate-500 font-mono">
-        &copy; 2026 AI-Native Cognitive Systems &bull; Autonomous Swarm Operating Layer
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="ai-native-2" footerNote={"© 2026 AI-Native Cognitive Systems · Autonomous Swarm Operating Layer"} />
     </div>
   );
 };

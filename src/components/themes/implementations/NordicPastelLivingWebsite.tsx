@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Sun, Compass, Home, Sparkles, ChevronRight } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface FurnitureItem {
   id: string;
   name: string;
@@ -69,13 +70,15 @@ export const NordicPastelLivingWebsite: React.FC<{ isStandalone?: boolean }> = (
       : PASTEL_COLLECTION.filter(item => item.tag === filterTag);
 
   return (
-    <div className="min-h-screen bg-stone-50 text-stone-800 font-sans selection:bg-purple-200">
+    <div className="relative min-h-screen bg-stone-50 text-stone-800 font-sans selection:bg-purple-200 overflow-x-clip">
+      <ThemeNavbar slug="pastel" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-stone-50/90 backdrop-blur-md border-b border-stone-200 px-6 py-4">
+      <header className=" bg-stone-50/90 backdrop-blur-md border-b border-stone-200 px-6 py-4">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-stone-200/60 hover:bg-stone-200 text-stone-700 font-medium text-xs transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -161,9 +164,8 @@ export const NordicPastelLivingWebsite: React.FC<{ isStandalone?: boolean }> = (
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-stone-200 py-8 px-6 text-center text-xs text-stone-500">
-        <p>Quiet craftsmanship & soft Scandinavian palettes • Theme: Pastel</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="pastel" footerNote={"Quiet craftsmanship & soft Scandinavian palettes • Theme: Pastel"} />
     </div>
   );
 };

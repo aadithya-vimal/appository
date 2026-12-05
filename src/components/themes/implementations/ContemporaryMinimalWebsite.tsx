@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { CheckCircle, ArrowRight, Zap, Globe } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ContemporaryMinimalWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const ContemporaryMinimalWebsite: React.FC<ContemporaryMinimalWebsiteProp
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAFAFA] text-[#111111] font-sans selection:bg-[#111111] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-black text-white text-xs font-mono uppercase tracking-widest hover:bg-neutral-800 transition-all shadow-md"
-        >
-          ← APPOSITORY // CONTEMP-MIN
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAFAFA] text-[#111111] font-sans selection:bg-[#111111] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="contemporary-minimal" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-16">
         <header className="space-y-6">
@@ -59,6 +54,8 @@ export const ContemporaryMinimalWebsite: React.FC<ContemporaryMinimalWebsiteProp
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="contemporary-minimal" />
     </div>
   );
 };

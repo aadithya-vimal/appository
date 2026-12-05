@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Sparkles, Volume2, Wind, RefreshCw } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface FloatingBubble {
   id: number;
   size: number;
@@ -45,13 +46,15 @@ export const BubblySoapBubbleWebsite: React.FC<{ isStandalone?: boolean }> = ({
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-sky-100 via-pink-50 to-indigo-100 text-slate-800 font-sans selection:bg-cyan-200 overflow-x-hidden relative">
+    <div className="min-h-screen bg-gradient-to-b from-sky-100 via-pink-50 to-indigo-100 text-slate-800 font-sans selection:bg-cyan-200 overflow-x-clip relative">
+      <ThemeNavbar slug="bubble" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-white/50 backdrop-blur-md border-b border-white/80 px-6 py-4 shadow-xs">
+      <header className=" bg-white/50 backdrop-blur-md border-b border-white/80 px-6 py-4 shadow-xs">
         <div className="max-w-5xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/80 hover:bg-white text-sky-800 font-bold text-xs shadow-xs transition-colors"
             >
               <ArrowLeft size={14} /> Themes
@@ -148,9 +151,8 @@ export const BubblySoapBubbleWebsite: React.FC<{ isStandalone?: boolean }> = ({
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-sky-200/50 py-8 px-6 text-center text-xs text-sky-700">
-        <p>Float softly, shine brightly • Theme: Bubble</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="bubble" footerNote={"Float softly, shine brightly • Theme: Bubble"} />
     </div>
   );
 };

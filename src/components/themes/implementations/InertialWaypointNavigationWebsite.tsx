@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Compass, Navigation, Crosshair, MapPin, Satellite, ShieldCheck, Activity } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface NavigationWaypoint {
   fixName: string;
   latLong: string;
@@ -25,13 +26,15 @@ export const InertialWaypointNavigationWebsite: React.FC<{ isStandalone?: boolea
   const [activeFix, setActiveFix] = useState<NavigationWaypoint>(FLIGHT_PLAN[1]);
 
   return (
-    <div className="min-h-screen bg-[#06090e] text-[#5eead4] font-mono selection:bg-teal-400 selection:text-black text-xs">
+    <div className="relative min-h-screen bg-[#06090e] text-[#5eead4] font-mono selection:bg-teal-400 selection:text-black text-xs overflow-x-clip">
+      <ThemeNavbar slug="navigation" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Navigation Header */}
-      <header className="sticky top-0 z-50 bg-[#0c131d] border-b border-teal-900/40 px-6 py-3">
+      <header className=" bg-[#0c131d] border-b border-teal-900/40 px-6 py-3">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1 rounded bg-slate-800 hover:bg-slate-700 text-teal-300 font-bold border border-teal-500/20 transition-colors"
             >
               <ArrowLeft size={13} /> Back
@@ -122,6 +125,8 @@ export const InertialWaypointNavigationWebsite: React.FC<{ isStandalone?: boolea
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="navigation" />
     </div>
   );
 };

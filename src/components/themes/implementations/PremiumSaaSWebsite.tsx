@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { CheckCircle, Users, TrendingUp, Shield, ArrowRight, Zap } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface PremiumSaaSWebsiteProps {
   isStandalone?: boolean;
 }
@@ -19,15 +20,9 @@ export const PremiumSaaSWebsite: React.FC<PremiumSaaSWebsiteProps> = ({ isStanda
   ];
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0A0B0F] text-white font-sans selection:bg-[#6366F1] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#6366F1] text-white text-xs font-bold uppercase tracking-wider hover:bg-white hover:text-black transition-all shadow-lg"
-        >
-          ← APPOSITORY // PREMIUM-SAAS
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0A0B0F] text-white font-sans selection:bg-[#6366F1] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="premium-saas" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="text-center space-y-4 pt-8">
@@ -76,6 +71,8 @@ export const PremiumSaaSWebsite: React.FC<PremiumSaaSWebsiteProps> = ({ isStanda
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="premium-saas" />
     </div>
   );
 };

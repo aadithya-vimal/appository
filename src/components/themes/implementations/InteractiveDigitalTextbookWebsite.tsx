@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, BookOpen, Bookmark, CheckCircle2, ChevronLeft, ChevronRight, HelpCircle, Highlighter, Sparkles } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const InteractiveDigitalTextbookWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
@@ -11,13 +12,15 @@ export const InteractiveDigitalTextbookWebsite: React.FC<{ isStandalone?: boolea
   const [showAnswer, setShowAnswer] = useState<boolean>(false);
 
   return (
-    <div className="min-h-screen bg-[#fdfcf9] text-slate-800 font-serif selection:bg-amber-200">
+    <div className="relative min-h-screen bg-[#fdfcf9] text-slate-800 font-serif selection:bg-amber-200 overflow-x-clip">
+      <ThemeNavbar slug="textbook" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Textbook Header */}
-      <header className="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200 px-8 py-3.5 font-sans">
+      <header className=" bg-white/95 backdrop-blur border-b border-slate-200 px-8 py-3.5 font-sans">
         <div className="max-w-5xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1 rounded bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition-colors"
             >
               <ArrowLeft size={13} /> Back
@@ -136,6 +139,8 @@ export const InteractiveDigitalTextbookWebsite: React.FC<{ isStandalone?: boolea
           </div>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="textbook" />
     </div>
   );
 };

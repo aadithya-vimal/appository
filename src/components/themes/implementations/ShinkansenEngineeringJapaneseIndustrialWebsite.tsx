@@ -14,7 +14,8 @@ import {
   CheckCircle2,
   Gauge
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface IndustrialSpec {
   id: string;
   name: string;
@@ -64,9 +65,11 @@ export const ShinkansenEngineeringJapaneseIndustrialWebsite: React.FC<JapaneseIn
   const currentSpec = specs.find((s) => s.id === selectedSpecId) || specs[0];
 
   return (
-    <div className={`min-h-screen bg-[#13161c] text-[#d6dbe6] font-mono selection:bg-amber-400 selection:text-black ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#13161c] text-[#d6dbe6] font-mono selection:bg-amber-400 selection:text-black ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="japanese-industrial" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Heavy Precision Header */}
-      <header className="border-b-2 border-[#2b3344] bg-[#181d26] px-6 py-4 sticky top-0 z-50">
+      <header className="border-b-2 border-[#2b3344] bg-[#181d26] px-6 py-4 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded bg-amber-400 text-black flex items-center justify-center font-black">
@@ -166,6 +169,8 @@ export const ShinkansenEngineeringJapaneseIndustrialWebsite: React.FC<JapaneseIn
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="japanese-industrial" />
     </div>
   );
 };

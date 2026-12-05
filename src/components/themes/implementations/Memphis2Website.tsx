@@ -2,7 +2,8 @@
 
 import React from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface Memphis2WebsiteProps {
   isStandalone?: boolean;
 }
@@ -38,15 +39,9 @@ export const Memphis2Website: React.FC<Memphis2WebsiteProps> = ({ isStandalone =
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FFFBEA] text-[#111111] font-sans selection:bg-[#FF1493] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#FF1493] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-black transition-all shadow-md border-2 border-black rotate-[-3deg]"
-        >
-          ← APPOSITORY // SOTTSASS-MILANO
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FFFBEA] text-[#111111] font-sans selection:bg-[#FF1493] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="memphis-2" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="absolute top-24 right-8 w-16 h-16 rounded-full bg-[#FFE600] border-4 border-black rotate-12 hidden sm:block" />
       <div className="absolute bottom-40 left-4 w-0 h-0 border-l-[28px] border-r-[28px] border-b-[48px] border-l-transparent border-r-transparent border-b-[#00D4FF] -rotate-12 hidden sm:block" />
@@ -100,12 +95,9 @@ export const Memphis2Website: React.FC<Memphis2WebsiteProps> = ({ isStandalone =
             </span>
           ))}
         </div>
-
-        <footer className="border-t-4 border-black pt-6 flex flex-wrap justify-between gap-2 text-xs font-mono text-black uppercase tracking-widest font-black">
-          <span>LISTENING TO BOB DYLAN&apos;S &apos;MEMPHIS BLUES AGAIN&apos;</span>
-          <span>THE TRIUMPH OF RADICAL DESIGN OVER BOURGEOIS TASTE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="memphis-2" footerNote={"LISTENING TO BOB DYLAN'S 'MEMPHIS BLUES AGAIN' THE TRIUMPH OF RADICAL DESIGN OVER BOURGEOIS TASTE"} />
     </div>
   );
 };

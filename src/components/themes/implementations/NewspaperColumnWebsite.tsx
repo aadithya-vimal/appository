@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Bookmark, Share2, Clock, Feather } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface NewspaperColumnWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const NewspaperColumnWebsite: React.FC<NewspaperColumnWebsiteProps> = ({ 
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF9F5] text-[#1A1A1A] font-serif selection:bg-[#1A1A1A] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-black text-white text-xs font-sans font-bold uppercase tracking-wider hover:bg-neutral-800 transition-all shadow-md"
-        >
-          ← APPOSITORY // OP-ED
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF9F5] text-[#1A1A1A] font-serif selection:bg-[#1A1A1A] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="newspaper-column" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-8">
         <header className="border-b-2 border-black pb-6 space-y-2 text-center">
@@ -64,6 +59,8 @@ export const NewspaperColumnWebsite: React.FC<NewspaperColumnWebsiteProps> = ({ 
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="newspaper-column" />
     </div>
   );
 };

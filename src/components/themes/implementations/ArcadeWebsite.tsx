@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Gamepad2, Award, Zap } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ArcadeWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [credits, setCredits] = useState(2);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#08020D] text-[#FFE600] font-mono selection:bg-[#FF0055] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#FF0055] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white hover:text-black transition-all shadow-[0_0_15px_rgba(255,0,85,0.6)]"
-        >
-          ← APPOSITORY // ARCADE-1982
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#08020D] text-[#FFE600] font-mono selection:bg-[#FF0055] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="arcade" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-3xl mx-auto space-y-8">
         {/* Arcade Marquee Header */}
@@ -74,12 +69,9 @@ export const ArcadeWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalo
             PUSH 1 OR 2 PLAYER BUTTON
           </div>
         </div>
-
-        <footer className="border-t border-[#FFE600]/30 pt-4 flex flex-wrap justify-between text-xs text-neutral-400 uppercase tracking-widest">
-          <span>MIDWAY MANUFACTURING CO. 1982</span>
-          <span>CRT RASTER: 240 SCANLINES</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="arcade" footerNote={"MIDWAY MANUFACTURING CO. 1982 CRT RASTER: 240 SCANLINES"} />
     </div>
   );
 };

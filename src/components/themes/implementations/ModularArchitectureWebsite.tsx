@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Box, Layers, ShieldCheck, Compass } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ModularArchitectureWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#EAE8E3] text-[#1E293B] font-mono selection:bg-[#EA580C] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#EA580C] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-slate-900 transition-all shadow-md"
-        >
-          ← APPOSITORY // NAKAGIN-MODULE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#EAE8E3] text-[#1E293B] font-mono selection:bg-[#EA580C] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="modular-architecture" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-4 border-[#1E293B] rounded-3xl bg-white p-8 sm:p-14 space-y-6 shadow-[10px_10px_0px_#1E293B]">
@@ -74,12 +69,9 @@ export const ModularArchitectureWebsite: React.FC<{ isStandalone?: boolean }> = 
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-[#1E293B] pt-6 flex flex-wrap justify-between text-xs text-neutral-500 uppercase tracking-widest font-bold">
-          <span>METABOLIST ARCHITECTURE MANIFESTO 1960</span>
-          <span>SOCIETY AND ARCHITECTURE AS AN ORGANIC LIVING PROCESS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="modular-architecture" footerNote={"METABOLIST ARCHITECTURE MANIFESTO 1960 SOCIETY AND ARCHITECTURE AS AN ORGANIC LIVING PROCESS"} />
     </div>
   );
 };

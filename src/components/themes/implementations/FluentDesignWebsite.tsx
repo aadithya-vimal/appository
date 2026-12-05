@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { LayoutGrid, Compass, Layers, Monitor, Sliders, Sparkles, Folder, ArrowRight } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const FluentDesignWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
@@ -12,19 +13,13 @@ export const FluentDesignWebsite: React.FC<{ isStandalone?: boolean }> = ({
   const [activeNav, setActiveNav] = useState<string>("overview");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#1C1F26] text-[#FFFFFF] font-sans selection:bg-[#0078D4] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
+    <div className="relative min-h-screen w-full bg-[#1C1F26] text-[#FFFFFF] font-sans selection:bg-[#0078D4] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="fluent-design" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
       {/* Fluent Mica / Aurora Desktop Gradient Background */}
       <div className="absolute inset-0 bg-gradient-to-br from-[#1C1F26] via-[#162B40] to-[#251A38] pointer-events-none" />
 
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-4 py-2 rounded-md bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/20 text-white font-semibold text-xs transition-all shadow-md"
-        >
-          ← APPOSITORY // FLUENT
-        </a>
-      )}
 
       {/* Main Windows Fluent Shell */}
       <div className="max-w-5xl mx-auto rounded-xl bg-[#202020]/60 backdrop-blur-3xl border border-white/15 shadow-[0_20px_50px_rgba(0,0,0,0.5)] overflow-hidden relative z-10 space-y-8 p-6 sm:p-10">
@@ -114,6 +109,8 @@ export const FluentDesignWebsite: React.FC<{ isStandalone?: boolean }> = ({
           </div>
         </section>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="fluent-design" />
     </div>
   );
 };

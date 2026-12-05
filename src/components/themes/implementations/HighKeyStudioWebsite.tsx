@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Camera, Sun, Sparkles, Sliders } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const HighKeyStudioWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#0A0A0A] font-sans selection:bg-black selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-black text-white text-[10px] uppercase tracking-[0.25em] font-black hover:bg-neutral-800 transition-all shadow-sm"
-        >
-          ← APPOSITORY // AVEDON-CYCLORAMA
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#0A0A0A] font-sans selection:bg-black selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="high-key" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* High-Key studio cyclorama exposure */}
       <div className="max-w-4xl mx-auto space-y-20">
@@ -66,12 +61,9 @@ export const HighKeyStudioWebsite: React.FC<{ isStandalone?: boolean }> = ({ isS
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-neutral-300 pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-bold">
-          <span>HASSELBLAD H6D-100C // LEAF SHUTTER FLASH SYNC AT 1/2000 SEC</span>
-          <span>THE SUBJECT STANDS ISOLATED IN THE PURITY OF SPACE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="high-key" footerNote={"HASSELBLAD H6D-100C // LEAF SHUTTER FLASH SYNC AT 1/2000 SEC THE SUBJECT STANDS ISOLATED IN THE PURITY OF SPACE"} />
     </div>
   );
 };

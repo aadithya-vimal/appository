@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Mail, Calendar, Music, Compass, MessageSquare, Phone } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const FrutigerMetroWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#000000] text-white font-sans selection:bg-[#0078D7] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#0078D7] text-white text-[10px] uppercase tracking-[0.2em] font-bold hover:bg-blue-600 transition-all shadow-md"
-        >
-          ← APPOSITORY // METRO-UI
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#000000] text-white font-sans selection:bg-[#0078D7] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="frutiger-metro" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="space-y-2 pt-6">
@@ -80,12 +75,9 @@ export const FrutigerMetroWebsite: React.FC<{ isStandalone?: boolean }> = ({ isS
             <span className="text-sm font-semibold">Maps</span>
           </div>
         </div>
-
-        <footer className="border-t border-neutral-800 pt-6 flex justify-between text-xs text-neutral-500 uppercase tracking-widest font-light">
-          <span>CLEAN · LIGHT · OPEN · FAST</span>
-          <span>CONTENT IS THE INTERFACE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="frutiger-metro" footerNote={"CLEAN · LIGHT · OPEN · FAST CONTENT IS THE INTERFACE"} />
     </div>
   );
 };

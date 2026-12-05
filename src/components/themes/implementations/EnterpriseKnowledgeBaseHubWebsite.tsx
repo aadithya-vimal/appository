@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, BookOpen, Search, HelpCircle, ThumbsUp, ThumbsDown, ChevronRight, FileText, Folder, CheckCircle } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface KnowledgeArticle {
   id: string;
   category: string;
@@ -34,13 +35,15 @@ export const EnterpriseKnowledgeBaseHubWebsite: React.FC<{ isStandalone?: boolea
   });
 
   return (
-    <div className="min-h-screen bg-[#f8fafc] text-slate-800 font-sans selection:bg-indigo-600 selection:text-white">
+    <div className="relative min-h-screen bg-[#f8fafc] text-slate-800 font-sans selection:bg-indigo-600 selection:text-white overflow-x-clip">
+      <ThemeNavbar slug="knowledge-base" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Banner */}
-      <header className="sticky top-0 z-50 bg-white border-b border-slate-200 shadow-sm px-8 py-4">
+      <header className=" bg-white border-b border-slate-200 shadow-sm px-8 py-4">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-5">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-indigo-700 text-xs font-semibold transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -148,6 +151,8 @@ export const EnterpriseKnowledgeBaseHubWebsite: React.FC<{ isStandalone?: boolea
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="knowledge-base" />
     </div>
   );
 };

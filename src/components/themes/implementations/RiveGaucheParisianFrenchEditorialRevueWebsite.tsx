@@ -12,7 +12,8 @@ import {
   Share2, 
   ChevronRight
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface FrenchEditorialProps {
   isStandalone?: boolean;
 }
@@ -23,7 +24,9 @@ export const RiveGaucheParisianFrenchEditorialRevueWebsite: React.FC<FrenchEdito
   const [activeVolume, setActiveVolume] = useState<string>("TOME XLVIII");
 
   return (
-    <div className={`min-h-screen bg-[#faf5e8] text-[#1c1815] font-serif selection:bg-[#990000] selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#faf5e8] text-[#1c1815] font-serif selection:bg-[#990000] selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="french-editorial" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Banner */}
       <div className="bg-[#1c1815] text-[#faf5e8] py-1 px-6 text-[11px] font-mono tracking-widest uppercase flex justify-between">
         <span>REVUE DES DEUX RIVES // ÉDITIONS GALLIMARD STYLE</span>
@@ -94,6 +97,8 @@ export const RiveGaucheParisianFrenchEditorialRevueWebsite: React.FC<FrenchEdito
           </aside>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="french-editorial" />
     </div>
   );
 };

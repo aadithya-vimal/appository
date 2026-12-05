@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Activity, Heart, Sparkles, Sun } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const WellnessWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F7F9F8] text-[#1E2E25] font-sans selection:bg-[#3D6B52] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#3D6B52] text-white text-[10px] uppercase tracking-[0.2em] font-bold hover:bg-[#1E2E25] transition-all shadow-md"
-        >
-          ← APPOSITORY // WELLNESS-CLUB
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F7F9F8] text-[#1E2E25] font-sans selection:bg-[#3D6B52] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="wellness" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border border-[#D2E0D8] rounded-3xl bg-white p-8 sm:p-14 space-y-4 shadow-sm">
@@ -80,12 +75,9 @@ export const WellnessWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStanda
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#D2E0D8] pt-4 flex flex-wrap justify-between text-xs text-[#5A876E] uppercase tracking-widest font-bold">
-          <span>OPTIMIZING HUMAN BIO-RESILIENCE</span>
-          <span>EVIDENCE-BASED LONGEVITY PROTOCOLS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="wellness" footerNote={"OPTIMIZING HUMAN BIO-RESILIENCE EVIDENCE-BASED LONGEVITY PROTOCOLS"} />
     </div>
   );
 };

@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { BookOpen, Sparkles, Compass, Feather } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ModernismMovementWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F5EFEB] text-[#1A1816] font-serif selection:bg-[#3D2C20] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#1A1816] text-[#F5EFEB] text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-[#8C745E] transition-all shadow-md"
-        >
-          ← APPOSITORY // MAKE-IT-NEW
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F5EFEB] text-[#1A1816] font-serif selection:bg-[#3D2C20] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="modernism" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       <div className="max-w-3xl mx-auto space-y-16">
         <header className="space-y-6 pt-10 border-b border-[#D8CEBF] pb-12">
@@ -62,12 +57,9 @@ export const ModernismMovementWebsite: React.FC<{ isStandalone?: boolean }> = ({
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#D8CEBF] pt-6 flex flex-wrap justify-between text-xs font-sans text-neutral-400 uppercase tracking-widest">
-          <span>SHAKESPEARE AND COMPANY // SYLVIA BEACH FIRST EDITION</span>
-          <span>THESE FRAGMENTS I HAVE SHORED AGAINST MY RUINS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="modernism" footerNote={"SHAKESPEARE AND COMPANY // SYLVIA BEACH FIRST EDITION THESE FRAGMENTS I HAVE SHORED AGAINST MY RUINS"} />
     </div>
   );
 };

@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sliders, Compass, Sparkles } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const EarthTonesWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [selectedChip, setSelectedChip] = useState(0);
@@ -18,15 +19,9 @@ export const EarthTonesWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStan
   ];
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F7F5F0] text-[#3D352E] font-sans selection:bg-[#A0522D] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#A0522D] text-white text-[10px] uppercase tracking-[0.2em] font-bold hover:bg-[#3D352E] transition-all shadow-md"
-        >
-          ← APPOSITORY // EARTH-PALETTE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F7F5F0] text-[#3D352E] font-sans selection:bg-[#A0522D] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="earth-tones" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border border-[#D8D2C6] rounded-3xl bg-white p-8 sm:p-14 space-y-4 shadow-sm">
@@ -70,12 +65,9 @@ export const EarthTonesWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStan
             </button>
           ))}
         </div>
-
-        <footer className="border-t border-[#D8D2C6] pt-4 flex flex-wrap justify-between text-xs text-[#826644] uppercase tracking-widest font-mono font-bold">
-          <span>MINERAL PIGMENTS DO NOT FADE UNDER UV SUNLIGHT</span>
-          <span>CALCIUM CARBONATE &amp; SILICA MATTE BINDER</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="earth-tones" footerNote={"MINERAL PIGMENTS DO NOT FADE UNDER UV SUNLIGHT CALCIUM CARBONATE & SILICA MATTE BINDER"} />
     </div>
   );
 };

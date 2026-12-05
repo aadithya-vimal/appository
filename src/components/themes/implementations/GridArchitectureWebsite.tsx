@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Grid, Box, Layers, Maximize2 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const GridArchitectureWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#000000] font-mono selection:bg-[#00BCD4] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-black text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-[#00BCD4] hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // CARTESIAN-GRID
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#000000] font-mono selection:bg-[#00BCD4] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="grid-architecture" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Strict Cartesian graph paper grid */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#00000010_1px,transparent_1px),linear-gradient(to_bottom,#00000010_1px,transparent_1px)] bg-[size:24px_24px] pointer-events-none" />
@@ -68,12 +63,9 @@ export const GridArchitectureWebsite: React.FC<{ isStandalone?: boolean }> = ({ 
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-black pt-6 flex flex-wrap justify-between text-xs text-neutral-500 uppercase tracking-widest font-black">
-          <span>O.M. UNGERS // ARCHITECTURE AS THEME</span>
-          <span>THE UNIVERSAL ORDER OF ORTHOGONAL SPACE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="grid-architecture" footerNote={"O.M. UNGERS // ARCHITECTURE AS THEME THE UNIVERSAL ORDER OF ORTHOGONAL SPACE"} />
     </div>
   );
 };

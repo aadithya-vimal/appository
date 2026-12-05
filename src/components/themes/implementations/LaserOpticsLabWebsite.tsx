@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Zap, Sparkles, Compass, ShieldAlert, Target } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const LaserOpticsLabWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [wavelength, setWavelength] = useState(532);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#030708] text-[#E0F2FE] font-mono selection:bg-[#10B981] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#10B981] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_#10B981]"
-        >
-          ← APPOSITORY // 532NM-OPTICAL-BENCH
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#030708] text-[#E0F2FE] font-mono selection:bg-[#10B981] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="laser" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Optical breadboard grid & coherent green laser beam */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -105,12 +100,9 @@ export const LaserOpticsLabWebsite: React.FC<{ isStandalone?: boolean }> = ({ is
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-emerald-950 pt-6 flex flex-wrap justify-between text-xs font-mono text-emerald-500/60 uppercase tracking-widest font-bold">
-          <span>COHERENT EMISSION STANDARDS ANSI Z136.1 // LASER SAFETY LEVEL 4</span>
-          <span>STIMULATED EMISSION OF RADIATION ESTABLISHED 1960</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="laser" footerNote={"COHERENT EMISSION STANDARDS ANSI Z136.1 // LASER SAFETY LEVEL 4 STIMULATED EMISSION OF RADIATION ESTABLISHED 1960"} />
     </div>
   );
 };

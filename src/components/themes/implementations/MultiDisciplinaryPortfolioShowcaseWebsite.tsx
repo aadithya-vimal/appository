@@ -16,7 +16,8 @@ import {
   Github,
   Twitter
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface PortfolioProps {
   isStandalone?: boolean;
 }
@@ -71,9 +72,11 @@ export const MultiDisciplinaryPortfolioShowcaseWebsite: React.FC<PortfolioProps>
   ];
 
   return (
-    <div className={`min-h-screen bg-[#111216] text-neutral-100 font-sans antialiased selection:bg-indigo-500 selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#111216] text-neutral-100 font-sans antialiased selection:bg-indigo-500 selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="portfolio-2" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Portfolio Header */}
-      <header className="border-b border-neutral-800 bg-[#111216]/90 backdrop-blur sticky top-0 z-50 px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-neutral-800 bg-[#111216]/90 backdrop-blur px-6 py-4 flex items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-lg bg-gradient-to-tr from-indigo-500 to-cyan-400 flex items-center justify-center font-bold text-white text-xs">
             AL
@@ -186,10 +189,8 @@ export const MultiDisciplinaryPortfolioShowcaseWebsite: React.FC<PortfolioProps>
       </section>
 
       {/* Footer */}
-      <footer className="border-t border-neutral-800 py-10 px-6 mt-16 text-center text-xs font-mono text-neutral-500 space-y-2">
-        <p>© 2026 ARTHUR LAURENT // SAN FRANCISCO &amp; REMOTE</p>
-        <p className="text-[11px] text-neutral-600">DESIGNED WITH RIGOR • ENGINEERED IN TYPESCRIPT</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="portfolio-2" footerNote={"© 2026 ARTHUR LAURENT // SAN FRANCISCO & REMOTE DESIGNED WITH RIGOR • ENGINEERED IN TYPESCRIPT"} />
     </div>
   );
 };

@@ -3,19 +3,14 @@
 import React from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Zap, TrendingUp, DollarSign, Award, ChevronRight } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const NewMoneyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   return (
-    <div className="relative min-h-screen w-full bg-[#050505] text-[#FAFAFA] font-sans selection:bg-[#E5C158] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-[#F3C643] to-[#ECC248] text-black text-xs font-black uppercase tracking-widest hover:brightness-110 transition-all shadow-[0_0_20px_rgba(243,198,67,0.4)]"
-        >
-          ← APPOSITORY // NEW-MONEY
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#050505] text-[#FAFAFA] font-sans selection:bg-[#E5C158] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="new-money" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Carbon fiber subtle grid bg */}
       <div className="absolute inset-0 bg-[radial-gradient(#222_1px,transparent_1px)] [background-size:16px_16px] opacity-40 pointer-events-none" />
@@ -81,6 +76,8 @@ export const NewMoneyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStanda
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="new-money" />
     </div>
   );
 };

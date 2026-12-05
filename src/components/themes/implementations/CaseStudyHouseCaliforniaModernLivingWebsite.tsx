@@ -12,7 +12,8 @@ import {
   Camera, 
   Maximize2
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface CaliforniaModernProps {
   isStandalone?: boolean;
 }
@@ -23,9 +24,11 @@ export const CaseStudyHouseCaliforniaModernLivingWebsite: React.FC<CaliforniaMod
   const [selectedHouse, setSelectedHouse] = useState<"csh-22" | "csh-8" | "csh-21">("csh-22");
 
   return (
-    <div className={`min-h-screen bg-[#faf8f5] text-[#211e1c] font-sans selection:bg-[#0077b6] selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#faf8f5] text-[#211e1c] font-sans selection:bg-[#0077b6] selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="california-modern" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Header */}
-      <header className="border-b-2 border-[#211e1c] bg-[#faf8f5] px-8 py-6 sticky top-0 z-50">
+      <header className="border-b-2 border-[#211e1c] bg-[#faf8f5] px-8 py-6 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-full bg-[#0077b6] text-white flex items-center justify-center font-bold">
@@ -106,6 +109,8 @@ export const CaseStudyHouseCaliforniaModernLivingWebsite: React.FC<CaliforniaMod
           </aside>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="california-modern" />
     </div>
   );
 };

@@ -3,19 +3,14 @@
 import React from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Scissors, Sparkles, Compass } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const HauteCoutureWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF9F5] text-[#141414] font-serif selection:bg-[#141414] selection:text-[#FAF9F5] overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#141414] text-[#FAF9F5] text-[10px] font-sans uppercase tracking-[0.3em] hover:bg-neutral-800 transition-all shadow-md"
-        >
-          ← APPOSITORY // COUTURE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF9F5] text-[#141414] font-serif selection:bg-[#141414] selection:text-[#FAF9F5] overflow-x-clip text-left">
+      <ThemeNavbar slug="haute-couture" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       <div className="max-w-4xl mx-auto space-y-16">
         <header className="border-b border-[#E2DED4] pb-12 text-center space-y-6">
@@ -63,12 +58,9 @@ export const HauteCoutureWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSt
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#E2DED4] pt-8 flex flex-wrap justify-between items-center text-xs font-sans text-[#8C8270] uppercase tracking-widest">
-          <span>Sur Rendez-Vous Uniquement</span>
-          <span>12, Place Vendôme, 75001 Paris</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="haute-couture" footerNote={"Sur Rendez-Vous Uniquement 12, Place Vendôme, 75001 Paris"} />
     </div>
   );
 };

@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { BookOpen, Flame, Sparkles, Feather, Compass } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const DarkAcademiaLibraryWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#110B08] text-[#EDE4DA] font-serif selection:bg-[#D4AF37] selection:text-black overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#D4AF37] text-black text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // BODLEIAN-CLOISTERS
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#110B08] text-[#EDE4DA] font-serif selection:bg-[#D4AF37] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="dark-academia" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Gothic library vaulting & leather-bound folios */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const DarkAcademiaLibraryWebsite: React.FC<{ isStandalone?: boolean }> = 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#5C3E28] pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-bold">
-          <span>ET IN ARCADIA EGO // BEAUTY IS TERROR. WHATEVER WE CALL BEAUTIFUL, WE SHIVER BEFORE IT</span>
-          <span>CURFEW CHIMES: 10:00 PM</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="dark-academia" footerNote={"ET IN ARCADIA EGO // BEAUTY IS TERROR. WHATEVER WE CALL BEAUTIFUL, WE SHIVER BEFORE IT CURFEW CHIMES: 10:00 PM"} />
     </div>
   );
 };

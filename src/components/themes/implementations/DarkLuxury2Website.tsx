@@ -2,7 +2,8 @@
 
 import React from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface DarkLuxury2WebsiteProps {
   isStandalone?: boolean;
 }
@@ -41,15 +42,9 @@ export const DarkLuxury2Website: React.FC<DarkLuxury2WebsiteProps> = ({ isStanda
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#08090C] text-[#EDEAE3] font-serif selection:bg-[#D4AF37] selection:text-black overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#D4AF37] text-black text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // SUPERYACHT-NOIR
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#08090C] text-[#EDEAE3] font-serif selection:bg-[#D4AF37] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="dark-luxury-2" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       <div className="max-w-6xl mx-auto space-y-14 pt-16">
         <header className="grid gap-8 lg:grid-cols-[1fr_auto] items-end border-b border-[#D4AF37]/25 pb-8">
@@ -97,12 +92,9 @@ export const DarkLuxury2Website: React.FC<DarkLuxury2WebsiteProps> = ({ isStanda
             </figure>
           ))}
         </section>
-
-        <footer className="border-t border-[#D4AF37]/20 pt-6 flex flex-wrap justify-between gap-2 text-xs font-sans text-neutral-500 uppercase tracking-widest font-bold">
-          <span>PRIVATE FAMILY OFFICE SANCTIONED ASSET PORTFOLIO</span>
-          <span>WHISPER-QUIET ACOUSTIC INSULATION: 32 DECIBELS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="dark-luxury-2" footerNote={"PRIVATE FAMILY OFFICE SANCTIONED ASSET PORTFOLIO WHISPER-QUIET ACOUSTIC INSULATION: 32 DECIBELS"} />
     </div>
   );
 };

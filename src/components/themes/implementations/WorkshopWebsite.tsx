@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Hammer, Wrench, Scissors, Ruler } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const WorkshopWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [selectedJoint, setSelectedJoint] = useState("dovetail");
@@ -35,15 +36,9 @@ export const WorkshopWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStanda
   const current = joints.find((j) => j.id === selectedJoint) || joints[0];
 
   return (
-    <div className="relative min-h-screen w-full bg-[#1E1712] text-[#E8DCCB] font-mono selection:bg-[#B3743B] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#B3743B] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-amber-300 transition-all shadow-md"
-        >
-          ← APPOSITORY // WORKSHOP
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#1E1712] text-[#E8DCCB] font-mono selection:bg-[#B3743B] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="workshop" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Subtle wood pegboard grid background */}
       <div className="absolute inset-0 bg-[radial-gradient(#B3743B15_1.5px,transparent_1.5px)] [background-size:24px_24px] pointer-events-none" />
@@ -100,12 +95,9 @@ export const WorkshopWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStanda
             </div>
           </div>
         </div>
-
-        <footer className="border-t border-[#B3743B]/30 pt-4 flex flex-wrap justify-between text-xs text-stone-400 uppercase tracking-widest">
-          <span>Bench Vise: Quick-Release Cast Iron 10"</span>
-          <span>Dog Hole Spacing: 100mm on center</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="workshop" footerNote={"Bench Vise: Quick-Release Cast Iron 10\" Dog Hole Spacing: 100mm on center"} />
     </div>
   );
 };

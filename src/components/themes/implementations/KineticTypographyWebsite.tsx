@@ -2,7 +2,8 @@
 
 import React, { useState, useEffect } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const KineticTypographyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [tick, setTick] = useState(0);
@@ -16,12 +17,9 @@ export const KineticTypographyWebsite: React.FC<{ isStandalone?: boolean }> = ({
   const current = words[tick % words.length];
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0A0A0A] text-white font-sans overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a href="/" className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-white text-black text-xs font-mono uppercase tracking-widest hover:bg-neutral-200 transition-all shadow-md">
-          ← APPOSITORY // KINETIC-TYPE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0A0A0A] text-white font-sans overflow-x-clip text-left">
+      <ThemeNavbar slug="kinetic-typography" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
       <div className="max-w-4xl mx-auto space-y-8">
         <span className="text-[10px] font-mono text-white/30 uppercase tracking-[0.5em]">KINETIC TYPOGRAPHY · TYPE IN TIME</span>
         <div className="min-h-48 flex items-center">
@@ -40,6 +38,8 @@ export const KineticTypographyWebsite: React.FC<{ isStandalone?: boolean }> = ({
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="kinetic-typography" />
     </div>
   );
 };

@@ -2,16 +2,14 @@
 
 import React from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const OversizedTypographyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   return (
-    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#000] font-sans overflow-x-hidden text-left">
-      {isStandalone && (
-        <a href="/" className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-black text-white text-xs font-mono uppercase tracking-wider hover:bg-neutral-700 transition-all">
-          ← APPOSITORY // OVERSIZE-TYPE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#000] font-sans overflow-x-clip text-left">
+      <ThemeNavbar slug="oversized-typography" isStandalone={isStandalone} />
+      <div id="hero">
       <div className="p-4 sm:p-10 space-y-0">
         <span className="text-[10px] font-mono text-neutral-300 uppercase tracking-[0.5em]">OVERSIZED TYPOGRAPHY · WHEN TEXT IS THE IMAGE</span>
         <h1 className="text-[clamp(70px,15vw,200px)] font-black leading-[0.85] tracking-tighter uppercase text-black mt-4">
@@ -30,6 +28,8 @@ export const OversizedTypographyWebsite: React.FC<{ isStandalone?: boolean }> = 
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="oversized-typography" />
     </div>
   );
 };

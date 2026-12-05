@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Zap, Activity, Flame, ShieldAlert } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ChaoticWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#000000] text-[#FFFFFF] font-mono selection:bg-[#FF0033] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#FF0033] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white hover:text-black transition-all shadow-[0_0_20px_rgba(255,0,51,0.8)] rotate-[2deg]"
-        >
-          ← APPOSITORY // CHAOS-ENTROPY
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#000000] text-[#FFFFFF] font-mono selection:bg-[#FF0033] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="chaotic" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Stochastic noise static */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -57,12 +52,9 @@ export const ChaoticWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandal
             </div>
           </div>
         </div>
-
-        <footer className="border-t border-neutral-800 pt-4 flex flex-wrap justify-between text-xs text-neutral-500 uppercase tracking-widest font-black">
-          <span>EQUILIBRIUM POINT: PERIOD DOUBLING CASCADE BIFURCATION</span>
-          <span>ORDER WITHIN TURBULENCE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="chaotic" footerNote={"EQUILIBRIUM POINT: PERIOD DOUBLING CASCADE BIFURCATION ORDER WITHIN TURBULENCE"} />
     </div>
   );
 };

@@ -12,7 +12,8 @@ import {
   Cpu, 
   Code
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface DiagrammaticProps {
   isStandalone?: boolean;
 }
@@ -23,7 +24,9 @@ export const SystemsEngineeringDiagrammaticEngineWebsite: React.FC<DiagrammaticP
   const [selectedLayer, setSelectedLayer] = useState<"gateway" | "services" | "storage">("services");
 
   return (
-    <div className={`min-h-screen bg-[#0d1117] text-slate-100 font-mono select-none antialiased ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#0d1117] text-slate-100 font-mono select-none antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="diagrammatic" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Diagram Header */}
       <header className="border-b border-slate-800 bg-[#161b22] px-6 py-3 flex items-center justify-between">
         <div className="flex items-center space-x-3">
@@ -113,9 +116,8 @@ export const SystemsEngineeringDiagrammaticEngineWebsite: React.FC<DiagrammaticP
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-slate-800 py-6 px-6 mt-12 text-center text-xs font-mono text-slate-500">
-        <p>© 2026 C4.DIAGRAM SYSTEMS ARCHITECTURE // IEEE 1471 SYSTEM SPECIFICATION</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="diagrammatic" footerNote={"© 2026 C4.DIAGRAM SYSTEMS ARCHITECTURE // IEEE 1471 SYSTEM SPECIFICATION"} />
     </div>
   );
 };

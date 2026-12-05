@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { BatteryCharging, Zap, Eye, Sliders } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const OledBlackWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#000000] text-[#FFFFFF] font-mono selection:bg-[#00F0FF] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#00F0FF] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_rgba(0,240,255,0.6)]"
-        >
-          ← APPOSITORY // PIXEL-OFF-OLED
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#000000] text-[#FFFFFF] font-mono selection:bg-[#00F0FF] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="oled-black" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border border-neutral-800 rounded-3xl bg-[#000000] p-8 sm:p-14 space-y-6 shadow-2xl">
@@ -74,12 +69,9 @@ export const OledBlackWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStand
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-neutral-800 pt-6 flex flex-wrap justify-between text-xs text-neutral-500 uppercase tracking-widest font-bold">
-          <span>SUPER AMOLED / QD-OLED PANEL SPECIFICATION</span>
-          <span>DCI-P3 100% WIDE COLOR GAMUT CERTIFIED</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="oled-black" footerNote={"SUPER AMOLED / QD-OLED PANEL SPECIFICATION DCI-P3 100% WIDE COLOR GAMUT CERTIFIED"} />
     </div>
   );
 };

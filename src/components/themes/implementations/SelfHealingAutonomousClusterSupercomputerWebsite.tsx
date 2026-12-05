@@ -1,12 +1,15 @@
 import React, { useState } from 'react';
 import { Server, Cpu, ShieldCheck, Activity, RefreshCw, Zap, Layers, HardDrive } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SelfHealingAutonomousClusterSupercomputerWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [nodesHealthy, setNodesHealthy] = useState(1024);
   const [repairedFailures, setRepairedFailures] = useState(19);
 
   return (
-    <div className={`min-h-screen bg-[#07080D] text-[#ECEFF4] font-mono selection:bg-[#5E81AC] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#07080D] text-[#ECEFF4] font-mono selection:bg-[#5E81AC] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="autonomous-system" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
       <header className="border-b border-[#2E3440] bg-[#0E1117] px-6 py-4 flex justify-between items-center">
         <div className="flex items-center gap-3">
@@ -48,9 +51,8 @@ export const SelfHealingAutonomousClusterSupercomputerWebsite: React.FC<{ isStan
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-[#2E3440] bg-[#0E1117] py-4 text-center text-xs text-slate-500 font-mono">
-        &copy; 2026 Autonomous Supercomputing Systems &bull; Fault-Tolerant Exascale Architecture
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="autonomous-system" footerNote={"© 2026 Autonomous Supercomputing Systems · Fault-Tolerant Exascale Architecture"} />
     </div>
   );
 };

@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Hammer, Shield, Layers } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ConstructivistArtWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F4EFEB] text-black font-sans selection:bg-[#D90429] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#D90429] text-white text-[10px] font-mono uppercase tracking-[0.2em] font-black hover:bg-black transition-all shadow-md rotate-[-2deg]"
-        >
-          ← APPOSITORY // RED-WEDGE-1919
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F4EFEB] text-black font-sans selection:bg-[#D90429] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="constructivist" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Diagonal red wedge composition */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -66,12 +61,9 @@ export const ConstructivistArtWebsite: React.FC<{ isStandalone?: boolean }> = ({
             </div>
           ))}
         </div>
-
-        <footer className="border-t-4 border-black pt-6 flex flex-wrap justify-between text-xs font-mono text-black uppercase tracking-widest font-black">
-          <span>THE CONSTRUCTIVISTS: RODCHENKO, STEPANOVA, POPÓVA, LISSITZKY</span>
-          <span>NOT MIRRORS TO REFLECT REALITY, BUT HAMMERS TO SHAPE IT</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="constructivist" footerNote={"THE CONSTRUCTIVISTS: RODCHENKO, STEPANOVA, POPÓVA, LISSITZKY NOT MIRRORS TO REFLECT REALITY, BUT HAMMERS TO SHAPE IT"} />
     </div>
   );
 };

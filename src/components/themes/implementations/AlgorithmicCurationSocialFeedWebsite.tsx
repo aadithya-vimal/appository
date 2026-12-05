@@ -14,7 +14,8 @@ import {
   Globe2,
   Bookmark
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface SocialFeedProps {
   isStandalone?: boolean;
 }
@@ -69,9 +70,11 @@ export const AlgorithmicCurationSocialFeedWebsite: React.FC<SocialFeedProps> = (
   };
 
   return (
-    <div className={`min-h-screen bg-[#0d0f14] text-neutral-100 font-sans antialiased selection:bg-cyan-500 selection:text-black ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#0d0f14] text-neutral-100 font-sans antialiased selection:bg-cyan-500 selection:text-black ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="social-feed" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Header */}
-      <header className="border-b border-neutral-800 bg-[#141824] px-6 py-3 flex items-center justify-between sticky top-0 z-50 backdrop-blur">
+      <header className="border-b border-neutral-800 bg-[#141824] px-6 py-3 flex items-center justify-between backdrop-blur">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 rounded-full bg-cyan-500 text-black flex items-center justify-center font-bold">
             <Radio className="w-4 h-4" />
@@ -160,9 +163,8 @@ export const AlgorithmicCurationSocialFeedWebsite: React.FC<SocialFeedProps> = (
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-neutral-800 py-6 px-6 mt-12 text-center text-xs font-mono text-neutral-500">
-        <p>© 2026 PULSE PROTOCOL // DECENTRALIZED SOVEREIGN SOCIAL RUNTIME</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="social-feed" footerNote={"© 2026 PULSE PROTOCOL // DECENTRALIZED SOVEREIGN SOCIAL RUNTIME"} />
     </div>
   );
 };

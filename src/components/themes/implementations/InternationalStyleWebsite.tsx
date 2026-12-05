@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Box, Compass, Layers, Building } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const InternationalStyleWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#1A1816] text-[#E8E2D8] font-sans selection:bg-[#B8860B] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#B8860B] text-black text-[10px] font-mono uppercase tracking-[0.25em] font-black hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // SEAGRAM-TOWER
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#1A1816] text-[#E8E2D8] font-sans selection:bg-[#B8860B] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="international-style" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border border-[#4A423B] bg-[#24201D] p-8 sm:p-14 space-y-4 shadow-2xl">
@@ -65,12 +60,9 @@ export const InternationalStyleWebsite: React.FC<{ isStandalone?: boolean }> = (
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#38322D] pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest">
-          <span>GOD IS IN THE DETAILS</span>
-          <span>THE CANON OF MID-CENTURY CORPORATE ARCHITECTURE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="international-style" footerNote={"GOD IS IN THE DETAILS THE CANON OF MID-CENTURY CORPORATE ARCHITECTURE"} />
     </div>
   );
 };

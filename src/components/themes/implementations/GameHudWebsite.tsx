@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Crosshair, Shield, Activity, Radio, Compass } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const GameHudWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [shield, setShield] = useState(100);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#080B10] text-[#E0F2FE] font-mono selection:bg-[#00F0FF] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#00F0FF] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_rgba(0,240,255,0.6)]"
-        >
-          ← APPOSITORY // SPARTAN-VISOR-HUD
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#080B10] text-[#E0F2FE] font-mono selection:bg-[#00F0FF] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="game-hud" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Curved helmet visor overlay with scanlines */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -76,12 +71,9 @@ export const GameHudWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandal
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-cyan-900/50 pt-6 flex flex-wrap justify-between text-xs text-cyan-400/50 uppercase tracking-widest font-bold">
-          <span>UNSC FLEET COMMAND SPECIFICATION // SPARTAN-117</span>
-          <span>WEAPON SMART-LINK SIGHT CALIBRATED</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="game-hud" footerNote={"UNSC FLEET COMMAND SPECIFICATION // SPARTAN-117 WEAPON SMART-LINK SIGHT CALIBRATED"} />
     </div>
   );
 };

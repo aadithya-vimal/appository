@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, BookMarked, Search, Scroll, ShieldCheck, ZoomIn, Eye, Sparkles, Sliders } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface RareManuscript {
   catalogNo: string;
   title: string;
@@ -33,7 +34,9 @@ export const BibliothecaManuscriptArchiveWebsite: React.FC<{ isStandalone?: bool
   );
 
   return (
-    <div className="min-h-screen bg-[#120f0d] text-[#e6d8c8] font-serif selection:bg-[#8b5a2b] selection:text-white">
+    <div className="relative min-h-screen bg-[#120f0d] text-[#e6d8c8] font-serif selection:bg-[#8b5a2b] selection:text-white overflow-x-clip">
+      <ThemeNavbar slug="library" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Archival Climate Banner */}
       <div className="bg-[#1e1814] border-b border-[#362a22] text-[#ad9882] text-[11px] px-6 py-2 flex items-center justify-between font-sans">
         <div className="flex items-center gap-4">
@@ -49,11 +52,11 @@ export const BibliothecaManuscriptArchiveWebsite: React.FC<{ isStandalone?: bool
       </div>
 
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-[#171310]/95 backdrop-blur border-b border-[#362a22] px-8 py-5">
+      <header className=" bg-[#171310]/95 backdrop-blur border-b border-[#362a22] px-8 py-5">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-5">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded bg-[#241c17] hover:bg-[#342720] text-[#d4af37] text-xs font-sans font-semibold border border-[#4d3a2e] transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -134,6 +137,8 @@ export const BibliothecaManuscriptArchiveWebsite: React.FC<{ isStandalone?: bool
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="library" />
     </div>
   );
 };

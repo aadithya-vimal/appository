@@ -68,7 +68,7 @@ export const GlassCTA: React.FC<GlassCTAProps> = ({ onGetStarted }) => {
             </button>
           </form>
 
-          <div className="mt-6 flex items-center justify-center gap-4 text-xs text-slate-300 font-mono">
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs text-slate-300 font-mono">
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-cyan-400" />
               MIT Licensed Blueprint

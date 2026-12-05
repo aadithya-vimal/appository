@@ -15,7 +15,8 @@ import {
   Ticket,
   ChevronRight
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface MusicArtistProps {
   isStandalone?: boolean;
 }
@@ -50,9 +51,11 @@ export const ExperimentalElectronicMusicArtistWebsite: React.FC<MusicArtistProps
   ];
 
   return (
-    <div className={`min-h-screen bg-[#050508] text-neutral-100 font-mono antialiased selection:bg-purple-600 selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#050508] text-neutral-100 font-mono antialiased selection:bg-purple-600 selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="music-artist" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Banner */}
-      <header className="border-b border-neutral-800 bg-[#050508]/90 backdrop-blur sticky top-0 z-50 px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-neutral-800 bg-[#050508]/90 backdrop-blur px-6 py-4 flex items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 bg-purple-600 rounded-full flex items-center justify-center font-black text-black text-xs animate-pulse">
             ≋
@@ -174,9 +177,8 @@ export const ExperimentalElectronicMusicArtistWebsite: React.FC<MusicArtistProps
       </section>
 
       {/* Footer */}
-      <footer className="border-t border-neutral-900 py-10 px-6 mt-16 text-center text-xs text-neutral-600">
-        <p>© 2026 KINETIX SOUND RECORDINGS // LICENSED UNDER INDEPENDENT CREATIVE GUILD</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="music-artist" footerNote={"© 2026 KINETIX SOUND RECORDINGS // LICENSED UNDER INDEPENDENT CREATIVE GUILD"} />
     </div>
   );
 };

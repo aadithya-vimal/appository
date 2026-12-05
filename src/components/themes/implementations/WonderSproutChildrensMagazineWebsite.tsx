@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Sparkles, BookOpen, Star, Sun, Compass, Smile } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface StoryArticle {
   id: string;
   title: string;
@@ -65,13 +66,15 @@ export const WonderSproutChildrensMagazineWebsite: React.FC<{ isStandalone?: boo
   const activeStory = ARTICLES[selectedStoryIndex];
 
   return (
-    <div className="min-h-screen bg-sky-50 text-slate-900 font-sans selection:bg-amber-300">
+    <div className="relative min-h-screen bg-sky-50 text-slate-900 font-sans selection:bg-amber-300 overflow-x-clip">
+      <ThemeNavbar slug="children-s-editorial" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b-4 border-amber-300 px-6 py-4 shadow-sm">
+      <header className=" bg-white/90 backdrop-blur-md border-b-4 border-amber-300 px-6 py-4 shadow-sm">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-amber-200 hover:bg-amber-300 text-amber-950 font-black text-xs border-2 border-amber-400 transition-all shadow-[0_3px_0_#d97706]"
             >
               <ArrowLeft size={14} /> Back
@@ -174,9 +177,8 @@ export const WonderSproutChildrensMagazineWebsite: React.FC<{ isStandalone?: boo
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 bg-slate-900 text-amber-200 py-8 px-6 text-center text-xs font-bold border-t-4 border-amber-300">
-        <p>Wonder Sprout Children's Editorial • Certified Fun & Kid-Safe • Theme: Children's Editorial</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="children-s-editorial" footerNote={"Wonder Sprout Children's Editorial • Certified Fun & Kid-Safe • Theme: Children's Editorial"} />
     </div>
   );
 };

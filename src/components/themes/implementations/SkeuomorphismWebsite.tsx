@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Camera, Aperture, Clock, Sliders, Shield, CircleDot } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SkeuomorphismWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
@@ -19,19 +20,13 @@ export const SkeuomorphismWebsite: React.FC<{ isStandalone?: boolean }> = ({
   };
 
   return (
-    <div className="relative min-h-screen w-full bg-[#1A1817] text-[#E8E6E3] font-sans selection:bg-[#B3804D] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
+    <div className="relative min-h-screen w-full bg-[#1A1817] text-[#E8E6E3] font-sans selection:bg-[#B3804D] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="skeuomorphism" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
       {/* Textured Pebble Leather Grain Simulation */}
       <div className="absolute inset-0 bg-[radial-gradient(#2E2927_15%,transparent_16%)] bg-[size:6px_6px] pointer-events-none opacity-80" />
 
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-4 py-2 rounded-md bg-gradient-to-b from-[#4A4543] to-[#2B2725] border-t border-white/30 border-b border-black/80 text-[#E8E6E3] font-bold text-xs uppercase tracking-wider shadow-[0_4px_10px_rgba(0,0,0,0.8),inset_0_1px_0_rgba(255,255,255,0.4)] hover:brightness-110 active:scale-95 transition-all"
-        >
-          ← APPOSITORY // SKEUOMORPH
-        </a>
-      )}
 
       {/* Main Analog Instrument Body */}
       <div className="max-w-4xl mx-auto rounded-3xl bg-gradient-to-b from-[#383330] via-[#242120] to-[#151312] p-6 sm:p-10 border-4 border-[#524B47] shadow-[0_30px_70px_rgba(0,0,0,0.9),inset_0_2px_4px_rgba(255,255,255,0.3)] relative z-10 space-y-8">
@@ -166,6 +161,8 @@ export const SkeuomorphismWebsite: React.FC<{ isStandalone?: boolean }> = ({
           </div>
         </section>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="skeuomorphism" />
     </div>
   );
 };

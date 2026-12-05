@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Sparkles, Scissors, ShoppingCart, Tag, Check } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface StickerItem {
   id: string;
   name: string;
@@ -79,13 +80,15 @@ export const DieCutVinylStickerPackWebsite: React.FC<{ isStandalone?: boolean }>
   };
 
   return (
-    <div className="min-h-screen bg-slate-100 text-slate-900 font-sans selection:bg-yellow-300">
+    <div className="relative min-h-screen bg-slate-100 text-slate-900 font-sans selection:bg-yellow-300 overflow-x-clip">
+      <ThemeNavbar slug="sticker" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b-2 border-slate-300 px-6 py-4 shadow-sm">
+      <header className=" bg-white/90 backdrop-blur-md border-b-2 border-slate-300 px-6 py-4 shadow-sm">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-800 font-black text-xs transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -201,9 +204,8 @@ export const DieCutVinylStickerPackWebsite: React.FC<{ isStandalone?: boolean }>
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 bg-slate-900 text-white py-8 px-6 text-center text-xs">
-        <p>Stuck on style • Weatherproof & UV-resistant • Theme: Sticker</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="sticker" footerNote={"Stuck on style • Weatherproof & UV-resistant • Theme: Sticker"} />
     </div>
   );
 };

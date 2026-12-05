@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Sparkles, Heart, ShoppingBag, Plus, Award } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ConfectionItem {
   id: string;
   name: string;
@@ -74,13 +75,15 @@ export const ArtisanalCandyConfectioneryWebsite: React.FC<{ isStandalone?: boole
   const totalItems = Object.values(basket).reduce((a, b) => a + b, 0);
 
   return (
-    <div className="min-h-screen bg-pink-50/50 text-slate-800 font-sans selection:bg-pink-300">
+    <div className="relative min-h-screen bg-pink-50/50 text-slate-800 font-sans selection:bg-pink-300 overflow-x-clip">
+      <ThemeNavbar slug="candy" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Confectionery Header */}
-      <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b-2 border-pink-200 px-6 py-4 shadow-sm">
+      <header className=" bg-white/90 backdrop-blur-md border-b-2 border-pink-200 px-6 py-4 shadow-sm">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-pink-100 hover:bg-pink-200 text-pink-800 font-bold text-xs transition-colors"
             >
               <ArrowLeft size={14} /> Themes
@@ -199,9 +202,8 @@ export const ArtisanalCandyConfectioneryWebsite: React.FC<{ isStandalone?: boole
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 bg-pink-100/60 border-t border-pink-200 py-8 px-6 text-center text-xs text-pink-700">
-        <p>Sweet moments handcrafted with care • Theme: Candy</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="candy" footerNote={"Sweet moments handcrafted with care • Theme: Candy"} />
     </div>
   );
 };

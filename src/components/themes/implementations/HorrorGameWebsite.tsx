@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Eye, ShieldAlert, Radio, BatteryMedium, VolumeX } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const HorrorGameWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [flashlight, setFlashlight] = useState(true);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#050505] text-[#C4B7A5] font-serif selection:bg-[#5B1414] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#5B1414] text-white text-[10px] font-mono uppercase tracking-[0.2em] font-black hover:bg-white hover:text-black transition-all shadow-[0_0_20px_rgba(91,20,20,0.8)]"
-        >
-          ← APPOSITORY // SILENT-HALLWAY
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#050505] text-[#C4B7A5] font-serif selection:bg-[#5B1414] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="horror-game" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Suffocating flashlight beam effect */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -70,12 +65,9 @@ export const HorrorGameWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStan
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-neutral-900 pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-600 uppercase tracking-widest font-black">
-          <span>IN MY RESTLESS DREAMS, I SEE THAT TOWN // SILENT HILL</span>
-          <span>DO NOT LOOK BEHIND YOU</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="horror-game" footerNote={"IN MY RESTLESS DREAMS, I SEE THAT TOWN // SILENT HILL DO NOT LOOK BEHIND YOU"} />
     </div>
   );
 };

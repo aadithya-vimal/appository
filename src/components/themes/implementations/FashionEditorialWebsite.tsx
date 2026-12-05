@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Camera, Compass, Award } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const FashionEditorialWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#0A0A0A] font-serif selection:bg-black selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-black text-white text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-neutral-800 transition-all shadow-md"
-        >
-          ← APPOSITORY // EDITORIAL-MODE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#0A0A0A] font-serif selection:bg-black selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="fashion-editorial" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       <div className="max-w-4xl mx-auto space-y-16">
         <header className="space-y-6 pt-8 border-b-2 border-black pb-12 text-center">
@@ -69,12 +64,9 @@ export const FashionEditorialWebsite: React.FC<{ isStandalone?: boolean }> = ({ 
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-black pt-6 flex flex-wrap justify-between text-xs font-sans text-neutral-400 uppercase tracking-widest font-bold">
-          <span>PARIS HAUTE COUTURE FASHION WEEK EDITION</span>
-          <span>PRINTED ON 200 GSM HEAVYWEIGHT MATTE COATED STOCK</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="fashion-editorial" footerNote={"PARIS HAUTE COUTURE FASHION WEEK EDITION PRINTED ON 200 GSM HEAVYWEIGHT MATTE COATED STOCK"} />
     </div>
   );
 };

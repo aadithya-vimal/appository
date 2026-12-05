@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, PlayCircle, CheckCircle2, Clock, BookOpen, Users, Star, Download, Sparkles } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface CourseModule {
   id: number;
   title: string;
@@ -25,13 +26,15 @@ export const MasterClassOnlineCourseWebsite: React.FC<{ isStandalone?: boolean }
   const [selectedModule, setSelectedModule] = useState<CourseModule>(MODULES[2]);
 
   return (
-    <div className="min-h-screen bg-[#0a0a0d] text-slate-100 font-sans selection:bg-amber-500 selection:text-black">
+    <div className="relative min-h-screen bg-[#0a0a0d] text-slate-100 font-sans selection:bg-amber-500 selection:text-black overflow-x-clip">
+      <ThemeNavbar slug="online-course" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Header */}
-      <header className="sticky top-0 z-50 bg-[#121217]/95 backdrop-blur border-b border-slate-800 px-6 py-3.5">
+      <header className=" bg-[#121217]/95 backdrop-blur border-b border-slate-800 px-6 py-3.5">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-amber-400 text-xs font-semibold border border-slate-700 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -129,6 +132,8 @@ export const MasterClassOnlineCourseWebsite: React.FC<{ isStandalone?: boolean }
           </div>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="online-course" />
     </div>
   );
 };

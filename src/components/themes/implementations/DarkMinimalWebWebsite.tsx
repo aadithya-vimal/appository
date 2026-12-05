@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Command, Sparkles, CheckCircle2, Circle, ArrowRight } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const DarkMinimalWebWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#09090B] text-[#FAFAFA] font-sans selection:bg-[#27272A] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3 py-1 rounded-full bg-[#27272A] text-white text-[10px] uppercase tracking-[0.2em] font-medium hover:bg-white hover:text-black transition-all shadow-sm"
-        >
-          ← APPOSITORY // LINEAR-MINIMAL
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#09090B] text-[#FAFAFA] font-sans selection:bg-[#27272A] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="dark-minimal" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border border-[#27272A] rounded-2xl bg-[#121215] p-8 sm:p-14 space-y-6">
@@ -63,12 +58,9 @@ export const DarkMinimalWebWebsite: React.FC<{ isStandalone?: boolean }> = ({ is
             ))}
           </div>
         </div>
-
-        <footer className="border-t border-[#27272A] pt-6 flex flex-wrap justify-between text-xs text-[#71717A] font-mono">
-          <span>POWERED BY LOCAL-FIRST SQLITE CACHE SYNC</span>
-          <span>LATENCY: 12MS // PRESS [C] TO CREATE ISSUE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="dark-minimal" footerNote={"POWERED BY LOCAL-FIRST SQLITE CACHE SYNC LATENCY: 12MS // PRESS [C] TO CREATE ISSUE"} />
     </div>
   );
 };

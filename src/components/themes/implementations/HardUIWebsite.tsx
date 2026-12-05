@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Shield, Power, Gauge, Sliders, Zap } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface HardUIWebsiteProps {
   isStandalone?: boolean;
 }
@@ -13,15 +14,9 @@ export const HardUIWebsite: React.FC<HardUIWebsiteProps> = ({ isStandalone = fal
   const [active, setActive] = useState(true);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#18191C] text-[#C4C7CF] font-mono selection:bg-[#FF8800] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#2A2B30] text-[#FF8800] border-2 border-t-[#454752] border-l-[#454752] border-b-[#101114] border-r-[#101114] text-xs font-bold uppercase tracking-wider hover:brightness-110 transition-all shadow-md"
-        >
-          ← APPOSITORY // HARD-BEVEL
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#18191C] text-[#C4C7CF] font-mono selection:bg-[#FF8800] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="hard-ui" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-8">
         <header className="p-8 rounded-xl bg-[#222429] border-4 border-t-[#3E414A] border-l-[#3E414A] border-b-[#101114] border-r-[#101114] shadow-[inset_0_2px_4px_rgba(255,255,255,0.1),0_12px_24px_rgba(0,0,0,0.6)] space-y-4">
@@ -55,6 +50,8 @@ export const HardUIWebsite: React.FC<HardUIWebsiteProps> = ({ isStandalone = fal
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="hard-ui" />
     </div>
   );
 };

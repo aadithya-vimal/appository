@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { TrendingUp, Clock, Share2, Bookmark } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface NewspaperModernWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const NewspaperModernWebsite: React.FC<NewspaperModernWebsiteProps> = ({ 
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#111111] font-serif selection:bg-[#E53935] selection:text-white overflow-x-hidden text-left p-4 sm:p-8">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-black text-white font-sans text-xs font-bold uppercase tracking-wider hover:bg-neutral-800 transition-all shadow-md"
-        >
-          ← APPOSITORY // FINANCIAL DAILY
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#111111] font-serif selection:bg-[#E53935] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="newspaper-modern" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-8">
 
       <div className="max-w-5xl mx-auto space-y-6">
         {/* Ticker Tape */}
@@ -74,6 +69,8 @@ export const NewspaperModernWebsite: React.FC<NewspaperModernWebsiteProps> = ({ 
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="newspaper-modern" />
     </div>
   );
 };

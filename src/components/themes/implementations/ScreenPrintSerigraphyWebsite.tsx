@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sliders, Sparkles, Layers, Target } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ScreenPrintSerigraphyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F4F4EE] text-[#141416] font-mono selection:bg-[#FF007F] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#FF007F] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-black transition-all shadow-md rotate-[-2deg]"
-        >
-          ← APPOSITORY // SERIGRAPHY-PULL
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F4F4EE] text-[#141416] font-mono selection:bg-[#FF007F] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="screen-print" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Misregistration overlapping pop colors */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -75,12 +70,9 @@ export const ScreenPrintSerigraphyWebsite: React.FC<{ isStandalone?: boolean }> 
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-black pt-6 flex flex-wrap justify-between text-xs text-neutral-600 uppercase tracking-widest font-black">
-          <span>ANDY WARHOL STUDIO ARCHIVE // THE POP ART SCREEN REVOLUTION</span>
-          <span>SQUEEGEE ANGLE: 45 DEGREES // FLOOD AND PULL</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="screen-print" footerNote={"ANDY WARHOL STUDIO ARCHIVE // THE POP ART SCREEN REVOLUTION SQUEEGEE ANGLE: 45 DEGREES // FLOOD AND PULL"} />
     </div>
   );
 };

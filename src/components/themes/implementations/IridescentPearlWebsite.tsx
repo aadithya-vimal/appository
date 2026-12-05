@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Layers, Compass, Eye } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const IridescentPearlWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-gradient-to-br from-[#F5F3FF] via-[#ECFEFF] to-[#FFF1F2] text-[#1E1B4B] font-sans selection:bg-[#F472B6] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-[#22D3EE] via-[#F472B6] to-[#A855F7] text-white text-[10px] uppercase tracking-[0.2em] font-bold hover:scale-105 transition-all shadow-md"
-        >
-          ← APPOSITORY // NACRE-THIN-FILM
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-gradient-to-br from-[#F5F3FF] via-[#ECFEFF] to-[#FFF1F2] text-[#1E1B4B] font-sans selection:bg-[#F472B6] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="iridescent" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Pearlescent thin-film interference background */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const IridescentPearlWebsite: React.FC<{ isStandalone?: boolean }> = ({ i
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-purple-100 pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-400 uppercase tracking-widest font-bold">
-          <span>BRAGG EQUATION (2D SIN θ = Nλ) // WAVELENGTH INTERFERENCE</span>
-          <span>THE COLOR CHANGES WITH EVERY GLANCE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="iridescent" footerNote={"BRAGG EQUATION (2D SIN θ = Nλ) // WAVELENGTH INTERFERENCE THE COLOR CHANGES WITH EVERY GLANCE"} />
     </div>
   );
 };

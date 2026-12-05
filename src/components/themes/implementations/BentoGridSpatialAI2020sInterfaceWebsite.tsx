@@ -1,14 +1,17 @@
 import React, { useState } from 'react';
 import { Sparkles, Bot, Cpu, Layers, LayoutGrid, Zap, ShieldAlert, Compass, Globe } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const BentoGridSpatialAI2020sInterfaceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [activeModel, setActiveModel] = useState<'geminiPro' | 'gpt4o' | 'claudeSonnet'>('geminiPro');
   const [tokensProcessed, setTokensProcessed] = useState(1450200);
 
   return (
-    <div className={`min-h-screen bg-[#09090B] text-[#FAFAFA] font-sans selection:bg-[#6366F1] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#09090B] text-[#FAFAFA] font-sans selection:bg-[#6366F1] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="2020s" isStandalone={isStandalone} />
+      <div id="hero">
       {/* 2020s Bento Glow Header */}
-      <header className="border-b border-[#27272A] bg-[#09090B]/80 backdrop-blur-xl sticky top-0 z-30">
+      <header className="border-b border-[#27272A] bg-[#09090B]/80 backdrop-blur-xl ">
         <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-lg bg-gradient-to-tr from-[#6366F1] to-[#A855F7] flex items-center justify-center text-white shadow-[0_0_15px_rgba(99,102,241,0.5)]">
@@ -129,12 +132,8 @@ export const BentoGridSpatialAI2020sInterfaceWebsite: React.FC<{ isStandalone?: 
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-[#27272A] bg-[#09090B] py-6 text-center text-xs font-mono text-[#71717A]">
-        <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-2">
-          <span>&copy; 2024 BentoAI Systems Inc. &bull; Silicon Basin</span>
-          <span>Designed with Tailwind CSS &bull; Radix UI &bull; Lucide React</span>
-        </div>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="2020s" footerNote={"© 2024 BentoAI Systems Inc. · Silicon Basin Designed with Tailwind CSS · Radix UI · Lucide React"} />
     </div>
   );
 };

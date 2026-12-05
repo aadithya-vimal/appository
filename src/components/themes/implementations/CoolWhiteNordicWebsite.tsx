@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Sparkles, Sliders } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const CoolWhiteNordicWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F4F8FC] text-[#1E293B] font-sans selection:bg-[#BAE6FD] selection:text-[#0C4A6E] overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#0284C7] text-white text-[10px] uppercase tracking-[0.2em] font-bold hover:bg-[#0369A1] transition-all shadow-sm"
-        >
-          ← APPOSITORY // NORDIC-6500K
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F4F8FC] text-[#1E293B] font-sans selection:bg-[#BAE6FD] selection:text-[#0C4A6E] overflow-x-clip text-left">
+      <ThemeNavbar slug="cool-white" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Crisp glacial daylight clarity */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const CoolWhiteNordicWebsite: React.FC<{ isStandalone?: boolean }> = ({ i
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#CBD5E1] pt-6 flex flex-wrap justify-between text-xs font-mono text-slate-400 uppercase tracking-widest font-bold">
-          <span>DANISH DESIGN COUNCIL CERTIFIED LIGHT DISPERSION</span>
-          <span>COLOR TEMPERATURE: 6500K D65 STANDARD ILLUMINANT</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="cool-white" footerNote={"DANISH DESIGN COUNCIL CERTIFIED LIGHT DISPERSION COLOR TEMPERATURE: 6500K D65 STANDARD ILLUMINANT"} />
     </div>
   );
 };

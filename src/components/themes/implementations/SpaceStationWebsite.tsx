@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Orbit, Compass, Radio, Wind, Sun } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SpaceStationWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#05070B] text-[#DCE4EE] font-mono selection:bg-[#38BDF8] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#38BDF8] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // ORBITAL-HAB
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#05070B] text-[#DCE4EE] font-mono selection:bg-[#38BDF8] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="space-station" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Earth limb curve glow in bottom corner */}
       <div className="absolute -bottom-40 left-1/2 -translate-x-1/2 w-[800px] h-[300px] rounded-t-full bg-gradient-to-t from-sky-600/20 to-transparent blur-2xl pointer-events-none" />
@@ -81,12 +76,9 @@ export const SpaceStationWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSt
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-800 pt-4 flex flex-wrap justify-between text-xs text-slate-500 uppercase tracking-widest font-bold">
-          <span>EXPEDITION CREW: 7 ASTRONAUTS ONBOARD</span>
-          <span>NEXT GROUND PASS: WHITE SANDS COMPLEX (WSC) IN 8M</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="space-station" footerNote={"EXPEDITION CREW: 7 ASTRONAUTS ONBOARD NEXT GROUND PASS: WHITE SANDS COMPLEX (WSC) IN 8M"} />
     </div>
   );
 };

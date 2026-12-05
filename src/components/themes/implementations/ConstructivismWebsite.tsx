@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { ArrowUpRight, Zap, Triangle, Layers, RotateCcw } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ConstructivismWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
@@ -12,16 +13,10 @@ export const ConstructivismWebsite: React.FC<{ isStandalone?: boolean }> = ({
   const [activeWedge, setActiveWedge] = useState<boolean>(true);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#E8E4D8] text-[#111111] font-sans selection:bg-[#E52B20] selection:text-white overflow-x-hidden text-left p-4 sm:p-8">
+    <div className="relative min-h-screen w-full bg-[#E8E4D8] text-[#111111] font-sans selection:bg-[#E52B20] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="constructivism" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-8">
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-4 py-2 bg-[#E52B20] text-white font-black text-xs uppercase tracking-widest hover:bg-black transition-colors shadow-lg rotate-[-2deg]"
-        >
-          [ ← APPOSITORY ]
-        </a>
-      )}
 
       {/* Dynamic Constructivist Dynamic Frame */}
       <div className="max-w-6xl mx-auto space-y-12 relative z-10">
@@ -115,6 +110,8 @@ export const ConstructivismWebsite: React.FC<{ isStandalone?: boolean }> = ({
           </div>
         </section>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="constructivism" />
     </div>
   );
 };

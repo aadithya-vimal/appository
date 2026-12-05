@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Heart, Shield, Sparkles, Sword } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const PixelUiWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [selectedSlot, setSelectedSlot] = useState(0);
@@ -16,15 +17,9 @@ export const PixelUiWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandal
   ];
 
   return (
-    <div className="relative min-h-screen w-full bg-[#2C1D11] text-[#FDF6E2] font-mono selection:bg-[#E67E22] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3 py-1 bg-[#E67E22] text-black text-[10px] uppercase font-black border-2 border-black shadow-[2px_2px_0px_#000]"
-        >
-          ← APPOSITORY // PIXEL-RPG
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#2C1D11] text-[#FDF6E2] font-mono selection:bg-[#E67E22] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="pixel-ui" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-3xl mx-auto space-y-6">
         {/* Pixel Art Dialogue Window */}
@@ -77,12 +72,9 @@ export const PixelUiWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandal
             <p className="text-[#BCAAA4]">{inventory[selectedSlot].desc}</p>
           </div>
         </div>
-
-        <footer className="border-t-2 border-[#5D4037] pt-3 flex justify-between text-xs text-[#8D6E63]">
-          <span>BIT-DEPTH: 16-BIT COLOR PALETTE</span>
-          <span>PRESS [SPACEBAR] TO ADVANCE DIALOGUE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="pixel-ui" footerNote={"BIT-DEPTH: 16-BIT COLOR PALETTE PRESS [SPACEBAR] TO ADVANCE DIALOGUE"} />
     </div>
   );
 };

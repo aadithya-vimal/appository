@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Terminal, BookOpen, Code } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const UnixWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [selectedMan, setSelectedMan] = useState("fork");
@@ -29,15 +30,9 @@ export const UnixWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone
   const cur = pages[selectedMan];
 
   return (
-    <div className="relative min-h-screen w-full bg-[#181614] text-[#E8E2D8] font-mono selection:bg-[#E8E2D8] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#E8E2D8] text-black text-[10px] uppercase tracking-[0.2em] font-bold hover:bg-neutral-300 transition-all shadow-md"
-        >
-          ← APPOSITORY // UNIX-MAN
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#181614] text-[#E8E2D8] font-mono selection:bg-[#E8E2D8] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="unix" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-3xl mx-auto space-y-10">
         {/* Man page header */}
@@ -88,13 +83,9 @@ export const UnixWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone
             <p className="pl-6 text-xs text-neutral-300 leading-relaxed max-w-xl">{cur.ret}</p>
           </div>
         </div>
-
-        <footer className="border-t border-[#E8E2D8]/30 pt-4 flex justify-between text-xs text-neutral-500">
-          <span>Bell Laboratories</span>
-          <span>Seventh Edition UNIX</span>
-          <span>1979-05-18</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="unix" footerNote={"Bell Laboratories Seventh Edition UNIX 1979-05-18"} />
     </div>
   );
 };

@@ -12,7 +12,8 @@ import {
   Heart, 
   ChevronRight
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ParisianProps {
   isStandalone?: boolean;
 }
@@ -23,9 +24,11 @@ export const HaussmannianAtelierParisianBoutiqueWebsite: React.FC<ParisianProps>
   const [activeAtelier, setActiveAtelier] = useState<"vendome" | "montaigne" | "marais">("vendome");
 
   return (
-    <div className={`min-h-screen bg-[#fcfaf7] text-[#241f1c] font-serif selection:bg-[#c9a227] selection:text-black ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#fcfaf7] text-[#241f1c] font-serif selection:bg-[#c9a227] selection:text-black ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="parisian" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Parisian Header */}
-      <header className="border-b border-[#e5dfd5] bg-[#fcfaf7]/90 backdrop-blur px-8 py-6 sticky top-0 z-50">
+      <header className="border-b border-[#e5dfd5] bg-[#fcfaf7]/90 backdrop-blur px-8 py-6 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-full bg-[#c9a227] text-black flex items-center justify-center font-bold">
@@ -106,6 +109,8 @@ export const HaussmannianAtelierParisianBoutiqueWebsite: React.FC<ParisianProps>
           </aside>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="parisian" />
     </div>
   );
 };

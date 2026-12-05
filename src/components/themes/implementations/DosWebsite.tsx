@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Terminal, Folder, FileText } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const DosWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
@@ -16,15 +17,9 @@ export const DosWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone 
   ];
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0000AA] text-[#FFFFFF] font-mono selection:bg-[#00AAAA] selection:text-black overflow-x-hidden text-left p-2 sm:p-6 text-xs leading-none">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-2 left-2 z-50 px-2 py-0.5 bg-[#00AAAA] text-black text-[10px] uppercase font-bold border border-white"
-        >
-          ← APPOSITORY // MS-DOS
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0000AA] text-[#FFFFFF] font-mono selection:bg-[#00AAAA] selection:text-black overflow-x-clip text-left text-xs leading-none">
+      <ThemeNavbar slug="dos" isStandalone={isStandalone} />
+      <div id="hero" className="p-2 sm:p-6">
 
       <div className="max-w-4xl mx-auto space-y-4">
         {/* DOS Header */}
@@ -82,6 +77,8 @@ export const DosWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone 
           <span><span className="text-white">10</span>Quit</span>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="dos" />
     </div>
   );
 };

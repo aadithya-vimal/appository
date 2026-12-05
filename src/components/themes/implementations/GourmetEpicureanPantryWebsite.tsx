@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Sparkles, Award, ShieldCheck, MapPin, Package, Star, ShoppingBag } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface GourmetDelicacy {
   name: string;
   origin: string;
@@ -25,13 +26,15 @@ export const GourmetEpicureanPantryWebsite: React.FC<{ isStandalone?: boolean }>
   const [selectedItem, setSelectedItem] = useState<GourmetDelicacy>(DELICACIES[0]);
 
   return (
-    <div className="min-h-screen bg-[#0c0a08] text-[#f4eee6] font-serif selection:bg-[#d4af37] selection:text-black">
+    <div className="relative min-h-screen bg-[#0c0a08] text-[#f4eee6] font-serif selection:bg-[#d4af37] selection:text-black overflow-x-clip">
+      <ThemeNavbar slug="gourmet" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Gold Ribbon */}
-      <header className="sticky top-0 z-50 bg-[#16120e]/95 backdrop-blur border-b border-[#30261c] px-8 py-4 font-sans">
+      <header className=" bg-[#16120e]/95 backdrop-blur border-b border-[#30261c] px-8 py-4 font-sans">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded bg-[#241c14] hover:bg-[#33271c] text-[#d4af37] text-xs font-semibold border border-[#453423] transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -111,6 +114,8 @@ export const GourmetEpicureanPantryWebsite: React.FC<{ isStandalone?: boolean }>
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="gourmet" />
     </div>
   );
 };

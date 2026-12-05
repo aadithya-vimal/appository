@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Video, MessageSquare, ThumbsUp, HelpCircle, Users, CheckCircle, Presentation, ChevronRight, ChevronLeft } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface AudienceQuestion {
   id: number;
   student: string;
@@ -30,13 +31,15 @@ export const UniversityAuditoriumLectureHallWebsite: React.FC<{ isStandalone?: b
   };
 
   return (
-    <div className="min-h-screen bg-[#0d1117] text-slate-200 font-sans selection:bg-indigo-500 selection:text-white text-xs">
+    <div className="relative min-h-screen bg-[#0d1117] text-slate-200 font-sans selection:bg-indigo-500 selection:text-white text-xs overflow-x-clip">
+      <ThemeNavbar slug="lecture" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Header */}
-      <header className="sticky top-0 z-50 bg-[#161b22] border-b border-slate-800 px-6 py-3">
+      <header className=" bg-[#161b22] border-b border-slate-800 px-6 py-3">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1 rounded bg-slate-800 hover:bg-slate-700 text-indigo-400 font-semibold border border-slate-700 transition-colors"
             >
               <ArrowLeft size={13} /> Back
@@ -145,6 +148,8 @@ export const UniversityAuditoriumLectureHallWebsite: React.FC<{ isStandalone?: b
           </div>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="lecture" />
     </div>
   );
 };

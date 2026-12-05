@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Flame, Sparkles, Heart } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const CreamPastryAtelierWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF5E8] text-[#3D2C1E] font-serif selection:bg-[#E5B574] selection:text-[#3D2C1E] overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#3D2C1E] text-[#FAF5E8] text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-[#B45309] transition-all shadow-md"
-        >
-          ← APPOSITORY // CRÈME-BRÛLÉE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF5E8] text-[#3D2C1E] font-serif selection:bg-[#E5B574] selection:text-[#3D2C1E] overflow-x-clip text-left">
+      <ThemeNavbar slug="cream" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       <div className="max-w-4xl mx-auto space-y-16">
         <header className="border border-[#E2D2B8] rounded-[36px] bg-white/90 p-8 sm:p-14 space-y-6 shadow-sm">
@@ -65,12 +60,9 @@ export const CreamPastryAtelierWebsite: React.FC<{ isStandalone?: boolean }> = (
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#E2D2B8] pt-6 flex flex-wrap justify-between text-xs font-sans text-neutral-400 uppercase tracking-widest font-bold">
-          <span>NORMANDY FARM DIRECT HEAVY CREAM 48% BUTTERFAT</span>
-          <span>SERVED AT ROOM TEMPERATURE // CRACK WITH CONFIDENCE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="cream" footerNote={"NORMANDY FARM DIRECT HEAVY CREAM 48% BUTTERFAT SERVED AT ROOM TEMPERATURE // CRACK WITH CONFIDENCE"} />
     </div>
   );
 };

@@ -2,7 +2,8 @@
 
 import React from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface InternationalTypographicStyle2WebsiteProps {
   isStandalone?: boolean;
 }
@@ -56,15 +57,9 @@ export const InternationalTypographicStyle2Website: React.FC<InternationalTypogr
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#000000] font-sans selection:bg-[#FF3333] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#FF3333] text-white text-[10px] font-mono uppercase tracking-[0.2em] font-bold hover:bg-black transition-all shadow-md"
-        >
-          ← APPOSITORY // GERSTNER-PROGRAMM
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#000000] font-sans selection:bg-[#FF3333] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="international-typographic-style-2" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       <div className="max-w-5xl mx-auto pt-12">
         <div className="border-2 border-black">
@@ -136,12 +131,9 @@ export const InternationalTypographicStyle2Website: React.FC<InternationalTypogr
             ))}
           </ol>
         </div>
-
-        <footer className="border-t-2 border-black mt-0 pt-6 flex flex-wrap justify-between gap-2 text-xs font-mono text-neutral-500 uppercase tracking-widest font-bold">
-          <span>DIE NEUE GRAPHIK // THE NEW GRAPHIC DESIGN</span>
-          <span>MAX BILL, RICHARD PAUL LOHSE, KARL GERSTNER</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="international-typographic-style-2" footerNote={"DIE NEUE GRAPHIK // THE NEW GRAPHIC DESIGN MAX BILL, RICHARD PAUL LOHSE, KARL GERSTNER"} />
     </div>
   );
 };

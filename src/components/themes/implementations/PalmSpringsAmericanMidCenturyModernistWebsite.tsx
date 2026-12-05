@@ -12,7 +12,8 @@ import {
   RotateCw,
   Home
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface AmericanMidCenturyProps {
   isStandalone?: boolean;
 }
@@ -23,9 +24,11 @@ export const PalmSpringsAmericanMidCenturyModernistWebsite: React.FC<AmericanMid
   const [selectedEstate, setSelectedEstate] = useState<"kaufmann" | "frey" | "twin-palms">("kaufmann");
 
   return (
-    <div className={`min-h-screen bg-[#f7eedf] text-[#2c221e] font-sans selection:bg-[#e07a5f] selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#f7eedf] text-[#2c221e] font-sans selection:bg-[#e07a5f] selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="american-mid-century" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Header */}
-      <header className="border-b-2 border-[#2c221e] bg-[#f7eedf] px-8 py-6 sticky top-0 z-50">
+      <header className="border-b-2 border-[#2c221e] bg-[#f7eedf] px-8 py-6 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-lg bg-[#e07a5f] text-white flex items-center justify-center font-bold">
@@ -106,6 +109,8 @@ export const PalmSpringsAmericanMidCenturyModernistWebsite: React.FC<AmericanMid
           </aside>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="american-mid-century" />
     </div>
   );
 };

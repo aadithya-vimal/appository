@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Play, Music, Film, Sparkles, Volume2, RotateCcw } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const VintageToonRubberhoseAnimationWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
@@ -19,16 +20,18 @@ export const VintageToonRubberhoseAnimationWebsite: React.FC<{ isStandalone?: bo
   ];
 
   return (
-    <div className="min-h-screen bg-[#FDF8E4] text-[#111111] font-mono selection:bg-[#111111] selection:text-[#FDF8E4] relative overflow-hidden">
+    <div className="min-h-screen bg-[#FDF8E4] text-[#111111] font-mono selection:bg-[#111111] selection:text-[#FDF8E4] relative overflow-x-clip">
+      <ThemeNavbar slug="cartoon" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Vintage CRT & Vignette Overlay */}
-      <div className="pointer-events-none fixed inset-0 shadow-[inset_0_0_120px_rgba(0,0,0,0.3)] z-40" />
+      <div className="pointer-events-none absolute inset-0 shadow-[inset_0_0_120px_rgba(0,0,0,0.3)] z-40" />
 
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-[#FDF8E4]/95 border-b-4 border-[#111111] px-6 py-4 shadow-md">
+      <header className=" bg-[#FDF8E4]/95 border-b-4 border-[#111111] px-6 py-4 shadow-md">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#111111] text-[#FDF8E4] font-black text-xs hover:scale-105 active:scale-95 transition-all shadow-[3px_3px_0_#d97706]"
             >
               <ArrowLeft size={14} /> Back
@@ -134,9 +137,8 @@ export const VintageToonRubberhoseAnimationWebsite: React.FC<{ isStandalone?: bo
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t-4 border-[#111111] bg-[#111111] text-[#FDF8E4] py-8 px-6 text-center text-xs font-black">
-        <p>THAT'S ALL FOLKS! • Rubberhose Animation Archive • Theme: Cartoon</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="cartoon" footerNote={"THAT'S ALL FOLKS! • Rubberhose Animation Archive • Theme: Cartoon"} />
     </div>
   );
 };

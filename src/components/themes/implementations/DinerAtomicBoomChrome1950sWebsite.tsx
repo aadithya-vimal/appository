@@ -1,12 +1,15 @@
 import React, { useState } from 'react';
 import { Sparkles, Zap, Flame, Coffee, Music, Tv, Disc, Award } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const DinerAtomicBoomChrome1950sWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [jukeboxSong, setJukeboxSong] = useState('Rock Around the Clock');
   const [selectedMilkshake, setSelectedMilkshake] = useState('Classic Strawberry Malt');
 
   return (
-    <div className={`min-h-screen bg-[#FFE6EC] text-[#2C2034] font-sans selection:bg-[#E91E63] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#FFE6EC] text-[#2C2034] font-sans selection:bg-[#E91E63] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="1950s" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Chrome & Neon Header */}
       <header className="relative bg-gradient-to-r from-[#00C2CB] via-[#E91E63] to-[#FFD54F] p-1 border-b-4 border-[#1E1E24]">
         <div className="bg-[#1E1E24] text-white px-6 py-6 md:py-10">
@@ -135,12 +138,8 @@ export const DinerAtomicBoomChrome1950sWebsite: React.FC<{ isStandalone?: boolea
       </main>
 
       {/* Footer */}
-      <footer className="border-t-4 border-[#1E1E24] bg-white py-8 text-center text-xs font-bold text-gray-600">
-        <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-3">
-          <span>&copy; 1955 Starlite Motors &amp; Diner Corporation &bull; All Rights Reserved</span>
-          <span className="text-[#E91E63] font-black uppercase tracking-wider">★ Cruising Down the Highway of Progress ★</span>
-        </div>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="1950s" footerNote={"© 1955 Starlite Motors & Diner Corporation · All Rights Reserved ★ Cruising Down the Highway of Progress ★"} />
     </div>
   );
 };

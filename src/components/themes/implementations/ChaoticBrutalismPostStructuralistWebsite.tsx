@@ -10,7 +10,8 @@ import {
   ArrowUpRight,
   Maximize2
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ChaoticBrutalismProps {
   isStandalone?: boolean;
 }
@@ -19,7 +20,9 @@ export const ChaoticBrutalismPostStructuralistWebsite: React.FC<ChaoticBrutalism
   isStandalone = true,
 }) => {
   return (
-    <div className={`min-h-screen bg-[#1c1c1c] text-neutral-100 font-mono select-none antialiased ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#1c1c1c] text-neutral-100 font-mono select-none antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="chaotic-brutalism" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Brutalist Masthead */}
       <header className="border-b-4 border-neutral-100 bg-black p-4 flex justify-between items-center">
         <div className="flex items-center space-x-3">
@@ -94,9 +97,8 @@ export const ChaoticBrutalismPostStructuralistWebsite: React.FC<ChaoticBrutalism
       </main>
 
       {/* Footer */}
-      <footer className="border-t-4 border-neutral-100 bg-black py-8 px-6 mt-16 text-center text-xs font-black text-neutral-500">
-        <p>© 2026 BRUTAL.ARCH MONOLITH // ALL CONCRETE TECTONICS REGISTERED</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="chaotic-brutalism" footerNote={"© 2026 BRUTAL.ARCH MONOLITH // ALL CONCRETE TECTONICS REGISTERED"} />
     </div>
   );
 };

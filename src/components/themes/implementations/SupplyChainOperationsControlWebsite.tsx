@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Truck, Package, Anchor, AlertTriangle, CheckCircle2, TrendingUp, RefreshCw } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface LogisticsShipment {
   id: string;
   trackingCode: string;
@@ -30,13 +31,15 @@ export const SupplyChainOperationsControlWebsite: React.FC<{ isStandalone?: bool
     activeStatus === 'All' ? SHIPMENTS : SHIPMENTS.filter(s => s.status === activeStatus);
 
   return (
-    <div className="min-h-screen bg-[#0B0F14] text-slate-200 font-sans selection:bg-amber-500 selection:text-black text-xs">
+    <div className="relative min-h-screen bg-[#0B0F14] text-slate-200 font-sans selection:bg-amber-500 selection:text-black text-xs overflow-x-clip">
+      <ThemeNavbar slug="operations" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Operations Header */}
-      <header className="sticky top-0 z-50 bg-[#0F141B] border-b border-slate-800 px-6 py-3">
+      <header className=" bg-[#0F141B] border-b border-slate-800 px-6 py-3">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1 rounded bg-slate-800 hover:bg-slate-700 text-amber-400 font-bold border border-amber-500/20 transition-colors"
             >
               <ArrowLeft size={13} /> Back
@@ -152,9 +155,8 @@ export const SupplyChainOperationsControlWebsite: React.FC<{ isStandalone?: bool
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-slate-800 py-6 px-6 text-center text-slate-500 font-mono">
-        <p>Global Logistics Operations Control Tower • Port Maritime Protocol • Theme: Operations</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="operations" footerNote={"Global Logistics Operations Control Tower • Port Maritime Protocol • Theme: Operations"} />
     </div>
   );
 };

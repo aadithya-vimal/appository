@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Crown, Heart, Flame } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const CampWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#1F001A] text-[#FFE5F7] font-serif selection:bg-[#FF007F] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#FF007F] text-white text-[10px] font-sans uppercase tracking-[0.2em] font-black hover:bg-white hover:text-black transition-all shadow-[0_0_20px_rgba(255,0,127,0.7)]"
-        >
-          ← APPOSITORY // CAMP-EXTRAVAGANZA
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#1F001A] text-[#FFE5F7] font-serif selection:bg-[#FF007F] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="camp" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Theatrical feather boa glow */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -70,12 +65,9 @@ export const CampWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-[#FF007F]/40 pt-4 flex flex-wrap justify-between text-xs font-sans text-[#FFE500] uppercase tracking-widest font-black">
-          <span>THE WORLD IS A STAGE · LIFE IS A COSTUME PARTY</span>
-          <span>DEDICATED TO OSCAR WILDE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="camp" footerNote={"THE WORLD IS A STAGE · LIFE IS A COSTUME PARTY DEDICATED TO OSCAR WILDE"} />
     </div>
   );
 };

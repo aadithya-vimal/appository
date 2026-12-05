@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Scale, BookOpen, ShieldAlert, FileText, CheckCircle, Award } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface PrecedentCase {
   id: string;
   citation: string;
@@ -48,13 +49,15 @@ export const AppellateJurisLawChambersWebsite: React.FC<{ isStandalone?: boolean
   const activeCase = PRECEDENTS[selectedCaseIndex];
 
   return (
-    <div className="min-h-screen bg-[#111317] text-stone-200 font-serif selection:bg-[#B8860B] selection:text-black">
+    <div className="relative min-h-screen bg-[#111317] text-stone-200 font-serif selection:bg-[#B8860B] selection:text-black overflow-x-clip">
+      <ThemeNavbar slug="legal" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-[#16191F]/95 backdrop-blur-md border-b border-stone-800 px-6 py-4 font-sans">
+      <header className=" bg-[#16191F]/95 backdrop-blur-md border-b border-stone-800 px-6 py-4 font-sans">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded bg-stone-800 hover:bg-stone-700 text-amber-400 font-semibold text-xs border border-amber-500/20 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -125,9 +128,8 @@ export const AppellateJurisLawChambersWebsite: React.FC<{ isStandalone?: boolean
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-stone-800 py-8 px-6 text-center text-xs text-stone-500 font-sans">
-        <p>© 2026 Sterling & Vance Chambers • Regulated by the Bar Standards Board • Theme: Legal</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="legal" footerNote={"© 2026 Sterling & Vance Chambers • Regulated by the Bar Standards Board • Theme: Legal"} />
     </div>
   );
 };

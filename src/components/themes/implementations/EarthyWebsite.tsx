@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Flame, Sparkles, Compass } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const EarthyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F5EBE0] text-[#43281C] font-serif selection:bg-[#C2410C] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#C2410C] text-white text-[10px] font-sans uppercase tracking-[0.2em] font-bold hover:bg-[#43281C] transition-all shadow-md"
-        >
-          ← APPOSITORY // EARTHEN-CLAY
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F5EBE0] text-[#43281C] font-serif selection:bg-[#C2410C] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="earthy" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Raw clay pottery studio background */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -66,12 +61,9 @@ export const EarthyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalo
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#DDBEA9] pt-4 flex flex-wrap justify-between text-xs font-sans text-[#99582A] uppercase tracking-widest font-bold">
-          <span>MINED FROM NATURAL CLAY BEDS</span>
-          <span>PERFECT IMPERFECTIONS · WABI-SABI HONESTY</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="earthy" footerNote={"MINED FROM NATURAL CLAY BEDS PERFECT IMPERFECTIONS · WABI-SABI HONESTY"} />
     </div>
   );
 };

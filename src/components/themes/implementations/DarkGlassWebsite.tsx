@@ -3,24 +3,19 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Layers, Sparkles, Compass, Shield } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const DarkGlassWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#05070B] text-[#EDEAF5] font-sans selection:bg-white/20 selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-xl border border-white/20 text-white text-[10px] uppercase tracking-[0.2em] font-medium hover:bg-white hover:text-black transition-all shadow-lg"
-        >
-          ← APPOSITORY // SMOKED-GLASS
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#05070B] text-[#EDEAF5] font-sans selection:bg-white/20 selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="dark-glass" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Floating luminous dark glass orbs */}
-      <div className="fixed top-1/4 left-1/3 w-96 h-96 rounded-full bg-cyan-900/15 blur-[120px] pointer-events-none" />
-      <div className="fixed bottom-1/4 right-1/3 w-96 h-96 rounded-full bg-purple-900/15 blur-[120px] pointer-events-none" />
+      <div className="absolute top-1/4 left-1/3 w-96 h-96 rounded-full bg-cyan-900/15 blur-[120px] pointer-events-none" />
+      <div className="absolute bottom-1/4 right-1/3 w-96 h-96 rounded-full bg-purple-900/15 blur-[120px] pointer-events-none" />
 
       <div className="relative z-10 max-w-4xl mx-auto space-y-16">
         <header className="border border-white/10 rounded-[36px] bg-white/[0.03] backdrop-blur-2xl p-8 sm:p-14 space-y-6 shadow-[0_20px_50px_rgba(0,0,0,0.8)]">
@@ -69,12 +64,9 @@ export const DarkGlassWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStand
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-white/10 pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-medium">
-          <span>SPATIAL COMPUTING DIEGETIC MATERIAL PALETTE</span>
-          <span>HARDWARE ACCELERATED BACKDROP-FILTER: BLUR(24PX)</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="dark-glass" footerNote={"SPATIAL COMPUTING DIEGETIC MATERIAL PALETTE HARDWARE ACCELERATED BACKDROP-FILTER: BLUR(24PX)"} />
     </div>
   );
 };

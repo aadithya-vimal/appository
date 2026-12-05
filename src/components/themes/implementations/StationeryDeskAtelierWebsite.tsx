@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Mail, Sparkles, Feather, Bookmark } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const StationeryDeskAtelierWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF5F2] text-[#29221E] font-serif selection:bg-[#E8D4C8] selection:text-[#29221E] overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#1E3A2F] text-white text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-[#D4AF37] hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // BOND-STREET-STATIONERY
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF5F2] text-[#29221E] font-serif selection:bg-[#E8D4C8] selection:text-[#29221E] overflow-x-clip text-left">
+      <ThemeNavbar slug="stationery" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Desk blotter layout */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const StationeryDeskAtelierWebsite: React.FC<{ isStandalone?: boolean }> 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#E5DCD6] pt-6 flex flex-wrap justify-between text-xs font-sans text-neutral-400 uppercase tracking-widest font-bold">
-          <span>BY APPOINTMENT TO THE ROYAL HOUSEHOLDS OF GREAT BRITAIN</span>
-          <span>STATIONERY IS THE COURTESY OF CIVILIZATION</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="stationery" footerNote={"BY APPOINTMENT TO THE ROYAL HOUSEHOLDS OF GREAT BRITAIN STATIONERY IS THE COURTESY OF CIVILIZATION"} />
     </div>
   );
 };

@@ -29,8 +29,8 @@ export const GlassHero: React.FC<GlassHeroProps> = ({ onLaunchDemo }) => {
   return (
     <section
       id="hero"
-      className={`relative mx-auto text-center w-full max-w-7xl overflow-x-hidden ${
-        isMobileView ? "pt-24 px-4" : "pt-32 sm:pt-40 px-4 sm:px-6"
+      className={`relative mx-auto text-center w-full max-w-7xl overflow-x-clip ${
+        isMobileView ? "pt-6 px-4" : "pt-8 sm:pt-14 px-4 sm:px-6"
       }`}
     >
       {/* Translucent pill badge */}

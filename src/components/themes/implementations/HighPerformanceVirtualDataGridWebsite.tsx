@@ -12,7 +12,8 @@ import {
   Sparkles,
   Sliders
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface DataGridProps {
   isStandalone?: boolean;
 }
@@ -45,7 +46,9 @@ export const HighPerformanceVirtualDataGridWebsite: React.FC<DataGridProps> = ({
   );
 
   return (
-    <div className={`min-h-screen bg-[#090b10] text-slate-100 font-mono select-none antialiased ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#090b10] text-slate-100 font-mono select-none antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="data-grid-2" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Data Grid Header */}
       <header className="border-b border-slate-800 bg-[#101420] px-6 py-3 flex items-center justify-between">
         <div className="flex items-center space-x-3">
@@ -121,9 +124,8 @@ export const HighPerformanceVirtualDataGridWebsite: React.FC<DataGridProps> = ({
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-slate-800 py-6 px-6 mt-12 text-center text-xs font-mono text-slate-500">
-        <p>© 2026 VIRTUAL.GRID FINANCIAL ENGINE // 120HZ COMPUTE SHADER BUFFERED</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="data-grid-2" footerNote={"© 2026 VIRTUAL.GRID FINANCIAL ENGINE // 120HZ COMPUTE SHADER BUFFERED"} />
     </div>
   );
 };

@@ -15,7 +15,8 @@ import {
   Sparkles,
   BookOpen
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface InkblotPlate {
   id: string;
   plateNumber: string;
@@ -66,9 +67,11 @@ export const RorschachPsychologicalProjectionMatrixWebsite: React.FC<Psychologic
   const currentPlate = plates.find((p) => p.id === selectedPlateId) || plates[0];
 
   return (
-    <div className={`min-h-screen bg-[#f7f5ee] text-[#1c1a17] font-serif selection:bg-neutral-900 selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#f7f5ee] text-[#1c1a17] font-serif selection:bg-neutral-900 selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="psychological" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Clinical Header */}
-      <header className="border-b-2 border-[#1c1a17] bg-[#f7f5ee] px-6 py-4 sticky top-0 z-50">
+      <header className="border-b-2 border-[#1c1a17] bg-[#f7f5ee] px-6 py-4 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-full bg-black text-white flex items-center justify-center font-mono font-bold text-xs">
@@ -193,6 +196,8 @@ export const RorschachPsychologicalProjectionMatrixWebsite: React.FC<Psychologic
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="psychological" />
     </div>
   );
 };

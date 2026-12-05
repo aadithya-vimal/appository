@@ -9,7 +9,8 @@ import {
   Compass, 
   ArrowUpRight 
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface BrokenGridProps {
   isStandalone?: boolean;
 }
@@ -18,7 +19,9 @@ export const FracturedBrokenGridDeconstructionWebsite: React.FC<BrokenGridProps>
   isStandalone = true,
 }) => {
   return (
-    <div className={`min-h-screen bg-[#0d0e12] text-neutral-100 font-sans antialiased selection:bg-rose-500 selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#0d0e12] text-neutral-100 font-sans antialiased selection:bg-rose-500 selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="broken-grid" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Broken Grid Masthead */}
       <header className="border-b border-neutral-800 bg-[#13151b] px-6 py-4 flex items-center justify-between">
         <div className="flex items-center space-x-3">
@@ -67,9 +70,8 @@ export const FracturedBrokenGridDeconstructionWebsite: React.FC<BrokenGridProps>
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-neutral-800 py-6 px-6 mt-12 text-center text-xs font-mono text-neutral-500">
-        <p>© 2026 DECONSTRUCT ATELIER // NON-EUCLIDEAN SPATIAL EXPERIMENTS</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="broken-grid" footerNote={"© 2026 DECONSTRUCT ATELIER // NON-EUCLIDEAN SPATIAL EXPERIMENTS"} />
     </div>
   );
 };

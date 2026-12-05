@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, HardHat, Music, MessageSquare, Flame } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const Web10Website: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
@@ -21,19 +22,13 @@ export const Web10Website: React.FC<{ isStandalone?: boolean }> = ({
   };
 
   return (
-    <div className="relative min-h-screen w-full bg-[#000033] text-[#FFFF00] font-sans selection:bg-[#FF00FF] selection:text-white overflow-x-hidden text-center p-4 sm:p-8">
+    <div className="relative min-h-screen w-full bg-[#000033] text-[#FFFF00] font-sans selection:bg-[#FF00FF] selection:text-white overflow-x-clip text-center">
+      <ThemeNavbar slug="web-1-0" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-8">
       {/* Tiled Starfield Dot Simulation */}
       <div className="absolute inset-0 bg-[radial-gradient(#FFFFFF_10%,transparent_11%)] bg-[size:24px_24px] pointer-events-none opacity-80" />
 
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3 py-1 bg-[#C0C0C0] text-black font-bold text-xs border-2 border-t-white border-l-white border-r-black border-b-black shadow-md hover:bg-white"
-        >
-          [ &lt;-- BACK TO APPOSITORY ]
-        </a>
-      )}
 
       {/* Main 90s Personal Homepage Table Frame */}
       <div className="max-w-4xl mx-auto bg-black/90 border-4 border-double border-[#00FFFF] p-4 sm:p-8 shadow-[0_0_30px_rgba(0,255,255,0.4)] relative z-10 space-y-6 text-left">
@@ -148,13 +143,9 @@ export const Web10Website: React.FC<{ isStandalone?: boolean }> = ({
         </section>
 
         {/* Footer WebRing Banner */}
-        <footer className="border-t-2 border-dashed border-[#00FFFF] pt-4 text-center space-y-2 text-xs font-mono text-neutral-400">
-          <div className="inline-block p-2 bg-[#000040] border border-[#FFFF00] text-white">
-            [ &lt;&lt; PREV SITE ] · [ CYBER-RING #412 ] · [ NEXT SITE &gt;&gt; ]
-          </div>
-          <div>Last Updated: August 29, 1996 · Best viewed with 28.8k Dial-up Modem</div>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="web-1-0" footerNote={"[ &lt;&lt; PREV SITE ] · [ CYBER-RING #412 ] · [ NEXT SITE &gt;&gt; ] Last Updated: August 29, 1996 · Best viewed with 28.8k Dial-up Modem"} />
     </div>
   );
 };

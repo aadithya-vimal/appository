@@ -3,19 +3,14 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Droplet, ShieldCheck, Heart } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const CosmeticsLuxuryWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF5F3] text-[#2D2423] font-sans selection:bg-[#E8C2B8] selection:text-[#2D2423] overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#2D2423] text-[#FAF5F3] text-[10px] uppercase tracking-[0.25em] hover:bg-[#8F6A60] transition-all shadow-md"
-        >
-          ← APPOSITORY // COSMETICS-LUX
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF5F3] text-[#2D2423] font-sans selection:bg-[#E8C2B8] selection:text-[#2D2423] overflow-x-clip text-left">
+      <ThemeNavbar slug="cosmetics-luxury" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       <div className="max-w-4xl mx-auto space-y-16">
         <header className="border-b border-[#E8D9D4] pb-12 text-center space-y-4">
@@ -69,6 +64,8 @@ export const CosmeticsLuxuryWebsite: React.FC<{ isStandalone?: boolean }> = ({ i
           <span>Dermatologist Approved · Hypoallergenic</span>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="cosmetics-luxury" />
     </div>
   );
 };

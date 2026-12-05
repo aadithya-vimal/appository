@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Globe, Radio, ShieldCheck, Activity, Server } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const NetworkOperationsWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#050811] text-[#E0E8F5] font-mono selection:bg-[#00F5FF] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#00F5FF] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // NOC-COMMAND
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#050811] text-[#E0E8F5] font-mono selection:bg-[#00F5FF] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="network-operations" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       <div className="max-w-4xl mx-auto space-y-8">
         <header className="border border-slate-800 rounded-2xl bg-[#0B1020] p-6 sm:p-8 space-y-3 shadow-xl">
@@ -97,12 +92,9 @@ export const NetworkOperationsWebsite: React.FC<{ isStandalone?: boolean }> = ({
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-800 pt-4 flex flex-wrap justify-between text-xs text-slate-500 uppercase tracking-widest font-bold">
-          <span>ROUTING POLICY: RPKI ROA VALIDATED</span>
-          <span>NOC DUTY ENGINEER: LOGGED ON WATCH</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="network-operations" footerNote={"ROUTING POLICY: RPKI ROA VALIDATED NOC DUTY ENGINEER: LOGGED ON WATCH"} />
     </div>
   );
 };

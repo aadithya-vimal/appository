@@ -3,7 +3,8 @@
 import React from "react";
 import { ArrowUpRight } from "lucide-react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface MinimalismThemeWebsiteProps {
   themeName?: string;
   isStandalone?: boolean;
@@ -16,16 +17,10 @@ export const MinimalismThemeWebsite: React.FC<MinimalismThemeWebsiteProps> = ({
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-white text-black font-sans selection:bg-black selection:text-white overflow-x-hidden text-left p-6 sm:p-16">
+    <div className="relative min-h-screen w-full bg-white text-black font-sans selection:bg-black selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="minimalism" isStandalone={isStandalone} />
+      <div id="hero" className="p-6 sm:p-16">
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-6 left-6 z-50 px-4 py-1.5 bg-black text-white text-xs font-mono uppercase tracking-widest hover:bg-neutral-800 transition-colors"
-        >
-          ← Appository
-        </a>
-      )}
 
       <div className="max-w-4xl mx-auto space-y-24">
         {/* Minimal Header */}
@@ -80,6 +75,8 @@ export const MinimalismThemeWebsite: React.FC<MinimalismThemeWebsiteProps> = ({
           </a>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="minimalism" />
     </div>
   );
 };

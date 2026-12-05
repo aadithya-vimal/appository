@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Atom, Zap, Orbit, Layers } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const QuantumWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#04060E] text-[#DCE8FF] font-mono selection:bg-[#00F5FF] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#00F5FF] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_rgba(0,245,255,0.4)]"
-        >
-          ← APPOSITORY // QUANTUM
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#04060E] text-[#DCE8FF] font-mono selection:bg-[#00F5FF] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="quantum" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Quantum probability cloud backdrop */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_30%,rgba(0,245,255,0.08)_0%,transparent_60%)] pointer-events-none" />
@@ -79,12 +74,9 @@ export const QuantumWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandal
             </div>
           </div>
         </div>
-
-        <footer className="border-t border-cyan-900/30 pt-4 flex flex-wrap justify-between text-xs text-cyan-400/60 uppercase tracking-widest font-bold">
-          <span>SUPERPOSITION PROBABILITY: |ψ⟩ = α|0⟩ + β|1⟩</span>
-          <span>QUANTUM ADVANTAGE: DEMONSTRATED</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="quantum" footerNote={"SUPERPOSITION PROBABILITY: |ψ⟩ = α|0⟩ + β|1⟩ QUANTUM ADVANTAGE: DEMONSTRATED"} />
     </div>
   );
 };

@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sun, Sparkles, Moon, Compass, Eye } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const LuminousRadianceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-gradient-to-b from-[#161233] via-[#0F0A24] to-[#080514] text-[#FAF5FF] font-sans selection:bg-[#F59E0B] selection:text-black overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-[#F59E0B] to-[#EC4899] text-black text-[10px] uppercase tracking-[0.2em] font-bold hover:scale-105 transition-all shadow-[0_0_25px_rgba(245,158,11,0.5)]"
-        >
-          ← APPOSITORY // TURRELL-SKYSPACE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-gradient-to-b from-[#161233] via-[#0F0A24] to-[#080514] text-[#FAF5FF] font-sans selection:bg-[#F59E0B] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="luminous" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Floating perceptual luminous radiance */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -66,12 +61,9 @@ export const LuminousRadianceWebsite: React.FC<{ isStandalone?: boolean }> = ({ 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-purple-900/40 pt-6 flex flex-wrap justify-between text-xs font-mono text-purple-400/50 uppercase tracking-widest font-bold">
-          <span>LIGHT IS NOT THE MEDIUM THAT REVEALS THE WORK // LIGHT IS THE WORK</span>
-          <span>RODEN CRATER VOLCANIC ASH ARCHITECTURE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="luminous" footerNote={"LIGHT IS NOT THE MEDIUM THAT REVEALS THE WORK // LIGHT IS THE WORK RODEN CRATER VOLCANIC ASH ARCHITECTURE"} />
     </div>
   );
 };

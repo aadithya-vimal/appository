@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, ThumbsUp, Tag, Share2 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const Web20ClassicWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [diggCount, setDiggCount] = useState(1428);
 
   return (
-    <div className="relative min-h-screen w-full bg-gradient-to-b from-[#D4ECF9] via-[#EAF4F9] to-[#FFFFFF] text-[#333333] font-sans selection:bg-[#FF8800] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-gradient-to-b from-[#FF9000] to-[#E06000] text-white text-[10px] uppercase tracking-wider font-bold shadow-md hover:brightness-110 border border-[#C04000]"
-        >
-          ← APPOSITORY // WEB2.0
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-gradient-to-b from-[#D4ECF9] via-[#EAF4F9] to-[#FFFFFF] text-[#333333] font-sans selection:bg-[#FF8800] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="web-2-0" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Beta ribbon top-right */}
       <div className="max-w-4xl mx-auto space-y-8 relative">
@@ -83,12 +78,9 @@ export const Web20ClassicWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSt
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#CDE0ED] pt-6 flex flex-wrap justify-between text-xs text-neutral-400">
-          <span>Copyright © 2006 Web 2.0 Era · All Rights Reserved</span>
-          <span>Valid XHTML 1.0 Strict · Valid CSS 2.1</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="web-2-0" footerNote={"Copyright © 2006 Web 2.0 Era · All Rights Reserved Valid XHTML 1.0 Strict · Valid CSS 2.1"} />
     </div>
   );
 };

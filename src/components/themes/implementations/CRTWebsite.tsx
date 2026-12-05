@@ -3,31 +3,18 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Tv, Sliders, Radio } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const CRTWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [colorPhosphor, setColorPhosphor] = useState<"amber" | "green">("amber");
 
   return (
     <div
-      className={`relative min-h-screen w-full font-mono overflow-x-hidden text-left p-4 sm:p-10 transition-colors duration-300 ${
-        colorPhosphor === "amber"
-          ? "bg-[#0A0602] text-[#FFB000] selection:bg-[#FFB000] selection:text-black"
-          : "bg-[#020A04] text-[#33FF33] selection:bg-[#33FF33] selection:text-black"
-      }`}
+      className={`relative min-h-screen w-full font-mono overflow-x-clip text-left transition-colors duration-300 ${ colorPhosphor === "amber" ? "bg-[#0A0602] text-[#FFB000] selection:bg-[#FFB000] selection:text-black" : "bg-[#020A04] text-[#33FF33] selection:bg-[#33FF33] selection:text-black" }`}
     >
-      {isStandalone && (
-        <a
-          href="/"
-          className={`fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded text-[10px] uppercase tracking-[0.2em] font-black transition-all shadow-md ${
-            colorPhosphor === "amber"
-              ? "bg-[#FFB000] text-black hover:bg-white"
-              : "bg-[#33FF33] text-black hover:bg-white"
-          }`}
-        >
-          ← APPOSITORY // CRT-MONITOR
-        </a>
-      )}
+      <ThemeNavbar slug="crt" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Simulated CRT Screen Curvature & Vignette */}
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_50%,rgba(0,0,0,0.85)_100%)] pointer-events-none" />
@@ -131,12 +118,9 @@ export const CRTWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-current/20 pt-4 flex flex-wrap justify-between text-xs opacity-60 uppercase tracking-widest font-bold">
-          <span>DEGAUSS CAPACITOR: DISCHARGED &amp; ARMED</span>
-          <span>VIDEO SIGNAL: COMPOSITE NTSC-M 1.0 Vp-p 75Ω</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="crt" footerNote={"DEGAUSS CAPACITOR: DISCHARGED & ARMED VIDEO SIGNAL: COMPOSITE NTSC-M 1.0 Vp-p 75Ω"} />
     </div>
   );
 };

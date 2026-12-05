@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Shield, Zap, Flame, Award } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const LootCollectibleWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [activeTier, setActiveTier] = useState("EXOTIC");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#08090D] text-[#EDEAF5] font-mono selection:bg-[#FF9E00] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#FF9E00] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_rgba(255,158,0,0.6)]"
-        >
-          ← APPOSITORY // GOD-ROLL-LOOT
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#08090D] text-[#EDEAF5] font-mono selection:bg-[#FF9E00] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="loot-collectible" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Radiant golden vertical loot pillar glow */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -85,12 +80,9 @@ export const LootCollectibleWebsite: React.FC<{ isStandalone?: boolean }> = ({ i
             ))}
           </div>
         </div>
-
-        <footer className="border-t border-neutral-800 pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-bold">
-          <span>DESTINY ENGRAM PROTOCOL // POSTMASTER VAULT SYNC</span>
-          <span>DISMANTLE FOR 4 LEGENDARY SHARDS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="loot-collectible" footerNote={"DESTINY ENGRAM PROTOCOL // POSTMASTER VAULT SYNC DISMANTLE FOR 4 LEGENDARY SHARDS"} />
     </div>
   );
 };

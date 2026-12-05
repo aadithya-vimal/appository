@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Landmark, Building2, Shield, DollarSign, ArrowRightLeft, CheckCircle2 } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface TreasuryBalance {
   entity: string;
   jurisdiction: string;
@@ -22,13 +23,15 @@ export const CommercialCorporateTreasuryBankingWebsite: React.FC<{ isStandalone?
   isStandalone = false,
 }) => {
   return (
-    <div className="min-h-screen bg-[#0C1017] text-slate-200 font-sans selection:bg-blue-600 selection:text-white text-xs">
+    <div className="relative min-h-screen bg-[#0C1017] text-slate-200 font-sans selection:bg-blue-600 selection:text-white text-xs overflow-x-clip">
+      <ThemeNavbar slug="banking-2" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-[#101622] border-b border-slate-800 px-6 py-3">
+      <header className=" bg-[#101622] border-b border-slate-800 px-6 py-3">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1 rounded bg-slate-800 hover:bg-slate-700 text-blue-400 font-bold border border-blue-500/20 transition-colors"
             >
               <ArrowLeft size={13} /> Back
@@ -104,9 +107,8 @@ export const CommercialCorporateTreasuryBankingWebsite: React.FC<{ isStandalone?
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-slate-800 py-6 px-6 text-center text-slate-500">
-        <p>Atlas Global Corporate Commercial Bank • Theme: Banking 2</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="banking-2" footerNote={"Atlas Global Corporate Commercial Bank • Theme: Banking 2"} />
     </div>
   );
 };

@@ -10,7 +10,8 @@ import {
   X,
   RotateCcw
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface AntiDesignProps {
   isStandalone?: boolean;
 }
@@ -21,7 +22,9 @@ export const SubversiveAntiDesignCounterCultureWebsite: React.FC<AntiDesignProps
   const [chaosMode, setChaosMode] = useState(false);
 
   return (
-    <div className={`min-h-screen bg-[#ff0055] text-[#00ffcc] font-mono select-none antialiased ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#ff0055] text-[#00ffcc] font-mono select-none antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="anti-design" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Anti-Design Top Bar */}
       <header className="border-b-8 border-black bg-yellow-300 text-black p-4 flex flex-wrap items-center justify-between gap-2 shadow-[8px_8px_0px_#000]">
         <div className="flex items-center space-x-2">
@@ -77,9 +80,8 @@ export const SubversiveAntiDesignCounterCultureWebsite: React.FC<AntiDesignProps
       </main>
 
       {/* Footer */}
-      <footer className="border-t-8 border-black bg-black text-yellow-300 py-8 px-6 text-center text-xs font-black">
-        <p>© 2026 ANTI.DESIGN GUILD // NO COPYRIGHTS RESERVED • COPY FREELY</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="anti-design" footerNote={"© 2026 ANTI.DESIGN GUILD // NO COPYRIGHTS RESERVED • COPY FREELY"} />
     </div>
   );
 };

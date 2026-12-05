@@ -21,7 +21,7 @@ export const GlassmorphismWebsite: React.FC<GlassmorphismWebsiteProps> = ({
   const [activeModal, setActiveModal] = useState<string | null>(null);
 
   return (
-    <div className="relative min-h-screen w-full max-w-full bg-[#070a12] text-white selection:bg-cyan-500/30 selection:text-cyan-200 overflow-x-hidden font-sans isolate">
+    <div className="relative min-h-screen w-full max-w-full bg-[#070a12] text-white selection:bg-cyan-500/30 selection:text-cyan-200 overflow-x-clip font-sans isolate">
       {/* Dynamic Ambient Optical Orbs - Scoped properly to prevent bleed into shell */}
       <div
         className={`${
@@ -36,13 +36,13 @@ export const GlassmorphismWebsite: React.FC<GlassmorphismWebsiteProps> = ({
       </div>
 
       {/* Main Content Tree */}
-      <div className="relative z-10 flex flex-col min-h-screen w-full max-w-full overflow-x-hidden">
+      <div className="relative z-10 flex flex-col min-h-screen w-full max-w-full overflow-x-clip">
         <GlassNavbar
           isStandalone={isStandalone}
           onOpenModal={() => setActiveModal("connect")}
         />
 
-        <main className="flex-grow space-y-20 sm:space-y-32 pb-20 w-full max-w-full overflow-x-hidden">
+        <main className="flex-grow space-y-20 sm:space-y-32 pb-20 w-full max-w-full overflow-x-clip">
           <GlassHero onLaunchDemo={() => setActiveModal("console")} />
           <GlassInteractiveConsole />
           <GlassFeatures />

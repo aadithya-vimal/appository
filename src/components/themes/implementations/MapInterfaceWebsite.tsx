@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Layers, MapPin, Navigation, Compass, ZoomIn, ZoomOut } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface MapInterfaceWebsiteProps {
   isStandalone?: boolean;
 }
@@ -14,15 +15,9 @@ export const MapInterfaceWebsite: React.FC<MapInterfaceWebsiteProps> = ({ isStan
   const [layer, setLayer] = useState<"vector" | "satellite" | "terrain">("vector");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#181D26] text-[#E2E8F0] font-sans selection:bg-[#0EA5E9] selection:text-white overflow-x-hidden text-left p-4 sm:p-8">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-black/80 backdrop-blur-md text-[#38BDF8] border border-slate-700 text-xs font-mono font-bold uppercase tracking-wider hover:bg-white hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // GIS-VIEWER
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#181D26] text-[#E2E8F0] font-sans selection:bg-[#0EA5E9] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="map-interface" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-8">
 
       <div className="max-w-5xl mx-auto space-y-6">
         <header className="p-6 rounded-2xl bg-[#0F131A] border border-slate-700 shadow-xl flex flex-wrap items-center justify-between gap-4">
@@ -71,6 +66,8 @@ export const MapInterfaceWebsite: React.FC<MapInterfaceWebsiteProps> = ({ isStan
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="map-interface" />
     </div>
   );
 };

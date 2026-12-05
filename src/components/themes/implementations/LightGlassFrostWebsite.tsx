@@ -3,24 +3,19 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Layers, Sparkles, Compass, Sun } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const LightGlassFrostWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-gradient-to-br from-[#EEF2F6] via-[#F8FAFC] to-[#E0E7FF] text-[#1E293B] font-sans selection:bg-cyan-100 selection:text-[#0369A1] overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-white/80 backdrop-blur-xl border border-white/40 text-slate-800 text-[10px] uppercase tracking-[0.2em] font-semibold hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // FROSTED-PRISM
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-gradient-to-br from-[#EEF2F6] via-[#F8FAFC] to-[#E0E7FF] text-[#1E293B] font-sans selection:bg-cyan-100 selection:text-[#0369A1] overflow-x-clip text-left">
+      <ThemeNavbar slug="light-glass" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Floating luminous pastel background orbs */}
-      <div className="fixed top-10 right-10 w-96 h-96 rounded-full bg-cyan-200/40 blur-[100px] pointer-events-none" />
-      <div className="fixed bottom-10 left-10 w-96 h-96 rounded-full bg-purple-200/40 blur-[100px] pointer-events-none" />
+      <div className="absolute top-10 right-10 w-96 h-96 rounded-full bg-cyan-200/40 blur-[100px] pointer-events-none" />
+      <div className="absolute bottom-10 left-10 w-96 h-96 rounded-full bg-purple-200/40 blur-[100px] pointer-events-none" />
 
       <div className="relative z-10 max-w-4xl mx-auto space-y-16">
         <header className="border border-white/60 rounded-[36px] bg-white/70 backdrop-blur-2xl p-8 sm:p-14 space-y-6 shadow-[0_20px_50px_rgba(0,0,0,0.06)]">
@@ -69,12 +64,9 @@ export const LightGlassFrostWebsite: React.FC<{ isStandalone?: boolean }> = ({ i
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-white/60 pt-6 flex flex-wrap justify-between text-xs font-mono text-slate-400 uppercase tracking-widest font-bold">
-          <span>APPLE VISIONOS LIGHT APPEARANCE HUMAN INTERFACE GUIDELINES</span>
-          <span>HARDWARE REAL-TIME RAY MARCHED CAUSTICS</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="light-glass" footerNote={"APPLE VISIONOS LIGHT APPEARANCE HUMAN INTERFACE GUIDELINES HARDWARE REAL-TIME RAY MARCHED CAUSTICS"} />
     </div>
   );
 };

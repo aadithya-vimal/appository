@@ -13,7 +13,8 @@ import {
   Bookmark, 
   ChevronRight
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface JapaneseEditorialProps {
   isStandalone?: boolean;
 }
@@ -24,7 +25,9 @@ export const TokyoTypographyJapaneseEditorialMagazineWebsite: React.FC<JapaneseE
   const [activeIssue, setActiveIssue] = useState<string>("ISSUE 42 // TOKYO GRAPHIC CULTURE");
 
   return (
-    <div className={`min-h-screen bg-[#faf8f5] text-[#111111] font-sans selection:bg-rose-600 selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#faf8f5] text-[#111111] font-sans selection:bg-rose-600 selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="japanese-editorial" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Editorial Ribbon */}
       <div className="bg-black text-white px-6 py-1.5 text-xs font-mono tracking-widest flex justify-between uppercase">
         <span>TOKYO DESIGN REVIEW // 東京デザイン批評</span>
@@ -100,6 +103,8 @@ export const TokyoTypographyJapaneseEditorialMagazineWebsite: React.FC<JapaneseE
           </aside>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="japanese-editorial" />
     </div>
   );
 };

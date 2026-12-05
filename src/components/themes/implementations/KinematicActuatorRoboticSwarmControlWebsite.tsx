@@ -1,12 +1,15 @@
 import React, { useState } from 'react';
 import { Bot, Navigation, Target, Activity, Cpu, Sliders, Shield, Zap } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const KinematicActuatorRoboticSwarmControlWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [swarmSize, setSwarmSize] = useState(48);
   const [formation, setFormation] = useState<'perimeter' | 'search' | 'cluster'>('perimeter');
 
   return (
-    <div className={`min-h-screen bg-[#0C0E14] text-[#E5E9F0] font-mono selection:bg-[#EBCB8B] selection:text-black ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#0C0E14] text-[#E5E9F0] font-mono selection:bg-[#EBCB8B] selection:text-black ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="robotic" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
       <header className="border-b border-[#2E3440] bg-[#141824] px-6 py-4 flex justify-between items-center">
         <div className="flex items-center gap-3">
@@ -56,9 +59,8 @@ export const KinematicActuatorRoboticSwarmControlWebsite: React.FC<{ isStandalon
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-[#2E3440] bg-[#141824] py-4 text-center text-xs text-slate-500 font-mono">
-        &copy; 2026 Kinematic Robotics Swarm Control &bull; ROS2 Real-Time Micro-Kernel
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="robotic" footerNote={"© 2026 Kinematic Robotics Swarm Control · ROS2 Real-Time Micro-Kernel"} />
     </div>
   );
 };

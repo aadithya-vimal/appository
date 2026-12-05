@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Terminal, Shield, Cpu, HardDrive } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const UtilityConsoleWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [cmd, setCmd] = useState("ps aux --sort=-%mem");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#050805] text-[#33FF66] font-mono selection:bg-[#33FF66] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#33FF66] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // CONSOLE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#050805] text-[#33FF66] font-mono selection:bg-[#33FF66] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="utility-console" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Phosphor CRT scanlines */}
       <div className="absolute inset-0 bg-[linear-gradient(rgba(18,32,18,0)_50%,rgba(0,0,0,0.5)_50%)] bg-[size:100%_4px] pointer-events-none opacity-40" />
@@ -68,12 +63,9 @@ export const UtilityConsoleWebsite: React.FC<{ isStandalone?: boolean }> = ({ is
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#33FF66]/20 pt-4 flex flex-wrap justify-between text-[11px] text-[#33FF66]/50">
-          <span>SERIAL BAUD: 115200 8N1</span>
-          <span>SSH KEY: ED25519 VERIFIED</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="utility-console" footerNote={"SERIAL BAUD: 115200 8N1 SSH KEY: ED25519 VERIFIED"} />
     </div>
   );
 };

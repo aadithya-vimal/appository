@@ -1,11 +1,14 @@
 import React, { useState } from 'react';
 import { User, Bot, Sparkles, Sliders, Shield, Zap, ArrowRightLeft, Activity } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SymbioticCoPilotHumanAIHybridCockpitWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [autonomyLevel, setAutonomyLevel] = useState(50);
 
   return (
-    <div className={`min-h-screen bg-[#0C0F17] text-[#E5E9F0] font-sans selection:bg-[#4F46E5] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#0C0F17] text-[#E5E9F0] font-sans selection:bg-[#4F46E5] selection:text-white ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="human-ai-hybrid" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
       <header className="border-b border-[#1F2937] bg-[#111827] px-6 py-4 flex justify-between items-center">
         <div className="flex items-center gap-3">
@@ -66,9 +69,8 @@ export const SymbioticCoPilotHumanAIHybridCockpitWebsite: React.FC<{ isStandalon
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-[#1F2937] bg-[#111827] py-4 text-center text-xs text-slate-500 font-mono">
-        &copy; 2026 Human-AI Symbiosis Foundation &bull; Co-Pilot Control Architecture
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="human-ai-hybrid" footerNote={"© 2026 Human-AI Symbiosis Foundation · Co-Pilot Control Architecture"} />
     </div>
   );
 };

@@ -17,7 +17,8 @@ import {
   Smile,
   Star
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface InternetCoreProps {
   isStandalone?: boolean;
 }
@@ -50,11 +51,13 @@ export const InternetCoreNostalgiaCyberspaceWebsite: React.FC<InternetCoreProps>
   };
 
   return (
-    <div className={`min-h-screen bg-[#000033] text-[#00ffcc] font-mono select-none antialiased ${isStandalone ? "" : "p-2"}`} style={{
+    <div className={`relative min-h-screen bg-[#000033] text-[#00ffcc] font-mono select-none antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`} style={{
       backgroundImage: `radial-gradient(#00ffff 1px, transparent 1px), radial-gradient(#ff00ff 1px, transparent 1px)`,
       backgroundSize: "40px 40px",
       backgroundPosition: "0 0, 20px 20px"
     }}>
+      <ThemeNavbar slug="internet-core" isStandalone={isStandalone} />
+      <div id="hero">
       {/* 90s Cyber Banner Header */}
       <header className="bg-gradient-to-r from-[#990099] via-[#000088] to-[#009999] border-b-4 border-yellow-300 p-4 text-center shadow-lg relative">
         <div className="flex items-center justify-between max-w-6xl mx-auto flex-wrap gap-2">
@@ -229,14 +232,8 @@ export const InternetCoreNostalgiaCyberspaceWebsite: React.FC<InternetCoreProps>
       </div>
 
       {/* Webring Footer */}
-      <footer className="border-t-4 border-yellow-300 bg-black py-6 text-center text-xs space-y-2 mt-12">
-        <div className="inline-flex items-center space-x-4 border border-cyan-400 px-4 py-2 bg-neutral-900">
-          <span className="text-yellow-300 font-bold">[ PREVIOUS SITE ]</span>
-          <span className="text-white font-black">★ THE CYBER-NET WEBRING ★</span>
-          <span className="text-yellow-300 font-bold">[ NEXT SITE ]</span>
-        </div>
-        <p className="text-[10px] text-neutral-500">HOMEPAGE HOSTED ON FREE CYBERSPACE SERVERS • ALL RIGHTS RESERVED 2000-2026</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="internet-core" footerNote={"[ PREVIOUS SITE ] ★ THE CYBER-NET WEBRING ★ [ NEXT SITE ] HOMEPAGE HOSTED ON FREE CYBERSPACE SERVERS • ALL RIGHTS RESERVED 2000-2026"} />
     </div>
   );
 };

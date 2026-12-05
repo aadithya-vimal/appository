@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Tv, Sliders, Volume2, RotateCcw } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const CrtRetroWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [channel, setChannel] = useState(3);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0A070E] text-[#E0E7FF] font-mono selection:bg-[#FF0055] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-[#FF0055] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // CRT-TV
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0A070E] text-[#E0E7FF] font-mono selection:bg-[#FF0055] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="crt-retro" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Heavy CRT scanline and vignette */}
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_45%,rgba(0,0,0,0.9)_100%)] pointer-events-none" />
@@ -76,6 +71,8 @@ export const CrtRetroWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStanda
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="crt-retro" />
     </div>
   );
 };

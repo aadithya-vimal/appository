@@ -8,7 +8,8 @@ import {
   Eye, 
   Radio 
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ExtremeTypoProps {
   isStandalone?: boolean;
 }
@@ -17,7 +18,9 @@ export const DavidCarsonExtremeTypographyZineWebsite: React.FC<ExtremeTypoProps>
   isStandalone = true,
 }) => {
   return (
-    <div className={`min-h-screen bg-[#111] text-[#fff] font-sans antialiased selection:bg-[#ff0055] selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#111] text-[#fff] font-sans antialiased selection:bg-[#ff0055] selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="extreme-typography" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Extreme Typography Masthead */}
       <header className="border-b-4 border-white bg-black p-4 flex justify-between items-center">
         <div className="flex items-baseline space-x-2">
@@ -57,9 +60,8 @@ export const DavidCarsonExtremeTypographyZineWebsite: React.FC<ExtremeTypoProps>
       </main>
 
       {/* Footer */}
-      <footer className="border-t-4 border-white bg-black py-8 px-6 text-center text-xs font-mono text-neutral-400">
-        <p>© 2026 EXPERIMENTAL TYPOGRAPHIC COLLECTIVE // NO GRID CONSTRAINTS</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="extreme-typography" footerNote={"© 2026 EXPERIMENTAL TYPOGRAPHIC COLLECTIVE // NO GRID CONSTRAINTS"} />
     </div>
   );
 };

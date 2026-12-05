@@ -2,16 +2,14 @@
 
 import React from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ContemporaryPublishingWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   return (
-    <div className="relative min-h-screen w-full bg-[#F7F5F2] text-[#1A1916] font-sans selection:bg-[#1A1916] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a href="/" className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-black text-white text-xs font-mono uppercase tracking-widest hover:bg-neutral-700 transition-all">
-          ← APPOSITORY // CONTEMP-PUB
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F7F5F2] text-[#1A1916] font-sans selection:bg-[#1A1916] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="contemporary-publishing" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-b-2 border-black pb-6 flex flex-wrap justify-between items-end gap-4">
           <div>
@@ -33,6 +31,8 @@ export const ContemporaryPublishingWebsite: React.FC<{ isStandalone?: boolean }>
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="contemporary-publishing" />
     </div>
   );
 };

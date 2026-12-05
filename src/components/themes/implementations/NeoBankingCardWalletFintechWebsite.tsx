@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, CreditCard, Send, Smartphone, ShieldCheck, ArrowDownLeft, ArrowUpRight, Plus, Sparkles } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface FintechTransaction {
   id: string;
   merchant: string;
@@ -27,13 +28,15 @@ export const NeoBankingCardWalletFintechWebsite: React.FC<{ isStandalone?: boole
   const [cardFrozen, setCardFrozen] = useState(false);
 
   return (
-    <div className="min-h-screen bg-[#F7F9FC] text-slate-900 font-sans selection:bg-indigo-600 selection:text-white text-xs">
+    <div className="relative min-h-screen bg-[#F7F9FC] text-slate-900 font-sans selection:bg-indigo-600 selection:text-white text-xs overflow-x-clip">
+      <ThemeNavbar slug="fintech" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 px-6 py-4 shadow-xs">
+      <header className=" bg-white/95 backdrop-blur-md border-b border-slate-200 px-6 py-4 shadow-xs">
         <div className="max-w-4xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-xs transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -120,9 +123,8 @@ export const NeoBankingCardWalletFintechWebsite: React.FC<{ isStandalone?: boole
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-slate-200 py-6 px-6 text-center text-slate-500">
-        <p>NeoValt Financial Technologies Inc. • FDIC Insured up to $2.5M • Theme: Fintech</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="fintech" footerNote={"NeoValt Financial Technologies Inc. • FDIC Insured up to $2.5M • Theme: Fintech"} />
     </div>
   );
 };

@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Volume2, Sliders, Radio, Disc } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const BrushedMetalAudioWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [volume, setVolume] = useState(-18);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#1A1D24] text-[#E5E7EB] font-mono selection:bg-[#0D9488] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#E5E7EB] text-[#111827] text-[10px] uppercase tracking-[0.2em] font-black hover:bg-[#0D9488] hover:text-white transition-all shadow-md"
-        >
-          ← APPOSITORY // HAIRLINE-ALUMINUM
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#1A1D24] text-[#E5E7EB] font-mono selection:bg-[#0D9488] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="brushed-metal" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Linear hairline brushed aluminum texture */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -77,12 +72,9 @@ export const BrushedMetalAudioWebsite: React.FC<{ isStandalone?: boolean }> = ({
             ))}
           </div>
         </div>
-
-        <footer className="border-t border-slate-700 pt-6 flex flex-wrap justify-between text-xs text-slate-500 uppercase tracking-widest font-bold">
-          <span>TOTAL HARMONIC DISTORTION: 0.002% @ 1KHZ FULL POWER</span>
-          <span>CHASSIS ISOLATION SPIKES FITTED</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="brushed-metal" footerNote={"TOTAL HARMONIC DISTORTION: 0.002% @ 1KHZ FULL POWER CHASSIS ISOLATION SPIKES FITTED"} />
     </div>
   );
 };

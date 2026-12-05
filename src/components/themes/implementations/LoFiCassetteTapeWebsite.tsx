@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Disc, Sparkles, Compass, Volume2, Coffee, CloudRain } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const LoFiCassetteTapeWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F4EFE6] text-[#2C1F16] font-mono selection:bg-[#D97706] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#3D271D] text-[#F4EFE6] text-[10px] uppercase tracking-[0.2em] font-bold hover:bg-[#D97706] transition-all shadow-md"
-        >
-          ← APPOSITORY // TASCAM-4TRACK-LOFI
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F4EFE6] text-[#2C1F16] font-mono selection:bg-[#D97706] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="low-fidelity" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Warm dusty cassette tape layout */}
       <div className="max-w-4xl mx-auto space-y-16">
@@ -78,12 +73,9 @@ export const LoFiCassetteTapeWebsite: React.FC<{ isStandalone?: boolean }> = ({ 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#D6C5B2] pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-bold">
-          <span>TYPE II HIGH BIAS CHROME TAPE // BEATS TO STUDY / RELAX TO</span>
-          <span>CASSETTE A-SIDE PLAYBACK COMPLETE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="low-fidelity" footerNote={"TYPE II HIGH BIAS CHROME TAPE // BEATS TO STUDY / RELAX TO CASSETTE A-SIDE PLAYBACK COMPLETE"} />
     </div>
   );
 };

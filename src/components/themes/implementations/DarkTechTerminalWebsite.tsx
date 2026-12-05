@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Terminal, ShieldAlert, Cpu, Radio, Zap } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const DarkTechTerminalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#05080D] text-[#E0EAF6] font-mono selection:bg-[#22C55E] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#22C55E] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_20px_rgba(34,197,94,0.6)]"
-        >
-          ← APPOSITORY // SOC-THREAT-MATRIX
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#05080D] text-[#E0EAF6] font-mono selection:bg-[#22C55E] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="dark-tech" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-2 border-emerald-500/50 rounded-3xl bg-[#09101A] p-8 sm:p-14 space-y-6 shadow-2xl">
@@ -74,12 +69,9 @@ export const DarkTechTerminalWebsite: React.FC<{ isStandalone?: boolean }> = ({ 
             </div>
           </div>
         </div>
-
-        <footer className="border-t border-emerald-900/40 pt-6 flex flex-wrap justify-between text-xs text-slate-500 uppercase tracking-widest font-bold">
-          <span>CYBER COMMAND DEFENSE SUITE // CRYPTOGRAPHIC CHAIN OF CUSTODY</span>
-          <span>AIR-GAP LINK SECURE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="dark-tech" footerNote={"CYBER COMMAND DEFENSE SUITE // CRYPTOGRAPHIC CHAIN OF CUSTODY AIR-GAP LINK SECURE"} />
     </div>
   );
 };

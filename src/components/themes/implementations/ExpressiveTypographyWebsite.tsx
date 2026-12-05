@@ -2,7 +2,8 @@
 
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ExpressiveTypographyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [hovered, setHovered] = useState<number | null>(null);
@@ -13,12 +14,9 @@ export const ExpressiveTypographyWebsite: React.FC<{ isStandalone?: boolean }> =
     { text: "fragile", size: "text-[20px] sm:text-[28px]", color: "#BBB", transform: "italic" },
   ];
   return (
-    <div className="relative min-h-screen w-full bg-[#F8F5F0] font-sans selection:bg-black selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a href="/" className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-black text-white text-xs uppercase tracking-widest hover:bg-[#FF3366] transition-all z-50">
-          ← APPOSITORY // EXPRESSIVE-TYPE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F8F5F0] font-sans selection:bg-black selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="expressive-typography" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
       <div className="max-w-4xl mx-auto space-y-4 pt-10">
         <span className="text-xs font-mono text-neutral-400 uppercase tracking-widest">EXPRESSIVE TYPOGRAPHY SYSTEM · EMOTIONAL WEIGHT AT SCALE</span>
         <div className="space-y-1">
@@ -40,6 +38,8 @@ export const ExpressiveTypographyWebsite: React.FC<{ isStandalone?: boolean }> =
           Type size, weight, and spacing used as expressive instruments — each letter-form carrying emotional subtext beyond its literal meaning.
         </p>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="expressive-typography" />
     </div>
   );
 };

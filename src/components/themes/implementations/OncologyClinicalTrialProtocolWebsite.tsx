@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Stethoscope, ShieldCheck, Activity, Users, FileCheck, CheckCircle2 } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface PatientCohort {
   cohortName: string;
   enrolledCount: number;
@@ -23,13 +24,15 @@ export const OncologyClinicalTrialProtocolWebsite: React.FC<{ isStandalone?: boo
   isStandalone = false,
 }) => {
   return (
-    <div className="min-h-screen bg-[#F8FAFC] text-slate-900 font-sans selection:bg-teal-600 selection:text-white text-xs">
+    <div className="relative min-h-screen bg-[#F8FAFC] text-slate-900 font-sans selection:bg-teal-600 selection:text-white text-xs overflow-x-clip">
+      <ThemeNavbar slug="clinical" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 px-6 py-4 shadow-xs">
+      <header className=" bg-white/95 backdrop-blur-md border-b border-slate-200 px-6 py-4 shadow-xs">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-xs transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -94,9 +97,8 @@ export const OncologyClinicalTrialProtocolWebsite: React.FC<{ isStandalone?: boo
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-slate-200 bg-white py-8 px-6 text-center text-xs text-slate-500">
-        <p>Global Clinical Research Organization • ICH-GCP Certified • Theme: Clinical</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="clinical" footerNote={"Global Clinical Research Organization • ICH-GCP Certified • Theme: Clinical"} />
     </div>
   );
 };

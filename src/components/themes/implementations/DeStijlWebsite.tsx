@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { ArrowUpRight, Grid, Compass, RefreshCw } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const DeStijlWebsite: React.FC<{ isStandalone?: boolean }> = ({
   isStandalone = false,
 }) => {
@@ -12,16 +13,10 @@ export const DeStijlWebsite: React.FC<{ isStandalone?: boolean }> = ({
   const [interactiveBlock, setInteractiveBlock] = useState<string>("red");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F5F3ED] text-[#111111] font-sans selection:bg-[#FFDD00] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
+    <div className="relative min-h-screen w-full bg-[#F5F3ED] text-[#111111] font-sans selection:bg-[#FFDD00] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="de-stijl" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-4 py-2 bg-white border-4 border-black font-black text-xs uppercase tracking-widest hover:bg-[#FFDD00] transition-colors shadow-[4px_4px_0px_#000]"
-        >
-          ← APPOSITORY
-        </a>
-      )}
 
       {/* Main Mondrian Orthogonal Frame */}
       <div className="max-w-6xl mx-auto border-8 border-black bg-white shadow-[12px_12px_0px_#000] relative">
@@ -136,6 +131,8 @@ export const DeStijlWebsite: React.FC<{ isStandalone?: boolean }> = ({
           </div>
         </section>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="de-stijl" />
     </div>
   );
 };

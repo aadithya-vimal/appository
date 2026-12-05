@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Terminal, AlertCircle, RefreshCw, Layers, Shield } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface TerminalCommand {
   cmd: string;
   desc: string;
@@ -28,13 +29,15 @@ export const AmberAmberOrangeMarketTerminalWebsite: React.FC<{ isStandalone?: bo
   const selectedSpec = COMMANDS.find(c => c.cmd === activeCommand) || COMMANDS[0];
 
   return (
-    <div className="min-h-screen bg-black text-[#FF9900] font-mono selection:bg-[#FF9900] selection:text-black text-xs leading-none">
+    <div className="relative min-h-screen bg-black text-[#FF9900] font-mono selection:bg-[#FF9900] selection:text-black text-xs leading-none overflow-x-clip">
+      <ThemeNavbar slug="bloomberg-style" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Bloomberg Amber Header Bar */}
-      <header className="sticky top-0 z-50 bg-black border-b-2 border-[#FF9900] px-4 py-2">
+      <header className=" bg-black border-b-2 border-[#FF9900] px-4 py-2">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-3">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-1.5 px-2.5 py-1 bg-[#FF9900] text-black font-bold text-xs hover:bg-[#FFB84D] transition-colors"
             >
               <ArrowLeft size={12} /> <span className="font-black">ESC</span>
@@ -120,9 +123,8 @@ export const AmberAmberOrangeMarketTerminalWebsite: React.FC<{ isStandalone?: bo
       </main>
 
       {/* Terminal Footer */}
-      <footer className="mt-16 border-t-2 border-[#FF9900] bg-black py-4 px-4 text-center text-[10px] text-[#885500]">
-        <p>BLOOMBERG, BLOOMBERG PROFESSIONAL ARE TRADEMARKS • Theme: Bloomberg-Style</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="bloomberg-style" footerNote={"BLOOMBERG, BLOOMBERG PROFESSIONAL ARE TRADEMARKS • Theme: Bloomberg-Style"} />
     </div>
   );
 };

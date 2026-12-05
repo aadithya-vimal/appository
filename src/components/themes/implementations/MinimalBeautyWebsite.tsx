@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Check, Sparkles } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MinimalBeautyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#111827] font-sans selection:bg-black selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-black text-white text-[10px] font-mono uppercase tracking-[0.25em] font-bold hover:bg-neutral-800 transition-all shadow-sm"
-        >
-          ← APPOSITORY // SKIP-CARE-MINIMAL
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FFFFFF] text-[#111827] font-sans selection:bg-black selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="minimal-beauty" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       <div className="max-w-3xl mx-auto space-y-16">
         <header className="space-y-6 pt-10 border-b border-neutral-200 pb-12">
@@ -64,12 +59,9 @@ export const MinimalBeautyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isS
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-neutral-200 pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-400 uppercase tracking-widest">
-          <span>TRANSPARENT INCI DECLARATION · NO HIDDEN FRAGRANCES</span>
-          <span>RECYCLABLE MONO-MATERIAL ALUMINUM TUBES</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="minimal-beauty" footerNote={"TRANSPARENT INCI DECLARATION · NO HIDDEN FRAGRANCES RECYCLABLE MONO-MATERIAL ALUMINUM TUBES"} />
     </div>
   );
 };

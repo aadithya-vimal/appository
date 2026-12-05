@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Utensils, Award } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ArtisanalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF6EC] text-[#2B231D] font-serif selection:bg-[#BC6C25] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#BC6C25] text-white text-[10px] font-sans uppercase tracking-[0.2em] font-bold hover:bg-[#2B231D] transition-all shadow-md"
-        >
-          ← APPOSITORY // ARTISANAL-CRAFT
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF6EC] text-[#2B231D] font-serif selection:bg-[#BC6C25] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="artisanal" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-2 border-[#D4C3A3] rounded-3xl bg-white p-8 sm:p-14 space-y-4 shadow-sm">
@@ -65,12 +60,9 @@ export const ArtisanalWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStand
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#D4C3A3] pt-4 flex flex-wrap justify-between text-xs font-mono text-[#8C7A60] uppercase tracking-widest font-bold">
-          <span>ZERO PRESERVATIVES · ZERO CHEMICAL ADDITIVES</span>
-          <span>RESPECT FOR THE RAW INGREDIENT &amp; THE LAND</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="artisanal" footerNote={"ZERO PRESERVATIVES · ZERO CHEMICAL ADDITIVES RESPECT FOR THE RAW INGREDIENT & THE LAND"} />
     </div>
   );
 };

@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Video, Sparkles, Compass, Zap, Film } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const AvcDatamoshIFrameWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#050710] text-[#EDE9FE] font-mono selection:bg-[#FF007F] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#FF007F] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-[#00F0FF] hover:text-black transition-all shadow-[0_0_20px_#FF007F]"
-        >
-          ← APPOSITORY // I-FRAME-DATAMOSH
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#050710] text-[#EDE9FE] font-mono selection:bg-[#FF007F] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="datamosh" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Datamoshing compression macroblock container */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -75,12 +70,9 @@ export const AvcDatamoshIFrameWebsite: React.FC<{ isStandalone?: boolean }> = ({
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-pink-950 pt-6 flex flex-wrap justify-between text-xs font-mono text-pink-400/50 uppercase tracking-widest font-bold">
-          <span>AVIDEMUX &amp; FFMPEG CODEC MANIPULATION ART ARCHIVE</span>
-          <span>THE BEAUTY OF COMPRESSION CODECS BREAKING DOWN</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="datamosh" footerNote={"AVIDEMUX & FFMPEG CODEC MANIPULATION ART ARCHIVE THE BEAUTY OF COMPRESSION CODECS BREAKING DOWN"} />
     </div>
   );
 };

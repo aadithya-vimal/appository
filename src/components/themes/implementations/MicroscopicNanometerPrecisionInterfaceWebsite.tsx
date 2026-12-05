@@ -24,7 +24,8 @@ import {
   CheckCircle2,
   Atom
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface DefectPoint {
   id: string;
   x: number;
@@ -71,7 +72,9 @@ export const MicroscopicNanometerPrecisionInterfaceWebsite: React.FC<Microscopic
   }, [autoRaster]);
 
   return (
-    <div className={`min-h-screen bg-[#04070d] text-cyan-300 font-mono selection:bg-cyan-500 selection:text-black antialiased relative overflow-hidden ${isStandalone ? "" : "p-2"}`}>
+    <div className={`min-h-screen bg-[#04070d] text-cyan-300 font-mono selection:bg-cyan-500 selection:text-black antialiased relative overflow-x-clip ${isStandalone ? "" : "p-2"}`}>
+      <ThemeNavbar slug="microscopic" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Background ultra-fine sub-pixel grid */}
       <div 
         className="fixed inset-0 pointer-events-none opacity-20"
@@ -86,7 +89,7 @@ export const MicroscopicNanometerPrecisionInterfaceWebsite: React.FC<Microscopic
       />
 
       {/* Top Nanoscale Telemetry Banner */}
-      <header className="border-b border-cyan-900/60 bg-[#070e1a]/90 backdrop-blur sticky top-0 z-40 px-4 py-2">
+      <header className="border-b border-cyan-900/60 bg-[#070e1a]/90 backdrop-blur px-4 py-2">
         <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3 text-xs">
           <div className="flex items-center gap-3">
             <div className="h-2 w-2 rounded-full bg-cyan-400 animate-ping" />
@@ -307,6 +310,8 @@ export const MicroscopicNanometerPrecisionInterfaceWebsite: React.FC<Microscopic
           </div>
         </aside>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="microscopic" />
     </div>
   );
 };

@@ -3,19 +3,14 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Sparkles, MapPin, Moon } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const HospitalityLuxuryWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   return (
-    <div className="relative min-h-screen w-full bg-[#EFECE6] text-[#25221E] font-serif selection:bg-[#7D6B58] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#25221E] text-[#EFECE6] text-[10px] font-sans uppercase tracking-[0.25em] hover:bg-[#7D6B58] transition-all shadow-md"
-        >
-          ← APPOSITORY // LUXURY-RESORT
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#EFECE6] text-[#25221E] font-serif selection:bg-[#7D6B58] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="hospitality-luxury" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       <div className="max-w-4xl mx-auto space-y-16">
         <header className="border-b border-[#D5CEC2] pb-10 space-y-4 text-center">
@@ -63,6 +58,8 @@ export const HospitalityLuxuryWebsite: React.FC<{ isStandalone?: boolean }> = ({
           <span>Inquiries: concierge@sanctuary-resort.com</span>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="hospitality-luxury" />
     </div>
   );
 };

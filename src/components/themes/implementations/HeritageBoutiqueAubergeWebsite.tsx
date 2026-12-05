@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Sun, Flower2, Sparkles, Coffee, Calendar, Bed, Heart } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface AubergeMasSuite {
   name: string;
   view: string;
@@ -21,13 +22,15 @@ export const HeritageBoutiqueAubergeWebsite: React.FC<{ isStandalone?: boolean }
   isStandalone = false,
 }) => {
   return (
-    <div className="min-h-screen bg-[#fcf9f2] text-slate-800 font-serif selection:bg-purple-200">
+    <div className="relative min-h-screen bg-[#fcf9f2] text-slate-800 font-serif selection:bg-purple-200 overflow-x-clip">
+      <ThemeNavbar slug="hospitality-2" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Header */}
-      <header className="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-amber-900/10 px-8 py-4 font-sans">
+      <header className=" bg-white/95 backdrop-blur border-b border-amber-900/10 px-8 py-4 font-sans">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-[#f4eee4] hover:bg-[#eae1d3] text-amber-950 text-xs font-semibold border border-[#ded3c1] transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -99,6 +102,8 @@ export const HeritageBoutiqueAubergeWebsite: React.FC<{ isStandalone?: boolean }
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="hospitality-2" />
     </div>
   );
 };

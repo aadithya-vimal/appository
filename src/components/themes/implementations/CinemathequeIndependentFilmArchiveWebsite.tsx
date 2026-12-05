@@ -13,7 +13,8 @@ import {
   Maximize2,
   Tv
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface FilmProps {
   isStandalone?: boolean;
 }
@@ -67,9 +68,11 @@ export const CinemathequeIndependentFilmArchiveWebsite: React.FC<FilmProps> = ({
   ];
 
   return (
-    <div className={`min-h-screen bg-[#0a0a0c] text-neutral-200 font-serif antialiased selection:bg-amber-600 selection:text-black ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#0a0a0c] text-neutral-200 font-serif antialiased selection:bg-amber-600 selection:text-black ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="film" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Cinematheque Header */}
-      <header className="border-b border-neutral-800 bg-[#0a0a0c]/90 backdrop-blur sticky top-0 z-50 px-6 py-4 flex items-center justify-between">
+      <header className="border-b border-neutral-800 bg-[#0a0a0c]/90 backdrop-blur px-6 py-4 flex items-center justify-between">
         <div className="flex items-center space-x-3">
           <div className="h-8 w-8 bg-amber-500 text-black rounded flex items-center justify-center font-bold text-xs">
             <Film className="w-4 h-4" />
@@ -215,9 +218,8 @@ export const CinemathequeIndependentFilmArchiveWebsite: React.FC<FilmProps> = ({
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-neutral-900 py-10 px-6 mt-16 text-center text-xs font-mono text-neutral-600">
-        <p>© 2026 CINÉMATHÈQUE ÉTOILE // ARCHIVE DU FILM INTERNATIONAL</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="film" footerNote={"© 2026 CINÉMATHÈQUE ÉTOILE // ARCHIVE DU FILM INTERNATIONAL"} />
     </div>
   );
 };

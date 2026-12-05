@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Sparkles, BookOpen, Globe } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const EclecticWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0D2419] text-[#EDE7DC] font-serif selection:bg-[#C85A32] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#C85A32] text-white text-[10px] font-sans uppercase tracking-[0.2em] font-bold hover:bg-[#D4AF37] hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // ECLECTIC-SALON
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0D2419] text-[#EDE7DC] font-serif selection:bg-[#C85A32] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="eclectic" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border border-[#D4AF37]/40 rounded-3xl bg-[#143324] p-8 sm:p-12 space-y-4 shadow-2xl backdrop-blur-md">
@@ -65,12 +60,9 @@ export const EclecticWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStanda
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#D4AF37]/20 pt-4 flex flex-wrap justify-between text-xs font-sans text-[#D4AF37]/60 uppercase tracking-widest">
-          <span>NO COHESION WITHOUT CONTRADICTION</span>
-          <span>A LIFETIME OF TRAVEL &amp; DISCOVERY</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="eclectic" footerNote={"NO COHESION WITHOUT CONTRADICTION A LIFETIME OF TRAVEL & DISCOVERY"} />
     </div>
   );
 };

@@ -1,12 +1,15 @@
 import React, { useState } from 'react';
 import { Mic, Volume2, Radio, Activity, Sparkles, MessageSquare, Shield, AudioWaveform } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const AcousticWaveformVoiceFirstInterfaceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = true }) => {
   const [isListening, setIsListening] = useState(false);
   const [transcript, setTranscript] = useState('Schedule a deep-work sprint tomorrow from 9am to noon and mute notifications.');
 
   return (
-    <div className={`min-h-screen bg-[#0A0D14] text-[#E0E6F5] font-sans selection:bg-[#38BDF8] selection:text-black ${isStandalone ? '' : 'rounded-xl overflow-hidden'}`}>
+    <div className={`relative min-h-screen bg-[#0A0D14] text-[#E0E6F5] font-sans selection:bg-[#38BDF8] selection:text-black ${isStandalone ? '' : 'rounded-xl overflow-x-clip'}`}>
+      <ThemeNavbar slug="voice-first" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Voice Bar Header */}
       <header className="border-b border-[#1E293B] bg-[#0F172A]/80 backdrop-blur-xl px-6 py-4 flex justify-between items-center">
         <div className="flex items-center gap-3">
@@ -72,9 +75,8 @@ export const AcousticWaveformVoiceFirstInterfaceWebsite: React.FC<{ isStandalone
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-[#1E293B] bg-[#0F172A] py-6 text-center text-xs font-mono text-slate-500">
-        &copy; 2026 Voice-First Acoustic Computing &bull; Full-Duplex Neural Audio Processing
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="voice-first" footerNote={"© 2026 Voice-First Acoustic Computing · Full-Duplex Neural Audio Processing"} />
     </div>
   );
 };

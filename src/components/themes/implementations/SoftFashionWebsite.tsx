@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Heart, Sun } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SoftFashionWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F5F2EB] text-[#332A24] font-serif selection:bg-[#D5C2B1] selection:text-[#332A24] overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#332A24] text-[#F5F2EB] text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-[#A88C78] transition-all shadow-md"
-        >
-          ← APPOSITORY // BABY-CASHMERE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#F5F2EB] text-[#332A24] font-serif selection:bg-[#D5C2B1] selection:text-[#332A24] overflow-x-clip text-left">
+      <ThemeNavbar slug="soft-fashion" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       <div className="max-w-4xl mx-auto space-y-16">
         <header className="border border-[#DDD3C4] rounded-[36px] bg-white/80 p-8 sm:p-14 space-y-6 text-center shadow-sm backdrop-blur-sm">
@@ -64,12 +59,9 @@ export const SoftFashionWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSta
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#DDD3C4] pt-6 flex flex-wrap justify-between text-xs font-sans text-neutral-400 uppercase tracking-widest font-bold">
-          <span>SUSTAINABLY COMBED · ETHICAL SHEPHERD STEWARDSHIP</span>
-          <span>SOLOMEO UMBRIA ATELIER KNITTING TRADITION</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="soft-fashion" footerNote={"SUSTAINABLY COMBED · ETHICAL SHEPHERD STEWARDSHIP SOLOMEO UMBRIA ATELIER KNITTING TRADITION"} />
     </div>
   );
 };

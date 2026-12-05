@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, CheckCircle2, FileSpreadsheet, ShieldAlert, Award, Calculator, TrendingUp } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface AuditEngagement {
   id: string;
   industry: string;
@@ -48,13 +49,15 @@ export const CharteredActuarialAuditWebsite: React.FC<{ isStandalone?: boolean }
   const activeAudit = AUDITS[selectedAuditIndex];
 
   return (
-    <div className="min-h-screen bg-[#F7F9FC] text-slate-800 font-sans selection:bg-slate-800 selection:text-white">
+    <div className="relative min-h-screen bg-[#F7F9FC] text-slate-800 font-sans selection:bg-slate-800 selection:text-white overflow-x-clip">
+      <ThemeNavbar slug="professional-services" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 px-6 py-4 shadow-xs">
+      <header className=" bg-white/95 backdrop-blur-md border-b border-slate-200 px-6 py-4 shadow-xs">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-xs transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -130,9 +133,8 @@ export const CharteredActuarialAuditWebsite: React.FC<{ isStandalone?: boolean }
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-slate-200 bg-white py-8 px-6 text-center text-xs text-slate-500">
-        <p>© 2026 Cranston & Acton Chartered Accountants & Actuaries • Theme: Professional Services</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="professional-services" footerNote={"© 2026 Cranston & Acton Chartered Accountants & Actuaries • Theme: Professional Services"} />
     </div>
   );
 };

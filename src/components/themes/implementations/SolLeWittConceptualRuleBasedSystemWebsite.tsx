@@ -14,7 +14,8 @@ import {
   Check, 
   Move
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ConceptualRule {
   id: string;
   name: string;
@@ -64,9 +65,11 @@ export const SolLeWittConceptualRuleBasedSystemWebsite: React.FC<ConceptualProps
   const currentRule = rules.find((r) => r.id === activeRuleId) || rules[0];
 
   return (
-    <div className={`min-h-screen bg-[#faf8f5] text-[#111111] font-mono selection:bg-black selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#faf8f5] text-[#111111] font-mono selection:bg-black selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="conceptual" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Conceptual Header */}
-      <header className="border-b-2 border-black bg-[#faf8f5] px-6 py-6 sticky top-0 z-50">
+      <header className="border-b-2 border-black bg-[#faf8f5] px-6 py-6 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div>
             <span className="text-[10px] text-neutral-500 uppercase tracking-widest block mb-0.5">
@@ -187,6 +190,8 @@ export const SolLeWittConceptualRuleBasedSystemWebsite: React.FC<ConceptualProps
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="conceptual" />
     </div>
   );
 };

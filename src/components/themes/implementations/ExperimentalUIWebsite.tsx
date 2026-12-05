@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { FlaskConical, RotateCw, Sparkles, Zap } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ExperimentalUIWebsiteProps {
   isStandalone?: boolean;
 }
@@ -13,15 +14,9 @@ export const ExperimentalUIWebsite: React.FC<ExperimentalUIWebsiteProps> = ({ is
   const [mode, setMode] = useState<"chaos" | "order">("chaos");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#070912] text-white font-mono selection:bg-white selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-white text-black text-xs font-bold uppercase tracking-wider hover:bg-neutral-300 transition-all shadow-md"
-        >
-          ← APPOSITORY // LAB-PROTOTYPE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#070912] text-white font-mono selection:bg-white selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="experimental-ui" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Experimental Asymmetric Blobs */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-30">
@@ -64,6 +59,8 @@ export const ExperimentalUIWebsite: React.FC<ExperimentalUIWebsiteProps> = ({ is
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="experimental-ui" />
     </div>
   );
 };

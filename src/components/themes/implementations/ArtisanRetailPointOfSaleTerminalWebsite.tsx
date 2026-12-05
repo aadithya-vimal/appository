@@ -14,7 +14,8 @@ import {
   DollarSign,
   Coffee
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface PosProps {
   isStandalone?: boolean;
 }
@@ -63,7 +64,9 @@ export const ArtisanRetailPointOfSaleTerminalWebsite: React.FC<PosProps> = ({
   const total = subtotal + tax + tip;
 
   return (
-    <div className={`min-h-screen bg-[#14151a] text-neutral-100 font-sans select-none antialiased ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#14151a] text-neutral-100 font-sans select-none antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="pos" isStandalone={isStandalone} />
+      <div id="hero">
       {/* POS Top Bar */}
       <header className="border-b border-neutral-800 bg-[#1c1d24] px-6 py-3 flex items-center justify-between">
         <div className="flex items-center space-x-3">
@@ -229,9 +232,8 @@ export const ArtisanRetailPointOfSaleTerminalWebsite: React.FC<PosProps> = ({
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-neutral-800 py-6 px-6 mt-12 text-center text-xs font-mono text-neutral-500">
-        <p>© 2026 LUMEN POS TERMINAL SUITE // EMV CONTACTLESS CERTIFIED</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="pos" footerNote={"© 2026 LUMEN POS TERMINAL SUITE // EMV CONTACTLESS CERTIFIED"} />
     </div>
   );
 };

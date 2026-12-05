@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Sparkles, Building, Bed, Wine, Calendar, Star, Compass } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface HotelRoom {
   name: string;
   sqft: number;
@@ -24,7 +25,9 @@ export const BoutiqueArtDecoHotelWebsite: React.FC<{ isStandalone?: boolean }> =
   const [selectedRoom, setSelectedRoom] = useState<HotelRoom>(ROOMS[0]);
 
   return (
-    <div className="min-h-screen bg-[#0d0d0f] text-[#f4efe6] font-serif selection:bg-[#d4af37] selection:text-black">
+    <div className="relative min-h-screen bg-[#0d0d0f] text-[#f4efe6] font-serif selection:bg-[#d4af37] selection:text-black overflow-x-clip">
+      <ThemeNavbar slug="hotel" isStandalone={isStandalone} />
+      <div id="hero">
       {/* 1920s Art Deco Geometric Top Bar */}
       <div className="bg-[#18181c] border-b border-[#363640] text-[#d4af37] text-[11px] px-8 py-2.5 flex items-center justify-between font-sans tracking-widest uppercase">
         <div className="flex items-center gap-4">
@@ -38,11 +41,11 @@ export const BoutiqueArtDecoHotelWebsite: React.FC<{ isStandalone?: boolean }> =
       </div>
 
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-[#121216]/95 backdrop-blur border-b border-[#363640] px-8 py-5">
+      <header className=" bg-[#121216]/95 backdrop-blur border-b border-[#363640] px-8 py-5">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-5">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded bg-[#1e1e24] hover:bg-[#2c2c36] text-[#d4af37] text-xs font-sans font-semibold border border-[#484856] transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -123,6 +126,8 @@ export const BoutiqueArtDecoHotelWebsite: React.FC<{ isStandalone?: boolean }> =
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="hotel" />
     </div>
   );
 };

@@ -3,21 +3,16 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Zap, Sparkles, Compass, ShieldAlert, Activity } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const TeslaCoilDischargeWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const [power, setPower] = useState(12);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#030612] text-[#EDE9FE] font-mono selection:bg-[#38BDF8] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#38BDF8] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-[0_0_25px_#38BDF8]"
-        >
-          ← APPOSITORY // COLORADO-TESLA-1899
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#030612] text-[#EDE9FE] font-mono selection:bg-[#38BDF8] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="electric" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* High-voltage resonant electrical spark discharge */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -94,12 +89,9 @@ export const TeslaCoilDischargeWebsite: React.FC<{ isStandalone?: boolean }> = (
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-blue-900/60 pt-6 flex flex-wrap justify-between text-xs font-mono text-blue-400/50 uppercase tracking-widest font-bold">
-          <span>THE SECRETS OF THE UNIVERSE RESIDE IN ENERGY, FREQUENCY, AND VIBRATION</span>
-          <span>COLORADO SPRINGS EXPERIMENTAL DIARY 1899</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="electric" footerNote={"THE SECRETS OF THE UNIVERSE RESIDE IN ENERGY, FREQUENCY, AND VIBRATION COLORADO SPRINGS EXPERIMENTAL DIARY 1899"} />
     </div>
   );
 };

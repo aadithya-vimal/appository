@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Tv, Sparkles, Compass, ShieldAlert } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const PostmodernismMovementWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0F071D] text-[#E0D7F5] font-serif selection:bg-[#FF9F1C] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#FF9F1C] text-black text-[10px] font-sans uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // HYPERREAL-SIMULACRA
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0F071D] text-[#E0D7F5] font-serif selection:bg-[#FF9F1C] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="postmodernism" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-2 border-[#FF9F1C] rounded-3xl bg-[#1A0F33] p-8 sm:p-14 space-y-6 shadow-[10px_10px_0px_#2EC4B6] relative">
@@ -65,12 +60,9 @@ export const PostmodernismMovementWebsite: React.FC<{ isStandalone?: boolean }> 
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#FF9F1C]/40 pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-400 uppercase tracking-widest font-bold">
-          <span>FREDRIC JAMESON: THE CULTURAL LOGIC OF LATE CAPITALISM</span>
-          <span>PASTICHE ECLIPSES PARODY</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="postmodernism" footerNote={"FREDRIC JAMESON: THE CULTURAL LOGIC OF LATE CAPITALISM PASTICHE ECLIPSES PARODY"} />
     </div>
   );
 };

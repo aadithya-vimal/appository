@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Layers, Box } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const PostmodernWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FFF0E5] text-[#222222] font-serif selection:bg-[#FF85A1] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#222222] text-[#FFF0E5] text-[10px] font-sans uppercase tracking-[0.2em] font-black hover:bg-[#FF85A1] transition-all shadow-md"
-        >
-          ← APPOSITORY // POSTMODERN
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FFF0E5] text-[#222222] font-serif selection:bg-[#FF85A1] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="postmodern" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-4 border-[#222222] rounded-3xl bg-[#B8E2F2] p-8 sm:p-12 space-y-6 shadow-[10px_10px_0px_#FFA07A] relative">
@@ -66,12 +61,9 @@ export const PostmodernWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStan
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-[#222222] pt-4 flex flex-wrap justify-between text-xs font-sans text-[#666666] uppercase tracking-widest font-black">
-          <span>LEARNING FROM LAS VEGAS · 1972</span>
-          <span>THE DUCK VS. THE DECORATED SHED</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="postmodern" footerNote={"LEARNING FROM LAS VEGAS · 1972 THE DUCK VS. THE DECORATED SHED"} />
     </div>
   );
 };

@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Rss, Globe, Sparkles, Sprout, Compass, Bookmark, ExternalLink, Heart } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface GardenNote {
   slug: string;
   title: string;
@@ -22,13 +23,15 @@ export const IndieWebPersonalDigitalGardenWebsite: React.FC<{ isStandalone?: boo
   isStandalone = false,
 }) => {
   return (
-    <div className="min-h-screen bg-[#f7f5ed] text-[#2c2b29] font-serif selection:bg-[#cde4ca]">
+    <div className="relative min-h-screen bg-[#f7f5ed] text-[#2c2b29] font-serif selection:bg-[#cde4ca] overflow-x-clip">
+      <ThemeNavbar slug="indie-web" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Header */}
-      <header className="sticky top-0 z-50 bg-[#f7f5ed]/95 backdrop-blur border-b border-[#ded9cb] px-8 py-4 font-sans">
+      <header className=" bg-[#f7f5ed]/95 backdrop-blur border-b border-[#ded9cb] px-8 py-4 font-sans">
         <div className="max-w-4xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-[#e8e4d5] hover:bg-[#ded9cb] text-[#2c2b29] text-xs font-semibold transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -93,15 +96,9 @@ export const IndieWebPersonalDigitalGardenWebsite: React.FC<{ isStandalone?: boo
         </section>
 
         {/* 88x31 Web Badge Footer */}
-        <footer className="pt-6 border-t border-[#ded9cb] font-sans text-xs text-[#8c887f] text-center space-y-3">
-          <div className="flex items-center justify-center gap-2">
-            <span className="px-2 py-1 bg-[#2c2b29] text-white font-mono text-[10px] font-bold">W3C HTML5</span>
-            <span className="px-2 py-1 bg-[#495e46] text-white font-mono text-[10px] font-bold">INDIEWEB</span>
-            <span className="px-2 py-1 bg-orange-700 text-white font-mono text-[10px] font-bold">RSS 2.0</span>
-          </div>
-          <p>Hosted on a personal home server • Powered by open protocols</p>
-        </footer>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="indie-web" footerNote={"W3C HTML5 INDIEWEB RSS 2.0 Hosted on a personal home server • Powered by open protocols"} />
     </div>
   );
 };

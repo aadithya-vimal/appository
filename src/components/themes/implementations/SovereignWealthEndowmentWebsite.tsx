@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Landmark, ShieldCheck, PieChart, TrendingUp, Globe, FileText, CheckCircle2 } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface AllocationSlice {
   assetClass: string;
   percentage: number;
@@ -27,13 +28,15 @@ export const SovereignWealthEndowmentWebsite: React.FC<{ isStandalone?: boolean 
   const activeAsset = ALLOCATIONS[selectedAssetIndex];
 
   return (
-    <div className="min-h-screen bg-[#0E1520] text-slate-200 font-sans selection:bg-emerald-500 selection:text-black">
+    <div className="relative min-h-screen bg-[#0E1520] text-slate-200 font-sans selection:bg-emerald-500 selection:text-black overflow-x-clip">
+      <ThemeNavbar slug="institutional" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-[#0E1520]/90 backdrop-blur-md border-b border-slate-800 px-6 py-4">
+      <header className=" bg-[#0E1520]/90 backdrop-blur-md border-b border-slate-800 px-6 py-4">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-emerald-400 font-semibold text-xs border border-emerald-500/20 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -127,9 +130,8 @@ export const SovereignWealthEndowmentWebsite: React.FC<{ isStandalone?: boolean 
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-slate-800 py-8 px-6 text-center text-xs text-slate-500">
-        <p>Sovereign Wealth Endowment Reserve • Fiduciary Governance Council • Theme: Institutional</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="institutional" footerNote={"Sovereign Wealth Endowment Reserve • Fiduciary Governance Council • Theme: Institutional"} />
     </div>
   );
 };

@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Wine, Sparkles, Utensils, Star } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface FineDiningWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const FineDiningWebsite: React.FC<FineDiningWebsiteProps> = ({ isStandalo
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0D0C0E] text-[#F3EFE6] font-serif selection:bg-[#D4AF37] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-black/90 text-[#D4AF37] font-serif text-xs uppercase tracking-widest hover:bg-black transition-all shadow-md border border-[#D4AF37]/40"
-        >
-          ← APPOSITORY // DÉGUSTATION
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0D0C0E] text-[#F3EFE6] font-serif selection:bg-[#D4AF37] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="fine-dining" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-3xl mx-auto space-y-10">
         <header className="border-b border-[#2B2B30] pb-8 space-y-3 text-center">
@@ -64,6 +59,8 @@ export const FineDiningWebsite: React.FC<FineDiningWebsiteProps> = ({ isStandalo
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="fine-dining" />
     </div>
   );
 };

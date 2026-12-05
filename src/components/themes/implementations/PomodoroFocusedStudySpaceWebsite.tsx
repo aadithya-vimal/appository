@@ -3,7 +3,8 @@
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Play, Pause, RotateCcw, Volume2, CheckCircle2, Circle, Flame, Sparkles, Music, Coffee } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface StudyTask {
   id: string;
   text: string;
@@ -56,13 +57,15 @@ export const PomodoroFocusedStudySpaceWebsite: React.FC<{ isStandalone?: boolean
   };
 
   return (
-    <div className="min-h-screen bg-[#0d1017] text-slate-200 font-sans selection:bg-rose-500 selection:text-white">
+    <div className="relative min-h-screen bg-[#0d1017] text-slate-200 font-sans selection:bg-rose-500 selection:text-white overflow-x-clip">
+      <ThemeNavbar slug="study" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Navigation */}
-      <header className="sticky top-0 z-50 bg-[#151922]/95 backdrop-blur border-b border-rose-900/30 px-6 py-3.5">
+      <header className=" bg-[#151922]/95 backdrop-blur border-b border-rose-900/30 px-6 py-3.5">
         <div className="max-w-5xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-rose-400 text-xs font-semibold border border-rose-500/20 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -233,6 +236,8 @@ export const PomodoroFocusedStudySpaceWebsite: React.FC<{ isStandalone?: boolean
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="study" />
     </div>
   );
 };

@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { BookOpen, Sparkles, Feather } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const LightEditorialMagWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF7F2] text-[#2B2927] font-serif selection:bg-[#E8E2D5] selection:text-[#2B2927] overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#2B2927] text-[#FAF7F2] text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-[#768772] transition-all shadow-md"
-        >
-          ← APPOSITORY // KINFOLK-CEREAL
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF7F2] text-[#2B2927] font-serif selection:bg-[#E8E2D5] selection:text-[#2B2927] overflow-x-clip text-left">
+      <ThemeNavbar slug="light-editorial" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Generous editorial margins */}
       <div className="max-w-4xl mx-auto space-y-20">
@@ -66,12 +61,9 @@ export const LightEditorialMagWebsite: React.FC<{ isStandalone?: boolean }> = ({
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-[#E3DCD0] pt-6 flex flex-wrap justify-between text-xs font-sans text-neutral-400 uppercase tracking-widest font-bold">
-          <span>PRINTED ON UNCOATED MUNKEN LYNX 150 GSM PAPER</span>
-          <span>SLOW LIVING &amp; CONTEMPLATIVE DESIGN QUARTERLY</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="light-editorial" footerNote={"PRINTED ON UNCOATED MUNKEN LYNX 150 GSM PAPER SLOW LIVING & CONTEMPLATIVE DESIGN QUARTERLY"} />
     </div>
   );
 };

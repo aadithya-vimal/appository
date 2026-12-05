@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Diamond, Crown, Sparkles, Shield } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface DarkLuxuryWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const DarkLuxuryWebsite: React.FC<DarkLuxuryWebsiteProps> = ({ isStandalo
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#08080A] text-[#F3EFE6] font-serif selection:bg-[#D4AF37] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-black/90 text-[#D4AF37] font-sans text-xs uppercase tracking-widest hover:bg-[#D4AF37] hover:text-black transition-all shadow-md border border-[#D4AF37]/50"
-        >
-          ← APPOSITORY // OBSIDIAN-SALON
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#08080A] text-[#F3EFE6] font-serif selection:bg-[#D4AF37] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="dark-luxury" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-b border-[#2B2B32] pb-8 space-y-4 text-center">
@@ -56,6 +51,8 @@ export const DarkLuxuryWebsite: React.FC<DarkLuxuryWebsiteProps> = ({ isStandalo
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="dark-luxury" />
     </div>
   );
 };

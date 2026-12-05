@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Diamond, ArrowRight, ShieldCheck } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface DigitalLuxuryWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const DigitalLuxuryWebsite: React.FC<DigitalLuxuryWebsiteProps> = ({ isSt
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0E0F14] text-[#EDEDED] font-serif selection:bg-[#E5C378] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-black text-[#E5C378] border border-[#E5C378]/40 text-xs font-sans uppercase tracking-widest hover:bg-[#E5C378] hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // DIGITAL-LUXURY
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0E0F14] text-[#EDEDED] font-serif selection:bg-[#E5C378] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="digital-luxury" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-b border-[#252836] pb-8 space-y-4 text-center">
@@ -53,6 +48,8 @@ export const DigitalLuxuryWebsite: React.FC<DigitalLuxuryWebsiteProps> = ({ isSt
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="digital-luxury" />
     </div>
   );
 };

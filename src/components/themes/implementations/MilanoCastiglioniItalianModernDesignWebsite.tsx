@@ -12,7 +12,8 @@ import {
   Zap, 
   CheckCircle2
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface ItalianModernProps {
   isStandalone?: boolean;
 }
@@ -23,9 +24,11 @@ export const MilanoCastiglioniItalianModernDesignWebsite: React.FC<ItalianModern
   const [selectedIcon, setSelectedIcon] = useState<"arco" | "parentesi" | "snoopy">("arco");
 
   return (
-    <div className={`min-h-screen bg-[#faf9f6] text-[#1e1c1a] font-sans selection:bg-[#e63946] selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#faf9f6] text-[#1e1c1a] font-sans selection:bg-[#e63946] selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="italian-modern" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Milanese Header */}
-      <header className="border-b-2 border-[#1e1c1a] bg-[#faf9f6] px-8 py-6 sticky top-0 z-50">
+      <header className="border-b-2 border-[#1e1c1a] bg-[#faf9f6] px-8 py-6 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-full bg-[#e63946] text-white flex items-center justify-center font-black">
@@ -106,6 +109,8 @@ export const MilanoCastiglioniItalianModernDesignWebsite: React.FC<ItalianModern
           </aside>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="italian-modern" />
     </div>
   );
 };

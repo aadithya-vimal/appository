@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Droplets, Shield, Orbit } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface LiquidMetalWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const LiquidMetalWebsite: React.FC<LiquidMetalWebsiteProps> = ({ isStanda
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#050508] text-[#E0E7FF] font-sans selection:bg-[#00F0FF] selection:text-black overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-black/80 backdrop-blur-md text-[#E0E7FF] border border-white/30 text-xs font-mono font-bold uppercase tracking-wider hover:bg-white hover:text-black transition-all shadow-[0_0_20px_rgba(255,255,255,0.4)]"
-        >
-          ← APPOSITORY // CHROME
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#050508] text-[#E0E7FF] font-sans selection:bg-[#00F0FF] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="liquid-metal" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Iridescent Specular Liquid Shimmer */}
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-slate-400/20 via-transparent to-transparent pointer-events-none" />
@@ -53,6 +48,8 @@ export const LiquidMetalWebsite: React.FC<LiquidMetalWebsiteProps> = ({ isStanda
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="liquid-metal" />
     </div>
   );
 };

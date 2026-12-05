@@ -12,7 +12,8 @@ import {
   Milestone,
   ArrowRight
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface TimelineProps {
   isStandalone?: boolean;
 }
@@ -58,7 +59,9 @@ export const InteractiveChronologicalTimelineExplorerWebsite: React.FC<TimelineP
   ];
 
   return (
-    <div className={`min-h-screen bg-[#0d0f14] text-neutral-100 font-sans antialiased selection:bg-indigo-600 selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#0d0f14] text-neutral-100 font-sans antialiased selection:bg-indigo-600 selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="timeline-interface" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Timeline Header */}
       <header className="border-b border-neutral-800 bg-[#12151d] px-6 py-4 flex items-center justify-between">
         <div className="flex items-center space-x-3">
@@ -157,9 +160,8 @@ export const InteractiveChronologicalTimelineExplorerWebsite: React.FC<TimelineP
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-neutral-800 py-6 px-6 mt-12 text-center text-xs font-mono text-neutral-500">
-        <p>© 2026 CHRONOS COMPUTATION HISTORICAL ARCHIVE // OPEN EDUCATIONAL RESOURCE</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="timeline-interface" footerNote={"© 2026 CHRONOS COMPUTATION HISTORICAL ARCHIVE // OPEN EDUCATIONAL RESOURCE"} />
     </div>
   );
 };

@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, FlaskConical, Layers, Search, Sparkles, Activity, ShieldCheck } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface SpectralPeak {
   mzRatio: string;
   intensityPct: string;
@@ -21,13 +22,15 @@ export const SpectroscopyMassSpectrometryLabWebsite: React.FC<{ isStandalone?: b
   isStandalone = false,
 }) => {
   return (
-    <div className="min-h-screen bg-[#06080D] text-slate-200 font-mono selection:bg-cyan-500 selection:text-black text-xs">
+    <div className="relative min-h-screen bg-[#06080D] text-slate-200 font-mono selection:bg-cyan-500 selection:text-black text-xs overflow-x-clip">
+      <ThemeNavbar slug="laboratory" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-[#0A0D15] border-b border-slate-800 px-6 py-3">
+      <header className=" bg-[#0A0D15] border-b border-slate-800 px-6 py-3">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1 rounded bg-slate-800 hover:bg-slate-700 text-cyan-400 font-bold border border-cyan-500/20 transition-colors"
             >
               <ArrowLeft size={13} /> Back
@@ -89,9 +92,8 @@ export const SpectroscopyMassSpectrometryLabWebsite: React.FC<{ isStandalone?: b
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-slate-800 py-6 px-6 text-center text-slate-500">
-        <p>Analytical Chemistry & Spectroscopy Core Facility • Theme: Laboratory</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="laboratory" footerNote={"Analytical Chemistry & Spectroscopy Core Facility • Theme: Laboratory"} />
     </div>
   );
 };

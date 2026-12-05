@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Sparkles, MapPin, Calendar } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ExhibitionWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#111111] text-[#F5F5F5] font-sans selection:bg-[#FFE600] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#FFE600] text-black text-[10px] font-mono uppercase tracking-[0.2em] font-black hover:bg-white transition-all shadow-md"
-        >
-          ← APPOSITORY // BIENNALE-EXPO
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#111111] text-[#F5F5F5] font-sans selection:bg-[#FFE600] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="exhibition" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-4 border-[#FFE600] p-8 sm:p-14 space-y-6 shadow-[10px_10px_0px_#FFE600]">
@@ -65,12 +60,9 @@ export const ExhibitionWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStan
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-neutral-800 pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-bold">
-          <span>GOLDEN LION AWARD CEREMONY · MAY 2026</span>
-          <span>CURATED BY ADRIANO PEDROSA</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="exhibition" footerNote={"GOLDEN LION AWARD CEREMONY · MAY 2026 CURATED BY ADRIANO PEDROSA"} />
     </div>
   );
 };

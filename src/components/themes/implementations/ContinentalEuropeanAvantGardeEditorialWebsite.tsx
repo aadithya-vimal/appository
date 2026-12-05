@@ -13,7 +13,8 @@ import {
   Share2, 
   ChevronRight
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface EuropeanEditorialProps {
   isStandalone?: boolean;
 }
@@ -24,7 +25,9 @@ export const ContinentalEuropeanAvantGardeEditorialWebsite: React.FC<EuropeanEdi
   const [activeLang, setActiveLang] = useState<"EN" | "FR" | "DE">("EN");
 
   return (
-    <div className={`min-h-screen bg-[#f8f7f2] text-[#1a1816] font-serif selection:bg-[#1a1816] selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#f8f7f2] text-[#1a1816] font-serif selection:bg-[#1a1816] selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="european-editorial" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Header */}
       <div className="bg-[#1a1816] text-white py-1.5 px-6 text-xs font-mono tracking-widest uppercase flex justify-between">
         <span>REVUE EUROPÉENNE // CONTINENTAL CULTURAL JOURNAL</span>
@@ -111,6 +114,8 @@ export const ContinentalEuropeanAvantGardeEditorialWebsite: React.FC<EuropeanEdi
           </aside>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="european-editorial" />
     </div>
   );
 };

@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { ArrowUpRight, Square, Circle, Triangle, Layers, Compass } from "lucide-react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface BauhausWebsiteProps {
   isStandalone?: boolean;
 }
@@ -13,16 +14,10 @@ export const BauhausWebsite: React.FC<BauhausWebsiteProps> = ({ isStandalone = f
   const [activeForm, setActiveForm] = useState<"circle" | "square" | "triangle">("square");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#F4F2EC] text-[#111111] font-sans selection:bg-[#D02020] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
+    <div className="relative min-h-screen w-full bg-[#F4F2EC] text-[#111111] font-sans selection:bg-[#D02020] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="bauhaus" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
       {/* Floating Standalone Return Button */}
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-[#111111] text-[#F4F2EC] hover:bg-[#D02020] text-xs font-bold uppercase tracking-widest transition-colors"
-        >
-          ← Appository
-        </a>
-      )}
 
       <div className="max-w-6xl mx-auto space-y-12">
         {/* Masthead Header */}
@@ -151,6 +146,8 @@ export const BauhausWebsite: React.FC<BauhausWebsiteProps> = ({ isStandalone = f
           </div>
         </section>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="bauhaus" />
     </div>
   );
 };

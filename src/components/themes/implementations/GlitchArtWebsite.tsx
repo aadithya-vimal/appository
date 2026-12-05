@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { AlertOctagon, Terminal, RefreshCw, Zap } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface GlitchArtWebsiteProps {
   isStandalone?: boolean;
 }
@@ -18,15 +19,9 @@ export const GlitchArtWebsite: React.FC<GlitchArtWebsiteProps> = ({ isStandalone
   };
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0D001A] text-[#00FF66] font-mono selection:bg-[#FF0055] selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-black text-[#00FF66] border border-[#00FF66] text-xs font-bold uppercase tracking-wider hover:bg-[#FF0055] hover:text-black transition-all shadow-[0_0_15px_#00FF66]"
-        >
-          ← APPOSITORY // DATAMOSH
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0D001A] text-[#00FF66] font-mono selection:bg-[#FF0055] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="glitch" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Cathode Ray Scanlines */}
       <div className="absolute inset-0 bg-[linear-gradient(rgba(13,0,26,0)_50%,rgba(0,0,0,0.6)_50%)] bg-[size:100%_4px] pointer-events-none z-20" />
@@ -69,6 +64,8 @@ export const GlitchArtWebsite: React.FC<GlitchArtWebsiteProps> = ({ isStandalone
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="glitch" />
     </div>
   );
 };

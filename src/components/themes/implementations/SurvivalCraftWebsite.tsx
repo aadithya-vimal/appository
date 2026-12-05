@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Flame, Droplets, Heart, Shield, Hammer } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const SurvivalCraftWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0F130B] text-[#E0E8D0] font-mono selection:bg-[#EA580C] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#EA580C] text-white text-[10px] uppercase tracking-[0.2em] font-black hover:bg-white hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // SURVIVAL-CRAFT
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0F130B] text-[#E0E8D0] font-mono selection:bg-[#EA580C] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="survival" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-2 border-[#365314] rounded-3xl bg-[#161D10] p-8 sm:p-14 space-y-6 shadow-2xl">
@@ -84,12 +79,9 @@ export const SurvivalCraftWebsite: React.FC<{ isStandalone?: boolean }> = ({ isS
             ))}
           </div>
         </div>
-
-        <footer className="border-t border-[#365314] pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest font-bold">
-          <span>SURVIVAL MANUAL PROTOCOL // CALORIES EXPENDED TODAY: 2,480 KCAL</span>
-          <span>NIGHTFALL IN: 01 HOUR 14 MINUTES</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="survival" footerNote={"SURVIVAL MANUAL PROTOCOL // CALORIES EXPENDED TODAY: 2,480 KCAL NIGHTFALL IN: 01 HOUR 14 MINUTES"} />
     </div>
   );
 };

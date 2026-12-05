@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, TestTubes, Search, Filter, AlertTriangle, CheckCircle2, Clock, FileText, QrCode } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface DiagnosticAssay {
   accessionId: string;
   patientRef: string;
@@ -35,13 +36,15 @@ export const MolecularPathologyDiagnosticsWebsite: React.FC<{ isStandalone?: boo
   });
 
   return (
-    <div className="min-h-screen bg-[#070d18] text-slate-200 font-sans selection:bg-amber-500 selection:text-black">
+    <div className="relative min-h-screen bg-[#070d18] text-slate-200 font-sans selection:bg-amber-500 selection:text-black overflow-x-clip">
+      <ThemeNavbar slug="diagnostics" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-[#0c1626]/95 backdrop-blur border-b border-amber-900/30 px-6 py-3.5">
+      <header className=" bg-[#0c1626]/95 backdrop-blur border-b border-amber-900/30 px-6 py-3.5">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-amber-400 text-xs font-semibold border border-amber-500/20 transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -178,6 +181,8 @@ export const MolecularPathologyDiagnosticsWebsite: React.FC<{ isStandalone?: boo
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="diagnostics" />
     </div>
   );
 };

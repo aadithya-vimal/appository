@@ -2,7 +2,8 @@
 
 import React from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const CatalogWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
   const items = [
@@ -12,12 +13,9 @@ export const CatalogWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandal
     { id: "004", name: "Light Study", material: "Oxidized brass", dim: "Ø 30 cm", price: "$420" },
   ];
   return (
-    <div className="relative min-h-screen w-full bg-[#FAFAF8] text-[#111] font-sans selection:bg-[#111] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a href="/" className="fixed top-4 left-4 z-50 px-3.5 py-1.5 bg-black text-white text-xs font-mono uppercase tracking-wider hover:bg-neutral-700 transition-all">
-          ← APPOSITORY // CATALOG
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAFAF8] text-[#111] font-sans selection:bg-[#111] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="catalog" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
       <div className="max-w-4xl mx-auto space-y-8">
         <header className="border-b border-neutral-200 pb-6">
           <span className="text-[10px] font-mono text-neutral-400 uppercase tracking-[0.5em]">CRAFT CATALOG · AUTUMN — WINTER 2026</span>
@@ -35,6 +33,8 @@ export const CatalogWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandal
           ))}
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="catalog" />
     </div>
   );
 };

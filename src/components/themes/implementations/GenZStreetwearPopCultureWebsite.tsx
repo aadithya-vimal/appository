@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Flame, Zap, ShoppingBag, Sparkles, TrendingUp, Music } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface StreetDrop {
   id: string;
   name: string;
@@ -59,13 +60,15 @@ export const GenZStreetwearPopCultureWebsite: React.FC<{ isStandalone?: boolean 
     activeTab === 'All' ? drops : drops.filter(d => d.category === activeTab);
 
   return (
-    <div className="min-h-screen bg-black text-white font-mono selection:bg-lime-400 selection:text-black">
+    <div className="relative min-h-screen bg-black text-white font-mono selection:bg-lime-400 selection:text-black overflow-x-clip">
+      <ThemeNavbar slug="youthful" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Streetwear Header */}
-      <header className="sticky top-0 z-50 bg-black/90 backdrop-blur-md border-b-2 border-lime-400 px-6 py-4">
+      <header className=" bg-black/90 backdrop-blur-md border-b-2 border-lime-400 px-6 py-4">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-4 py-2 rounded-none bg-lime-400 hover:bg-lime-300 text-black font-black text-xs transition-all uppercase"
             >
               <ArrowLeft size={14} /> Back
@@ -172,9 +175,8 @@ export const GenZStreetwearPopCultureWebsite: React.FC<{ isStandalone?: boolean 
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-stone-800 py-8 px-6 text-center text-xs text-stone-600 uppercase">
-        <p>Raw Noise Streetwear Syndicate • Worldwide Shipping • Theme: Youthful</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="youthful" footerNote={"Raw Noise Streetwear Syndicate • Worldwide Shipping • Theme: Youthful"} />
     </div>
   );
 };

@@ -13,7 +13,8 @@ import {
   RotateCw,
   ShoppingBag
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface TokyoDistrict {
   id: string;
   name: string;
@@ -63,9 +64,11 @@ export const AkihabaraShinjukuTokyoNeonCyberWebsite: React.FC<TokyoNeonProps> = 
   const currentDistrict = districts.find((d) => d.id === selectedDistrictId) || districts[0];
 
   return (
-    <div className={`min-h-screen bg-[#06000c] text-[#00f0ff] font-mono selection:bg-[#ff007f] selection:text-white relative overflow-hidden ${isStandalone ? "" : "p-2"}`}>
+    <div className={`min-h-screen bg-[#06000c] text-[#00f0ff] font-mono selection:bg-[#ff007f] selection:text-white relative overflow-x-clip ${isStandalone ? "" : "p-2"}`}>
+      <ThemeNavbar slug="tokyo-neon" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Glow Header */}
-      <header className="border-b border-[#330044] bg-[#0c0017]/90 backdrop-blur px-6 py-4 sticky top-0 z-50 shadow-[0_0_20px_rgba(255,0,127,0.3)]">
+      <header className="border-b border-[#330044] bg-[#0c0017]/90 backdrop-blur px-6 py-4 shadow-[0_0_20px_rgba(255,0,127,0.3)]">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded bg-[#ff007f] text-black font-black flex items-center justify-center shadow-[0_0_15px_#ff007f]">
@@ -161,6 +164,8 @@ export const AkihabaraShinjukuTokyoNeonCyberWebsite: React.FC<TokyoNeonProps> = 
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="tokyo-neon" />
     </div>
   );
 };

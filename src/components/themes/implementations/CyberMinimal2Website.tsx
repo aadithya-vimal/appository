@@ -2,7 +2,8 @@
 
 import React from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface CyberMinimal2WebsiteProps {
   isStandalone?: boolean;
 }
@@ -37,19 +38,13 @@ export const CyberMinimal2Website: React.FC<CyberMinimal2WebsiteProps> = ({ isSt
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-black text-[#00E5FF] font-mono selection:bg-[#00E5FF] selection:text-black overflow-x-hidden text-left">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded bg-black text-[#00E5FF] border border-[#00E5FF] text-xs font-bold uppercase tracking-wider hover:bg-[#00E5FF] hover:text-black transition-all shadow-[0_0_12px_#00E5FF]"
-        >
-          ← APPOSITORY // CYBER-MIN-II
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-black text-[#00E5FF] font-mono selection:bg-[#00E5FF] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="cyber-minimal-2" isStandalone={isStandalone} />
+      <div id="hero">
 
       <div className={`flex min-h-screen ${isMobileView ? "flex-col" : "flex-row"}`}>
         <aside
-          className={`${isMobileView ? "w-full border-b pt-16" : "w-60 border-r fixed top-0 left-0 h-screen pt-16"} border-[#00E5FF]/30 bg-[#050B14] px-4 pb-4 space-y-5 overflow-y-auto`}
+          className={`${isMobileView ? "w-full border-b pt-4" : "w-60 shrink-0 border-r sticky top-0 self-start min-h-[32rem] pt-6"} border-[#00E5FF]/30 bg-[#050B14] px-4 pb-4 space-y-5 overflow-y-auto`}
         >
           <div className="text-[10px] text-sky-400 font-bold uppercase tracking-widest border-b border-[#00E5FF]/30 pb-2">
             STATUS RAIL
@@ -79,7 +74,7 @@ export const CyberMinimal2Website: React.FC<CyberMinimal2WebsiteProps> = ({ isSt
           </div>
         </aside>
 
-        <main className={`${isMobileView ? "w-full p-4" : "w-full ml-60 p-10"} space-y-8`}>
+        <main className={`${isMobileView ? "w-full p-4" : "flex-1 min-w-0 p-6 sm:p-10"} space-y-8`}>
           <header className="border border-[#00E5FF]/40 bg-[#050B14] p-8 space-y-4 shadow-[0_0_25px_rgba(0,229,255,0.15)]">
             <div className="text-xs text-[#00E5FF]/70 border-b border-[#00E5FF]/30 pb-2">
               TELEMETRY CORE // MEMORY-MAPPED I/O REGISTERS
@@ -127,13 +122,10 @@ export const CyberMinimal2Website: React.FC<CyberMinimal2WebsiteProps> = ({ isSt
               </p>
             ))}
           </section>
-
-          <footer className="border-t border-[#00E5FF]/20 pt-4 flex flex-wrap justify-between text-[10px] text-sky-400/60 uppercase tracking-widest">
-            <span>VECTOR STREAM ZERO · RAW TELEMETRY ONLY</span>
-            <span>NO DECORATIVE BLOOM DETECTED</span>
-          </footer>
         </main>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="cyber-minimal-2" footerNote={"VECTOR STREAM ZERO · RAW TELEMETRY ONLY NO DECORATIVE BLOOM DETECTED"} />
     </div>
   );
 };

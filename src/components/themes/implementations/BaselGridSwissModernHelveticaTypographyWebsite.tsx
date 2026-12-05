@@ -13,7 +13,8 @@ import {
   Check, 
   RotateCw
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface SwissModernProps {
   isStandalone?: boolean;
 }
@@ -25,9 +26,11 @@ export const BaselGridSwissModernHelveticaTypographyWebsite: React.FC<SwissModer
   const [showGridGuides, setShowGridGuides] = useState<boolean>(true);
 
   return (
-    <div className={`min-h-screen bg-[#ffffff] text-[#111111] font-sans selection:bg-[#e63946] selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#ffffff] text-[#111111] font-sans selection:bg-[#e63946] selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="swiss-modern" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Banner */}
-      <header className="border-b-2 border-black bg-white px-8 py-6 sticky top-0 z-50">
+      <header className="border-b-2 border-black bg-white px-8 py-6 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div>
             <span className="text-[10px] font-mono uppercase tracking-widest text-[#e63946] font-bold block mb-1">
@@ -120,6 +123,8 @@ export const BaselGridSwissModernHelveticaTypographyWebsite: React.FC<SwissModer
           </div>
         </div>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="swiss-modern" />
     </div>
   );
 };

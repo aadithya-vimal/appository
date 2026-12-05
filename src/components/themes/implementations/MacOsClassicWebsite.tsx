@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Folder, HardDrive, Trash2, Apple } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const MacOsClassicWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#808080] text-black font-mono selection:bg-black selection:text-white overflow-x-hidden text-left p-4 sm:p-10">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-2 left-2 z-50 px-2 py-0.5 bg-[#DDDDDD] border-2 border-t-white border-l-white border-b-black border-r-black text-black text-[10px] uppercase font-bold"
-        >
-           APPOSITORY // SYSTEM-7
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#808080] text-black font-mono selection:bg-black selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="mac-os-classic" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-10">
 
       {/* Classic Mac Menu Bar */}
       <div className="max-w-4xl mx-auto space-y-6">
@@ -71,6 +66,8 @@ export const MacOsClassicWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSt
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="mac-os-classic" />
     </div>
   );
 };

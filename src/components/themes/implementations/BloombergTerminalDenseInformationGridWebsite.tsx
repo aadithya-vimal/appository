@@ -11,7 +11,8 @@ import {
   Search,
   DollarSign
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface DenseInfoProps {
   isStandalone?: boolean;
 }
@@ -29,7 +30,9 @@ export const BloombergTerminalDenseInformationGridWebsite: React.FC<DenseInfoPro
   }, []);
 
   return (
-    <div className={`min-h-screen bg-black text-[#ff9900] font-mono select-none text-[11px] leading-tight antialiased ${isStandalone ? "" : "p-1"}`}>
+    <div className={`relative min-h-screen bg-black text-[#ff9900] font-mono select-none text-[11px] leading-tight antialiased ${isStandalone ? "" : "p-1"} overflow-x-clip`}>
+      <ThemeNavbar slug="dense-information" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Dense Terminal Top Bar */}
       <header className="bg-[#111] border-b border-[#333] px-3 py-1.5 flex justify-between items-center text-[10px]">
         <div className="flex items-center space-x-2">
@@ -120,13 +123,8 @@ export const BloombergTerminalDenseInformationGridWebsite: React.FC<DenseInfoPro
       </main>
 
       {/* Footer Command Prompt */}
-      <footer className="bg-[#111] border-t border-[#333] px-3 py-1 flex items-center justify-between text-[10px]">
-        <div className="flex items-center space-x-2">
-          <span className="text-[#ff9900] font-bold">&gt; CMD:</span>
-          <span className="text-white">TOP &lt;GO&gt; | WEI &lt;GO&gt; | GP &lt;GO&gt;</span>
-        </div>
-        <span className="text-[#888]">BLOOMBERG PROFESSIONAL SYSTEM © 2026</span>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="dense-information" footerNote={"&gt; CMD: TOP &lt;GO&gt; | WEI &lt;GO&gt; | GP &lt;GO&gt; BLOOMBERG PROFESSIONAL SYSTEM © 2026"} />
     </div>
   );
 };

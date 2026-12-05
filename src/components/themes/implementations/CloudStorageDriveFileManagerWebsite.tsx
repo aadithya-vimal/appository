@@ -15,7 +15,8 @@ import {
   MoreVertical,
   Share2
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface FileManagerProps {
   isStandalone?: boolean;
 }
@@ -34,7 +35,9 @@ export const CloudStorageDriveFileManagerWebsite: React.FC<FileManagerProps> = (
   ];
 
   return (
-    <div className={`min-h-screen bg-[#0e1117] text-slate-100 font-sans antialiased selection:bg-blue-600 selection:text-white ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#0e1117] text-slate-100 font-sans antialiased selection:bg-blue-600 selection:text-white ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="file-manager" isStandalone={isStandalone} />
+      <div id="hero">
       {/* File Manager Masthead */}
       <header className="border-b border-slate-800 bg-[#161b22] px-6 py-3 flex items-center justify-between">
         <div className="flex items-center space-x-3">
@@ -143,9 +146,8 @@ export const CloudStorageDriveFileManagerWebsite: React.FC<FileManagerProps> = (
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-slate-800 py-6 px-6 mt-12 text-center text-xs font-mono text-slate-500">
-        <p>© 2026 STRATA CLOUD STORAGE // END-TO-END ZERO-KNOWLEDGE ENCRYPTION</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="file-manager" footerNote={"© 2026 STRATA CLOUD STORAGE // END-TO-END ZERO-KNOWLEDGE ENCRYPTION"} />
     </div>
   );
 };

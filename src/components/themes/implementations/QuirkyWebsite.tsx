@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Compass, Bookmark, Sparkles, Feather } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const QuirkyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#FAF3DD] text-[#143D59] font-serif selection:bg-[#F4B41A] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-[#143D59] text-[#FAF3DD] text-[10px] font-sans uppercase tracking-[0.25em] font-bold hover:bg-[#F4B41A] hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // QUIRKY-CURIO
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#FAF3DD] text-[#143D59] font-serif selection:bg-[#F4B41A] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="quirky" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-2 border-[#143D59] bg-[#F4B41A] p-8 sm:p-12 space-y-4 shadow-[8px_8px_0px_#143D59]">
@@ -65,12 +60,9 @@ export const QuirkyWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalo
             </div>
           ))}
         </div>
-
-        <footer className="border-t-2 border-[#143D59] pt-4 flex flex-wrap justify-between text-xs font-mono text-[#143D59] uppercase tracking-widest font-bold">
-          <span>CATALOGUED ACCORDING TO THE DEWEY DECIMAL ADAPTATION</span>
-          <span>DO NOT TOUCH THE SPECIMENS WITHOUT LINEN GLOVES</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="quirky" footerNote={"CATALOGUED ACCORDING TO THE DEWEY DECIMAL ADAPTATION DO NOT TOUCH THE SPECIMENS WITHOUT LINEN GLOVES"} />
     </div>
   );
 };

@@ -14,7 +14,8 @@ import {
   ZoomOut,
   Users
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface CanvasProps {
   isStandalone?: boolean;
 }
@@ -31,9 +32,11 @@ export const InfiniteCollaborativeDesignCanvasWebsite: React.FC<CanvasProps> = (
   ];
 
   return (
-    <div className={`min-h-screen bg-[#1e1e1e] text-neutral-100 font-sans select-none antialiased ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen bg-[#1e1e1e] text-neutral-100 font-sans select-none antialiased ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="canvas" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Canvas Top Bar */}
-      <header className="border-b border-neutral-700/80 bg-[#2c2c2c] px-6 py-2.5 flex items-center justify-between sticky top-0 z-50">
+      <header className="border-b border-neutral-700/80 bg-[#2c2c2c] px-6 py-2.5 flex items-center justify-between ">
         <div className="flex items-center space-x-3">
           <div className="h-7 w-7 rounded bg-gradient-to-tr from-purple-500 to-rose-500 flex items-center justify-center font-bold text-xs text-white">
             ❖
@@ -123,9 +126,8 @@ export const InfiniteCollaborativeDesignCanvasWebsite: React.FC<CanvasProps> = (
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-neutral-800 py-6 px-6 mt-12 text-center text-xs font-mono text-neutral-500">
-        <p>© 2026 INFINITE CANVAS RUNTIME // WEBASSEMBLY 2D VECTOR RENDERING PIPELINE</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="canvas" footerNote={"© 2026 INFINITE CANVAS RUNTIME // WEBASSEMBLY 2D VECTOR RENDERING PIPELINE"} />
     </div>
   );
 };

@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Coffee, Flame, Droplets, Thermometer, Sparkles } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface CoffeeWebsiteProps {
   isStandalone?: boolean;
 }
@@ -12,15 +13,9 @@ export const CoffeeWebsite: React.FC<CoffeeWebsiteProps> = ({ isStandalone = fal
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#1A1412] text-[#F3ECE4] font-serif selection:bg-[#B27044] selection:text-white overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-[#B27044] text-white text-xs font-sans uppercase tracking-widest hover:bg-black transition-all shadow-md"
-        >
-          ← APPOSITORY // ROASTERY
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#1A1412] text-[#F3ECE4] font-serif selection:bg-[#B27044] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="coffee" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       <div className="max-w-4xl mx-auto space-y-12">
         <header className="border-b border-[#382C27] pb-8 space-y-4 text-center">
@@ -53,6 +48,8 @@ export const CoffeeWebsite: React.FC<CoffeeWebsiteProps> = ({ isStandalone = fal
           </div>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="coffee" />
     </div>
   );
 };

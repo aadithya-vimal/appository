@@ -3,7 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, HeartPulse, Activity, Sparkles, Droplet, Sun, Moon, ShieldCheck } from 'lucide-react';
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface BiomarkerMetric {
   name: string;
   category: string;
@@ -23,13 +24,15 @@ export const PreventativeHealthLongevityPortalWebsite: React.FC<{ isStandalone?:
   isStandalone = false,
 }) => {
   return (
-    <div className="min-h-screen bg-[#F8FAF9] text-slate-900 font-sans selection:bg-emerald-600 selection:text-white text-xs">
+    <div className="relative min-h-screen bg-[#F8FAF9] text-slate-900 font-sans selection:bg-emerald-600 selection:text-white text-xs overflow-x-clip">
+      <ThemeNavbar slug="healthcare" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-emerald-100 px-6 py-4 shadow-xs">
+      <header className=" bg-white/95 backdrop-blur-md border-b border-emerald-100 px-6 py-4 shadow-xs">
         <div className="max-w-4xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link
-              href="/themes"
+              href="/"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 hover:bg-emerald-100 text-emerald-800 font-semibold text-xs transition-colors"
             >
               <ArrowLeft size={14} /> Back
@@ -97,9 +100,8 @@ export const PreventativeHealthLongevityPortalWebsite: React.FC<{ isStandalone?:
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-slate-200 py-6 px-6 text-center text-xs text-slate-500">
-        <p>Aevum Longevity Institute • Evidence-Based Preventative Care • Theme: Healthcare</p>
-      </footer>
+      </div>
+      <ThemeEcosystemSuite slug="healthcare" footerNote={"Aevum Longevity Institute • Evidence-Based Preventative Care • Theme: Healthcare"} />
     </div>
   );
 };

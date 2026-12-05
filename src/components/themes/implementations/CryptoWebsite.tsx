@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Coins, TrendingUp, ShieldCheck, ArrowDownUp, Fuel } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface CryptoWebsiteProps {
   isStandalone?: boolean;
 }
@@ -13,15 +14,9 @@ export const CryptoWebsite: React.FC<CryptoWebsiteProps> = ({ isStandalone = fal
   const [gasGwei, setGasGwei] = useState(14);
 
   return (
-    <div className="relative min-h-screen w-full bg-[#080B11] text-[#E2E8F0] font-mono selection:bg-[#3B82F6] selection:text-white overflow-x-hidden text-left p-4 sm:p-8">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-black text-[#38BDF8] border border-[#38BDF8] text-xs font-bold uppercase tracking-wider hover:bg-[#38BDF8] hover:text-black transition-all shadow-md"
-        >
-          ← APPOSITORY // DEX-SWAP
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#080B11] text-[#E2E8F0] font-mono selection:bg-[#3B82F6] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="crypto" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-8">
 
       <div className="max-w-4xl mx-auto space-y-6">
         <header className="p-6 rounded-2xl bg-[#0F172A] border border-[#1E293B] shadow-xl flex flex-wrap items-center justify-between gap-4">
@@ -74,6 +69,8 @@ export const CryptoWebsite: React.FC<CryptoWebsiteProps> = ({ isStandalone = fal
           </button>
         </div>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="crypto" />
     </div>
   );
 };

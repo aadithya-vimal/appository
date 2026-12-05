@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Orbit, Telescope, Compass } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const DeepSpaceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#010206] text-[#E2E8F0] font-sans selection:bg-[#7C3AED] selection:text-white overflow-x-hidden text-left p-4 sm:p-14">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-white text-black text-[10px] font-mono uppercase tracking-[0.2em] font-bold hover:bg-neutral-300 transition-all shadow-md"
-        >
-          ← APPOSITORY // DEEP-SPACE
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#010206] text-[#E2E8F0] font-sans selection:bg-[#7C3AED] selection:text-white overflow-x-clip text-left">
+      <ThemeNavbar slug="deep-space" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-14">
 
       {/* Distant faint starfield simulation */}
       <div className="absolute inset-0 bg-[radial-gradient(white_0.5px,transparent_0.5px)] [background-size:32px_32px] opacity-25 pointer-events-none" />
@@ -62,12 +57,9 @@ export const DeepSpaceWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStand
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-neutral-800 pt-6 flex flex-wrap justify-between text-xs font-mono text-neutral-500 uppercase tracking-widest">
-          <span>OBSERVATIONAL DATUM: LAGRANGE POINT L2</span>
-          <span>CRYOGENIC MIRROR TEMP: 35 KELVIN</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="deep-space" footerNote={"OBSERVATIONAL DATUM: LAGRANGE POINT L2 CRYOGENIC MIRROR TEMP: 35 KELVIN"} />
     </div>
   );
 };

@@ -3,20 +3,15 @@
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
 import { Sparkles, Compass, Shield } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 export const ChromeMirrorWebsite: React.FC<{ isStandalone?: boolean }> = ({ isStandalone = false }) => {
   const { isMobileView } = useViewport();
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0B0F19] text-[#E2E8F0] font-mono selection:bg-[#38BDF8] selection:text-black overflow-x-hidden text-left p-4 sm:p-12">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-none bg-gradient-to-r from-[#E2E8F0] via-white to-[#94A3B8] text-black text-[10px] uppercase tracking-[0.2em] font-black hover:bg-[#38BDF8] transition-all shadow-[0_0_20px_rgba(255,255,255,0.8)]"
-        >
-          ← APPOSITORY // TRIPLE-PLATED-CHROME
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0B0F19] text-[#E2E8F0] font-mono selection:bg-[#38BDF8] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="chrome" isStandalone={isStandalone} />
+      <div id="hero" className="p-4 sm:p-12">
 
       {/* Mirror chrome gradient reflection */}
       <div className="max-w-4xl mx-auto space-y-12">
@@ -79,12 +74,9 @@ export const ChromeMirrorWebsite: React.FC<{ isStandalone?: boolean }> = ({ isSt
             </div>
           ))}
         </div>
-
-        <footer className="border-t border-slate-700 pt-6 flex flex-wrap justify-between text-xs text-slate-500 uppercase tracking-widest font-bold">
-          <span>ELECTROCHEMICAL SURFACE FINISHING STANDARD ASTM B456</span>
-          <span>PASSED 96-HOUR CASS SALT SPRAY CORROSION CHAMBER</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="chrome" footerNote={"ELECTROCHEMICAL SURFACE FINISHING STANDARD ASTM B456 PASSED 96-HOUR CASS SALT SPRAY CORROSION CHAMBER"} />
     </div>
   );
 };

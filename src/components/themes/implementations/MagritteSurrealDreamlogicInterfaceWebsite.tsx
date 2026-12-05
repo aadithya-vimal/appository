@@ -14,7 +14,8 @@ import {
   ChevronRight,
   Shuffle
 } from "lucide-react";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface SurrealParadox {
   id: string;
   title: string;
@@ -64,9 +65,11 @@ export const MagritteSurrealDreamlogicInterfaceWebsite: React.FC<SurrealProps> =
   const currentParadox = paradoxes.find((p) => p.id === activeParadoxId) || paradoxes[0];
 
   return (
-    <div className={`min-h-screen ${isDayInsideNight ? "bg-[#1a2b4c]" : "bg-[#87ceeb]"} text-[#ffffff] font-serif selection:bg-rose-600 selection:text-white transition-colors duration-500 ${isStandalone ? "" : "p-2"}`}>
+    <div className={`relative min-h-screen ${isDayInsideNight ? "bg-[#1a2b4c]" : "bg-[#87ceeb]"} text-[#ffffff] font-serif selection:bg-rose-600 selection:text-white transition-colors duration-500 ${isStandalone ? "" : "p-2"} overflow-x-clip`}>
+      <ThemeNavbar slug="surreal-interface" isStandalone={isStandalone} />
+      <div id="hero">
       {/* Top Surrealist Masthead */}
-      <header className="border-b border-white/20 bg-black/40 backdrop-blur px-6 py-4 sticky top-0 z-50">
+      <header className="border-b border-white/20 bg-black/40 backdrop-blur px-6 py-4 ">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-full bg-white text-black font-bold flex items-center justify-center shadow-lg">
@@ -165,6 +168,8 @@ export const MagritteSurrealDreamlogicInterfaceWebsite: React.FC<SurrealProps> =
           </div>
         </section>
       </main>
+      </div>
+      <ThemeEcosystemSuite slug="surreal-interface" />
     </div>
   );
 };

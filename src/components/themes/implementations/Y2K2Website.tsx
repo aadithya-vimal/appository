@@ -2,7 +2,8 @@
 
 import React, { useState } from "react";
 import { useViewport } from "@/components/viewport/ViewportContext";
-
+
+import { ThemeNavbar, ThemeEcosystemSuite } from "@/components/themes/shared/ThemeEcosystemSections";
 interface Y2K2WebsiteProps {
   isStandalone?: boolean;
 }
@@ -51,15 +52,9 @@ export const Y2K2Website: React.FC<Y2K2WebsiteProps> = ({ isStandalone = false }
   const [focused, setFocused] = useState("disc");
 
   return (
-    <div className="relative min-h-screen w-full bg-[#0A0C16] text-[#E0E7FF] font-sans selection:bg-[#00F0FF] selection:text-black overflow-x-hidden text-left">
-      {isStandalone && (
-        <a
-          href="/"
-          className="fixed top-4 left-4 z-50 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-[#00F0FF] to-[#FF00AA] text-black text-xs font-black uppercase tracking-wider hover:opacity-90 transition-all shadow-[0_0_15px_#00F0FF]"
-        >
-          ← APPOSITORY // CYBER-2000
-        </a>
-      )}
+    <div className="relative min-h-screen w-full bg-[#0A0C16] text-[#E0E7FF] font-sans selection:bg-[#00F0FF] selection:text-black overflow-x-clip text-left">
+      <ThemeNavbar slug="y2k-2" isStandalone={isStandalone} />
+      <div id="hero">
 
       <div className="absolute inset-0 bg-[linear-gradient(135deg,rgba(0,240,255,0.1)_0%,rgba(255,0,170,0.1)_50%,rgba(255,230,0,0.1)_100%)] pointer-events-none" />
 
@@ -124,12 +119,9 @@ export const Y2K2Website: React.FC<Y2K2WebsiteProps> = ({ isStandalone = false }
             ))}
           </div>
         </div>
-
-        <footer className="border-t border-[#00F0FF]/20 pt-4 flex flex-wrap justify-between text-[10px] font-mono text-indigo-300/60 uppercase tracking-widest font-bold">
-          <span>DRAG. CLICK. BOOT. REBOOT. SURVIVE THE BUG.</span>
-          <span>3 WINDOWS OPEN · SYSTEM STABLE</span>
-        </footer>
       </div>
+      </div>
+      <ThemeEcosystemSuite slug="y2k-2" footerNote={"DRAG. CLICK. BOOT. REBOOT. SURVIVE THE BUG. 3 WINDOWS OPEN · SYSTEM STABLE"} />
     </div>
   );
 };
