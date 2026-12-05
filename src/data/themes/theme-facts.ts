@@ -127,7 +127,7 @@ export const THEME_FACTS: Record<string, ThemeFact> = {
     "contrast": 21,
     "contrastGrade": "AAA",
     "lines": 83,
-    "bytes": 3548,
+    "bytes": 3547,
     "usesViewportHook": true
   },
   "maximalism": {

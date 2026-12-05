@@ -56,9 +56,18 @@ export const CodeViewer: React.FC<CodeViewerProps> = ({ slug, componentName }) =
 
   const handleCopy = () => {
     if (!activeFile) return;
-    navigator.clipboard.writeText(activeFile.code);
+    try {
+      navigator.clipboard?.writeText(activeFile.code)?.catch(() => {});
+    } catch {
+      /* ignore clipboard error */
+    }
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
+  };
+
+  const tabLabel = (name: string) => {
+    if (name.startsWith("standalone/")) return "Standalone (Runnable)";
+    return name.split("/").pop() ?? name;
   };
 
   if (status === "loading") {
@@ -94,7 +103,7 @@ export const CodeViewer: React.FC<CodeViewerProps> = ({ slug, componentName }) =
                     : "text-gray-500 dark:text-[#8B949E] hover:text-gray-900 dark:hover:text-[#F0F6FC]"
                 }`}
               >
-                {file.name.split("/").pop()}
+                {tabLabel(file.name)}
               </button>
             ))}
           {files.length === 1 && (

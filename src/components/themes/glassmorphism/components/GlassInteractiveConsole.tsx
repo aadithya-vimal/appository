@@ -35,7 +35,11 @@ export const GlassInteractiveConsole: React.FC = () => {
 }`;
 
   const copyTokens = () => {
-    navigator.clipboard.writeText(cssTokensCode);
+    try {
+      navigator.clipboard?.writeText(cssTokensCode)?.catch(() => {});
+    } catch {
+      /* ignore clipboard error in restricted contexts */
+    }
     setCopiedTokens(true);
     setTimeout(() => setCopiedTokens(false), 2000);
   };

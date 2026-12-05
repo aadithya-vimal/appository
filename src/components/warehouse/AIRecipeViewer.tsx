@@ -42,6 +42,7 @@ function Row({ label, value }: { label: string; value: string }) {
 
 export const AIRecipeViewer: React.FC<AIRecipeViewerProps> = ({ recipe, themeName }) => {
   const [copied, setCopied] = useState(false);
+  const [copiedPrompt, setCopiedPrompt] = useState(false);
 
   if (!recipe) {
     return (
@@ -116,9 +117,23 @@ ${recipe.avoid.map((v) => `- ${v}`).join("\n")}
 ## Build Prompt
 ${recipe.rawPrompt}
 `;
-    navigator.clipboard.writeText(markdown);
+    try {
+      navigator.clipboard?.writeText(markdown)?.catch(() => {});
+    } catch {
+      /* ignore clipboard error */
+    }
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
+  };
+
+  const handleCopyPrompt = () => {
+    try {
+      navigator.clipboard?.writeText(recipe.rawPrompt)?.catch(() => {});
+    } catch {
+      /* ignore clipboard error */
+    }
+    setCopiedPrompt(true);
+    setTimeout(() => setCopiedPrompt(false), 2000);
   };
 
   return (
@@ -143,9 +158,20 @@ ${recipe.rawPrompt}
 
       <div className="flex-1 overflow-y-auto p-4 space-y-3 bg-white dark:bg-[#0D1117]">
         <section className="border border-gray-200 dark:border-[#30363D] rounded-md overflow-hidden">
-          <div className="px-4 py-2 bg-gray-50 dark:bg-[#161B22] border-b border-gray-200 dark:border-[#30363D] flex items-baseline gap-2">
-            <span className="text-[11px] font-mono text-gray-400 dark:text-gray-500">00</span>
-            <h3 className="text-xs font-semibold text-gray-900 dark:text-[#F0F6FC]">Build prompt</h3>
+          <div className="px-4 py-2 bg-gray-50 dark:bg-[#161B22] border-b border-gray-200 dark:border-[#30363D] flex items-center justify-between gap-2">
+            <div className="flex items-baseline gap-2 min-w-0">
+              <span className="text-[11px] font-mono text-gray-400 dark:text-gray-500">00</span>
+              <h3 className="text-xs font-semibold text-gray-900 dark:text-[#F0F6FC] truncate">
+                Engineered build prompt
+              </h3>
+            </div>
+            <button
+              onClick={handleCopyPrompt}
+              className="px-2.5 py-1 text-[11px] font-medium text-gray-700 dark:text-[#C9D1D9] border border-gray-200 dark:border-[#30363D] rounded hover:bg-white dark:hover:bg-[#0D1117] transition-colors flex items-center gap-1 flex-shrink-0"
+            >
+              {copiedPrompt ? <Check className="w-3 h-3" /> : <Copy className="w-3 h-3" />}
+              {copiedPrompt ? "Prompt copied" : "Copy prompt"}
+            </button>
           </div>
           <pre className="p-4 bg-gray-950 text-gray-100 text-xs font-mono whitespace-pre-wrap leading-relaxed overflow-x-auto">
             {recipe.rawPrompt}

@@ -79,16 +79,50 @@ const aiRecipe: AIRecipe = {
     "Saturated cyan UI chrome; keep saturation in the ambient light only.",
     "Cluttering the light field — orbs must stay behind content with pointer-events-none.",
   ],
-  rawPrompt:
-    'Build a "Glassmorphism" landing page: deep #070a12 ground, three large blurred cyan/purple radial orbs ' +
-    "in a pointer-events-none z-0 layer, and a z-10 content column (max-w-6xl) containing a frosted navbar, " +
-    "a hero with a spatial-intelligence headline, an interactive tint-switching console, a 3-column frosted " +
-    "feature grid, metric tiles, three pricing panels with a cyan-glow primary CTA, a closing CTA band and a " +
-    "footer. Every panel: background white/5–white/10, backdrop-blur-xl/2xl, 1px rgba(255,255,255,0.12) border " +
-    "with a brighter top edge, rounded-2xl. Primary buttons are cyan-500 pills with cyan glow shadows; secondary " +
-    "buttons are translucent ghosts. Add a state-driven frosted modal. Drive grid density with a viewport " +
-    "context (desktop 3-col → mobile 1-col). No opaque cards, no hard shadows, no colors outside " +
-    "cyan/purple/white on the near-black ground.",
+  rawPrompt: `<role>
+You are a Principal Frontend Design Engineer specializing in React 18+, TypeScript, Tailwind CSS v3, and optical UI systems. Build the canonical "Glassmorphism" (\`glassmorphism\`) spatial web application.
+</role>
+
+<design_tokens>
+\`\`\`css
+:root[data-theme="glassmorphism"] {
+  --bg: #070a12;
+  --fg: #ffffff;
+  --muted: #cbd5e1;
+  --surface: rgba(255, 255, 255, 0.05);
+  --surface-elevated: rgba(255, 255, 255, 0.08);
+  --border: rgba(255, 255, 255, 0.15);
+  --specular-top: inset 0 1px 0 0 rgba(255, 255, 255, 0.28);
+  --accent-primary: #06b6d4;
+  --accent-secondary: #9333ea;
+  --backdrop-blur: blur(20px);
+}
+\`\`\`
+</design_tokens>
+
+<component_recipes>
+- Ambient Light Layer: \`pointer-events-none z-0\` container with 3 blurred radial orbs (\`blur-[110px..140px]\` cyan/blue/purple) + radial-masked 4rem grid overlay.
+- Frosted Surface Card: \`rounded-3xl bg-white/[0.05] backdrop-blur-xl border border-white/15 shadow-[0_16px_40px_rgba(0,0,0,0.45),inset_0_1px_0_0_rgba(255,255,255,0.25)]\`
+- Primary Cyan Glow Button: \`rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 text-white shadow-[0_0_20px_rgba(6,182,212,0.4)] border border-cyan-300/30\`
+- Sticky Frosted Navbar: \`sticky top-0 z-40\` inside \`overflow-x-clip\` root, using \`ResizeObserver\` (\`containerWidth >= 720\`) to collapse links cleanly into a frosted dropdown drawer (\`aria-expanded\`).
+</component_recipes>
+
+<architecture_and_sections>
+1. **Sticky Glass Navbar**: Sparkles brand left, links (\`#features\`, \`#console\`, \`#metrics\`, \`#pricing\`) center, \`Connect\` modal button + responsive drawer right.
+2. **Hero (\`#hero\`)**: Pill badge (\`Refraction Engine v4.2\`), gradient headline ("Spatial depth for the next computing era"), interactive neural command input bar triggering \`#console\` / modal, and 3 value cards.
+3. **Live Glassmorphic Engine Lab (\`#console\`)**: 3 tabs (\`Live Surface\`, \`Telemetry\`, \`CSS Tokens\`), 4 real-time controls (Blur \`0–40px\`, Alpha \`2–30%\`, Specular Sheen \`5–50%\`, Tint switcher), live frosted card preview, and Copy CSS button.
+4. **Core Architectural Primitives (\`#features\`)**: Category filter pills (\`All\`, \`Surfaces\`, \`Spatial Depth\`, \`Lighting\`, \`Engine\`) + 6 frosted cards.
+5. **System Performance Metrics (\`#metrics\`)**: 3-item checklist + 4 glowing telemetry stat tiles.
+6. **Transparent Pricing Tiers (\`#pricing\`)**: Monthly/Annual toggle + 3 glass tier cards (\`Standard Glass\`, \`Neural Pro Studio\` highlighted, \`Enterprise Continuum\`).
+7. **Closing CTA & Footer**: Email capture form + 4-column frosted footer.
+8. **Accessible Modal**: \`role="dialog" aria-modal="true"\` frosted dialog with Escape & backdrop dismissal.
+</architecture_and_sections>
+
+<negative_constraints>
+- Never use opaque gray cards or flat hard drop shadows.
+- Never use \`position: fixed\` on the navbar (breaks embedded preview viewports) or \`overflow-x-hidden\` on sticky ancestors (use \`overflow-x-clip\`).
+- Keep \`min-w-0\` on all grid/flex columns and ensure zero horizontal scroll at \`390px\` mobile and \`768px\` tablet widths.
+</negative_constraints>`,
 };
 
 export const glassmorphismOverrides: Record<

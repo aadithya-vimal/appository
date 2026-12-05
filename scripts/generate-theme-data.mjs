@@ -20,6 +20,12 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import {
+  computeTokensForItem,
+  buildPortableSharedSectionsSource,
+  buildStandaloneThemeFile,
+  buildStandaloneGlassmorphismFile,
+} from "./standalone-builder.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const taxonomyPath = path.join(root, "src/data/themes/catalogue-taxonomy.ts");
@@ -438,9 +444,15 @@ for (const item of taxonomy) {
   }
 }
 
-// glassmorphism + shared ecosystem components: ship multi-file code tabs
+// glassmorphism + shared ecosystem components + single-file runnable standalone exports
 const glassDir = path.join(root, "src/components/themes/glassmorphism");
 const sharedDir = path.join(root, "src/components/themes/shared");
+const standaloneOutDir = path.join(codeOutDir, "standalone");
+fs.mkdirSync(standaloneOutDir, { recursive: true });
+
+const sharedParsed = buildPortableSharedSectionsSource(path.join(sharedDir, "ThemeEcosystemSections.tsx"));
+const taxonomyBySlug = new Map(taxonomy.map((t) => [t.slug, t]));
+
 const codeManifest = {};
 const sharedFiles = [];
 if (fs.existsSync(sharedDir)) {
@@ -455,9 +467,21 @@ if (fs.existsSync(sharedDir)) {
 }
 for (const slug of Object.keys(facts)) {
   const outSrc = fs.readFileSync(path.join(codeOutDir, `${slug}.tsx`), "utf8");
+  if (slug === "glassmorphism") continue;
+  const item = taxonomyBySlug.get(slug);
+  const fact = facts[slug];
+  const tokens = computeTokensForItem(item, fact);
+  const standaloneCode = buildStandaloneThemeFile({
+    slug,
+    componentName: fact.component,
+    themeSrc: outSrc,
+    tokens,
+    sharedParsed,
+  });
+  fs.writeFileSync(path.join(standaloneOutDir, `${slug}.tsx`), standaloneCode);
   codeManifest[slug] = outSrc.includes("ThemeEcosystemSections")
-    ? [`/theme-code/${slug}.tsx`, ...sharedFiles]
-    : [`/theme-code/${slug}.tsx`];
+    ? [`/theme-code/standalone/${slug}.tsx`, `/theme-code/${slug}.tsx`, ...sharedFiles]
+    : [`/theme-code/standalone/${slug}.tsx`, `/theme-code/${slug}.tsx`];
 }
 if (fs.existsSync(glassDir)) {
   const dest = path.join(codeOutDir, "glassmorphism");
@@ -479,9 +503,11 @@ if (fs.existsSync(glassDir)) {
       }
     }
   }
-  // main component first
+  // main component first, preceded by single-file runnable standalone bundle
   glassFiles.sort((a, b) => (a.endsWith("GlassmorphismWebsite.tsx") ? -1 : b.endsWith("GlassmorphismWebsite.tsx") ? 1 : a.localeCompare(b)));
-  codeManifest["glassmorphism"] = glassFiles;
+  const glassStandalone = buildStandaloneGlassmorphismFile(glassDir);
+  fs.writeFileSync(path.join(standaloneOutDir, "glassmorphism.tsx"), glassStandalone);
+  codeManifest["glassmorphism"] = [`/theme-code/standalone/glassmorphism.tsx`, ...glassFiles];
 }
 fs.writeFileSync(path.join(codeOutDir, "manifest.json"), JSON.stringify(codeManifest, null, 1));
 

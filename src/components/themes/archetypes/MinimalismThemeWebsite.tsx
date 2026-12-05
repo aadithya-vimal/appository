@@ -69,7 +69,7 @@ export const MinimalismThemeWebsite: React.FC<MinimalismThemeWebsiteProps> = ({
         {/* Minimal Callout */}
         <div className="pt-8 border-t border-neutral-200 flex items-center justify-between text-xs font-mono">
           <span className="text-neutral-500">Radical Reduction Paradigm</span>
-          <a href="#explore" className="hover:underline flex items-center gap-1 text-black font-semibold">
+          <a href="#studio" className="hover:underline flex items-center gap-1 text-black font-semibold">
             <span>INDEX</span>
             <ArrowUpRight className="w-3.5 h-3.5" />
           </a>

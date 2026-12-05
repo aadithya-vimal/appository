@@ -95,6 +95,7 @@ export const GlassNavbar: React.FC<GlassNavbarProps> = ({
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
                 className="inline-flex p-2 rounded-xl bg-white/[0.05] border border-white/10 text-slate-300 hover:text-white flex-shrink-0"
                 aria-label="Toggle menu"
+                aria-expanded={mobileMenuOpen}
               >
                 {mobileMenuOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
               </button>

@@ -235,6 +235,7 @@ export const ThemeNavbar: React.FC<ThemeNavbarProps> = ({
                 }}
                 className="inline-flex p-1.5 sm:p-2 flex-shrink-0 hover:opacity-80 transition-opacity"
                 aria-label="Toggle theme navigation"
+                aria-expanded={menuOpen}
               >
                 {menuOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
               </button>
@@ -369,7 +370,11 @@ export const ThemeEcosystemSuite: React.FC<ThemeEcosystemSuiteProps> = ({
 }`;
 
   const copyCss = () => {
-    navigator.clipboard?.writeText(cssOutput);
+    try {
+      navigator.clipboard?.writeText(cssOutput)?.catch(() => {});
+    } catch {
+      /* ignore clipboard error in restricted contexts */
+    }
     setCopiedCss(true);
     setTimeout(() => setCopiedCss(false), 1800);
   };
